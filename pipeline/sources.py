@@ -1,0 +1,125 @@
+"""Fetch research pages politely into the run cache, and show their text.
+
+Usage:
+  python3 pipeline/sources.py fetch URL [URL ...]      # fetch + cache, print status & title
+  python3 pipeline/sources.py text URL [--grep WORD]   # print cached text (optionally only around WORD)
+  python3 pipeline/sources.py commons "search terms"   # list Commons files with license
+  python3 pipeline/sources.py youtube VIDEO_ID         # check a YouTube video exists (oEmbed)
+
+Only pages fetched with this tool (status 200) may be cited in content; verify.py
+enforces that.
+"""
+import json
+import os
+import re
+import sys
+import urllib.parse
+
+sys.path.insert(0, os.path.dirname(__file__))
+from common import cached_text, fetch, html_to_text  # noqa: E402
+
+COMMONS_API = "https://commons.wikimedia.org/w/api.php"
+OK_LICENSES = re.compile(r"^(public domain|pd|cc0|cc by(-sa)? [0-9.]+|cc-by(-sa)?-[0-9.]+|cc by(-sa)?$)", re.I)
+
+
+def title_of(body):
+    m = re.search(r"<title[^>]*>(.*?)</title>", body, re.S | re.I)
+    return html_to_text(m.group(1)) if m else ""
+
+
+def do_fetch(urls):
+    for u in urls:
+        st, body = fetch(u, max_age_hours=72)
+        print(st, u, "|", title_of(body)[:90], "|", len(html_to_text(body)), "chars")
+
+
+def do_text(url, grep=None, width=700):
+    t = cached_text(url)
+    if not grep:
+        print(t)
+        return
+    for m in re.finditer(re.escape(grep), t, re.I):
+        print("…" + t[max(0, m.start() - width // 2): m.end() + width // 2] + "…\n")
+
+
+def commons_info(titles):
+    """Return {File:title: info} with URL, thumb, license, artist, description page."""
+    q = {"action": "query", "format": "json", "prop": "imageinfo", "iiprop": "url|extmetadata|mime|size",
+         "iiurlwidth": "1280", "titles": "|".join(titles)}
+    url = COMMONS_API + "?" + urllib.parse.urlencode(q)
+    st, body = fetch(url, max_age_hours=72)
+    out = {}
+    if st != 200:
+        return out
+    for p in json.loads(body)["query"]["pages"].values():
+        if "imageinfo" not in p:
+            continue
+        ii = p["imageinfo"][0]
+        md = ii.get("extmetadata", {})
+        g = lambda k: html_to_text(md.get(k, {}).get("value", ""))  # noqa: E731
+        out[p["title"]] = {
+            "file_page": ii.get("descriptionurl"),
+            "url": standard_thumb(ii),
+            "original": ii.get("url"),
+            "mime": ii.get("mime"),
+            "license": g("LicenseShortName"),
+            "license_url": g("LicenseUrl"),
+            "artist": g("Artist"),
+            "credit": g("Credit"),
+            "description": g("ImageDescription")[:300],
+            "date": g("DateTimeOriginal"),
+        }
+    return out
+
+
+STEPS = [1280, 960, 500, 330, 250]  # Wikimedia's standard thumbnail widths (https://w.wiki/GHai)
+
+
+def standard_thumb(ii):
+    """A thumbnail URL at a standard width, never the original (originals are rate-limited)."""
+    w = next((s for s in STEPS if s < (ii.get("width") or 0)), None)
+    orig = ii.get("url", "").split("?")[0]
+    if not w or "/commons/" not in orig:
+        return ii.get("thumburl") or ii.get("url")
+    head, name = orig.rsplit("/", 1)
+    head = head.replace("/wikipedia/commons/", "/wikipedia/commons/thumb/")
+    ext = ".png" if name.lower().endswith((".png", ".svg", ".tif", ".tiff")) else ""
+    if name.lower().endswith((".tif", ".tiff")):
+        ext = ".jpg"
+    return f"{head}/{name}/{w}px-{name}{ext if name.lower().endswith(('.svg', '.tif', '.tiff')) else ''}"
+
+
+def license_ok(lic):
+    return bool(lic) and bool(OK_LICENSES.match(lic.strip()))
+
+
+def do_commons(terms):
+    q = {"action": "query", "format": "json", "list": "search", "srnamespace": "6", "srlimit": "15",
+         "srsearch": terms}
+    st, body = fetch(COMMONS_API + "?" + urllib.parse.urlencode(q), max_age_hours=72)
+    hits = [h["title"] for h in json.loads(body)["query"]["search"]]
+    info = commons_info(hits) if hits else {}
+    for t in hits:
+        i = info.get(t, {})
+        print(("OK " if license_ok(i.get("license")) else "?? ") + t, "|", i.get("license"), "|",
+              i.get("artist", "")[:50], "|", i.get("description", "")[:120])
+
+
+def youtube_ok(vid):
+    u = "https://www.youtube.com/oembed?format=json&url=" + urllib.parse.quote(
+        f"https://www.youtube.com/watch?v={vid}")
+    st, body = fetch(u, max_age_hours=72)
+    return (json.loads(body) if st == 200 else None)
+
+
+if __name__ == "__main__":
+    cmd = sys.argv[1]
+    if cmd == "fetch":
+        do_fetch(sys.argv[2:])
+    elif cmd == "text":
+        g = sys.argv[sys.argv.index("--grep") + 1] if "--grep" in sys.argv else None
+        do_text(sys.argv[2], g)
+    elif cmd == "commons":
+        do_commons(" ".join(sys.argv[2:]))
+    elif cmd == "youtube":
+        print(youtube_ok(sys.argv[2]))

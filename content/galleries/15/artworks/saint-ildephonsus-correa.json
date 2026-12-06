@@ -1,0 +1,101 @@
+{
+  "slug": "saint-ildephonsus-correa",
+  "lacma_id": 226638,
+  "title": "The Imposition of the Chasuble on Saint Ildephonsus",
+  "confidence": "well-sourced",
+  "narration": [
+    {
+      "image": "main",
+      "text": "Here is a miracle from seventh-century Spain, retold in Mexico around 1700 in a medium that only Mexico had. The kneeling bishop is Saint Ildephonsus of Toledo, a scholar and theologian who died in 667 and whose cult enjoyed a strong revival across the Iberian world in the sixteenth and seventeenth centuries. The painting is attributed to Nicolás Correa, a nephew of Juan Correa, one of the most prominent painters of New Spain. Nicolás is one of the very few artists outside the González family known to have worked in enconchado, painting inlaid with mother-of-pearl."
+    },
+    {
+      "image": "elgreco",
+      "text": "The legend runs like this. On the eve of a feast of the Virgin, Ildephonsus walked to his church carrying the book he had written in her honor. A radiant light filled the building, and most of the congregation fled. When the bishop looked up from his prayers, he saw Mary with a choir of angels, and she rewarded his devotion with a priestly vestment, a chasuble, taken from her son’s treasury. Find the details that tell the story: the books and quills that stand for his writings, and the old woman holding a candle, a witness to the apparition. For Spanish viewers this was not a remote tale. Toledo’s standing in the church rose partly because of the vision, and a later Council of Toledo made December 18 a Marian feast in its memory."
+    },
+    {
+      "image": "met",
+      "text": "Now look at the light itself. The shell is laid into the panel in small pieces and painted over with thin layers of color and varnish, so the vestment, the angels’ wings, and the clouds glimmer rather than merely reflect. Shell was not chosen only for beauty. Pearls had been associated with the legendary riches of the Americas since the Spanish conquest, and LACMA’s curators describe these paintings as standing at the meeting point of imperial vision, global trade, religious fervor, and colonial invention. Where did the shell come from? A 2024 study of an enconchado Adoration of the Magi at the Metropolitan Museum of Art suggested local mother-of-pearl, a byproduct of pearl harvesting, would have been the cheaper choice, though it could not rule out an Asian species."
+    },
+    {
+      "image": "nanban",
+      "text": "The genre peaked between about 1680 and 1700, and its look was shaped by Asian lacquer arriving on the Manila galleons, especially Japanese Nanban work glittering with shell inlay. You do not have to imagine that source: across this room is a Japanese Nanban basin with a seashell design, black lacquer with sprinkled gold and mother-of-pearl, made in the sixteenth century. Stand between the two and you can see how a Mexican painter translated a Japanese craft into the language of European oil painting."
+    },
+    {
+      "image": "conquest",
+      "text": "Then compare this panel with Miguel González’s Virgin of Guadalupe nearby. González uses shell broadly in robes and ornament, framed in a lacquer-like border; here the shell serves a dramatic narrative of light breaking into a dark church. Like most enconchado painters, both rarely put shell into faces. Correa’s signed Wedding at Cana, dated 1696, is now at the Hispanic Society in New York, a good reminder that these small, luminous paintings once traveled widely, and that only about four hundred are documented today."
+    }
+  ],
+  "look_for": [
+    "The old woman with a candle, witness to the vision.",
+    "Books and quills, emblems of the saint’s writings on the Virgin.",
+    "Move slowly side to side: the chasuble and the angels’ wings change color in the shell.",
+    "Compare with the Japanese Nanban basin across the room."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "kind": "lacma",
+      "lacma_id": 226638,
+      "caption": "Attributed to Nicolás Correa, The Imposition of the Chasuble on Saint Ildephonsus, circa 1700 (LACMA)",
+      "paragraph": 0
+    },
+    {
+      "id": "elgreco",
+      "kind": "commons",
+      "file": "File:Ildefonso de Toledo (cropped).jpg",
+      "caption": "El Greco, Saint Ildefonsus (detail), Illescas: the same saint as Spain imagined him",
+      "paragraph": 1
+    },
+    {
+      "id": "nanban",
+      "kind": "lacma",
+      "lacma_id": 89651,
+      "caption": "Nanban Basin with Seashell Design, Japan, Momoyama period, 16th century, in this room (LACMA)",
+      "paragraph": 3
+    },
+    {
+      "id": "met",
+      "kind": "met",
+      "object_id": 888078,
+      "caption": "Attributed to Miguel González, The Adoration of the Magi, enconchado (The Metropolitan Museum of Art)",
+      "paragraph": 2
+    },
+    {
+      "id": "conquest",
+      "kind": "commons",
+      "file": "File:Enconchado Conquista de México.JPG",
+      "caption": "Enconchado panel from a Conquest of Mexico series, Museo de América, Madrid",
+      "paragraph": 4
+    }
+  ],
+  "videos": [],
+  "sources": [
+    "https://collections.lacma.org/object/226638",
+    "https://en.wikipedia.org/wiki/Enconchado",
+    "https://en.wikipedia.org/wiki/Ildefonsus",
+    "https://en.wikipedia.org/wiki/Juan_Correa",
+    "https://collections.lacma.org/object/89651",
+    "https://collections.lacma.org/object/158374",
+    "https://collectionapi.metmuseum.org/public/collection/v1/objects/888078"
+  ],
+  "hedged": [],
+  "related_in_room": [
+    {
+      "slug": "virgin-of-guadalupe-gonzalez",
+      "title": "The Virgin of Guadalupe",
+      "why": "the room’s other enconchado, by Miguel González"
+    },
+    {
+      "title": "Nanban Basin with Seashell Design (Japan, 16th century)",
+      "why": "the kind of Japanese shell-inlaid lacquer that inspired enconchados"
+    }
+  ],
+  "nearby": [
+    {
+      "gallery": "18",
+      "title": "Dish (Pan) in the Form of a Leaf with Figures in a Landscape, Ming dynasty, 1621–1627",
+      "url": "https://collections.lacma.org/object/40433",
+      "why": "Asian export ceramics of the galleon era"
+    }
+  ]
+}

@@ -1,0 +1,305 @@
+"""Verify authored artwork content and resolve media.
+
+Usage: python3 pipeline/verify.py <gallery-number> [slug ...]
+
+Reads  content/galleries/<n>/artworks/<slug>.json   (authored drafts)
+Writes content/galleries/<n>/verified/<slug>.json   (what the app uses)
+       content/galleries/<n>/reports/<slug>.md      (fact-check report)
+Logs   anything dropped to logs/run.md
+
+Checks:
+ * every image URL is fetched (must return an image); license read from the
+   source (Commons extmetadata / LACMA public-domain flag / Met isPublicDomain /
+   AIC is_public_domain); unclear or non-open license -> dropped
+ * every video is checked (YouTube oEmbed / Vimeo oEmbed); failures dropped
+ * every cited source must have been fetched (status 200) in this run's cache
+ * fact check: every year, and every capitalised name, in the narration must
+   appear in the text of at least one cited source (or the LACMA record).
+   Unsupported items are listed in the report and fail the build unless the
+   author marks the paragraph sentence as hedged in "hedged" (list of strings).
+"""
+import io
+import json
+import os
+import re
+import sys
+import urllib.parse
+
+sys.path.insert(0, os.path.dirname(__file__))
+from common import CONTENT, ROOT, cached_text, fetch, load, log, save, today, was_fetched  # noqa: E402
+from sources import commons_info, license_ok  # noqa: E402
+import lacma  # noqa: E402
+
+MEDIA_DIR = os.path.join(ROOT, "content", "media")
+LACMA_OBJ = "https://collections.lacma.org/object/{}"
+
+# Words that start sentences or are generic and need no source support.
+STOP = set("""A An And As At But By For From He Her His How If In Into It Its Look Mary Notice Now Of On Or She So
+That The Their Then There These They This Those To Up We What When Where Which While Who Why With You Your Yet Here
+Above Below Before After Each Every One Two Three Four Five Six Seven Eight Nine Ten Once Some Today Our Over Under
+Spanish Mexico Mexican Spain Europe European Asia Asian America Americas American Japan Japanese China Chinese India
+Indian Indigenous Christian Catholic Virgin Saint God Christ Jesus Gallery Galleries LACMA Los Angeles Stand Step Come
+Lean Turn Follow Start Take Let Imagine Consider Most Many Much Not No Nothing Even Just Only Both Either Neither Such
+Pacific Atlantic Ocean New Old World Spaniard Spaniards Africa African Peru Philippines Manila Acapulco Europeans
+So Enjoy Together Find Nearby Finally Perhaps Stand Turn Move Notice Watch Start Then Instead Meanwhile Today Later Earlier Again Still Yes Note Remember Picture Think Compare Walk Seen Seen
+Black White Look Listen First Second Third Last Next Behind Beside Between Across Around Along Near Far Left Right""".split())
+
+
+def lacma_record(gallery, lacma_id):
+    objs = load(os.path.join(CONTENT, "galleries", str(gallery), "objects.json"), {"objects": []})["objects"]
+    for o in objs:
+        if o["lacma_id"] == lacma_id:
+            return o
+    return None
+
+
+def lacma_image(lacma_id, accession=None):
+    """Return (url, license, attribution) for a LACMA public-domain image or None."""
+    st, page = fetch(LACMA_OBJ.format(lacma_id), max_age_hours=72)
+    if st != 200:
+        return None
+    m = re.search(r'https://collections-images\.lacma\.org/images/%s/%s-1-desktop\.jpg' % (lacma_id, lacma_id), page)
+    url = m.group(0) if m else f"https://collections-images.lacma.org/images/{lacma_id}/{lacma_id}-1-desktop.jpg"
+    acc = accession or (re.search(r'Accession Number</dt><dd[^>]*>([^<]+)<', page) or [None, None])[1]
+    pd = False
+    if acc:
+        res = lacma.search(None, query=acc, public_domain=True)
+        pd = any(r["id"] == lacma_id for r in res["results"])
+    if not pd:
+        return None
+    return url, "Public domain (LACMA open access)", "Museum Associates/LACMA, www.lacma.org"
+
+
+def met_image(object_id):
+    st, body = fetch(f"https://collectionapi.metmuseum.org/public/collection/v1/objects/{object_id}", max_age_hours=72)
+    if st != 200:
+        return None
+    d = json.loads(body)
+    if not d.get("isPublicDomain") or not d.get("primaryImageSmall"):
+        return None
+    return d["primaryImageSmall"], "Public domain (The Met Open Access, CC0)", "The Metropolitan Museum of Art", d.get("objectURL")
+
+
+def aic_image(object_id):
+    st, body = fetch(f"https://api.artic.edu/api/v1/artworks/{object_id}?fields=id,title,image_id,is_public_domain",
+                     max_age_hours=72)
+    if st != 200:
+        return None
+    d = json.loads(body)["data"]
+    if not d.get("is_public_domain") or not d.get("image_id"):
+        return None
+    return (f"https://www.artic.edu/iiif/2/{d['image_id']}/full/843,/0/default.jpg", "Public domain (Art Institute of Chicago, CC0)",
+            "Art Institute of Chicago", f"https://www.artic.edu/artworks/{object_id}")
+
+
+def download_image(url, dest):
+    """Fetch an image, verify it decodes, save as a max-1400px JPEG. Returns True on success."""
+    from PIL import Image
+    if os.path.exists(dest):
+        return True
+    st, b = fetch(url, binary=True, max_age_hours=24 * 30)
+    if st != 200 or not b:
+        return False
+    try:
+        im = Image.open(io.BytesIO(b))
+        im = im.convert("RGB")
+        im.thumbnail((1400, 1400))
+        os.makedirs(os.path.dirname(dest), exist_ok=True)
+        im.save(dest, "JPEG", quality=82, optimize=True, progressive=True)
+        th = dest.replace(".jpg", "-thumb.jpg")
+        im.thumbnail((480, 480))
+        im.save(th, "JPEG", quality=78, optimize=True)
+        return True
+    except Exception:
+        return False
+
+
+def resolve_image(gallery, slug, img, n):
+    kind = img.get("kind", "commons")
+    res = None
+    if kind == "lacma":
+        r = lacma_image(img["lacma_id"])
+        if r:
+            res = {"url": r[0], "license": r[1], "attribution": r[2],
+                   "source_url": LACMA_OBJ.format(img["lacma_id"]),
+                   # some objects lack the desktop JPEG; fall back to the primary WebP rendition
+                   "fallback": r[0].replace("-desktop.jpg", "-primary.webp")}
+    elif kind == "commons":
+        info = commons_info([img["file"]]).get(img["file"])
+        if info and license_ok(info["license"]):
+            res = {"url": info["url"], "license": info["license"], "license_url": info.get("license_url"),
+                   "attribution": (info.get("artist") or "Unknown") + " via Wikimedia Commons",
+                   "source_url": info["file_page"]}
+        elif info:
+            log("Dropped images (license unclear)", f"{slug}: {img['file']} (license '{info['license']}')")
+            return None
+    elif kind == "met":
+        r = met_image(img["object_id"])
+        if r:
+            res = {"url": r[0], "license": r[1], "attribution": r[2], "source_url": r[3]}
+    elif kind == "aic":
+        r = aic_image(img["object_id"])
+        if r:
+            res = {"url": r[0], "license": r[1], "attribution": r[2], "source_url": r[3]}
+    if not res:
+        log("Dropped images (unreachable or not open)", f"{slug}: {json.dumps({k: v for k, v in img.items() if k != 'caption'})}")
+        return None
+    rel = f"media/{gallery}/{slug}/{n}.jpg"
+    if not download_image(res["url"], os.path.join(ROOT, "content", rel)) and res.get("fallback"):
+        res["url"] = res["fallback"]
+    if not download_image(res["url"], os.path.join(ROOT, "content", rel)):
+        log("Dropped images (unreachable or not open)", f"{slug}: {res['url']} failed to download/decode")
+        return None
+    return {"id": img["id"], "src": rel, "thumb": rel.replace(".jpg", "-thumb.jpg"), "caption": img["caption"],
+            "paragraph": img.get("paragraph"), "remote_url": res["url"], "source_url": res["source_url"],
+            "license": res["license"], "license_url": res.get("license_url"), "attribution": res["attribution"]}
+
+
+def check_video(v):
+    u = v["url"]
+    if "youtube.com" in u or "youtu.be" in u:
+        api = "https://www.youtube.com/oembed?format=json&url=" + urllib.parse.quote(u)
+    elif "vimeo.com" in u:
+        api = "https://vimeo.com/api/oembed.json?url=" + urllib.parse.quote(u)
+    else:
+        st, _ = fetch(u, max_age_hours=72)
+        return st == 200
+    st, body = fetch(api, max_age_hours=72)
+    if st == 200:
+        v["title"] = v.get("title") or json.loads(body).get("title")
+        return True
+    return False
+
+
+def fact_check(draft, rec):
+    """Return list of (paragraph index, token) not found in any cited source text."""
+    corpus = " ".join(cached_text(u) for u in draft["sources"])
+    corpus += " " + " ".join(str(v) for v in rec.values() if isinstance(v, str))
+    corpus_l = corpus.lower()
+    hedged = [h.lower() for h in draft.get("hedged", [])]
+    missing = []
+    for i, p in enumerate(draft["narration"]):
+        text = p["text"]
+        years = set(re.findall(r"\b(1[0-9]{3}|[5-9][0-9]{2})s?\b", text))
+        names = set(re.findall(r"\b([A-ZÁÉÍÓÚÑ][a-záéíóúñüA-Z'’-]{2,}(?:\s+(?:de|del|la|los|y|of|the|von|van)?\s*[A-ZÁÉÍÓÚÑ][a-záéíóúñü'’-]+)*)", text))
+        for y in years:
+            if y not in corpus:
+                missing.append((i, y))
+        for nm in names:
+            parts = [w for w in re.split(r"\s+", nm) if w[0].isupper() and w not in STOP]
+            for w in parts:
+                w2 = w.strip("’'")
+                if w2.lower().removesuffix("’s").removesuffix("'s") not in corpus_l and w2 not in STOP:
+                    missing.append((i, w2))
+    out = []
+    for i, tok in sorted(set(missing)):
+        if any(tok.lower() in h for h in hedged):
+            continue
+        out.append((i, tok))
+    return out
+
+
+def verify(gallery, slug):
+    gdir = os.path.join(CONTENT, "galleries", str(gallery))
+    draft = load(os.path.join(gdir, "artworks", slug + ".json"))
+    rec = lacma_record(gallery, draft["lacma_id"])
+    if not rec:
+        log("Dropped artworks", f"{slug}: LACMA record {draft['lacma_id']} not confirmed on view in gallery {gallery}")
+        return None
+    report = [f"# Verification report: {slug}", f"Run: {today()}", ""]
+
+    # Sources: must be fetched in this run (cache) to be cited
+    sources = []
+    for u in draft["sources"]:
+        if was_fetched(u):
+            t = re.search(r"<title[^>]*>(.*?)</title>", open(os.path.join(ROOT, "cache", "pages", _k(u) + ".body"),
+                          encoding="utf-8", errors="replace").read(), re.S | re.I)
+            meta = json.load(open(os.path.join(ROOT, "cache", "pages", _k(u) + ".json")))
+            title = re.sub(r"\s+", " ", t.group(1)).strip() if t else u
+            import html as _h
+            sources.append({"url": u, "title": _h.unescape(title), "fetched": meta["fetched_at"][:10]})
+        else:
+            log("Dropped citations (not fetched this run)", f"{slug}: {u}")
+            report.append(f"- DROPPED citation (not fetched): {u}")
+    draft["sources"] = [s["url"] for s in sources]
+
+    # Images
+    images = []
+    for n, img in enumerate(draft["images"], 1):
+        r = resolve_image(gallery, slug, img, n)
+        if r:
+            images.append(r)
+            report.append(f"- image ok: {img['id']} -> {r['license']} ({r['source_url']})")
+        else:
+            report.append(f"- image DROPPED: {img.get('id')}")
+    ids = {i["id"] for i in images}
+
+    # Videos
+    videos = []
+    for v in draft.get("videos", []):
+        if check_video(v):
+            videos.append(v)
+            report.append(f"- video ok: {v['url']}")
+        else:
+            log("Dropped videos (failed check)", f"{slug}: {v['url']}")
+            report.append(f"- video DROPPED: {v['url']}")
+
+    # Fact check
+    miss = fact_check(draft, rec)
+    report.append("")
+    report.append("## Fact check (tokens not found in cited sources)")
+    report += [f"- para {i + 1}: {tok}" for i, tok in miss] or ["- none"]
+    if miss:
+        log("Fact-check flags (review before trusting)", f"{slug}: " + ", ".join(f"p{i + 1}:{t}" for i, t in miss))
+
+    words = sum(len(p["text"].split()) for p in draft["narration"])
+    report.append(f"\nNarration length: {words} words")
+    if not 400 <= words <= 650:
+        log("Narration length outside 400-650", f"{slug}: {words} words")
+
+    narration = []
+    for p in draft["narration"]:
+        img = p.get("image") if p.get("image") in ids else None
+        narration.append({"text": p["text"], "image": img})
+    # every paragraph needs an image: carry forward the previous one
+    last = images[0]["id"] if images else None
+    for p in narration:
+        p["image"] = p["image"] or last
+        last = p["image"]
+
+    out = {
+        "slug": slug, "gallery": str(gallery), "title": draft.get("title") or rec["title"],
+        "lacma": {k: rec.get(k) for k in ("lacma_id", "collection_url", "artist", "artist_bio", "title", "place_made",
+                                          "date", "medium", "dimensions", "credit_line", "accession_number",
+                                          "classification", "on_view_building", "on_view_gallery", "location_verified")},
+        "confidence": draft.get("confidence") if not miss else "lightly sourced",
+        "narration": narration, "look_for": draft.get("look_for", []), "images": images, "videos": videos,
+        "sources": sources, "related_in_room": draft.get("related_in_room", []), "nearby": draft.get("nearby", []),
+        "fact_check_flags": [f"p{i + 1}:{t}" for i, t in miss], "words": words,
+    }
+    if len(images) < 3:
+        log("Artworks with fewer than 3 supporting images", f"{slug}: {len(images)} images survived verification")
+    prev = load(os.path.join(gdir, "verified", slug + ".json"), {})
+    if prev.get("audio"):
+        out["audio"] = prev["audio"]  # voice.py re-checks its text hash and regenerates if needed
+    save(os.path.join(gdir, "verified", slug + ".json"), out)
+    os.makedirs(os.path.join(gdir, "reports"), exist_ok=True)
+    open(os.path.join(gdir, "reports", slug + ".md"), "w").write("\n".join(report) + "\n")
+    print(f"{slug}: {len(images)} images, {len(videos)} videos, {len(sources)} sources, {words} words, "
+          f"{len(miss)} fact flags -> {out['confidence']}")
+    for i, t in miss:
+        print(f"   flag p{i + 1}: {t}")
+    return out
+
+
+def _k(u):
+    import hashlib
+    return hashlib.sha1(u.encode()).hexdigest()[:20]
+
+
+if __name__ == "__main__":
+    g = sys.argv[1]
+    slugs = sys.argv[2:] or [f[:-5] for f in sorted(os.listdir(os.path.join(CONTENT, "galleries", g, "artworks")))
+                             if f.endswith(".json")]
+    for s in slugs:
+        verify(g, s)

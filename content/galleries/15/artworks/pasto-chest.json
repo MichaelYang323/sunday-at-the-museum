@@ -1,0 +1,101 @@
+{
+  "slug": "pasto-chest",
+  "lacma_id": 140683,
+  "title": "Chest (Cofre) in Barniz de Pasto",
+  "confidence": "lightly sourced",
+  "narration": [
+    {
+      "image": "main",
+      "text": "From across the room this chest might pass for Asian lacquer, the kind of glossy, glittering box that arrived in the Americas aboard the Manila galleons. Come closer and look at the creatures. Birds, monkeys, unicorns, dragons, and curious snail-like beings crowd its surfaces, drawn from Indigenous, Asian, and European sources all at once. This chest was made in the seventeenth or eighteenth century in Pasto, a town high in the Andes of what is now southern Colombia, in a technique found nowhere else: barniz de Pasto, Pasto varnish."
+    },
+    {
+      "image": "main",
+      "text": "The ‘varnish’ is not a liquid brushed on at all. Its raw material is a sticky resin from the leaf buds of the mopa mopa tree. Artists treated the resin, dyed it, and stretched it into thin sheets. Designs were cut from those sheets and applied to the wooden object with heat, which bonded the layers into a durable, waterproof surface. The craft is still practiced in Pasto today, where it is described as a pre-Columbian technique: a natural gum from the mopa mopa tree, colored, stretched over woodwork, and cut into designs with a special knife."
+    },
+    {
+      "image": "main",
+      "text": "Look for the sparkle. On this chest the artists laid the resin over silver leaf, so light passes through the colored film and bounces back with a metallic sheen. That was a deliberate echo of imported Asian lacquer, but achieved with entirely local materials and a technique with Andean roots. Note the silver fittings too: American silver was the very currency that bought Asian luxuries on the galleons. The chest’s later journey is a reminder of how far such objects traveled: its recorded history begins in a private collection in Porto, Portugal, before it passed through dealers in Porto and Madrid and came to LACMA in 2008."
+    },
+    {
+      "image": "guatemala",
+      "text": "Now place the chest in the conversation this room is staging. All around you are answers to the same European craving for Asian luxury. From Michoacán in Mexico come lacquered trays and trunks built on an ancient Indigenous lacquer tradition. From Guatemala come chests, sewing boxes, and a towering cabinet inlaid with mother-of-pearl and tortoiseshell, works once assumed to have come from Asia on the galleons, though archival and material evidence now points to workshops in Guatemala using locally harvested shell. And from Japan and China come the genuine lacquer boxes that set the standard. Walk among them and ask a simple question of each: what is local here, and what is borrowed?"
+    }
+  ],
+  "look_for": [
+    "Unicorns, dragons, monkeys, and snail-like creatures among the birds.",
+    "The metallic glow of silver leaf beneath the colored resin.",
+    "The cut edges of the resin sheets: this decoration was applied, not painted.",
+    "Compare with the Guatemalan shell-inlaid chest and stand nearby."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "kind": "lacma",
+      "lacma_id": 140683,
+      "caption": "Chest (Cofre), Pasto, Colombia, 17th–18th century, wood, barniz de Pasto, and silver fittings (LACMA)",
+      "paragraph": 0
+    },
+    {
+      "id": "guatemala",
+      "kind": "lacma",
+      "lacma_id": 149965,
+      "caption": "Chest with Matching Stand, Guatemala, 18th century, inlaid with tortoiseshell and mother-of-pearl, in this room (LACMA)",
+      "paragraph": 3
+    },
+    {
+      "id": "almohadilla",
+      "kind": "lacma",
+      "lacma_id": 139988,
+      "caption": "Sewing Box (Almohadilla), Pátzcuaro, circa 1810, in this room (LACMA)",
+      "paragraph": 3
+    },
+    {
+      "id": "pasto",
+      "kind": "commons",
+      "file": "File:Barniz de Pasto.jpg",
+      "caption": "Barniz de Pasto work from Pasto, Colombia",
+      "paragraph": 1
+    }
+  ],
+  "videos": [
+    {
+      "title": "Traditional knowledge and techniques associated with Pasto Varnish mopa-mopa of Putumayo and Nariño",
+      "url": "https://www.youtube.com/watch?v=lrWkkSkQVR0",
+      "provider": "UNESCO on YouTube"
+    }
+  ],
+  "sources": [
+    "https://collections.lacma.org/object/140683",
+    "https://collections.lacma.org/object/149965",
+    "https://collections.lacma.org/object/139988",
+    "https://collections.lacma.org/object/151637",
+    "https://en.wikipedia.org/wiki/Pasto,_Colombia",
+    "https://en.wikipedia.org/wiki/Manila_galleon"
+  ],
+  "hedged": [
+    "Andes"
+  ],
+  "related_in_room": [
+    {
+      "slug": "batea-arachne-athena",
+      "title": "Batea with Arachne and Athena",
+      "why": "Mexican lacquer from Michoacán"
+    },
+    {
+      "title": "Chest with Matching Stand (Guatemala)",
+      "why": "shell and tortoiseshell inlay once mistaken for Asian work"
+    },
+    {
+      "title": "Sewing Box (Almohadilla), Pátzcuaro",
+      "why": "Mexican lacquer with Asian and European motifs"
+    }
+  ],
+  "nearby": [
+    {
+      "gallery": "16",
+      "title": "Carrying Cloth or Shawl, 500–700",
+      "url": "https://collections.lacma.org/object/34203",
+      "why": "far older Andean craft"
+    }
+  ]
+}

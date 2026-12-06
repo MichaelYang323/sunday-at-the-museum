@@ -1,0 +1,27 @@
+{
+  "number": "15",
+  "name": "Spanish America at the Center of the World",
+  "building": "David Geffen Galleries",
+  "published": true,
+  "intro": "LACMA lists every work here under the section “Lacquer and Shells in Asia and Latin America.” Shell-inlaid paintings, Mexican and Andean lacquer, Asian lacquer and export wares, and casta paintings show Spanish America as a crossroads, linked to Asia by the Manila galleons.",
+  "order": [
+    "biombo-indian-wedding",
+    "virgin-of-guadalupe-gonzalez",
+    "saint-ildephonsus-correa",
+    "cabrera-casta-albina",
+    "morlete-ruiz-castas",
+    "alban-noble-woman",
+    "batea-arachne-athena",
+    "pasto-chest",
+    "guatemala-shell-furniture",
+    "nautilus-cup"
+  ],
+  "nearby": [
+    {
+      "number": "16"
+    },
+    {
+      "number": "18"
+    }
+  ]
+}

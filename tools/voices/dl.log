@@ -1,0 +1,6 @@
+total 111244
+drwxr-xr-x 2 root root      4096 Dec  6 18:51 .
+drwxr-xr-x 3 root root      4096 Dec  6 18:50 ..
+-rw-r--r-- 1 root root         0 Dec  6 18:51 dl.log
+-rw-r--r-- 1 root root 113895201 Dec  6 18:51 en_US-lessac-high.onnx
+-rw-r--r-- 1 root root      4883 Dec  6 18:50 en_US-lessac-high.onnx.json

@@ -1,0 +1,170 @@
+{
+  "slug": "morlete-ruiz-castas",
+  "gallery": "15",
+  "title": "Three Casta Paintings by Juan Patricio Morlete Ruiz",
+  "lacma": {
+    "lacma_id": 160480,
+    "collection_url": "https://collections.lacma.org/object/160480",
+    "artist": "Juan Patricio Morlete Ruiz",
+    "artist_bio": "Mexico, 1713-1772",
+    "title": "IX. From Spaniard and Albino Woman, Return Backwards (IX. De español y albina, torna atrás)",
+    "place_made": null,
+    "date": "circa 1760",
+    "medium": "Oil on canvas",
+    "dimensions": "Unframed: 39 1/4 × 47 1/2 in. (99.7 × 120.7 cm); framed: 41 5/16 × 49 5/8 × 1 1/2 in. (104.9 × 125.98 × 3.81 cm)",
+    "credit_line": "Gift of the 2011 Collectors Committee",
+    "accession_number": "M.2011.20.2",
+    "classification": "Paintings",
+    "on_view_building": "David Geffen Galleries",
+    "on_view_gallery": "Spanish America at the Center of the World / Lacquer and Shells in Asia and Latin America",
+    "location_verified": "2026-12-06"
+  },
+  "confidence": "well-sourced",
+  "narration": [
+    {
+      "text": "Three families stroll through lush landscapes, beautifully dressed, beside heaps of fruit. At first glance these canvases could be pages from a fashion album. They are three scenes from a set of sixteen casta paintings by Juan Patricio Morlete Ruiz, painted around 1760, and they came to LACMA together in 2011 as a gift of the museum’s Collectors Committee. Morlete Ruiz was an influential member of the painting academy founded in Mexico in the mid-eighteenth century, an artist, in Ilona Katzew’s words, deeply attuned to pictorial innovation. The numbers at the bottom, seven, nine, and ten, give each scene its place in the sequence.",
+      "image": "ix"
+    },
+    {
+      "text": "Start with number nine, and read the inscription before the picture. A Spanish man and an albino woman produce a child labeled torna atrás, ‘return backwards.’ In the logic of the genre, albinos were wrongly believed to descend from people of African ancestry, so their child was said to recede in the racial hierarchy, away from the supposed whiteness of Spaniards. Now look at the painting, which tells a gentler story than its caption. The mother nurses her darker child. Her skirt blooms with red flowers painted with cochineal, the famous red dye made from insects that live on cactus, and a striped rebozo covers her chest. The father carries a sword, a privilege colonial law reserved for Spaniards.",
+      "image": "ix"
+    },
+    {
+      "text": "Number ten pushes the classification further still. Its label, tente en el aire, ‘hold yourself suspended in midair,’ is one more label for a family said to have ‘regressed’ from the Spanish pole. The Spanish father wears an elegant overgarment and carries a sword and a thin hunting horn. The mother wears an overblouse associated with women of African descent and an extravagant full skirt, while the son is shown barefoot to mark his lower standing. As Katzew points out, the genre’s premise was that Spanish and Indigenous mixture could produce ‘pure’ Spaniards again within three generations, while mixture with Africans could not. That is the hard logic hidden inside the charm.",
+      "image": "x"
+    },
+    {
+      "text": "Why paint such ideas so beautifully? Many Europeans believed that the hot climate of the Americas made everyone born there degenerate, whatever their race, a charge that threatened the standing of colonial Spaniards. Casta painting replied with lavish natural abundance, local fruit like avocados, and an orderly society bound by family tenderness, with Spaniards always at the top. Katzew calls this tension between what the inscriptions say and what the paintings show the most compelling thing about the genre.",
+      "image": "vii"
+    },
+    {
+      "text": "Now find number seven, which shows a Spaniard and a morisca with their albino son, and then walk to Miguel Cabrera’s painting of the very same pairing, made in 1763. Compare the two artists. Morlete Ruiz sets his families in elaborate landscapes; Cabrera’s scene is famous for its tenderness. Both lavish attention on fabric. The mother in number seven wears an overblouse fastened with ribbons and brooches, a fashion that grew up in response to sumptuary laws barring Black women from Spanish-style dress. Clothing, in these pictures, is never just clothing.",
+      "image": "cabrera"
+    }
+  ],
+  "look_for": [
+    "The Roman numerals and inscriptions at the bottom of each canvas.",
+    "Cochineal-red flowers on the albino mother’s skirt in number IX.",
+    "Swords carried by the Spanish fathers: a legal privilege.",
+    "The barefoot son in number X.",
+    "Compare number VII with Cabrera’s painting of the same pairing."
+  ],
+  "images": [
+    {
+      "id": "ix",
+      "src": "media/15/morlete-ruiz-castas/1.jpg",
+      "thumb": "media/15/morlete-ruiz-castas/1-thumb.jpg",
+      "caption": "Juan Patricio Morlete Ruiz, IX. From Spaniard and Albino Woman, Return Backwards, circa 1760 (LACMA)",
+      "paragraph": 0,
+      "remote_url": "https://collections-images.lacma.org/images/160480/160480-1-desktop.jpg",
+      "source_url": "https://collections.lacma.org/object/160480",
+      "license": "Public domain (LACMA open access)",
+      "license_url": null,
+      "attribution": "Museum Associates/LACMA, www.lacma.org"
+    },
+    {
+      "id": "x",
+      "src": "media/15/morlete-ruiz-castas/2.jpg",
+      "thumb": "media/15/morlete-ruiz-castas/2-thumb.jpg",
+      "caption": "Juan Patricio Morlete Ruiz, X. From Spaniard and Return Backwards, Hold Yourself Suspended in Midair, circa 1760 (LACMA)",
+      "paragraph": 2,
+      "remote_url": "https://collections-images.lacma.org/images/160481/160481-1-desktop.jpg",
+      "source_url": "https://collections.lacma.org/object/160481",
+      "license": "Public domain (LACMA open access)",
+      "license_url": null,
+      "attribution": "Museum Associates/LACMA, www.lacma.org"
+    },
+    {
+      "id": "vii",
+      "src": "media/15/morlete-ruiz-castas/3.jpg",
+      "thumb": "media/15/morlete-ruiz-castas/3-thumb.jpg",
+      "caption": "Juan Patricio Morlete Ruiz, VII. From Spaniard and Morisca, Albino, circa 1760 (LACMA)",
+      "paragraph": 3,
+      "remote_url": "https://collections-images.lacma.org/images/160464/160464-1-desktop.jpg",
+      "source_url": "https://collections.lacma.org/object/160464",
+      "license": "Public domain (LACMA open access)",
+      "license_url": null,
+      "attribution": "Museum Associates/LACMA, www.lacma.org"
+    },
+    {
+      "id": "cabrera",
+      "src": "media/15/morlete-ruiz-castas/4.jpg",
+      "thumb": "media/15/morlete-ruiz-castas/4-thumb.jpg",
+      "caption": "Miguel Cabrera, 6. From Spaniard and Morisca, Albino Girl, 1763, in this room (LACMA)",
+      "paragraph": 4,
+      "remote_url": "https://collections-images.lacma.org/images/200971/200971-1-desktop.jpg",
+      "source_url": "https://collections.lacma.org/object/200971",
+      "license": "Public domain (LACMA open access)",
+      "license_url": null,
+      "attribution": "Museum Associates/LACMA, www.lacma.org"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    {
+      "url": "https://collections.lacma.org/object/160480",
+      "title": "Juan Patricio Morlete Ruiz, IX. From Spaniard and Albino Woman, Return Backwards (IX. De español y albina, torna atrás), circa 1760 | LACMA Collections",
+      "fetched": "2026-12-06"
+    },
+    {
+      "url": "https://collections.lacma.org/object/160481",
+      "title": "Juan Patricio Morlete Ruiz, X. From Spaniard and Return Backwards, Hold Yourself Suspended in Midair (X. De español y torna atrás, tente en el aire), circa 1760 | LACMA Collections",
+      "fetched": "2026-12-06"
+    },
+    {
+      "url": "https://collections.lacma.org/object/160464",
+      "title": "Juan Patricio Morlete Ruiz, VII. From Spaniard and Morisca, Albino (VII. De español y morisca, albino), circa 1760 | LACMA Collections",
+      "fetched": "2026-12-06"
+    },
+    {
+      "url": "https://unframed.lacma.org/node/698",
+      "title": "New Acquisition: Three Casta Paintings by Juan Patricio Morlete Ruiz | Unframed",
+      "fetched": "2026-12-06"
+    },
+    {
+      "url": "https://collections.lacma.org/object/200971",
+      "title": "Miguel Cabrera, 6. From Spaniard and Morisca, Albino Girl (6. De español y morisca, albina), 1763 | LACMA Collections",
+      "fetched": "2026-12-06"
+    },
+    {
+      "url": "https://unframed.lacma.org/node/1552",
+      "title": "Why an Albino? Some Notes On Our New Casta Painting by Miguel Cabrera | Unframed",
+      "fetched": "2026-12-06"
+    }
+  ],
+  "related_in_room": [
+    {
+      "slug": "cabrera-casta-albina",
+      "title": "From Spaniard and Morisca, Albino Girl",
+      "why": "Cabrera’s version of the same pairing"
+    },
+    {
+      "slug": "alban-noble-woman",
+      "title": "Noble Woman with Her Black Slave",
+      "why": "types of people beside local abundance, from Quito"
+    }
+  ],
+  "nearby": [
+    {
+      "gallery": "16",
+      "title": "Man's Tunic, 600–850",
+      "url": "https://collections.lacma.org/object/28725",
+      "why": "Andean dress long before colonial classification"
+    }
+  ],
+  "fact_check_flags": [],
+  "words": 505,
+  "audio": {
+    "src": "audio/15/morlete-ruiz-castas.mp3",
+    "duration": 202.3,
+    "paragraph_starts": [
+      4.58,
+      46.89,
+      91.44,
+      133.47,
+      165.22
+    ],
+    "hash": "19df27694d6b",
+    "voice": "en_US-lessac-high.onnx"
+  }
+}

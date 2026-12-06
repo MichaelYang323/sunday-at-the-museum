@@ -1,0 +1,150 @@
+{
+  "slug": "batea-arachne-athena",
+  "gallery": "15",
+  "title": "Batea (Tray) with Arachne and Athena",
+  "lacma": {
+    "lacma_id": 151637,
+    "collection_url": "https://collections.lacma.org/object/151637",
+    "artist": "Attributed to José Manuel de la Cerda",
+    "artist_bio": "Mexico, Pátzcuaro (Michoacán), active mid-18th century",
+    "title": "Batea (Tray) with Arachne and Athena",
+    "place_made": null,
+    "date": "circa 1760",
+    "medium": null,
+    "dimensions": "Diameter: 34 1/2 in. (87.6 cm)",
+    "credit_line": "Purchased with funds provided by the Bernard and Edith Lewin Collection of Mexican Art Deaccession Fund",
+    "accession_number": "M.2010.6",
+    "classification": "Furnishings",
+    "on_view_building": "David Geffen Galleries",
+    "on_view_gallery": "Spanish America at the Center of the World / Lacquer and Shells in Asia and Latin America",
+    "location_verified": "2026-12-06"
+  },
+  "confidence": "well-sourced",
+  "narration": [
+    {
+      "text": "Lean over this great round tray, almost three feet across, and start at the center. A young woman sits at her loom. She is Arachne, the weaver of Greek myth, best known from the Roman poet Ovid’s Metamorphoses. Arachne boasted that she could weave better than the goddess Athena, called Minerva in Ovid’s Latin, and challenged her to a contest. Her tapestry was flawless, but it mocked the gods, and the story ends with Arachne transformed into a spider, weaving forever. It is a strange and wonderful subject to find on a piece of Mexican lacquer, made around 1760 in Pátzcuaro, in the region of Michoacán.",
+      "image": "main"
+    },
+    {
+      "text": "Now let your eye travel outward, because the myth is only the hub of the wheel. Among weeping willows, flowering trees, cranes, and Asian-style houses are scenes of daily life in New Spain, what Spanish speakers call costumbrista scenes: hunting, singing and dancing, a cockfight, a bullfight, a courting couple, and the serving of pulque, the intoxicating drink made from the maguey plant. Classical Greece, imagined China, and the taverns of colonial Mexico all share one shining surface. That mixture is the point. LACMA attributes the tray to José Manuel de la Cerda, an Indigenous artist, and calls it an example of the creative reinvention of lacquered luxury goods in New Spain.",
+      "image": "main"
+    },
+    {
+      "text": "Lacquer in Michoacán was not borrowed from Asia; it had its own ancient roots. Before the Spanish arrived, artists made protective, decorated coatings from a waxy substance taken from the aje insect, mixed with chia seed oil and powdered minerals, often on gourds used for drinking chocolate. After the conquest, Indigenous craftsmen adapted the technique to new European forms like chests, trunks, and trays. Then, as Chinese and Japanese lacquer arrived on the Manila galleons, and Europe went wild for imitation lacquer, Michoacán workshops absorbed Asian motifs into their own repertoire. Pátzcuaro became an acclaimed center, especially for deep trays like this one, and a De la Cerda family still makes lacquerware there today.",
+      "image": "lacquer"
+    },
+    {
+      "text": "Who owned such a thing? De la Cerda made more than a dozen large trays for the marquesa of Cruillas, wife of Joaquín de Montserrat, viceroy of New Spain from 1760, for her to take home to Spain. Trays like these were versatile showpieces, and they carried an image of New Spain back to Europe. Before you leave, find the other batea in this room, with a fête galante, a scene of elegant outdoor leisure, and the lacquered trunk from Peribán nearby, decorated with mounted horsemen, a Spanish royal coat of arms, and local birds and pomegranates. Together they show Michoacán lacquer speaking to Europe and Asia at once, in its own accent.",
+      "image": "fete"
+    }
+  ],
+  "look_for": [
+    "Arachne at her loom in the central medallion.",
+    "The pulque scene, the cockfight, and the bullfight among the daily-life vignettes.",
+    "Cranes, willows, and Asian-style houses, borrowed from imported Asian goods.",
+    "The other batea in the room, with a fête galante."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "src": "media/15/batea-arachne-athena/1.jpg",
+      "thumb": "media/15/batea-arachne-athena/1-thumb.jpg",
+      "caption": "Attributed to José Manuel de la Cerda, Batea with Arachne and Athena, circa 1760 (LACMA)",
+      "paragraph": 0,
+      "remote_url": "https://collections-images.lacma.org/images/151637/151637-1-desktop.jpg",
+      "source_url": "https://collections.lacma.org/object/151637",
+      "license": "Public domain (LACMA open access)",
+      "license_url": null,
+      "attribution": "Museum Associates/LACMA, www.lacma.org"
+    },
+    {
+      "id": "lacquer",
+      "src": "media/15/batea-arachne-athena/2.jpg",
+      "thumb": "media/15/batea-arachne-athena/2-thumb.jpg",
+      "caption": "Trunk (Baúl), Peribán, Michoacán, second half of the 17th century, in this room (LACMA)",
+      "paragraph": 2,
+      "remote_url": "https://collections-images.lacma.org/images/207711/207711-1-desktop.jpg",
+      "source_url": "https://collections.lacma.org/object/207711",
+      "license": "Public domain (LACMA open access)",
+      "license_url": null,
+      "attribution": "Museum Associates/LACMA, www.lacma.org"
+    },
+    {
+      "id": "fete",
+      "src": "media/15/batea-arachne-athena/3.jpg",
+      "thumb": "media/15/batea-arachne-athena/3-thumb.jpg",
+      "caption": "Batea (Tray) with Fête Galante, circa 1760–1780, in this room (LACMA)",
+      "paragraph": 3,
+      "remote_url": "https://collections-images.lacma.org/images/265461/265461-1-desktop.jpg",
+      "source_url": "https://collections.lacma.org/object/265461",
+      "license": "Public domain (LACMA open access)",
+      "license_url": null,
+      "attribution": "Museum Associates/LACMA, www.lacma.org"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    {
+      "url": "https://collections.lacma.org/object/151637",
+      "title": "Attributed to José Manuel de la Cerda, Batea (Tray) with Arachne and Athena, circa 1760 | LACMA Collections",
+      "fetched": "2026-12-06"
+    },
+    {
+      "url": "https://collections.lacma.org/object/207711",
+      "title": "Unidentified artists, Trunk (Baúl), second half of the 17th century | LACMA Collections",
+      "fetched": "2026-12-06"
+    },
+    {
+      "url": "https://collections.lacma.org/object/265461",
+      "title": "Unidentified artists, Batea (Tray) with Fête Galante, circa 1760-1780 | LACMA Collections",
+      "fetched": "2026-12-06"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mexican_lacquerware",
+      "title": "Mexican lacquerware - Wikipedia",
+      "fetched": "2026-12-06"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Arachne",
+      "title": "Arachne - Wikipedia",
+      "fetched": "2026-12-06"
+    }
+  ],
+  "related_in_room": [
+    {
+      "title": "Batea (Tray) with Fête Galante",
+      "why": "a second Michoacán tray, with European leisure scenes"
+    },
+    {
+      "title": "Trunk (Baúl), Peribán",
+      "why": "earlier Michoacán inlaid lacquer"
+    },
+    {
+      "slug": "pasto-chest",
+      "title": "Chest (Cofre), barniz de Pasto",
+      "why": "the Andean answer to Asian lacquer"
+    }
+  ],
+  "nearby": [
+    {
+      "gallery": "18",
+      "title": "Bowl with Landscape, late Ming dynasty",
+      "url": "https://collections.lacma.org/object/20205",
+      "why": "Chinese landscapes of the kind that inspired the tray’s Asian scenery"
+    }
+  ],
+  "fact_check_flags": [],
+  "words": 445,
+  "audio": {
+    "src": "audio/15/batea-arachne-athena.mp3",
+    "duration": 176.0,
+    "paragraph_starts": [
+      3.09,
+      42.44,
+      86.71,
+      134.36
+    ],
+    "hash": "d19904c9ddad",
+    "voice": "en_US-lessac-high.onnx"
+  }
+}

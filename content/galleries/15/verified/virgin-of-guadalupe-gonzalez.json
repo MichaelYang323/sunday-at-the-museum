@@ -1,0 +1,191 @@
+{
+  "slug": "virgin-of-guadalupe-gonzalez",
+  "gallery": "15",
+  "title": "The Virgin of Guadalupe",
+  "lacma": {
+    "lacma_id": 158374,
+    "collection_url": "https://collections.lacma.org/object/158374",
+    "artist": "Miguel González",
+    "artist_bio": "Mexico, circa 1664/66-after 1704",
+    "title": "The Virgin of Guadalupe (Virgen de Guadalupe)",
+    "place_made": null,
+    "date": "circa 1690",
+    "medium": "Oil on canvas on wood, inlaid with mother-of-pearl (enconchado)",
+    "dimensions": "Unframed: 39 × 27 1/2 in. (99.1 × 69.9 cm); framed: 49 × 37 1/2 in. (124.46 × 95.25 cm)",
+    "credit_line": "Purchased with funds provided by the Bernard and Edith Lewin Collection of Mexican Art Deaccession Fund",
+    "accession_number": "M.2011.1",
+    "classification": "Paintings",
+    "on_view_building": "David Geffen Galleries",
+    "on_view_gallery": "Spanish America at the Center of the World / Lacquer and Shells in Asia and Latin America",
+    "location_verified": "2026-12-06"
+  },
+  "confidence": "well-sourced",
+  "narration": [
+    {
+      "text": "Before reading anything, take a half step to the side and watch the Virgin’s robe. It flickers: pale greens and pinks surface and sink again. That shimmer is not paint. It is mother-of-pearl, cut into small sheets and set into the panel, then glazed over with color and varnish so that the shell’s natural iridescence still breathes through. Miguel González made this picture in Mexico City around 1690, and it belongs to a kind of painting that existed almost nowhere else in the world. Today we call it an enconchado, from concha, the Spanish word for shell, though that name is modern; people at the time spoke of panels inlaid with shell.",
+      "image": "main"
+    },
+    {
+      "text": "The subject was already the most beloved image in New Spain. According to tradition, in December 1531 the Virgin appeared to Juan Diego, a recently converted Indigenous man, on the hill of Tepeyac north of Mexico City. The four small scenes around her, each carried by a fluttering angel, tell that story in order, ending with the miracle: Juan Diego opens his cloak before Bishop Juan de Zumárraga, and her image is found printed on the cloth. That cloak, the tilma, is still enshrined in the Basilica of Guadalupe in Mexico City. Now look below her feet. Instead of the usual angel alone, González set her atop an eagle perched on a cactus, the emblem of Mexico City. LACMA’s curator Ilona Katzew reads this as a sign of the rapid Creolization of her cult in the later seventeenth century, and of her growing bond with a local sense of identity. She was becoming not just a Marian image, but Mexico’s own.",
+      "image": "main"
+    },
+    {
+      "text": "Why shell? The answer lies across the Pacific. From the late sixteenth century the Manila galleons sailed between the Philippines and Acapulco, carrying American silver bound for China and returning with porcelain, textiles, and furniture from Asia. Among those goods was Japanese lacquer inlaid with mother-of-pearl, the so-called Nanban wares, made both for export and for European missionaries in Japan. Japanese embassies also passed through Mexico in 1610 and 1614. The curious twist, noted by scholars, is that enconchados flourished decades after Japan had largely closed itself off and Nanban production had stopped. So these paintings are less a copy of Asia than a new invention born in New Spain from memories of Asian luxury.",
+      "image": "galleon"
+    },
+    {
+      "text": "The technique is closely tied to one family. Little is known of Tomás González, but his sons Juan and Miguel became its foremost practitioners. They even turned it to history painting: a series of twenty-four inlaid panels of the conquest of Mexico, signed by both brothers, was sent to King Charles II of Spain and is now in the Prado. Nearly four hundred enconchados are documented, and the Virgin of Guadalupe is the most common religious subject among them. Pearls, too, carried meaning. Since the conquest they had stood for the fabled riches of the Americas, so a painting encrusted with shell spoke of wealth, empire, and devotion all at once.",
+      "image": "conquest"
+    },
+    {
+      "text": "Finally, give the frame the attention its makers expected. It is not an afterthought but part of the work: a lacquer-like border dense with flowers and birds, scattered with symbols from the Litany of the Virgin. Such frames echo Japanese Nanban lacquer, and in many enconchados that survive the frames have been lost, which makes this one precious. Notice too where the shell goes: as in most enconchados, into robes, wings, and ornament, but rarely into faces, which stay softly painted while everything around them glows.",
+      "image": "detail"
+    },
+    {
+      "text": "Turn now to the other enconchado in this room, Nicolás Correa’s Saint Ildephonsus, and compare how two painters handled the same shimmering shell. Then look at the Japanese Nanban basin and the Asian lacquer boxes around you: this gallery deliberately sets them side by side, so you can see the conversation between Asia and Spanish America that made this Virgin possible.",
+      "image": "franzmayer"
+    }
+  ],
+  "look_for": [
+    "Step sideways: the shell inlay in the robe and the angels’ wings changes color as your angle changes.",
+    "The eagle on the cactus beneath the Virgin, Mexico City’s emblem.",
+    "The four apparition scenes, read in sequence, ending with Juan Diego’s opened cloak.",
+    "The original frame: flowers, birds, and Marian symbols of the Litany."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "src": "media/15/virgin-of-guadalupe-gonzalez/1.jpg",
+      "thumb": "media/15/virgin-of-guadalupe-gonzalez/1-thumb.jpg",
+      "caption": "Miguel González, The Virgin of Guadalupe, circa 1690 (LACMA)",
+      "paragraph": 0,
+      "remote_url": "https://collections-images.lacma.org/images/158374/158374-1-desktop.jpg",
+      "source_url": "https://collections.lacma.org/object/158374",
+      "license": "Public domain (LACMA open access)",
+      "license_url": null,
+      "attribution": "Museum Associates/LACMA, www.lacma.org"
+    },
+    {
+      "id": "galleon",
+      "src": "media/15/virgin-of-guadalupe-gonzalez/2.jpg",
+      "thumb": "media/15/virgin-of-guadalupe-gonzalez/2-thumb.jpg",
+      "caption": "A Spanish (Manila) galleon, engraving after González Cabrera Bueno’s navigation manual, Manila, 1734",
+      "paragraph": 2,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Galleon_after_Gonz%C3%A1lez_Cabrera_Bueno_1734.png/500px-Galleon_after_Gonz%C3%A1lez_Cabrera_Bueno_1734.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Galleon_after_Gonz%C3%A1lez_Cabrera_Bueno_1734.png",
+      "license": "Public domain",
+      "license_url": "",
+      "attribution": "González Cabrera Bueno, José via Wikimedia Commons"
+    },
+    {
+      "id": "conquest",
+      "src": "media/15/virgin-of-guadalupe-gonzalez/3.jpg",
+      "thumb": "media/15/virgin-of-guadalupe-gonzalez/3-thumb.jpg",
+      "caption": "Juan and Miguel González, Reception of Moctezuma, from an enconchado series of the Conquest of Mexico",
+      "paragraph": 3,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Recibimiento_de_Moctezuma_%28enconchado%29_-_Serie_de_la_Conquista_de_M%C3%A9xico_-_1698_-_Miguel_y_Juan_Gonz%C3%A1lez.jpg/500px-Recibimiento_de_Moctezuma_%28enconchado%29_-_Serie_de_la_Conquista_de_M%C3%A9xico_-_1698_-_Miguel_y_Juan_Gonz%C3%A1lez.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Recibimiento_de_Moctezuma_(enconchado)_-_Serie_de_la_Conquista_de_M%C3%A9xico_-_1698_-_Miguel_y_Juan_Gonz%C3%A1lez.jpg",
+      "license": "Public domain",
+      "license_url": "",
+      "attribution": "Miguel y Juan González via Wikimedia Commons"
+    },
+    {
+      "id": "detail",
+      "src": "media/15/virgin-of-guadalupe-gonzalez/4.jpg",
+      "thumb": "media/15/virgin-of-guadalupe-gonzalez/4-thumb.jpg",
+      "caption": "Immaculate Conception, enconchado by an unidentified New Spanish painter: compare its shell-inlaid robe and frame",
+      "paragraph": 4,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Inmaculada_Concepci%C3%B3n_%28enconchado%29_-_siglo_XVII_-_An%C3%B3nimo.jpg/500px-Inmaculada_Concepci%C3%B3n_%28enconchado%29_-_siglo_XVII_-_An%C3%B3nimo.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Inmaculada_Concepci%C3%B3n_(enconchado)_-_siglo_XVII_-_An%C3%B3nimo.jpg",
+      "license": "Public domain",
+      "license_url": "",
+      "attribution": "Anónimo novohispano via Wikimedia Commons"
+    },
+    {
+      "id": "franzmayer",
+      "src": "media/15/virgin-of-guadalupe-gonzalez/5.jpg",
+      "thumb": "media/15/virgin-of-guadalupe-gonzalez/5-thumb.jpg",
+      "caption": "Another enconchado Virgin of Guadalupe, unidentified artist, Museo Franz Mayer, Mexico City",
+      "paragraph": 5,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Virgen_de_Guadalupe_%28enconchado%29_-_1725_-_Museo_Franz_Mayer.jpg/1280px-Virgen_de_Guadalupe_%28enconchado%29_-_1725_-_Museo_Franz_Mayer.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Virgen_de_Guadalupe_(enconchado)_-_1725_-_Museo_Franz_Mayer.jpg",
+      "license": "Public domain",
+      "license_url": "",
+      "attribution": "Anónimo novohispano via Wikimedia Commons"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    {
+      "url": "https://collections.lacma.org/object/158374",
+      "title": "Miguel González, The Virgin of Guadalupe (Virgen de Guadalupe), circa 1690 | LACMA Collections",
+      "fetched": "2026-12-06"
+    },
+    {
+      "url": "https://unframed.lacma.org/node/642",
+      "title": "New Acquisition: Miguel Gonzalez, Virgin of Guadalupe | Unframed",
+      "fetched": "2026-12-06"
+    },
+    {
+      "url": "https://unframed.lacma.org/node/846",
+      "title": "Virgin of Guadalupe at LACMA | Unframed",
+      "fetched": "2026-12-06"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Enconchado",
+      "title": "Enconchado - Wikipedia",
+      "fetched": "2026-12-06"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Our_Lady_of_Guadalupe",
+      "title": "Our Lady of Guadalupe - Wikipedia",
+      "fetched": "2026-12-06"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Manila_galleon",
+      "title": "Manila galleon - Wikipedia",
+      "fetched": "2026-12-06"
+    },
+    {
+      "url": "https://collections.lacma.org/object/226638",
+      "title": "Attributed to Nicolás Correa, The Imposition of the Chasuble on Saint Ildephonsus (Imposición de la casulla a san Ildefonso), circa 1700 | LACMA Collections",
+      "fetched": "2026-12-06"
+    }
+  ],
+  "related_in_room": [
+    {
+      "slug": "saint-ildephonsus-correa",
+      "title": "The Imposition of the Chasuble on Saint Ildephonsus",
+      "why": "the room’s other enconchado, by Nicolás Correa"
+    },
+    {
+      "slug": "batea-arachne-athena",
+      "title": "Batea with Arachne and Athena",
+      "why": "Mexican lacquer answering the same taste for Asian luxury"
+    }
+  ],
+  "nearby": [
+    {
+      "gallery": "18",
+      "title": "Jar (Ping) with Pair of Peafowl in Floral Scrolls, late Yuan dynasty",
+      "url": "https://collections.lacma.org/object/20497",
+      "why": "Chinese porcelain of the kind the galleons carried"
+    }
+  ],
+  "fact_check_flags": [],
+  "words": 646,
+  "audio": {
+    "src": "audio/15/virgin-of-guadalupe-gonzalez.mp3",
+    "duration": 251.5,
+    "paragraph_starts": [
+      2.2,
+      43.62,
+      103.56,
+      152.92,
+      194.23,
+      227.97
+    ],
+    "hash": "085c8cb50868",
+    "voice": "en_US-lessac-high.onnx"
+  }
+}

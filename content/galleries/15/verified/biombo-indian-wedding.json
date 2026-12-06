@@ -1,0 +1,153 @@
+{
+  "slug": "biombo-indian-wedding",
+  "gallery": "15",
+  "title": "Folding Screen with Indian Wedding, Mitote, and Flying Pole",
+  "lacma": {
+    "lacma_id": 125773,
+    "collection_url": "https://collections.lacma.org/object/125773",
+    "artist": "Unidentified artist",
+    "artist_bio": null,
+    "title": "Folding Screen with Indian Wedding, Mitote, and Flying Pole (Biombo con desposorio indígena, mitote y palo volador)",
+    "place_made": "Mexico",
+    "date": "circa 1660-1690",
+    "medium": "Oil on canvas",
+    "dimensions": "Overall (4 panels): 66 × 120 in. (167.6 × 304.8 cm)",
+    "credit_line": "Purchased with funds provided by the Bernard and Edith Lewin Collection of Mexican Art Deaccession Fund",
+    "accession_number": "M.2005.54a-d",
+    "classification": "Furnishings",
+    "on_view_building": "David Geffen Galleries",
+    "on_view_gallery": "Spanish America at the Center of the World / Lacquer and Shells in Asia and Latin America",
+    "location_verified": "2026-12-06"
+  },
+  "confidence": "well-sourced",
+  "narration": [
+    {
+      "text": "Step back far enough to take in all four panels of this screen, ten feet of a Mexican festival painted around 1660 to 1690 by an artist whose name we do not know. It is a wedding day. On the right, an Indigenous bride and groom leave the church; on the left, guests, including Spaniards in fashionable mid-seventeenth-century clothes, gather outside the bride’s house. Between them, a whole town is celebrating, and almost everything you see is a performance.",
+      "image": "main"
+    },
+    {
+      "text": "Find the dancers in lavish costumes. They are performing a mitote, a dance rooted in pre-Hispanic tradition, and among them is a figure impersonating Motecuzoma, the Aztec emperor. Look for the man tossing a log into the air, the juego de palo. And then look up, to the tall pole with figures spinning from ropes: the palo volador, or flying pole.",
+      "image": "main"
+    },
+    {
+      "text": "That flying pole still exists. The Danza de los Voladores, the Dance of the Flyers, is an ancient Mesoamerican ritual in which performers climb a pole some thirty meters tall; four of them launch themselves into the air, tied by ropes, and circle down to the ground while a fifth dances and plays flute and drum at the top. One myth says it was created to ask the gods to end a severe drought. Today it is especially associated with the Totonac people around Papantla in Veracruz, and UNESCO has recognized it as intangible cultural heritage.",
+      "image": "voladores"
+    },
+    {
+      "text": "Now consider the object itself. Folding screens reached New Spain from Asia, through diplomacy, missionaries, and trade, beginning in the sixteenth century, and local artists soon made their own. The Spanish name, biombo, comes from the Japanese byōbu, often translated as wind wall. This one is painted in oil on canvas, a European technique stretched over an Asian form, depicting an American celebration. LACMA’s curator Ilona Katzew suggests it was likely made for export to Europe, as a glimpse of local landmarks and traditions, and that it also carried a message: by showing Christian marriage among Indigenous people, it presented their conversion as a success. So enjoy the festival, but notice what it was asked to prove.",
+      "image": "main"
+    },
+    {
+      "text": "The screen’s later travels read like a royal novel. According to LACMA’s provenance, it was possibly owned by King Louis Philippe I of France, and given as a wedding gift to his son François d’Orléans, Prince of Joinville, when he married Princess Francisca of Brazil around 1843. It then descended through the Orléans e Bragança family in Brazil for well over a century, passed through an antiques dealer, and came to LACMA in 2005. A painting of a wedding, given at a wedding: the coincidence is almost too neat.",
+      "image": "main"
+    },
+    {
+      "text": "As you leave, connect it to its neighbors. The screen’s daily-life scenes have cousins on the lacquered batea with Arachne nearby, which also mixes dance, pulque, and courtship. And the screen’s very form, borrowed from Japan, belongs with the Asian lacquer and shell-inlaid works throughout this room, all evidence of a Spanish America that looked both east and west.",
+      "image": "batea"
+    }
+  ],
+  "look_for": [
+    "The palo volador, with flyers spinning from ropes at the top.",
+    "The figure dressed as the Aztec emperor Motecuzoma in the mitote dance.",
+    "The man tossing a log (juego de palo).",
+    "The newlyweds leaving church on the right, and the Spaniards in 17th-century dress on the left."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "src": "media/15/biombo-indian-wedding/1.jpg",
+      "thumb": "media/15/biombo-indian-wedding/1-thumb.jpg",
+      "caption": "Folding Screen with Indian Wedding, Mitote, and Flying Pole, Mexico, circa 1660–1690 (LACMA)",
+      "paragraph": 0,
+      "remote_url": "https://collections-images.lacma.org/images/125773/125773-1-desktop.jpg",
+      "source_url": "https://collections.lacma.org/object/125773",
+      "license": "Public domain (LACMA open access)",
+      "license_url": null,
+      "attribution": "Museum Associates/LACMA, www.lacma.org"
+    },
+    {
+      "id": "voladores",
+      "src": "media/15/biombo-indian-wedding/2.jpg",
+      "thumb": "media/15/biombo-indian-wedding/2-thumb.jpg",
+      "caption": "Voladores performing in Cholula, Puebla, 2019",
+      "paragraph": 2,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Voladores_de_Papantla_en_Cholula_-_Mayo_2019.jpg/330px-Voladores_de_Papantla_en_Cholula_-_Mayo_2019.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Voladores_de_Papantla_en_Cholula_-_Mayo_2019.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "MX via Wikimedia Commons"
+    },
+    {
+      "id": "batea",
+      "src": "media/15/biombo-indian-wedding/4.jpg",
+      "thumb": "media/15/biombo-indian-wedding/4-thumb.jpg",
+      "caption": "Batea with Arachne and Athena, circa 1760, in this room (LACMA)",
+      "paragraph": 5,
+      "remote_url": "https://collections-images.lacma.org/images/151637/151637-1-desktop.jpg",
+      "source_url": "https://collections.lacma.org/object/151637",
+      "license": "Public domain (LACMA open access)",
+      "license_url": null,
+      "attribution": "Museum Associates/LACMA, www.lacma.org"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Ritual ceremony of the Voladores",
+      "url": "https://www.youtube.com/watch?v=DINkrYj3GpY",
+      "provider": "UNESCO on YouTube"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://collections.lacma.org/object/125773",
+      "title": "Unidentified artist, Folding Screen with Indian Wedding, Mitote, and Flying Pole (Biombo con desposorio indígena, mitote y palo volador), circa 1660-1690 | LACMA Collections",
+      "fetched": "2026-12-06"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Danza_de_los_Voladores",
+      "title": "Danza de los Voladores - Wikipedia",
+      "fetched": "2026-12-06"
+    },
+    {
+      "url": "https://collections.lacma.org/object/151637",
+      "title": "Attributed to José Manuel de la Cerda, Batea (Tray) with Arachne and Athena, circa 1760 | LACMA Collections",
+      "fetched": "2026-12-06"
+    }
+  ],
+  "related_in_room": [
+    {
+      "slug": "batea-arachne-athena",
+      "title": "Batea with Arachne and Athena",
+      "why": "more scenes of daily life and festivity"
+    },
+    {
+      "slug": "virgin-of-guadalupe-gonzalez",
+      "title": "The Virgin of Guadalupe",
+      "why": "Asian forms reinvented in New Spain"
+    }
+  ],
+  "nearby": [
+    {
+      "gallery": "18",
+      "title": "Dish with Design of Hawk on Branch, circa 1640–1650",
+      "url": "https://collections.lacma.org/object/185421",
+      "why": "Japanese porcelain of the screen’s era"
+    }
+  ],
+  "fact_check_flags": [],
+  "words": 501,
+  "audio": {
+    "src": "audio/15/biombo-indian-wedding.mp3",
+    "duration": 197.2,
+    "paragraph_starts": [
+      4.46,
+      35.96,
+      58.8,
+      93.35,
+      140.54,
+      174.06
+    ],
+    "hash": "da3a58ea86d6",
+    "voice": "en_US-lessac-high.onnx"
+  }
+}

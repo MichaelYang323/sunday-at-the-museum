@@ -1,0 +1,42 @@
+{
+  "slug": "cabrera-casta-albina",
+  "lacma_id": 200971,
+  "title": "From Spaniard and Morisca, Albino Girl",
+  "confidence": "well-sourced",
+  "narration": [
+    {"image": "main", "text": "This is one of the tenderest family scenes in the gallery, and one of the most unsettling once you know what it was made to do. A mother hands her small daughter to the father, who turns toward them, a cigarette in his lips and a second one tucked behind his ear. The painter is Miguel Cabrera, in his lifetime the most celebrated painter in New Spain, and he made it in 1763 as number six in a set of sixteen. The inscription names the people not as individuals but as types: a Spaniard, a morisca woman of Spanish and African ancestry, and their albina, or albino, daughter."},
+    {"image": "set5", "text": "This is a casta painting, a genre invented in eighteenth-century Mexico. Spaniards born in Spain and in the Americas, Indigenous people, and Africans, many brought over as slaves, all lived in New Spain, and a large share of the population was of mixed descent. Sets like this one, made largely for European viewers, arranged that mixing into an orderly ladder, family by family, with Spaniards always at the top. LACMA’s curator Ilona Katzew points out a European suspicion that every inhabitant of the Americas, whatever their race, was somehow degraded, which threatened the claim of Spaniards to rule. Casta painting answered with a soothing fiction: a mixed society, yes, but one bound by love and kept in hierarchy."},
+    {"image": "main", "text": "Now look closely at the clothes, because Cabrera lavished attention on them. The mother wears an Indian cotton skirt with flowers, a Mexican rebozo, or shawl, and a European blouse with lace cuffs; a painted tassel seems to dangle right over the skirt. The father wears the leather coat of the dragones de cuera, soldiers stationed on the northern frontier, with a silver-inlaid gun beside him and a knife hidden in his trousers. And the tobacco is no accident. Tobacco was a staple of the Americas that yielded great revenue to the Spanish crown. Even the canvas has a history: it is still attached to the Asian-inspired scroll case used to ship it from Mexico to Spain."},
+    {"image": "main", "text": "Why an albino child? In the eighteenth century, albinism was poorly understood and much debated. One theory held that albinos could be born only to darker parents, essentially people of African descent, and Cabrera’s set follows it: in the previous canvas, a Spaniard and a mulata produce a morisca, like this mother. Some writers even argued that albinos showed darker bodies could revert to whiteness. Katzew reads the painting’s insistence on African ancestry as a sign of colonial anxiety about skin color, racial boundaries, and the slave trade. There is one more layer. LACMA notes that Cabrera, who was of mixed background though recorded as Spanish, used loose brushwork for the faces of the father and child, but blended the mother’s skin to a high finish. What did that choice mean to him? We can only wonder."},
+    {"image": "morlete", "text": "This picture’s survival is its own story. Of Cabrera’s sixteen canvases, eight are in the Museo de América in Madrid, and this one was among two whose whereabouts were unknown until it resurfaced in California and came to LACMA in 2015. Nearby in this room hang three casta paintings by Cabrera’s contemporary Juan Patricio Morlete Ruiz, another member of the painting academy of the mid-eighteenth century. One shows the same pairing, a Spaniard and a morisca with their albino child, so you can compare two painters treating the same formula side by side. Notice in both the still lifes of local fruit, which present the land as a place of boundless natural wonder, even as the inscriptions sort its people by rank."}
+  ],
+  "look_for": [
+    "The second cigarette behind the father’s ear, and the cigarette packet nearby.",
+    "The trompe-l’oeil tassel hanging over the mother’s flowered skirt.",
+    "The leather coat (cuera) and the silver-inlaid gun of a frontier soldier.",
+    "The difference in brushwork between the mother’s face and the father’s and child’s."
+  ],
+  "images": [
+    {"id": "main", "kind": "lacma", "lacma_id": 200971, "caption": "Miguel Cabrera, 6. From Spaniard and Morisca, Albino Girl, 1763 (LACMA)", "paragraph": 0},
+    {"id": "set5", "kind": "commons", "file": "File:Cabrera Pintura de Castas.jpg", "caption": "Miguel Cabrera, 5. From Spaniard and Mulatta, Morisca, from the same 1763 set (private collection, Mexico)", "paragraph": 1},
+    {"id": "coyote", "kind": "commons", "file": "File:Cabrera 15 Coyote.jpg", "caption": "Miguel Cabrera, 15. From Mestizo and Indian, Coyote, from the same 1763 set", "paragraph": 3},
+    {"id": "morlete", "kind": "lacma", "lacma_id": 160464, "caption": "Juan Patricio Morlete Ruiz, VII. From Spaniard and Morisca, Albino, circa 1760, in this room (LACMA)", "paragraph": 4}
+  ],
+  "videos": [],
+  "sources": [
+    "https://collections.lacma.org/object/200971",
+    "https://unframed.lacma.org/node/1552",
+    "https://unframed.lacma.org/node/698",
+    "https://en.wikipedia.org/wiki/Miguel_Cabrera_(painter)",
+    "https://collections.lacma.org/object/160464"
+  ],
+  "hedged": ["California"],
+  "related_in_room": [
+    {"title": "Juan Patricio Morlete Ruiz, three casta paintings (VII, IX, X)", "why": "the same genre by Cabrera’s contemporary, including the same Spaniard-and-morisca pairing"},
+    {"slug": "alban-noble-woman", "title": "Noble Woman with Her Black Slave", "why": "an Andean counterpart: types of people beside giant fruit"},
+    {"slug": "virgin-of-guadalupe-gonzalez", "title": "The Virgin of Guadalupe", "why": "Cabrera later wrote an expert study of the Guadalupe image (Maravilla americana, 1756)"}
+  ],
+  "nearby": [
+    {"gallery": "16", "title": "Man's Tunic, 600–850", "url": "https://collections.lacma.org/object/28725", "why": "Andean textiles that predate the colonial era by centuries"}
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "slug": "saint-ildephonsus-correa",
+  "gallery": "15",
+  "title": "The Imposition of the Chasuble on Saint Ildephonsus",
+  "lacma": {
+    "lacma_id": 226638,
+    "collection_url": "https://collections.lacma.org/object/226638",
+    "artist": "Attributed to Nicolás Correa",
+    "artist_bio": "Mexico, 1657-circa 1708",
+    "title": "The Imposition of the Chasuble on Saint Ildephonsus (Imposición de la casulla a san Ildefonso)",
+    "place_made": null,
+    "date": "circa 1700",
+    "medium": "Oil on canvas on wood, inlaid with mother-of-pearl (enconchado)",
+    "dimensions": "Unframed: 39 15/16 × 26 15/16 in. (101.5 × 68.5 cm); framed: 48 5/8 × 35 7/16 × 1 1/16 in. (123.5 × 90 × 2.7 cm)",
+    "credit_line": "Purchased with funds provided by the Bernard and Edith Lewin Collection of Mexican Art Deaccession Fund",
+    "accession_number": "M.2017.85",
+    "classification": "Paintings",
+    "on_view_building": "David Geffen Galleries",
+    "on_view_gallery": "Spanish America at the Center of the World / Lacquer and Shells in Asia and Latin America",
+    "location_verified": "2026-12-06"
+  },
+  "confidence": "well-sourced",
+  "narration": [
+    {
+      "text": "Here is a miracle from seventh-century Spain, retold in Mexico around 1700 in a medium that only Mexico had. The kneeling bishop is Saint Ildephonsus of Toledo, a scholar and theologian who died in 667 and whose cult enjoyed a strong revival across the Iberian world in the sixteenth and seventeenth centuries. The painting is attributed to Nicolás Correa, a nephew of Juan Correa, one of the most prominent painters of New Spain. Nicolás is one of the very few artists outside the González family known to have worked in enconchado, painting inlaid with mother-of-pearl.",
+      "image": "main"
+    },
+    {
+      "text": "The legend runs like this. On the eve of a feast of the Virgin, Ildephonsus walked to his church carrying the book he had written in her honor. A radiant light filled the building, and most of the congregation fled. When the bishop looked up from his prayers, he saw Mary with a choir of angels, and she rewarded his devotion with a priestly vestment, a chasuble, taken from her son’s treasury. Find the details that tell the story: the books and quills that stand for his writings, and the old woman holding a candle, a witness to the apparition. For Spanish viewers this was not a remote tale. Toledo’s standing in the church rose partly because of the vision, and a later Council of Toledo made December 18 a Marian feast in its memory.",
+      "image": "elgreco"
+    },
+    {
+      "text": "Now look at the light itself. The shell is laid into the panel in small pieces and painted over with thin layers of color and varnish, so the vestment, the angels’ wings, and the clouds glimmer rather than merely reflect. Shell was not chosen only for beauty. Pearls had been associated with the legendary riches of the Americas since the Spanish conquest, and LACMA’s curators describe these paintings as standing at the meeting point of imperial vision, global trade, religious fervor, and colonial invention. Where did the shell come from? A 2024 study of an enconchado Adoration of the Magi at the Metropolitan Museum of Art suggested local mother-of-pearl, a byproduct of pearl harvesting, would have been the cheaper choice, though it could not rule out an Asian species.",
+      "image": "met"
+    },
+    {
+      "text": "The genre peaked between about 1680 and 1700, and its look was shaped by Asian lacquer arriving on the Manila galleons, especially Japanese Nanban work glittering with shell inlay. You do not have to imagine that source: across this room is a Japanese Nanban basin with a seashell design, black lacquer with sprinkled gold and mother-of-pearl, made in the sixteenth century. Stand between the two and you can see how a Mexican painter translated a Japanese craft into the language of European oil painting.",
+      "image": "nanban"
+    },
+    {
+      "text": "Then compare this panel with Miguel González’s Virgin of Guadalupe nearby. González uses shell broadly in robes and ornament, framed in a lacquer-like border; here the shell serves a dramatic narrative of light breaking into a dark church. Like most enconchado painters, both rarely put shell into faces. Correa’s signed Wedding at Cana, dated 1696, is now at the Hispanic Society in New York, a good reminder that these small, luminous paintings once traveled widely, and that only about four hundred are documented today.",
+      "image": "conquest"
+    }
+  ],
+  "look_for": [
+    "The old woman with a candle, witness to the vision.",
+    "Books and quills, emblems of the saint’s writings on the Virgin.",
+    "Move slowly side to side: the chasuble and the angels’ wings change color in the shell.",
+    "Compare with the Japanese Nanban basin across the room."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "src": "media/15/saint-ildephonsus-correa/1.jpg",
+      "thumb": "media/15/saint-ildephonsus-correa/1-thumb.jpg",
+      "caption": "Attributed to Nicolás Correa, The Imposition of the Chasuble on Saint Ildephonsus, circa 1700 (LACMA)",
+      "paragraph": 0,
+      "remote_url": "https://collections-images.lacma.org/images/226638/226638-1-desktop.jpg",
+      "source_url": "https://collections.lacma.org/object/226638",
+      "license": "Public domain (LACMA open access)",
+      "license_url": null,
+      "attribution": "Museum Associates/LACMA, www.lacma.org"
+    },
+    {
+      "id": "elgreco",
+      "src": "media/15/saint-ildephonsus-correa/2.jpg",
+      "thumb": "media/15/saint-ildephonsus-correa/2-thumb.jpg",
+      "caption": "El Greco, Saint Ildefonsus (detail), Illescas: the same saint as Spain imagined him",
+      "paragraph": 1,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Ildefonso_de_Toledo_%28cropped%29.jpg/500px-Ildefonso_de_Toledo_%28cropped%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ildefonso_de_Toledo_(cropped).jpg",
+      "license": "Public domain",
+      "license_url": "",
+      "attribution": "El Greco via Wikimedia Commons"
+    },
+    {
+      "id": "nanban",
+      "src": "media/15/saint-ildephonsus-correa/3.jpg",
+      "thumb": "media/15/saint-ildephonsus-correa/3-thumb.jpg",
+      "caption": "Nanban Basin with Seashell Design, Japan, Momoyama period, 16th century, in this room (LACMA)",
+      "paragraph": 3,
+      "remote_url": "https://collections-images.lacma.org/images/89651/89651-1-desktop.jpg",
+      "source_url": "https://collections.lacma.org/object/89651",
+      "license": "Public domain (LACMA open access)",
+      "license_url": null,
+      "attribution": "Museum Associates/LACMA, www.lacma.org"
+    },
+    {
+      "id": "met",
+      "src": "media/15/saint-ildephonsus-correa/4.jpg",
+      "thumb": "media/15/saint-ildephonsus-correa/4-thumb.jpg",
+      "caption": "Attributed to Miguel González, The Adoration of the Magi, enconchado (The Metropolitan Museum of Art)",
+      "paragraph": 2,
+      "remote_url": "https://images.metmuseum.org/CRDImages/ad/web-large/DP-30481-001.jpg",
+      "source_url": "https://www.metmuseum.org/art/collection/search/888078",
+      "license": "Public domain (The Met Open Access, CC0)",
+      "license_url": null,
+      "attribution": "The Metropolitan Museum of Art"
+    },
+    {
+      "id": "conquest",
+      "src": "media/15/saint-ildephonsus-correa/5.jpg",
+      "thumb": "media/15/saint-ildephonsus-correa/5-thumb.jpg",
+      "caption": "Enconchado panel from a Conquest of Mexico series, Museo de América, Madrid",
+      "paragraph": 4,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Enconchado_Conquista_de_M%C3%A9xico.JPG/1280px-Enconchado_Conquista_de_M%C3%A9xico.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Enconchado_Conquista_de_M%C3%A9xico.JPG",
+      "license": "Public domain",
+      "license_url": "",
+      "attribution": "Anonymous Unknown author via Wikimedia Commons"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    {
+      "url": "https://collections.lacma.org/object/226638",
+      "title": "Attributed to Nicolás Correa, The Imposition of the Chasuble on Saint Ildephonsus (Imposición de la casulla a san Ildefonso), circa 1700 | LACMA Collections",
+      "fetched": "2026-12-06"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Enconchado",
+      "title": "Enconchado - Wikipedia",
+      "fetched": "2026-12-06"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ildefonsus",
+      "title": "Ildefonsus - Wikipedia",
+      "fetched": "2026-12-06"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Juan_Correa",
+      "title": "Juan Correa - Wikipedia",
+      "fetched": "2026-12-06"
+    },
+    {
+      "url": "https://collections.lacma.org/object/89651",
+      "title": "Anonymous, Nanban Basin with Seashell Design, Momoyama period, 16th century | LACMA Collections",
+      "fetched": "2026-12-06"
+    },
+    {
+      "url": "https://collections.lacma.org/object/158374",
+      "title": "Miguel González, The Virgin of Guadalupe (Virgen de Guadalupe), circa 1690 | LACMA Collections",
+      "fetched": "2026-12-06"
+    },
+    {
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/888078",
+      "title": "https://collectionapi.metmuseum.org/public/collection/v1/objects/888078",
+      "fetched": "2026-12-06"
+    }
+  ],
+  "related_in_room": [
+    {
+      "slug": "virgin-of-guadalupe-gonzalez",
+      "title": "The Virgin of Guadalupe",
+      "why": "the room’s other enconchado, by Miguel González"
+    },
+    {
+      "title": "Nanban Basin with Seashell Design (Japan, 16th century)",
+      "why": "the kind of Japanese shell-inlaid lacquer that inspired enconchados"
+    }
+  ],
+  "nearby": [
+    {
+      "gallery": "18",
+      "title": "Dish (Pan) in the Form of a Leaf with Figures in a Landscape, Ming dynasty, 1621–1627",
+      "url": "https://collections.lacma.org/object/40433",
+      "why": "Asian export ceramics of the galleon era"
+    }
+  ],
+  "fact_check_flags": [],
+  "words": 527,
+  "audio": {
+    "src": "audio/15/saint-ildephonsus-correa.mp3",
+    "duration": 205.0,
+    "paragraph_starts": [
+      3.97,
+      42.51,
+      87.51,
+      136.62,
+      169.57
+    ],
+    "hash": "58db083191b0",
+    "voice": "en_US-lessac-high.onnx"
+  }
+}
