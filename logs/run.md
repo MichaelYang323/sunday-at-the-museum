@@ -102,3 +102,6 @@ reports: `content/galleries/15/reports/`.
   offline, because service workers are blocked in that viewer.
 - GitHub Pages on a private repository needs a paid plan. A public repo is fine: it contains
   only museum content and code, nothing personal.
+
+## Stopgap preview
+- Published 2026-12-06T19:36:58Z as a private claude.ai page: https://claude.ai/artifact/JWczwdtQ2mSR3qdeMYbjm5 (online only; that viewer blocks service workers, so no offline mode or Home Screen install).
