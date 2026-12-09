@@ -42,7 +42,12 @@ All 10 v1 narrations passed verification again and were kept word for word.
 **iOS 16 (iPhone X)**
 - `scripts/compat_check.py`: no JS/CSS newer than Safari 16.0.
 - `scripts/test_ios16.js` (Playwright WebKit, iPhone X viewport, iOS 16 user agent) passed locally and
-  against the live GitHub Pages site. See the result lines below.
+  against the live GitHub Pages site on 2026-12-09: 23/23 checks passed locally (including offline
+  playback with a byte-range 206 response), and 22/22 passed on https://michaelyang323.github.io/sunday-at-the-museum/
+  (the offline check needs a server it can stop, so it runs locally only). No JavaScript errors.
+- Playwright's simulated offline mode makes every service-worker response fail in WebKit, even cached
+  ones. The test therefore stops a real server instead; offline mode itself works.
+- Track lengths: preludes 0.9–1.2 min, narrations 2.6–4.6 min, reflections 2.2–2.9 min.
 - Not testable here: real Safari 16; automatic advance to the next track while the screen is locked
   (iOS may pause between tracks; ⏭ on the lock screen continues); iOS dictation in the notes box
   (it is a plain textarea, so the keyboard microphone should work).
