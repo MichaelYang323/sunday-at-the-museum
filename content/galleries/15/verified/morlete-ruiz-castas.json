@@ -215,15 +215,67 @@
   "words": 505,
   "audio": {
     "src": "audio/15/morlete-ruiz-castas.mp3",
-    "duration": 202.3,
+    "duration": 224.6,
     "paragraph_starts": [
-      4.58,
-      46.89,
-      91.44,
-      133.47,
-      165.22
+      4.45,
+      47.19,
+      93.22,
+      142.64,
+      181.28
     ],
-    "hash": "19df27694d6b",
+    "hash": "a158da4820cb",
     "voice": "en_US-lessac-high.onnx"
-  }
+  },
+  "tracks": [
+    {
+      "id": "narration",
+      "label": "Narration",
+      "src": "audio/15/morlete-ruiz-castas.mp3",
+      "duration": 224.6,
+      "paragraph_starts": [
+        4.45,
+        47.19,
+        93.22,
+        142.64,
+        181.28
+      ],
+      "cues": [
+        {
+          "t": 93.22,
+          "para": 2,
+          "image": "x",
+          "label": "number ten, Hold Yourself Suspended in Midair"
+        },
+        {
+          "t": 142.64,
+          "para": 3,
+          "image": "vii",
+          "label": "number seven, Spaniard and Morisca, Albino"
+        },
+        {
+          "t": 181.28,
+          "para": 4,
+          "image": "cabrera",
+          "label": "Cabrera’s painting of the same pairing"
+        }
+      ],
+      "hash": "a158da4820cb",
+      "voice": "en_US-lessac-high.onnx"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/15/morlete-ruiz-castas-reflection.mp3",
+      "duration": 130.1,
+      "paragraph_starts": [
+        0.0,
+        37.3,
+        57.57,
+        84.87
+      ],
+      "cues": [],
+      "hash": "1216bea16fd1",
+      "voice": "en_US-lessac-high.onnx"
+    }
+  ]
 }
