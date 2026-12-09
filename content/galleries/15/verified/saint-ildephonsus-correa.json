@@ -267,15 +267,86 @@
   "words": 527,
   "audio": {
     "src": "audio/15/saint-ildephonsus-correa.mp3",
-    "duration": 205.0,
+    "duration": 229.7,
     "paragraph_starts": [
-      3.97,
-      42.51,
-      87.51,
-      136.62,
-      169.57
+      4.05,
+      42.96,
+      94.28,
+      148.42,
+      187.11
     ],
-    "hash": "58db083191b0",
+    "hash": "a2fc9971ba89",
     "voice": "en_US-lessac-high.onnx"
-  }
+  },
+  "tracks": [
+    {
+      "id": "prelude",
+      "label": "Step back in time",
+      "src": "audio/15/saint-ildephonsus-correa-prelude.mp3",
+      "duration": 63.5,
+      "paragraph_starts": [
+        0.0,
+        37.46
+      ],
+      "cues": [],
+      "hash": "9a20ade2c233",
+      "voice": "en_US-lessac-high.onnx"
+    },
+    {
+      "id": "narration",
+      "label": "Narration",
+      "src": "audio/15/saint-ildephonsus-correa.mp3",
+      "duration": 229.7,
+      "paragraph_starts": [
+        4.05,
+        42.96,
+        94.28,
+        148.42,
+        187.11
+      ],
+      "cues": [
+        {
+          "t": 42.96,
+          "para": 1,
+          "image": "elgreco",
+          "label": "El Greco’s Saint Ildefonsus"
+        },
+        {
+          "t": 94.28,
+          "para": 2,
+          "image": "met",
+          "label": "González’s Adoration of the Magi, at the Met"
+        },
+        {
+          "t": 148.42,
+          "para": 3,
+          "image": "nanban",
+          "label": "the Nanban basin with its seashell design"
+        },
+        {
+          "t": 187.11,
+          "para": 4,
+          "image": "conquest",
+          "label": "an enconchado from a Conquest of Mexico series"
+        }
+      ],
+      "hash": "a2fc9971ba89",
+      "voice": "en_US-lessac-high.onnx"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/15/saint-ildephonsus-correa-reflection.mp3",
+      "duration": 143.5,
+      "paragraph_starts": [
+        0.0,
+        41.24,
+        66.86,
+        97.91
+      ],
+      "cues": [],
+      "hash": "ff7dcb687da4",
+      "voice": "en_US-lessac-high.onnx"
+    }
+  ]
 }
