@@ -247,16 +247,82 @@
   "words": 501,
   "audio": {
     "src": "audio/15/biombo-indian-wedding.mp3",
-    "duration": 197.2,
+    "duration": 213.3,
     "paragraph_starts": [
-      4.46,
-      35.96,
-      58.8,
-      93.35,
-      140.54,
-      174.06
+      4.28,
+      35.02,
+      57.71,
+      98.09,
+      150.37,
+      184.14
     ],
-    "hash": "da3a58ea86d6",
+    "hash": "a0f4767bc516",
     "voice": "en_US-lessac-high.onnx"
-  }
+  },
+  "tracks": [
+    {
+      "id": "prelude",
+      "label": "Step back in time",
+      "src": "audio/15/biombo-indian-wedding-prelude.mp3",
+      "duration": 74.2,
+      "paragraph_starts": [
+        0.0,
+        37.75
+      ],
+      "cues": [],
+      "hash": "9cbb7b7e38d9",
+      "voice": "en_US-lessac-high.onnx"
+    },
+    {
+      "id": "narration",
+      "label": "Narration",
+      "src": "audio/15/biombo-indian-wedding.mp3",
+      "duration": 213.3,
+      "paragraph_starts": [
+        4.28,
+        35.02,
+        57.71,
+        98.09,
+        150.37,
+        184.14
+      ],
+      "cues": [
+        {
+          "t": 57.71,
+          "para": 2,
+          "image": "voladores",
+          "label": "the voladores performing today"
+        },
+        {
+          "t": 98.09,
+          "para": 3,
+          "image": "main",
+          "label": "the whole four-panel screen"
+        },
+        {
+          "t": 184.14,
+          "para": 5,
+          "image": "batea",
+          "label": "the batea with Arachne, in this room"
+        }
+      ],
+      "hash": "a0f4767bc516",
+      "voice": "en_US-lessac-high.onnx"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/15/biombo-indian-wedding-reflection.mp3",
+      "duration": 171.2,
+      "paragraph_starts": [
+        0.0,
+        50.92,
+        79.56,
+        110.83
+      ],
+      "cues": [],
+      "hash": "3797392a6467",
+      "voice": "en_US-lessac-high.onnx"
+    }
+  ]
 }
