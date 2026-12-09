@@ -94,11 +94,11 @@
         "cite": "https://en.wikipedia.org/wiki/Ernst_Gombrich"
       },
       {
-        "text": "This guide’s reading: La Tour withholds just enough for that to happen. Your journal returns to Rembrandt’s selective illumination and to pictures that hand the brain incomplete information. Here the darkness is not an absence. You fill it with a room, a table edge, a body under the skirt, because the few lit edges tell you where things must be. The religious content works the same way. The original devotional feeling may not come back from knowing the iconography. But the painting does not depend on a viewer sharing Mary’s belief. It asks you to do what she is doing, which is to stare at one small light until everything else goes quiet. That is an experience you can actually have here, standing in front of it, and it may be the closest a modern viewer gets.",
+        "text": "This guide’s reading: La Tour withholds just enough for that to happen. Your journal returns to Rembrandt’s selective illumination and to pictures that hand the brain incomplete information. Here the darkness is not an absence. You fill it with a room, a table edge, a body under the skirt, because the few lit edges tell you where things must be. The religious content works the same way. Your journal is frank that the original devotional feeling may stay out of reach. But the painting does not depend on your sharing Mary’s belief. It asks you to do what she is doing, which is to stare at one small light until everything else goes quiet. That is an experience you can actually have here, standing in front of it, and it may be the closest a modern viewer gets.",
         "kind": "analysis"
       }
     ],
-    "words": 274
+    "words": 275
   },
   "listening": null,
   "curator_note": {
@@ -133,5 +133,60 @@
     "devotion you can share without belief"
   ],
   "fact_check_flags": [],
-  "words": 262
+  "words": 262,
+  "tracks": [
+    {
+      "id": "note",
+      "label": "Curators’ note",
+      "src": "audio/57/la-tour-magdalen-note.mp3",
+      "duration": 111.3,
+      "paragraph_starts": [
+        4.9,
+        44.03,
+        89.62
+      ],
+      "cues": [],
+      "hash": "6f699948af4c",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "narration",
+      "label": "Beyond the note",
+      "src": "audio/57/la-tour-magdalen.mp3",
+      "duration": 97.6,
+      "paragraph_starts": [
+        1.89,
+        35.3,
+        56.28
+      ],
+      "cues": [],
+      "hash": "368b8532674e",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/57/la-tour-magdalen-reflection.mp3",
+      "duration": 93.8,
+      "paragraph_starts": [
+        0.0,
+        27.62,
+        46.78
+      ],
+      "cues": [],
+      "hash": "9109af35e252",
+      "voice": "kokoro:af_heart"
+    }
+  ],
+  "audio": {
+    "src": "audio/57/la-tour-magdalen.mp3",
+    "duration": 97.6,
+    "paragraph_starts": [
+      1.89,
+      35.3,
+      56.28
+    ],
+    "hash": "368b8532674e",
+    "voice": "kokoro:af_heart"
+  }
 }
