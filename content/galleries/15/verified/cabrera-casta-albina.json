@@ -227,15 +227,67 @@
   "words": 602,
   "audio": {
     "src": "audio/15/cabrera-casta-albina.mp3",
-    "duration": 228.5,
+    "duration": 244.1,
     "paragraph_starts": [
-      3.98,
-      40.42,
-      87.53,
-      129.39,
-      182.71
+      3.76,
+      40.09,
+      92.04,
+      139.25,
+      192.2
     ],
-    "hash": "f5c537d52144",
+    "hash": "89772cb503f2",
     "voice": "en_US-lessac-high.onnx"
-  }
+  },
+  "tracks": [
+    {
+      "id": "narration",
+      "label": "Narration",
+      "src": "audio/15/cabrera-casta-albina.mp3",
+      "duration": 244.1,
+      "paragraph_starts": [
+        3.76,
+        40.09,
+        92.04,
+        139.25,
+        192.2
+      ],
+      "cues": [
+        {
+          "t": 40.09,
+          "para": 1,
+          "image": "set5",
+          "label": "number five from Cabrera’s set"
+        },
+        {
+          "t": 92.04,
+          "para": 2,
+          "image": "main",
+          "label": "Cabrera’s Albino Girl"
+        },
+        {
+          "t": 192.2,
+          "para": 4,
+          "image": "morlete",
+          "label": "Morlete Ruiz’s version of the same pairing"
+        }
+      ],
+      "hash": "89772cb503f2",
+      "voice": "en_US-lessac-high.onnx"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/15/cabrera-casta-albina-reflection.mp3",
+      "duration": 151.0,
+      "paragraph_starts": [
+        0.0,
+        41.63,
+        73.08,
+        105.42
+      ],
+      "cues": [],
+      "hash": "2f42cfae44fd",
+      "voice": "en_US-lessac-high.onnx"
+    }
+  ]
 }
