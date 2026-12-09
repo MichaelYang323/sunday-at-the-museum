@@ -132,5 +132,61 @@
     "labels that take sides"
   ],
   "fact_check_flags": [],
-  "words": 181
+  "words": 181,
+  "tracks": [
+    {
+      "id": "note",
+      "label": "Curators’ note",
+      "src": "audio/78/olmec-transformation-figure-note.mp3",
+      "duration": 117.1,
+      "paragraph_starts": [
+        6.86,
+        50.87,
+        78.51
+      ],
+      "cues": [],
+      "hash": "ab0f39924df5",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "narration",
+      "label": "Beyond the note",
+      "src": "audio/78/olmec-transformation-figure.mp3",
+      "duration": 71.4,
+      "paragraph_starts": [
+        1.89,
+        25.9,
+        52.17
+      ],
+      "cues": [],
+      "hash": "9094c4ef6e25",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/78/olmec-transformation-figure-reflection.mp3",
+      "duration": 91.9,
+      "paragraph_starts": [
+        0.0,
+        28.11,
+        46.55,
+        64.35
+      ],
+      "cues": [],
+      "hash": "825e18ba02ec",
+      "voice": "kokoro:af_heart"
+    }
+  ],
+  "audio": {
+    "src": "audio/78/olmec-transformation-figure.mp3",
+    "duration": 71.4,
+    "paragraph_starts": [
+      1.89,
+      25.9,
+      52.17
+    ],
+    "hash": "9094c4ef6e25",
+    "voice": "kokoro:af_heart"
+  }
 }

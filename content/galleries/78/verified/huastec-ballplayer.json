@@ -121,5 +121,59 @@
     "image versus social fact"
   ],
   "fact_check_flags": [],
-  "words": 184
+  "words": 184,
+  "tracks": [
+    {
+      "id": "note",
+      "label": "Curators’ note",
+      "src": "audio/78/huastec-ballplayer-note.mp3",
+      "duration": 77.9,
+      "paragraph_starts": [
+        5.07,
+        40.83
+      ],
+      "cues": [],
+      "hash": "e3da1503e9a5",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "narration",
+      "label": "Beyond the note",
+      "src": "audio/78/huastec-ballplayer.mp3",
+      "duration": 72.7,
+      "paragraph_starts": [
+        1.89,
+        19.97,
+        51.95
+      ],
+      "cues": [],
+      "hash": "3cda16c76dee",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/78/huastec-ballplayer-reflection.mp3",
+      "duration": 81.0,
+      "paragraph_starts": [
+        0.0,
+        23.33,
+        37.48
+      ],
+      "cues": [],
+      "hash": "b8c8f3f5bc78",
+      "voice": "kokoro:af_heart"
+    }
+  ],
+  "audio": {
+    "src": "audio/78/huastec-ballplayer.mp3",
+    "duration": 72.7,
+    "paragraph_starts": [
+      1.89,
+      19.97,
+      51.95
+    ],
+    "hash": "3cda16c76dee",
+    "voice": "kokoro:af_heart"
+  }
 }

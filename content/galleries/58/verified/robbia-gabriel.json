@@ -148,5 +148,72 @@
     "the space between Annunciation figures"
   ],
   "fact_check_flags": [],
-  "words": 223
+  "words": 223,
+  "tracks": [
+    {
+      "id": "note",
+      "label": "Curators’ note",
+      "src": "audio/58/robbia-gabriel-note.mp3",
+      "duration": 113.1,
+      "paragraph_starts": [
+        4.45,
+        87.68
+      ],
+      "cues": [],
+      "hash": "cf30fc4e0ff5",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "narration",
+      "label": "Beyond the note",
+      "src": "audio/58/robbia-gabriel.mp3",
+      "duration": 98.5,
+      "paragraph_starts": [
+        1.89,
+        24.02,
+        66.02
+      ],
+      "cues": [
+        {
+          "t": 24.02,
+          "para": 1,
+          "image": "virgin",
+          "label": "the Virgin of the Annunciation, Gabriel’s partner"
+        },
+        {
+          "t": 66.02,
+          "para": 2,
+          "image": "main",
+          "label": "Andrea della Robbia’s Archangel Gabriel"
+        }
+      ],
+      "hash": "18ca27669608",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/58/robbia-gabriel-reflection.mp3",
+      "duration": 90.8,
+      "paragraph_starts": [
+        0.0,
+        31.92,
+        44.05
+      ],
+      "cues": [],
+      "hash": "4cfd0eebe99a",
+      "voice": "kokoro:af_heart"
+    }
+  ],
+  "audio": {
+    "src": "audio/58/robbia-gabriel.mp3",
+    "duration": 98.5,
+    "paragraph_starts": [
+      1.89,
+      24.02,
+      66.02
+    ],
+    "hash": "18ca27669608",
+    "voice": "kokoro:af_heart"
+  }
 }

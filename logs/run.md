@@ -40,6 +40,15 @@ Don't miss: 57 La Tour, Fontana; 58 Shiva, Buonafede Nativity; 78 eccentric flin
   New York, so the guide names the cities without assigning them.
 - Akan Suutz' vase: only one outside source (Tikal); marked "partly sourced".
 
+**Audio and iOS 16 (iPhone X)**
+- Track lengths: curators' notes 1.0–2.3 min, Beyond the note 1.2–1.9 min, reflections 1.3–1.7 min,
+  preludes 0.8–0.9 min. A full artwork is about 4–6 minutes.
+- `scripts/compat_check.py`: no JS/CSS newer than Safari 16.0. `scripts/test_ios16.js`: 23/23 locally.
+  New-gallery check in WebKit (iPhone X): Don't miss stars on 57, 58, 78; note author line and Further
+  reading; no-image message on Gursky and Shiva pages; no JavaScript errors.
+- Privacy: two reflection sentences that referred to a personal stance from the journal were rewritten
+  in neutral terms before commit.
+
 **Fact-check stop list**: added common sentence-opening words (Whether, Keep, Finding, Ignore, Molten,
 Stop, Signed, Does, Spend, Crouch, Usually) that were flagged as unsourced names.
 

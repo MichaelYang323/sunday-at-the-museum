@@ -145,5 +145,66 @@
     "freedom inside prescribed iconography"
   ],
   "fact_check_flags": [],
-  "words": 242
+  "words": 242,
+  "tracks": [
+    {
+      "id": "note",
+      "label": "Curators’ note",
+      "src": "audio/57/virgin-on-the-moon-note.mp3",
+      "duration": 96.3,
+      "paragraph_starts": [
+        5.47,
+        45.75
+      ],
+      "cues": [],
+      "hash": "a0537dc539cc",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "narration",
+      "label": "Beyond the note",
+      "src": "audio/57/virgin-on-the-moon.mp3",
+      "duration": 100.3,
+      "paragraph_starts": [
+        1.89,
+        26.9,
+        68.02
+      ],
+      "cues": [
+        {
+          "t": 68.02,
+          "para": 2,
+          "image": "goa",
+          "label": "the Goan ivory Madonna, with her own crescent moon"
+        }
+      ],
+      "hash": "7b3f0a4f232a",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/57/virgin-on-the-moon-reflection.mp3",
+      "duration": 91.2,
+      "paragraph_starts": [
+        0.0,
+        29.45,
+        45.46
+      ],
+      "cues": [],
+      "hash": "e24527388b0a",
+      "voice": "kokoro:af_heart"
+    }
+  ],
+  "audio": {
+    "src": "audio/57/virgin-on-the-moon.mp3",
+    "duration": 100.3,
+    "paragraph_starts": [
+      1.89,
+      26.9,
+      68.02
+    ],
+    "hash": "7b3f0a4f232a",
+    "voice": "kokoro:af_heart"
+  }
 }

@@ -126,5 +126,59 @@
     "Islamic precedents for European metalwork"
   ],
   "fact_check_flags": [],
-  "words": 210
+  "words": 210,
+  "tracks": [
+    {
+      "id": "note",
+      "label": "Curators’ note",
+      "src": "audio/58/lion-aquamanile-note.mp3",
+      "duration": 108.4,
+      "paragraph_starts": [
+        4.11,
+        60.19
+      ],
+      "cues": [],
+      "hash": "742478f5c008",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "narration",
+      "label": "Beyond the note",
+      "src": "audio/58/lion-aquamanile.mp3",
+      "duration": 90.2,
+      "paragraph_starts": [
+        1.89,
+        21.5,
+        55.22
+      ],
+      "cues": [],
+      "hash": "ed60712121ce",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/58/lion-aquamanile-reflection.mp3",
+      "duration": 87.3,
+      "paragraph_starts": [
+        0.0,
+        28.06,
+        45.72
+      ],
+      "cues": [],
+      "hash": "e17a50938b0d",
+      "voice": "kokoro:af_heart"
+    }
+  ],
+  "audio": {
+    "src": "audio/58/lion-aquamanile.mp3",
+    "duration": 90.2,
+    "paragraph_starts": [
+      1.89,
+      21.5,
+      55.22
+    ],
+    "hash": "ed60712121ce",
+    "voice": "kokoro:af_heart"
+  }
 }

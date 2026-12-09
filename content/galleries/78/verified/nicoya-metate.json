@@ -114,5 +114,58 @@
     "labor behind power"
   ],
   "fact_check_flags": [],
-  "words": 215
+  "words": 215,
+  "tracks": [
+    {
+      "id": "note",
+      "label": "Curators’ note",
+      "src": "audio/78/nicoya-metate-note.mp3",
+      "duration": 59.6,
+      "paragraph_starts": [
+        5.66
+      ],
+      "cues": [],
+      "hash": "280ddebb886d",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "narration",
+      "label": "Beyond the note",
+      "src": "audio/78/nicoya-metate.mp3",
+      "duration": 85.0,
+      "paragraph_starts": [
+        1.89,
+        26.03,
+        64.84
+      ],
+      "cues": [],
+      "hash": "c46099358d2b",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/78/nicoya-metate-reflection.mp3",
+      "duration": 80.3,
+      "paragraph_starts": [
+        0.0,
+        26.66,
+        38.31
+      ],
+      "cues": [],
+      "hash": "aa8f5cdd9df9",
+      "voice": "kokoro:af_heart"
+    }
+  ],
+  "audio": {
+    "src": "audio/78/nicoya-metate.mp3",
+    "duration": 85.0,
+    "paragraph_starts": [
+      1.89,
+      26.03,
+      64.84
+    ],
+    "hash": "c46099358d2b",
+    "voice": "kokoro:af_heart"
+  }
 }

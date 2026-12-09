@@ -119,5 +119,71 @@
     "festival bronzes that leave the temple"
   ],
   "fact_check_flags": [],
-  "words": 269
+  "words": 269,
+  "tracks": [
+    {
+      "id": "prelude",
+      "label": "Step back in time",
+      "src": "audio/58/shiva-somaskanda-prelude.mp3",
+      "duration": 51.0,
+      "paragraph_starts": [
+        0.0
+      ],
+      "cues": [],
+      "hash": "d4a9ba2de381",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "note",
+      "label": "Curators’ note",
+      "src": "audio/58/shiva-somaskanda-note.mp3",
+      "duration": 103.6,
+      "paragraph_starts": [
+        4.53,
+        50.7
+      ],
+      "cues": [],
+      "hash": "15b6e80d9f52",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "narration",
+      "label": "Beyond the note",
+      "src": "audio/58/shiva-somaskanda.mp3",
+      "duration": 93.4,
+      "paragraph_starts": [
+        1.89,
+        27.33,
+        64.82
+      ],
+      "cues": [],
+      "hash": "beb8be432809",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/58/shiva-somaskanda-reflection.mp3",
+      "duration": 91.0,
+      "paragraph_starts": [
+        0.0,
+        17.14,
+        45.1
+      ],
+      "cues": [],
+      "hash": "8559688128d2",
+      "voice": "kokoro:af_heart"
+    }
+  ],
+  "audio": {
+    "src": "audio/58/shiva-somaskanda.mp3",
+    "duration": 93.4,
+    "paragraph_starts": [
+      1.89,
+      27.33,
+      64.82
+    ],
+    "hash": "beb8be432809",
+    "voice": "kokoro:af_heart"
+  }
 }

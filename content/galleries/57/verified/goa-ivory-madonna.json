@@ -152,5 +152,54 @@
     ],
     "hash": "6194a97cb737",
     "voice": "kokoro:af_heart"
-  }
+  },
+  "tracks": [
+    {
+      "id": "note",
+      "label": "Curators’ note",
+      "src": "audio/57/goa-ivory-madonna-note.mp3",
+      "duration": 93.8,
+      "paragraph_starts": [
+        6.71
+      ],
+      "cues": [],
+      "hash": "d7f744f7366d",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "narration",
+      "label": "Beyond the note",
+      "src": "audio/57/goa-ivory-madonna.mp3",
+      "duration": 93.4,
+      "paragraph_starts": [
+        1.89,
+        29.31,
+        74.71
+      ],
+      "cues": [
+        {
+          "t": 74.71,
+          "para": 2,
+          "image": "moon",
+          "label": "the German Virgin standing upon the moon"
+        }
+      ],
+      "hash": "6194a97cb737",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/57/goa-ivory-madonna-reflection.mp3",
+      "duration": 92.6,
+      "paragraph_starts": [
+        0.0,
+        26.17,
+        38.95
+      ],
+      "cues": [],
+      "hash": "656adf36f2b9",
+      "voice": "kokoro:af_heart"
+    }
+  ]
 }

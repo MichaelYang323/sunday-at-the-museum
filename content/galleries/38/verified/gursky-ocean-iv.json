@@ -113,5 +113,47 @@
     ],
     "hash": "c1028f7adfa0",
     "voice": "kokoro:af_heart"
-  }
+  },
+  "tracks": [
+    {
+      "id": "note",
+      "label": "Curators’ note",
+      "src": "audio/38/gursky-ocean-iv-note.mp3",
+      "duration": 82.3,
+      "paragraph_starts": [
+        8.89,
+        58.4
+      ],
+      "cues": [],
+      "hash": "e3344a0c9ed2",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "narration",
+      "label": "Beyond the note",
+      "src": "audio/38/gursky-ocean-iv.mp3",
+      "duration": 78.5,
+      "paragraph_starts": [
+        1.89,
+        37.46
+      ],
+      "cues": [],
+      "hash": "c1028f7adfa0",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/38/gursky-ocean-iv-reflection.mp3",
+      "duration": 82.9,
+      "paragraph_starts": [
+        0.0,
+        19.74,
+        40.98
+      ],
+      "cues": [],
+      "hash": "a32d58212f81",
+      "voice": "kokoro:af_heart"
+    }
+  ]
 }

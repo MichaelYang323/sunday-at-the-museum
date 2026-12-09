@@ -116,5 +116,59 @@
     "artists in the picture"
   ],
   "fact_check_flags": [],
-  "words": 211
+  "words": 211,
+  "tracks": [
+    {
+      "id": "note",
+      "label": "Curators’ note",
+      "src": "audio/78/akan-suutz-vase-note.mp3",
+      "duration": 90.6,
+      "paragraph_starts": [
+        9.06,
+        49.49
+      ],
+      "cues": [],
+      "hash": "d61d2e2490de",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "narration",
+      "label": "Beyond the note",
+      "src": "audio/78/akan-suutz-vase.mp3",
+      "duration": 77.5,
+      "paragraph_starts": [
+        1.89,
+        26.97,
+        56.48
+      ],
+      "cues": [],
+      "hash": "373dcbcad921",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/78/akan-suutz-vase-reflection.mp3",
+      "duration": 81.2,
+      "paragraph_starts": [
+        0.0,
+        23.29,
+        38.53
+      ],
+      "cues": [],
+      "hash": "eb32dc48ddbe",
+      "voice": "kokoro:af_heart"
+    }
+  ],
+  "audio": {
+    "src": "audio/78/akan-suutz-vase.mp3",
+    "duration": 77.5,
+    "paragraph_starts": [
+      1.89,
+      26.97,
+      56.48
+    ],
+    "hash": "373dcbcad921",
+    "voice": "kokoro:af_heart"
+  }
 }

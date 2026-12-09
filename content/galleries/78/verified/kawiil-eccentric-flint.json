@@ -130,5 +130,71 @@
     "subtractive mastery"
   ],
   "fact_check_flags": [],
-  "words": 224
+  "words": 224,
+  "tracks": [
+    {
+      "id": "prelude",
+      "label": "Step back in time",
+      "src": "audio/78/kawiil-eccentric-flint-prelude.mp3",
+      "duration": 49.3,
+      "paragraph_starts": [
+        0.0
+      ],
+      "cues": [],
+      "hash": "068f7429a250",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "note",
+      "label": "Curators’ note",
+      "src": "audio/78/kawiil-eccentric-flint-note.mp3",
+      "duration": 106.0,
+      "paragraph_starts": [
+        6.3,
+        83.36
+      ],
+      "cues": [],
+      "hash": "e4059b107815",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "narration",
+      "label": "Beyond the note",
+      "src": "audio/78/kawiil-eccentric-flint.mp3",
+      "duration": 80.4,
+      "paragraph_starts": [
+        1.89,
+        30.17,
+        64.86
+      ],
+      "cues": [],
+      "hash": "5e39c5044437",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/78/kawiil-eccentric-flint-reflection.mp3",
+      "duration": 78.7,
+      "paragraph_starts": [
+        0.0,
+        28.02,
+        40.0
+      ],
+      "cues": [],
+      "hash": "cfb4a0c498d4",
+      "voice": "kokoro:af_heart"
+    }
+  ],
+  "audio": {
+    "src": "audio/78/kawiil-eccentric-flint.mp3",
+    "duration": 80.4,
+    "paragraph_starts": [
+      1.89,
+      30.17,
+      64.86
+    ],
+    "hash": "5e39c5044437",
+    "voice": "kokoro:af_heart"
+  }
 }

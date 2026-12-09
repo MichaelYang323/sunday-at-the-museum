@@ -121,5 +121,59 @@
     "anonymous makers and named patrons"
   ],
   "fact_check_flags": [],
-  "words": 222
+  "words": 222,
+  "tracks": [
+    {
+      "id": "note",
+      "label": "Curators’ note",
+      "src": "audio/57/st-lucy-triptych-note.mp3",
+      "duration": 119.8,
+      "paragraph_starts": [
+        10.55,
+        78.96
+      ],
+      "cues": [],
+      "hash": "844d172b6e7a",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "narration",
+      "label": "Beyond the note",
+      "src": "audio/57/st-lucy-triptych.mp3",
+      "duration": 88.8,
+      "paragraph_starts": [
+        1.89,
+        41.64,
+        68.36
+      ],
+      "cues": [],
+      "hash": "437d9fdf0e02",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/57/st-lucy-triptych-reflection.mp3",
+      "duration": 93.5,
+      "paragraph_starts": [
+        0.0,
+        22.45,
+        50.9
+      ],
+      "cues": [],
+      "hash": "badc9224d202",
+      "voice": "kokoro:af_heart"
+    }
+  ],
+  "audio": {
+    "src": "audio/57/st-lucy-triptych.mp3",
+    "duration": 88.8,
+    "paragraph_starts": [
+      1.89,
+      41.64,
+      68.36
+    ],
+    "hash": "437d9fdf0e02",
+    "voice": "kokoro:af_heart"
+  }
 }

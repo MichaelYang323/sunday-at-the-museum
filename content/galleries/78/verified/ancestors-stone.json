@@ -126,5 +126,59 @@
     "partly deciphered"
   ],
   "fact_check_flags": [],
-  "words": 238
+  "words": 238,
+  "tracks": [
+    {
+      "id": "note",
+      "label": "Curators’ note",
+      "src": "audio/78/ancestors-stone-note.mp3",
+      "duration": 137.3,
+      "paragraph_starts": [
+        5.79,
+        77.24
+      ],
+      "cues": [],
+      "hash": "b04b11b15776",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "narration",
+      "label": "Beyond the note",
+      "src": "audio/78/ancestors-stone.mp3",
+      "duration": 87.1,
+      "paragraph_starts": [
+        1.89,
+        26.35,
+        68.59
+      ],
+      "cues": [],
+      "hash": "8277dcd68400",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/78/ancestors-stone-reflection.mp3",
+      "duration": 88.4,
+      "paragraph_starts": [
+        0.0,
+        24.05,
+        46.27
+      ],
+      "cues": [],
+      "hash": "df04b72ebd8e",
+      "voice": "kokoro:af_heart"
+    }
+  ],
+  "audio": {
+    "src": "audio/78/ancestors-stone.mp3",
+    "duration": 87.1,
+    "paragraph_starts": [
+      1.89,
+      26.35,
+      68.59
+    ],
+    "hash": "8277dcd68400",
+    "voice": "kokoro:af_heart"
+  }
 }

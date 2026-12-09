@@ -144,5 +144,66 @@
     "dismantled tombs"
   ],
   "fact_check_flags": [],
-  "words": 256
+  "words": 256,
+  "tracks": [
+    {
+      "id": "note",
+      "label": "Curators’ note",
+      "src": "audio/58/knight-effigy-note.mp3",
+      "duration": 108.8,
+      "paragraph_starts": [
+        4.68,
+        60.69
+      ],
+      "cues": [],
+      "hash": "cd5294f00bf7",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "narration",
+      "label": "Beyond the note",
+      "src": "audio/58/knight-effigy.mp3",
+      "duration": 96.4,
+      "paragraph_starts": [
+        1.89,
+        28.54,
+        53.19
+      ],
+      "cues": [
+        {
+          "t": 53.19,
+          "para": 2,
+          "image": "angel",
+          "label": "an alabaster angel from a dismantled Spanish tomb"
+        }
+      ],
+      "hash": "6ce103ce5754",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/58/knight-effigy-reflection.mp3",
+      "duration": 91.5,
+      "paragraph_starts": [
+        0.0,
+        26.36,
+        46.68
+      ],
+      "cues": [],
+      "hash": "dacca71354c0",
+      "voice": "kokoro:af_heart"
+    }
+  ],
+  "audio": {
+    "src": "audio/58/knight-effigy.mp3",
+    "duration": 96.4,
+    "paragraph_starts": [
+      1.89,
+      28.54,
+      53.19
+    ],
+    "hash": "6ce103ce5754",
+    "voice": "kokoro:af_heart"
+  }
 }

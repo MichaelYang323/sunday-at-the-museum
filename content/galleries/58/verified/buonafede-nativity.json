@@ -144,5 +144,66 @@
     "made in sections, shipped and reassembled"
   ],
   "fact_check_flags": [],
-  "words": 229
+  "words": 229,
+  "tracks": [
+    {
+      "id": "note",
+      "label": "Curators’ note",
+      "src": "audio/58/buonafede-nativity-note.mp3",
+      "duration": 105.4,
+      "paragraph_starts": [
+        4.23,
+        59.34
+      ],
+      "cues": [],
+      "hash": "fd37fe55d01c",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "narration",
+      "label": "Beyond the note",
+      "src": "audio/58/buonafede-nativity.mp3",
+      "duration": 99.8,
+      "paragraph_starts": [
+        1.89,
+        24.26,
+        63.58
+      ],
+      "cues": [
+        {
+          "t": 63.58,
+          "para": 2,
+          "image": "robbia",
+          "label": "Andrea della Robbia’s Gabriel, for comparison"
+        }
+      ],
+      "hash": "93d35a79f82c",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/58/buonafede-nativity-reflection.mp3",
+      "duration": 89.6,
+      "paragraph_starts": [
+        0.0,
+        32.22,
+        47.89
+      ],
+      "cues": [],
+      "hash": "01b44e0a314d",
+      "voice": "kokoro:af_heart"
+    }
+  ],
+  "audio": {
+    "src": "audio/58/buonafede-nativity.mp3",
+    "duration": 99.8,
+    "paragraph_starts": [
+      1.89,
+      24.26,
+      63.58
+    ],
+    "hash": "93d35a79f82c",
+    "voice": "kokoro:af_heart"
+  }
 }

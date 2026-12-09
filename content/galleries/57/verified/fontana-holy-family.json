@@ -126,5 +126,48 @@
     ],
     "hash": "a9645d116e35",
     "voice": "kokoro:af_heart"
-  }
+  },
+  "tracks": [
+    {
+      "id": "note",
+      "label": "Curators’ note",
+      "src": "audio/57/fontana-holy-family-note.mp3",
+      "duration": 137.0,
+      "paragraph_starts": [
+        6.11,
+        71.41
+      ],
+      "cues": [],
+      "hash": "f46ac3bda303",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "narration",
+      "label": "Beyond the note",
+      "src": "audio/57/fontana-holy-family.mp3",
+      "duration": 114.8,
+      "paragraph_starts": [
+        1.89,
+        39.16,
+        77.84
+      ],
+      "cues": [],
+      "hash": "a9645d116e35",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/57/fontana-holy-family-reflection.mp3",
+      "duration": 101.2,
+      "paragraph_starts": [
+        0.0,
+        26.44,
+        52.01
+      ],
+      "cues": [],
+      "hash": "d8e521c09581",
+      "voice": "kokoro:af_heart"
+    }
+  ]
 }
