@@ -144,5 +144,79 @@
     "a legend born of a misreading"
   ],
   "fact_check_flags": [],
-  "words": 220
+  "words": 220,
+  "tracks": [
+    {
+      "id": "prelude",
+      "label": "Step back in time",
+      "src": "audio/57/reliquary-bust-prelude.mp3",
+      "duration": 55.2,
+      "paragraph_starts": [
+        0.0
+      ],
+      "cues": [
+        {
+          "t": 0.0,
+          "para": 0,
+          "image": "main",
+          "label": "the reliquary bust"
+        }
+      ],
+      "hash": "6ca66cd4c2a7",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "note",
+      "label": "Curators’ note",
+      "src": "audio/57/reliquary-bust-note.mp3",
+      "duration": 122.8,
+      "paragraph_starts": [
+        3.89,
+        50.66,
+        101.91
+      ],
+      "cues": [],
+      "hash": "1d2efd9d571d",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "narration",
+      "label": "Beyond the note",
+      "src": "audio/57/reliquary-bust.mp3",
+      "duration": 86.5,
+      "paragraph_starts": [
+        1.89,
+        24.36,
+        62.17
+      ],
+      "cues": [],
+      "hash": "48bbc2e4432f",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/57/reliquary-bust-reflection.mp3",
+      "duration": 91.1,
+      "paragraph_starts": [
+        0.0,
+        24.07,
+        47.3
+      ],
+      "cues": [],
+      "hash": "48754d570828",
+      "voice": "kokoro:af_heart"
+    }
+  ],
+  "audio": {
+    "src": "audio/57/reliquary-bust.mp3",
+    "duration": 86.5,
+    "paragraph_starts": [
+      1.89,
+      24.36,
+      62.17
+    ],
+    "hash": "48bbc2e4432f",
+    "voice": "kokoro:af_heart"
+  }
 }
