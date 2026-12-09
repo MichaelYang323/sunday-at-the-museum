@@ -54,6 +54,13 @@ Privacy: `journal.md`, `generated-log.md` and `app-history.json` are **not commi
 GitHub repo is public. Keep your own copy of the journal; if this project is opened in a fresh
 environment, start with "Update journal" or paste the full journal again.
 
+## Page structure (from Gallery 16 on)
+
+Step back in time (optional) → **Curators' note** (LACMA's own text, read verbatim) → **Beyond the note**
+(what one to three outside sources add, and where to look) → Reflection (about 2 minutes; scholars
+quoted where possible, the guide's own analysis labeled) → See more → Listening. Objects without a
+LACMA note get a full narration instead. Gallery 15 keeps its original structure.
+
 ## The three commands (say them to Claude Code in this project)
 
 ### "Generate gallery: <number> <name>"

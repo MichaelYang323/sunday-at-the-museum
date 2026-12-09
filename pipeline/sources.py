@@ -5,6 +5,8 @@ Usage:
   python3 pipeline/sources.py text URL [--grep WORD]   # print cached text (optionally only around WORD)
   python3 pipeline/sources.py commons "search terms"   # list Commons files with license
   python3 pipeline/sources.py youtube VIDEO_ID         # check a YouTube video exists (oEmbed)
+  python3 pipeline/sources.py scholar "search terms"   # open-access scholarship via OpenAlex
+                                                       # (includes Unpaywall's legal free copies)
 
 Only pages fetched with this tool (status 200) may be cited in content; verify.py
 enforces that.
@@ -105,6 +107,23 @@ def do_commons(terms):
               i.get("artist", "")[:50], "|", i.get("description", "")[:120])
 
 
+def do_scholar(terms, n=12):
+    """Open-access works only (OpenAlex merges Unpaywall data), most relevant first. No key needed."""
+    q = urllib.parse.urlencode({"search": terms, "filter": "is_oa:true", "per-page": n,
+                                "select": "display_name,publication_year,authorships,best_oa_location,doi,cited_by_count"})
+    st, body = fetch("https://api.openalex.org/works?" + q, max_age_hours=168)
+    if st != 200:
+        print("OpenAlex error", st)
+        return
+    for w in json.loads(body).get("results", []):
+        loc = w.get("best_oa_location") or {}
+        url = loc.get("pdf_url") or loc.get("landing_page_url") or w.get("doi") or ""
+        who = ", ".join(a["author"]["display_name"] for a in w.get("authorships", [])[:3])
+        src = ((loc.get("source") or {}).get("display_name") or "")[:50]
+        print(f"{w.get('publication_year')} | {w['display_name'][:100]} | {who} | {src} | "
+              f"cited {w.get('cited_by_count', 0)} | {loc.get('license') or 'license ?'}\n    {url}")
+
+
 def youtube_ok(vid):
     u = "https://www.youtube.com/oembed?format=json&url=" + urllib.parse.quote(
         f"https://www.youtube.com/watch?v={vid}")
@@ -121,5 +140,7 @@ if __name__ == "__main__":
         do_text(sys.argv[2], g)
     elif cmd == "commons":
         do_commons(" ".join(sys.argv[2:]))
+    elif cmd == "scholar":
+        do_scholar(" ".join(sys.argv[2:]))
     elif cmd == "youtube":
         print(youtube_ok(sys.argv[2]))

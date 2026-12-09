@@ -97,7 +97,10 @@ Draft fields, plus:
 | narration[i].look | `{image, label}` when the image changes at paragraph *i* (chime + Look line) |
 | prelude / reflection | as drafted, with `look` added the same way |
 | listening | `{src, duration, title, why, license, license_url, attribution, source_url, recorded, excerpt}` |
-| tracks | `[{id: prelude\|narration\|reflection, label, src, duration, paragraph_starts[], cues: [{t, para, image, label}], hash, voice}]` (voice.py); the app appends listening as a last track |
+| curator_note | format 3 only: `{paragraphs: [{text}], words, source: "LACMA curatorial note", url}`, LACMA's note verbatim; null if LACMA has none |
+| format | 2 (Gallery 15: narration only) or 3 (curators' note + Beyond the note); from `gallery.json` `format`, default 3 |
+| reflection.paragraphs[i].cite | format 3: URL of the fetched source behind an `interpretation` paragraph |
+| tracks | `[{id: prelude\|note\|narration\|reflection, label, src, duration, paragraph_starts[], cues: [{t, para, image, label}], hash, voice}]` (voice.py); the app appends listening as a last track |
 
 ## Journal files (`journal/`)
 

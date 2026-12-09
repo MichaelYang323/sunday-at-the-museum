@@ -84,12 +84,13 @@
     if (art.listening) t.push({ id: 'listening', label: 'Listening', src: art.listening.src, duration: art.listening.duration, paragraph_starts: [], cues: [] });
     return t;
   }
-  const parasOf = (art, id) => id === 'narration' ? art.narration : ((art[id] && art[id].paragraphs) || []);
+  const FIELD = { note: 'curator_note' };
+  const parasOf = (art, id) => id === 'narration' ? art.narration : ((art[FIELD[id] || id] && art[FIELD[id] || id].paragraphs) || []);
 
   function transcript(art, id) {
     return `<div class="transcript" data-track="${id}">${parasOf(art, id).map((p, i) =>
       `${p.look ? `<p class="lookline" data-i="${i}">Look: ${esc(p.look.label)}</p>` : ''}` +
-      `<p class="para" data-i="${i}">${p.kind ? `<span class="kind">${esc(KIND[p.kind] || p.kind)}</span>` : ''}${esc(p.text)}</p>`).join('')}</div>`;
+      `<p class="para" data-i="${i}">${p.kind ? `<span class="kind">${esc(KIND[p.kind] || p.kind)}</span>` : ''}${esc(p.text)}${p.cite ? ` <a class="cite" href="${esc(p.cite)}" rel="noopener">source</a>` : ''}</p>`).join('')}</div>`;
   }
 
   async function artwork(slug) {
@@ -120,7 +121,8 @@
       </div>
       ${tracks.length > 1 ? `<nav class="modnav">${tracks.map(t => `<a href="#m-${t.id}" data-jump="${t.id}">${esc(t.label)}</a>`).join(' · ')}${art.images.length ? ' · <a href="#m-more" data-jump="more">See more</a>' : ''}</nav>` : ''}
       ${art.prelude ? head('prelude', 'Step back in time', 'An imaginative reconstruction of the object’s original world, built from the sources below. The details are typical of the time, not a record of any one person.') + transcript(art, 'prelude') : ''}
-      ${head('narration', 'Narration')}${transcript(art, 'narration')}
+      ${art.curator_note ? head('note', 'Curators’ note', `Written by LACMA’s curators, unchanged. <a href="${esc(art.curator_note.url || L.collection_url || '')}" rel="noopener">View on LACMA</a>`) + transcript(art, 'note') : ''}
+      ${art.curator_note ? head('narration', 'Beyond the note', 'What other sources add, and where to look.') : head('narration', 'Narration')}${transcript(art, 'narration')}
       ${art.reflection ? head('reflection', 'Reflection', 'Labels mark what is documented, what scholars argue, and what is this guide’s own analysis.') + transcript(art, 'reflection') : ''}
       <h2 id="m-more">See more</h2>
       <ul class="more">${art.images.map((i, k) => `<li><button class="thumb" data-k="${k}" aria-label="Show ${esc(i.short || i.caption)}"><img loading="lazy" src="${esc(i.thumb)}" alt=""></button>
@@ -164,7 +166,7 @@
     const imageAt = (id, i) => {
       const ps = parasOf(art, id);
       for (let k = i; k >= 0; k--) if (ps[k] && ps[k].image) return byId(ps[k].image);
-      return id === 'narration' ? first : null;
+      return id === 'narration' || id === 'note' ? first : null;
     };
     let last = '';
     const highlight = (id, i) => {

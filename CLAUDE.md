@@ -1,14 +1,16 @@
 # Sunday at the Museum: project spec and conventions
 
 A private, single-user PWA audio guide for weekly solo visits to LACMA's
-David Geffen Galleries. Personal use only: no accounts, payments, analytics,
-gamification, frameworks, or API keys. Zero running cost (GitHub Pages).
+David Geffen Galleries. Personal use only: no analytics, gamification, frameworks, or API keys in
+client code. Free tools first; the user accepts accounts and small costs (a dollar here or there) when
+they clearly improve quality (Dec 2026). Hosting stays on GitHub Pages.
 
 ## Layout
 - `app/`: static app (vanilla HTML/CSS/JS, service worker). No build tools.
 - `content/`: all content as JSON plus media, separate from code (see `docs/schema.md`).
 - `pipeline/`: Python 3 stdlib + Pillow. `common.py` (polite cached fetch, log),
-  `lacma.py` (on-view objects), `sources.py` (fetch/read research pages, Commons search),
+  `lacma.py` (on-view objects), `sources.py` (fetch/read research pages and PDFs, Commons search,
+  open-access scholarship search via OpenAlex),
   `verify.py`, `voice.py` (Kokoro or Piper TTS → MP3), `build.py` (→ `site/`), `generate.py` (driver).
 - `scripts/deploy.sh`: push `site/` to the `gh-pages` branch.
 - `logs/run.md`: problems from the latest run (dropped, unverified, broken, limitations).
@@ -39,13 +41,27 @@ to `logs/run.md` instead of stopping.
    or present it only as the user's own earlier observation ("on your last visit you noted…").
 3. Select highlights (aim for 8; with limited time, fewer works done fully beats more done halfway).
    Prefer objects with curatorial notes and public-domain images. Put slugs in `gallery.json` `order`.
-4. For each artwork: research with WebSearch, then **fetch every page you will cite** with
-   `python3 pipeline/sources.py fetch URL…` and read it with `sources.py text URL [--grep word]`.
-   Good sources: LACMA object pages, Unframed, Wikipedia, museum open-access APIs. Smarthistory blocks
-   automated fetches (403).
+4. For each artwork, **research lean: a happy medium, not a treatise.** The user is not an art
+   historian. LACMA's curatorial note (in `objects.json`) is the backbone and is read verbatim by the
+   pipeline. Add **one to three** outside sources, in this order of preference:
+   Unframed (LACMA's curator-written blog) if it covers the object; the Met's Heilbrunn Timeline essay
+   for the culture or type (`site:metmuseum.org/toah`); an open-access article from
+   `python3 pipeline/sources.py scholar "terms"` (OpenAlex with Unpaywall's legal free copies;
+   Knowledge Commons, JSTOR open content, Getty and HathiTrust full-view also qualify); Wikipedia for
+   basics. **Fetch every page you will cite** with `sources.py fetch URL…` and read it with
+   `sources.py text URL [--grep word]` (PDFs work). If a good source's host is not on the network
+   allowlist, skip it and log it; do not stop. Never use shadow libraries (Anna's Archive, LibGen) or
+   get around a site that blocks automated readers (Smarthistory returns 403: skip it).
+   This applies to every department of the museum, not only Spanish American art.
 5. Write `content/galleries/<n>/artworks/<slug>.json` (schema in `docs/schema.md`) and a
-   `content/galleries/<n>/v2-modules.json`, then run `pipeline/merge_modules.py`:
-   - **Narration** 400–650 words, warm, erudite docent voice. Images tied to paragraphs; when the image
+   `content/galleries/<n>/v2-modules.json`, then run `pipeline/merge_modules.py`. Page and audio order:
+   Step back in time → **Curators' note** (LACMA, verbatim; added automatically) → **Beyond the note** →
+   Reflection → See more → Listening.
+   - **Beyond the note** (when LACMA has a note), 150–300 words: assumes the listener has just heard
+     the note; never restates it (verify flags any 7-word run shared with the note). Spend the words on
+     where to look and what the outside sources add. Say whose claim it is ("the Met's essay
+     notes…"). **No note** → a full **Narration**, 400–650 words, as before.
+   - Narration style either way: warm, erudite docent voice. Images tied to paragraphs; when the image
      changes, the pipeline adds the chime, the "Look:" line, and the spoken "If you look at your screen,
      you'll see <short>". So give every image a `short` (a noun phrase that reads after "you'll see")
      and a one-sentence `why` (for See more). Videos: 0–3 links, each with a `why`.
@@ -54,12 +70,13 @@ to `logs/run.md` instead of stopping.
      sound, smell, ritual). Especially for sacred and court objects. Reconstruct experiential context;
      do not simulate belief. Only sourced history; typical details must be framed as imagined
      ("imagine", "you might"), never as documented specifics. Skip it where it adds nothing.
-   - **Reflection** (280–600 words, 2–4 min): paragraphs with `kind` `eye` (Connoisseur's eye:
-     materials, manufacturing steps, technical challenges, how to judge quality; separate technical
-     difficulty from aesthetic achievement), `fact` (documented), `interpretation` (scholarship, named),
-     `analysis` (original, said to be so). One or two frameworks; introduce an unfamiliar theorist
-     occasionally; compare across cultures and earlier visits; challenge the user's assumptions where
-     warranted; no excessive praise or automatic reverence.
+   - **Reflection** (200–330 words, about 2 min): paragraphs with `kind` `eye` (Connoisseur's eye:
+     materials, manufacturing, how to judge quality; technical difficulty vs. aesthetic achievement),
+     `fact` (documented), `interpretation` (what a named scholar argues about this object or its type;
+     **requires `cite`**, the URL of a fetched source that actually discusses it, or verify relabels it
+     as analysis), `analysis` (this guide's own, said to be so). Prefer quoting a scholar's real argument
+     over synthesizing one. At most one framework; connect to the user's earlier visits where it fits;
+     challenge assumptions where warranted; no excessive praise or automatic reverence.
    - **Listening** (optional): only an openly licensed recording (Wikimedia Commons file) that genuinely
      aids understanding, e.g. period music or place-specific sound. Never mixed under narration.
      Internet Archive items without a license are not usable. Skip if none; log it.
@@ -88,6 +105,8 @@ notable notes to `journal.md`. Do not commit either file.
   license, and attribution recorded. LACMA images only if LACMA marks them public domain.
 - Fetch politely: single pages, 1.5 s per host (4 s for Wikimedia), identifying User-Agent,
   cached. Wikimedia: use standard thumbnail widths (originals get HTTP 429).
+- Gallery format: new galleries are format 3 (curators' note + Beyond the note). Gallery 15 is pinned
+  to format 2 (`"format": 2` in its gallery.json) and keeps its v2 structure; do not convert it.
 - Audio: new galleries use Kokoro, voice `af_heart` at speed 0.92 (the user's choice, Dec 2026); model files
   in `tools/voices/` (download per README). Gallery 15 is pinned to Piper (`"tts"` in its gallery.json):
   do not re-voice it. If Kokoro is missing, install it per README before the voice stage rather than

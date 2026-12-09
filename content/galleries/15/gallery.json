@@ -26,5 +26,6 @@
   ],
   "tts": {
     "engine": "piper"
-  }
+  },
+  "format": 2
 }

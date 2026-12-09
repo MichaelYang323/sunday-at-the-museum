@@ -137,13 +137,22 @@ def voice_name():
     return os.path.basename(VOICE) if TTS["engine"] == "piper" else f"kokoro:{TTS['voice']}"
 
 
-LABELS = {"prelude": "Step back in time", "narration": "Narration", "reflection": "Reflection"}
+LABELS = {"prelude": "Step back in time", "note": "Curators’ note", "narration": "Narration",
+          "reflection": "Reflection"}
+KEY = {"note": "curator_note"}  # module id -> field in the verified record
+
+
+def label(mod, art):
+    return "Beyond the note" if mod == "narration" and art.get("curator_note") else LABELS[mod]
 
 
 def track_segments(mod, art):
     segs = []
-    if mod == "narration":
-        segs.append(("text", f"{art['title']}."))
+    if mod == "note":
+        segs.append(("text", f"{art['title']}. The curators’ note, from LACMA."))
+        paras = art["curator_note"]["paragraphs"]
+    elif mod == "narration":
+        segs.append(("text", "Beyond the note." if art.get("curator_note") else f"{art['title']}."))
         paras = art["narration"]
     else:
         paras = art[mod]["paragraphs"]
@@ -162,8 +171,8 @@ def run(gallery, slug):
         return
     old = {t["id"]: t for t in art.get("tracks", [])}
     tracks = []
-    for mod in ("prelude", "narration", "reflection"):
-        if mod != "narration" and not art.get(mod):
+    for mod in ("prelude", "note", "narration", "reflection"):
+        if mod != "narration" and not art.get(KEY.get(mod, mod)):
             continue
         segs = track_segments(mod, art)
         voice_key = (VOICE + LENGTH_SCALE) if TTS["engine"] == "piper" else \
@@ -176,13 +185,13 @@ def run(gallery, slug):
             print(f"{slug} {mod}: up to date")
             continue
         dur, starts, cue_t = render(segs, mp3)
-        paras = art["narration"] if mod == "narration" else art[mod]["paragraphs"]
+        paras = art["narration"] if mod == "narration" else art[KEY.get(mod, mod)]["paragraphs"]
         cues, k = [], 0
         for i, p in enumerate(paras):
             if p.get("look"):
                 cues.append({"t": cue_t[k], "para": i, "image": p["look"]["image"], "label": p["look"]["label"]})
                 k += 1
-        tracks.append({"id": mod, "label": LABELS[mod], "src": rel, "duration": dur, "paragraph_starts": starts,
+        tracks.append({"id": mod, "label": label(mod, art), "src": rel, "duration": dur, "paragraph_starts": starts,
                        "cues": cues, "hash": h, "voice": voice_name()})
         print(f"{slug} {mod}: {rel} {dur / 60:.1f} min, {len(cues)} look cues")
     art["tracks"] = tracks

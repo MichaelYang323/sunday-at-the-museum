@@ -101,3 +101,6 @@ h2 { font-family: var(--sans); font-size: 13px; letter-spacing: .14em; text-tran
 .player .p-look[hidden] { display: none; }
 .player .p-look img { width: 40px; height: 40px; object-fit: cover; border-radius: 4px; }
 #p-next[hidden] { display: none; }
+
+/* v3: scholarship source link */
+.cite { font-size: .8em; margin-left: .3em; }

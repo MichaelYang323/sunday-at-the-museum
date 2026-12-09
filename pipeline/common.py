@@ -9,6 +9,8 @@ import html
 import json
 import os
 import re
+import subprocess
+import shutil
 import time
 import urllib.error
 import urllib.parse
@@ -95,7 +97,14 @@ def cached_text(url):
     p = os.path.join(CACHE, _key(url) + ".body")
     if not os.path.exists(p):
         return ""
-    return html_to_text(open(p, "rb").read().decode("utf-8", "replace"))
+    b = open(p, "rb").read()
+    if b[:5] == b"%PDF-":  # open-access articles are often PDFs
+        txt = p[:-5] + ".txt"
+        if not os.path.exists(txt) and shutil.which("pdftotext"):
+            subprocess.run(["pdftotext", "-q", "-enc", "UTF-8", p, txt], check=False)
+        return re.sub(r"\s+", " ", open(txt, encoding="utf-8", errors="replace").read()).strip() \
+            if os.path.exists(txt) else ""
+    return html_to_text(b.decode("utf-8", "replace"))
 
 
 def html_to_text(t):

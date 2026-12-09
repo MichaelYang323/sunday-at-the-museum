@@ -272,8 +272,31 @@ def fact_check(draft, rec, image_ids=None):
     return out
 
 
+def note_paragraphs(text):
+    """LACMA's curatorial note, verbatim, split into its own paragraphs."""
+    text = (text or "").replace("\r", "")
+    return [re.sub(r"[ \t]+", " ", p).strip() for p in re.split(r"\n\s*\n", text) if p.strip()]
+
+
+def _shingles(text, n=7):
+    w = re.findall(r"[a-z0-9áéíóúñü]+", text.lower())
+    return {" ".join(w[i:i + n]) for i in range(len(w) - n + 1)}
+
+
+def repeats_note(paragraphs, note_text, n=7):
+    """Indexes of paragraphs that share a run of n or more words with the curators' note."""
+    note = _shingles(note_text, n)
+    return [i for i, p in enumerate(paragraphs) if _shingles(p["text"], n) & note]
+
+
+def gallery_format(gallery):
+    g = load(os.path.join(CONTENT, "galleries", str(gallery), "gallery.json"), {}) or {}
+    return int(g.get("format", 3))
+
+
 def verify(gallery, slug):
     gdir = os.path.join(CONTENT, "galleries", str(gallery))
+    fmt = gallery_format(gallery)
     draft = load(os.path.join(gdir, "artworks", slug + ".json"))
     rec = lacma_record(gallery, draft["lacma_id"])
     if not rec:
@@ -325,10 +348,23 @@ def verify(gallery, slug):
     if miss:
         log("Fact-check flags (review before trusting)", f"{slug}: " + ", ".join(f"{lab}:{t}" for lab, t in miss))
 
+    # Format 3 (Dec 2026 on): LACMA's curatorial note is read verbatim, and the narration becomes
+    # "Beyond the note" (shorter, must not restate it). Without a note, the full narration as before.
+    note = None
+    if fmt >= 3 and note_paragraphs(rec.get("curatorial_notes")):
+        note = {"paragraphs": [{"text": t} for t in note_paragraphs(rec["curatorial_notes"])],
+                "source": "LACMA curatorial note", "url": rec.get("collection_url")}
+        note["words"] = sum(len(p["text"].split()) for p in note["paragraphs"])
     words = sum(len(p["text"].split()) for p in draft["narration"])
-    report.append(f"\nNarration length: {words} words")
-    if not 400 <= words <= 650:
-        log("Narration length outside 400-650", f"{slug}: {words} words")
+    wmin, wmax = (150, 300) if note else (400, 650)
+    report.append(f"\nNarration length: {words} words ({'beyond the note' if note else 'full narration'})")
+    if not wmin <= words <= wmax:
+        log(f"Narration length outside {wmin}-{wmax}", f"{slug}: {words} words")
+    if note:
+        rep_ = repeats_note(draft["narration"], rec["curatorial_notes"])
+        if rep_:
+            log("Narration repeats the curators' note (rewrite)", f"{slug}: paragraphs {[i + 1 for i in rep_]}")
+            report.append(f"- narration repeats the note in paragraphs {[i + 1 for i in rep_]}")
 
     narration = []
     for p in draft["narration"]:
@@ -357,6 +393,13 @@ def verify(gallery, slug):
             q = {"text": p["text"]}
             if p.get("kind"):
                 q["kind"] = p["kind"]
+            if fmt >= 3 and q.get("kind") == "interpretation":
+                # "Scholarship" must rest on a fetched source that discusses this object or its type
+                if p.get("cite") in draft["sources"]:
+                    q["cite"] = p["cite"]
+                else:
+                    q["kind"] = "analysis"
+                    log("Scholarship without a cited source (relabeled as analysis)", f"{slug}: {name}")
             if p.get("image") in ids:
                 q["image"] = p["image"]
                 if p["image"] != prev:
@@ -382,7 +425,9 @@ def verify(gallery, slug):
         "confidence": draft.get("confidence") if not miss else "lightly sourced",
         "narration": narration, "look_for": draft.get("look_for", []), "images": images, "videos": videos,
         "sources": sources, "related_in_room": draft.get("related_in_room", []), "nearby": draft.get("nearby", []),
-        "prelude": module("prelude", 130, 240), "reflection": module("reflection", 280, 600), "listening": listening,
+        "prelude": module("prelude", 130, 240),
+        "reflection": module("reflection", *((200, 330) if fmt >= 3 else (280, 600))), "listening": listening,
+        "curator_note": note, "format": fmt,
         "journal_links": draft.get("journal_links", []), "theorists": draft.get("theorists", []),
         "themes": draft.get("themes", []),
         "fact_check_flags": [f"{lab}:{t}" for lab, t in miss], "words": words,
