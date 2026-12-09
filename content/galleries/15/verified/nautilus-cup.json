@@ -248,15 +248,86 @@
   "words": 488,
   "audio": {
     "src": "audio/15/nautilus-cup.mp3",
-    "duration": 192.2,
+    "duration": 217.9,
     "paragraph_starts": [
-      1.98,
-      38.62,
-      75.67,
-      118.44,
-      153.04
+      1.79,
+      38.12,
+      82.41,
+      130.87,
+      172.79
     ],
-    "hash": "972ccdea4d78",
+    "hash": "d8383fceaf1b",
     "voice": "en_US-lessac-high.onnx"
-  }
+  },
+  "tracks": [
+    {
+      "id": "prelude",
+      "label": "Step back in time",
+      "src": "audio/15/nautilus-cup-prelude.mp3",
+      "duration": 55.7,
+      "paragraph_starts": [
+        0.0,
+        31.45
+      ],
+      "cues": [],
+      "hash": "c48ab5660f7c",
+      "voice": "en_US-lessac-high.onnx"
+    },
+    {
+      "id": "narration",
+      "label": "Narration",
+      "src": "audio/15/nautilus-cup.mp3",
+      "duration": 217.9,
+      "paragraph_starts": [
+        1.79,
+        38.12,
+        82.41,
+        130.87,
+        172.79
+      ],
+      "cues": [
+        {
+          "t": 38.12,
+          "para": 1,
+          "image": "aic",
+          "label": "a nautilus cup from about 1600, in Chicago"
+        },
+        {
+          "t": 82.41,
+          "para": 2,
+          "image": "greenvault",
+          "label": "Dresden Castle, home of the Green Vault"
+        },
+        {
+          "t": 130.87,
+          "para": 3,
+          "image": "aic",
+          "label": "a nautilus cup from about 1600, in Chicago"
+        },
+        {
+          "t": 172.79,
+          "para": 4,
+          "image": "plate",
+          "label": "the mother-of-pearl plate from Gujarat"
+        }
+      ],
+      "hash": "d8383fceaf1b",
+      "voice": "en_US-lessac-high.onnx"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/15/nautilus-cup-reflection.mp3",
+      "duration": 138.7,
+      "paragraph_starts": [
+        0.0,
+        36.2,
+        58.12,
+        83.42
+      ],
+      "cues": [],
+      "hash": "cca29ddc4496",
+      "voice": "en_US-lessac-high.onnx"
+    }
+  ]
 }
