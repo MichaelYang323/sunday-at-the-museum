@@ -26,6 +26,10 @@ content/
 | intro | string | 1–3 sentence introduction (must be supported by sources) |
 | order | string[] | slugs of guided artworks, in walking order |
 | nearby | `{number}`[] | nearby galleries whose `objects.json` is listed in the app |
+| display_name | string | optional; shown instead of `name` (e.g. "Andreas Gursky: Oceans" for LACMA's "Oceans") |
+| dont_miss | `{slug: why}` | optional; 1–3 works flagged ★ Don't miss on the gallery page and artwork page, with a one-line reason |
+| format | int | optional; 3 (default) or 2 (Gallery 15) |
+| tts | `{engine}` | optional; pin a gallery to a voice engine (Gallery 15: piper) |
 
 ## objects.json (from LACMA, one per gallery)
 
@@ -97,7 +101,7 @@ Draft fields, plus:
 | narration[i].look | `{image, label}` when the image changes at paragraph *i* (chime + Look line) |
 | prelude / reflection | as drafted, with `look` added the same way |
 | listening | `{src, duration, title, why, license, license_url, attribution, source_url, recorded, excerpt}` |
-| curator_note | format 3 only: `{paragraphs: [{text}], words, source: "LACMA curatorial note", url}`, LACMA's note verbatim; null if LACMA has none |
+| curator_note | format 3 only: `{paragraphs: [{text}], author, year, further_reading, words, source: "LACMA curatorial note", url}`, LACMA's note verbatim (author line, year and Further reading split off and shown separately); null if LACMA has none |
 | format | 2 (Gallery 15: narration only) or 3 (curators' note + Beyond the note); from `gallery.json` `format`, default 3 |
 | reflection.paragraphs[i].cite | format 3: URL of the fetched source behind an `interpretation` paragraph |
 | tracks | `[{id: prelude\|note\|narration\|reflection, label, src, duration, paragraph_starts[], cues: [{t, para, image, label}], hash, voice}]` (voice.py); the app appends listening as a last track |
@@ -115,3 +119,10 @@ Draft fields, plus:
 ## site/data/index.json (built)
 
 `{generated, galleries: [{number, name, building, intro, artworks: [{slug, title, maker, date, thumb, confidence, lacma_id}], also: [{title, maker, date, accession, url}], nearby: [{number, name, objects: [...]}]}]}`
+
+## authored.json (optional shortcut)
+
+`content/galleries/<n>/authored.json`: `{gallery: {display_name?, intro?, dont_miss?}, artworks: {slug: draft}}`.
+`python3 pipeline/write_drafts.py <n> content/galleries/<n>/authored.json` writes each `artworks/<slug>.json`
+and sets `gallery.json` `order` (in file order), `published`, `display_name`, `intro` and `dont_miss`.
+In a draft, `prelude` is `{paragraphs: [{text, image?}]}`.

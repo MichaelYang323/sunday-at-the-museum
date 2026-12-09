@@ -42,7 +42,10 @@ Indian Indigenous Christian Catholic Virgin Saint God Christ Jesus Gallery Galle
 Lean Turn Follow Start Take Let Imagine Consider Most Many Much Not No Nothing Even Just Only Both Either Neither Such
 Pacific Atlantic Ocean New Old World Spaniard Spaniards Africa African Peru Philippines Manila Acapulco Europeans
 So Enjoy Together Find Nearby Finally Perhaps Stand Turn Move Notice Watch Start Then Instead Meanwhile Today Later Earlier Again Still Yes Note Remember Picture Think Compare Walk Seen Seen
-Visit Visits Documented Someone Judge Check Illness Separate Begin Read Ask Here Black White Look Listen First Second Third Last Next Behind Beside Between Across Around Along Near Far Left Right""".split())
+Visit Visits Documented Someone Judge Check Illness Separate Begin Read Ask Here Black White Look Listen First Second Third Last Next Behind Beside Between Across Around Along Near Far Left Right
+Whether Stop Signed Does Spend Crouch Usually Finding Ignore Molten Keep Hold Use Give Try Go Stay See Hear Feel Wait Count Trace Follow Leave Bring Put Set Make Keep Open Close
+All Any Another Other Few Several Neither Nor Though Although Because Since Unless Until Unlike Like Without Within Instead Rather
+How Whatever Whoever Wherever Whenever Every Everything Something Anything Nobody Everyone Anyone""".split())
 
 
 def lacma_record(gallery, lacma_id):
@@ -272,10 +275,27 @@ def fact_check(draft, rec, image_ids=None):
     return out
 
 
-def note_paragraphs(text):
-    """LACMA's curatorial note, verbatim, split into its own paragraphs."""
+def split_note(text):
+    """LACMA's curatorial note, verbatim, split into paragraphs, with its trailing metadata separated:
+    returns (paragraphs, author, year, further_reading). LACMA joins some paragraphs with ' | '."""
     text = (text or "").replace("\r", "")
-    return [re.sub(r"[ \t]+", " ", p).strip() for p in re.split(r"\n\s*\n", text) if p.strip()]
+    paras = [re.sub(r"\s+", " ", p).strip() for p in re.split(r"\n\s*\n|\s\|\s", text) if p.strip()]
+    further, author, year = [], None, None
+    for i, p in enumerate(paras):
+        if re.match(r"^(further|suggested) reading", p, re.I):
+            further, paras = paras[i + 1:], paras[:i]
+            break
+    while paras and re.fullmatch(r"\d{4}", paras[-1]):
+        year = year or paras[-1]
+        paras = paras[:-1]
+    if len(paras) > 1 and len(paras[-1].split()) <= 12 and not re.search(r"[.!?]$", paras[-1]):
+        author = paras[-1]
+        paras = paras[:-1]
+    return paras, author, year, further
+
+
+def note_paragraphs(text):
+    return split_note(text)[0]
 
 
 def _shingles(text, n=7):
@@ -352,8 +372,9 @@ def verify(gallery, slug):
     # "Beyond the note" (shorter, must not restate it). Without a note, the full narration as before.
     note = None
     if fmt >= 3 and note_paragraphs(rec.get("curatorial_notes")):
-        note = {"paragraphs": [{"text": t} for t in note_paragraphs(rec["curatorial_notes"])],
-                "source": "LACMA curatorial note", "url": rec.get("collection_url")}
+        paras, author, year, further = split_note(rec["curatorial_notes"])
+        note = {"paragraphs": [{"text": t} for t in paras], "author": author, "year": year,
+                "further_reading": further, "source": "LACMA curatorial note", "url": rec.get("collection_url")}
         note["words"] = sum(len(p["text"].split()) for p in note["paragraphs"])
     words = sum(len(p["text"].split()) for p in draft["narration"])
     wmin, wmax = (150, 300) if note else (400, 650)

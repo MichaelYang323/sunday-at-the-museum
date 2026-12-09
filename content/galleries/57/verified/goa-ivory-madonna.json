@@ -1,0 +1,156 @@
+{
+  "slug": "goa-ivory-madonna",
+  "gallery": "57",
+  "title": "Enthroned Madonna and Christ Child (Virgin in Majesty)",
+  "lacma": {
+    "lacma_id": 59564,
+    "collection_url": "https://collections.lacma.org/object/59564",
+    "artist": "Unknown",
+    "artist_bio": null,
+    "title": "Enthroned Madonna and Christ Child (Virgin in Majesty)",
+    "place_made": "India, Goa",
+    "date": "circa 1700",
+    "medium": "Patinated ivory with traces of paint",
+    "dimensions": "4 7/8 x 2 1/2 x 1 3/4 in. (12.38 x 6.35 x 4.44 cm)",
+    "credit_line": "Gift of Dr. and Mrs. Pratapaditya Pal",
+    "accession_number": "M.87.224",
+    "classification": "Sculpture",
+    "on_view_building": "David Geffen Galleries",
+    "on_view_gallery": "Drawn to Devotion: Piety in Practice",
+    "location_verified": "2026-12-09"
+  },
+  "confidence": "partly-sourced",
+  "narration": [
+    {
+      "text": "This is the smallest object among the highlights, under five inches high, so get as close as the case allows. Start with the throne, not the figures. Find the lotus-leaf crest the note describes, its beaded pearl edge and the flame-like finials, and see how the arched back frames the Virgin’s head like a halo. Then notice the pleats of her robe, cut as parallel grooves, and the way the Child stands upright on her thigh instead of sitting on her lap.",
+      "image": "main"
+    },
+    {
+      "text": "Here is some background the note leaves out. Goa was the capital of Portuguese India, the center of Portugal’s trading and missionary network in Asia from the sixteenth century. Wikipedia’s survey of ivory carving also says that, in another Portuguese trading zone, the West African coast, workshops made objects in a quasi-European taste for export via the Portuguese, such as the Sapi-Portuguese ivory spoon. Goan Christian ivories belong to the same wider world, in which local carvers worked from European images for Portuguese buyers and churches. The traces of paint on the chairback are a reminder that many ivories were once colored, not left the creamy tone you see now.",
+      "image": "main"
+    },
+    {
+      "text": "Before you leave, go back to the German Virgin standing on the moon. Compare the two crescents, and the two ideas of majesty: one swirling and theatrical, the other frontal, still and symmetrical.",
+      "image": "moon",
+      "look": {
+        "image": "moon",
+        "label": "the German Virgin standing upon the moon"
+      }
+    }
+  ],
+  "look_for": [
+    "The lotus-leaf crest of the throne and its pearl border.",
+    "The crescent moon under the Virgin’s feet.",
+    "Faint traces of paint on the chairback."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "src": "media/57/goa-ivory-madonna/1.jpg",
+      "thumb": "media/57/goa-ivory-madonna/1-thumb.jpg",
+      "caption": "Enthroned Madonna and Christ Child (Virgin in Majesty), India, Goa, circa 1700 (LACMA)",
+      "short": "the Goan ivory Madonna",
+      "why": "The throne’s lotus crest and the standing Child, larger than you can see in the case.",
+      "paragraph": 0,
+      "remote_url": "https://collections-images.lacma.org/images/59564/59564-1-desktop.jpg",
+      "source_url": "https://collections.lacma.org/object/59564",
+      "license": "Public domain (LACMA open access)",
+      "license_url": null,
+      "attribution": "Museum Associates/LACMA, www.lacma.org"
+    },
+    {
+      "id": "moon",
+      "src": "media/57/goa-ivory-madonna/2.jpg",
+      "thumb": "media/57/goa-ivory-madonna/2-thumb.jpg",
+      "caption": "Virgin and Child Standing upon the Moon, Germany, Upper Rhine, circa 1480–1500 (LACMA)",
+      "short": "the German Virgin standing upon the moon",
+      "why": "In this room: the other crescent moon, and a very different idea of majesty.",
+      "paragraph": 2,
+      "remote_url": "https://collections-images.lacma.org/images/14401/14401-1-desktop.jpg",
+      "source_url": "https://collections.lacma.org/object/14401",
+      "license": "Public domain (LACMA open access)",
+      "license_url": null,
+      "attribution": "Museum Associates/LACMA, www.lacma.org"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Portuguese_India",
+      "title": "Portuguese India - Wikipedia",
+      "fetched": "2026-12-09"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ivory_carving",
+      "title": "Ivory carving - Wikipedia",
+      "fetched": "2026-12-09"
+    },
+    {
+      "url": "https://collections.lacma.org/object/14401",
+      "title": "Unknown, Virgin and Child Standing upon the Moon, circa 1480-1500 | LACMA Collections",
+      "fetched": "2026-12-09"
+    }
+  ],
+  "related_in_room": [
+    {
+      "slug": "virgin-on-the-moon",
+      "title": "Virgin and Child Standing upon the Moon",
+      "why": "two moons, two readings"
+    }
+  ],
+  "nearby": [],
+  "prelude": null,
+  "reflection": {
+    "paragraphs": [
+      {
+        "text": "Ivory limits a carver in two ways: the size and curve of the tusk, and a grain that can split. A seated figure suits the material, because it stays compact and no limbs project. Look at how the carver used that constraint. Everything is held close to the block, and the only free-standing element, the Child, is braced against the Virgin’s body. The missing right hand shows what happens to the parts that stick out.",
+        "kind": "eye"
+      },
+      {
+        "text": "LACMA describes the type as the Throne of Wisdom, sedes sapientiae, and notes two departures from it: the Virgin is uncrowned and unveiled, and the Child stands instead of sitting.",
+        "kind": "fact"
+      },
+      {
+        "text": "This guide is cautious about reading those differences as a local ‘accent’. The temptation is to say that the lotus crest is Indian and the iconography European, and that the object is a meeting of two cultures. That may be true, but the sources fetched here cannot show who carved it, what models they had, or who it was for. What you can see without speculating is simpler. In a European church, the Throne of Wisdom was usually a large object, sometimes carried in procession. This one fits in a hand. Something about how it was used changed when it was made small, though we cannot say exactly what. Your journal keeps asking about the distinction between art and craft. This is a case where the category depends on knowledge we do not have: an icon, a souvenir or a trade good could all look like this.",
+        "kind": "analysis"
+      }
+    ],
+    "words": 252
+  },
+  "listening": null,
+  "curator_note": {
+    "paragraphs": [
+      {
+        "text": "This Goan ivory image of the Enthroned Madonna and Christ Child presumably represents an iconic type known also as the \"Virgin in Majesty,\" which was particularly popular in medieval and early Renaissance theological paintings and sculpture. The Virgin sits formally upon the Throne of Wisdom (Latin: sedes sapientiae), befitting her role as the Queen of Heaven (Latin: Regina Coeli). The tall armchair has a high back with a crest rail in the form of radiating lotus leaves with a pearl border and flamelike finials. Its hemispherical form centered behind the Virgin’s head may have been intended to evoke her halo. Unusual for this iconographic type of image, the Virgin is uncrowned and unveiled. Her long hair is pulled behind her uncovered ears, which may symbolize her divine perception. She wears a pleated robe and mantle. Her right hand is clenched by her thigh and may have once held a scepter. The crescent moon beneath the Virgin’s feet is an ancient symbol of chastity. The Christ Child is nude and standing on the Virgin’s thigh, rather than seated on her lap as is more common for this image type. His left hand may hold an orb, symbolic of his spiritual mastery of the world. His right hand is now missing. Traces of painted designs survive on the chairback. The back of the ivory is unadorned."
+      }
+    ],
+    "author": null,
+    "year": null,
+    "further_reading": [],
+    "source": "LACMA curatorial note",
+    "url": "https://collections.lacma.org/object/59564",
+    "words": 224
+  },
+  "format": 3,
+  "journal_links": [
+    "Art versus craft"
+  ],
+  "theorists": [],
+  "themes": [
+    "Portuguese Asia",
+    "scale and use"
+  ],
+  "fact_check_flags": [],
+  "words": 225,
+  "audio": {
+    "src": "audio/57/goa-ivory-madonna.mp3",
+    "duration": 93.4,
+    "paragraph_starts": [
+      1.89,
+      29.31,
+      74.71
+    ],
+    "hash": "6194a97cb737",
+    "voice": "kokoro:af_heart"
+  }
+}

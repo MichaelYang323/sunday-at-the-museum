@@ -1,0 +1,484 @@
+{
+ "gallery": {
+  "display_name": "Drawn to Devotion: Piety in Practice",
+  "intro": "European devotional objects from about 1480 to 1700, and one from Portuguese Goa: things made to be prayed with, carried, opened, or knelt before. Six highlights, each one a different way an object could hold belief.",
+  "dont_miss": {
+   "la-tour-magdalen": "One of the great candlelight paintings; LACMA owns one of only two versions.",
+   "fontana-holy-family": "A rare altarpiece-scale devotion by a woman who painted for a living in the 1580s."
+  }
+ },
+ "artworks": {
+  "la-tour-magdalen": {
+   "lacma_id": 30854,
+   "title": "The Magdalen with the Smoking Flame",
+   "confidence": "well-sourced",
+   "narration": [
+    {
+     "image": "main",
+     "text": "Stand back first, far enough that the room’s light competes with the painting’s. Almost everything in it is brown and black, so the picture works by a handful of lit edges: the brow, the shoulder and blouse, the hand on the skull, the rim of the glass lamp. Wikipedia’s account of La Tour calls this tenebrism, the hard contrast of light and shadow he learned from Caravaggio’s example, and says he made it into something quieter and entirely his own: mystery, grandeur and silence rather than violence."
+    },
+    {
+     "image": "main",
+     "text": "Now step close and look at the flame itself. A thin plume of dark smoke rises from it, which is where the painting’s title comes from. Then find the hand under the chin, and notice that her face is turned away into profile and half shadow. You are not invited to read her expression. You are invited to look where she looks."
+    },
+    {
+     "image": "main",
+     "text": "Two facts make this picture more interesting. First, it has a twin. There are two versions, this one and one in the Louvre, and they differ in small things, such as the books on the table and the shape of the flame. At least two other La Tour paintings of the Magdalene by candlelight survive, one in Washington and one in New York, so this was a subject he returned to and adjusted. Second, these quiet pictures were painted in a loud decade. In the 1630s, during the Thirty Years War, La Tour spent time in Paris working for Cardinal Richelieu and painted for Louis XIII, who named him painter-in-ordinary to the king."
+    }
+   ],
+   "look_for": [
+    "The plume of smoke above the flame, and how far up the canvas it goes before it disappears.",
+    "Light passing through the glass lamp: where it is brightest and where the glass itself is visible.",
+    "Her bare feet at the lower right, almost lost in the dark."
+   ],
+   "images": [
+    {
+     "id": "main",
+     "kind": "lacma",
+     "lacma_id": 30854,
+     "caption": "Georges de La Tour, The Magdalen with the Smoking Flame, circa 1635–37 (LACMA)",
+     "paragraph": 0,
+     "short": "La Tour’s Magdalen with the Smoking Flame",
+     "why": "The whole painting, for finding the smoke, the lamp and the hand on the skull."
+    }
+   ],
+   "videos": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Magdalene_with_the_Smoking_Flame",
+    "https://en.wikipedia.org/wiki/Georges_de_La_Tour",
+    "https://en.wikipedia.org/wiki/Ernst_Gombrich"
+   ],
+   "hedged": [],
+   "related_in_room": [
+    {
+     "slug": "fontana-holy-family",
+     "title": "The Holy Family with Saint Catherine of Alexandria",
+     "why": "another devotional picture built for clarity, with a very different idea of what clarity means"
+    }
+   ],
+   "nearby": [],
+   "reflection": {
+    "paragraphs": [
+     {
+      "kind": "eye",
+      "text": "How do you judge a candlelight painting? Not by the flame, which is the easy part. Judge the edges that the flame does not reach. La Tour has to decide, inch by inch, where a form dissolves into the dark and where it must survive: the curve of the shoulder, the back of the hand, the skull’s dome. Too much edge and the darkness turns into a flat black backdrop; too little and the figure falls apart. Notice too how little modeling the face gets. Most of the effort went elsewhere."
+     },
+     {
+      "kind": "interpretation",
+      "cite": "https://en.wikipedia.org/wiki/Ernst_Gombrich",
+      "text": "Ernst Gombrich, in Art and Illusion, described painting as making and matching: the artist starts from a learned schema and corrects it, step by step, against what is being represented. His wider point was that the beholder completes the picture too, by bringing expectations to it."
+     },
+     {
+      "kind": "analysis",
+      "text": "This guide’s reading: La Tour withholds just enough for that to happen. Your journal returns to Rembrandt’s selective illumination and to pictures that hand the brain incomplete information. Here the darkness is not an absence. You fill it with a room, a table edge, a body under the skirt, because the few lit edges tell you where things must be. The religious content works the same way. The original devotional feeling may not come back from knowing the iconography. But the painting does not depend on a viewer sharing Mary’s belief. It asks you to do what she is doing, which is to stare at one small light until everything else goes quiet. That is an experience you can actually have here, standing in front of it, and it may be the closest a modern viewer gets."
+     }
+    ]
+   },
+   "theorists": [
+    "Ernst Gombrich (making and matching; the beholder completes the image)"
+   ],
+   "themes": [
+    "selective illumination",
+    "devotion you can share without belief"
+   ],
+   "journal_links": [
+    "Art and perception (Rembrandt’s selective illumination)",
+    "Religious art and original experience"
+   ]
+  },
+  "st-lucy-triptych": {
+   "lacma_id": 27101,
+   "title": "Triptych of Madonna and Child with Angels; Donor and His Patron Saint Peter Martyr; and Saint Jerome and His Lion",
+   "confidence": "well-sourced",
+   "narration": [
+    {
+     "image": "main",
+     "text": "The note gives you the date clue. Go and test it yourself. Look through the windows behind the angels and find the towers of Bruges in the distance. The Belfry still stands in the city’s market square. Wikipedia’s history of it says its octagonal upper stage was added between 1483 and 1487. So the question to ask of the painted tower is simple: does it have that top yet? This is how art historians date this painter’s work. According to Wikipedia, many of his pictures show the Bruges skyline, and they can be dated by how far the belfry’s construction had gone."
+    },
+    {
+     "image": "main",
+     "text": "The painter has no name. His working name comes from an altarpiece of 1480 in the church of Saint James in Bruges, and some twenty-five to thirty-five paintings have been attributed to him. He was certainly influenced by Hans Memling. Wikipedia also lists his signature habits: pomegranate motifs, and women with oval faces and large eyelids. Check the Virgin’s face against that description."
+    },
+    {
+     "image": "main",
+     "text": "Then look at the floor and the textiles. The cloth hanging behind the Virgin, the tiled floor running into depth, and the carpet are where a Bruges painter showed what oil paint could do. Finally, find the lion at Jerome’s feet, and compare its realism with the people. He clearly worked from a pattern, not from life."
+    }
+   ],
+   "look_for": [
+    "The Belfry in the distant skyline: is the octagonal top there?",
+    "The donor’s hands and face beside the saints: is he painted with the same care?",
+    "Jerome’s lion: how convincing is it next to the human figures?"
+   ],
+   "images": [
+    {
+     "id": "main",
+     "kind": "lacma",
+     "lacma_id": 27101,
+     "caption": "Master of the St. Lucy Legend, Triptych of Madonna and Child with Angels, Donor and Saints, before 1483 (LACMA)",
+     "paragraph": 0,
+     "short": "the St. Lucy Master’s triptych",
+     "why": "All three panels, so you can find the Bruges skyline and the donor."
+    }
+   ],
+   "videos": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Master_of_the_Legend_of_Saint_Lucy",
+    "https://en.wikipedia.org/wiki/Belfry_of_Bruges"
+   ],
+   "hedged": [],
+   "related_in_room": [
+    {
+     "slug": "virgin-on-the-moon",
+     "title": "Virgin and Child Standing upon the Moon",
+     "why": "made in the same decades for the same kind of altar, but carved rather than painted"
+    }
+   ],
+   "nearby": [],
+   "reflection": {
+    "paragraphs": [
+     {
+      "kind": "fact",
+      "text": "The donor here paid for his own salvation insurance. LACMA’s note says the triptych helped solicit prayers for him in perpetuity after death. That made it a financial arrangement as much as an aesthetic one, and the painter priced and organized his work around it: a recognizable patron, a recognizable city, recognizable saints."
+     },
+     {
+      "kind": "eye",
+      "text": "Judge the work by what a Bruges workshop sold, which was finish. Look at the folds of the Virgin’s red mantle. Look at how the floor tiles shrink toward the back. Look at the reflections, if you can find them. This is a painter at the second rank of a great tradition, and that is useful to see. His faces are a bit standard and his lion is a bit absurd. But his surfaces are superb, because the city’s whole market for devotional pictures expected them to be."
+     },
+     {
+      "kind": "analysis",
+      "text": "Here is a thread from your journal: who commissions art, who makes it, and who receives the credit. All three answers show here at once. The commissioner kneels inside the picture, in the company of saints. The maker is anonymous; we know him only by a nickname taken from another work. And the credit has gone, in a sense, to the city. Five centuries later the most precise piece of information in the painting is the height of a municipal tower. The donor bought eternal remembrance, but nobody knows his name, while the building he could see from his window dates the picture to within a few years. That is a strange outcome, and an honest one about what pictures preserve."
+     }
+    ]
+   },
+   "theorists": [],
+   "themes": [
+    "dating by architecture",
+    "anonymous makers and named patrons"
+   ],
+   "journal_links": [
+    "The political economy of beauty (who commissions, who receives credit)"
+   ]
+  },
+  "reliquary-bust": {
+   "lacma_id": 12166,
+   "title": "Reliquary Bust",
+   "confidence": "well-sourced",
+   "prelude": {
+    "paragraphs": [
+     {
+      "image": "main",
+      "text": "Imagine a church in Brabant around 1510, on a feast day. You are a townsperson, and you believe that the saints are not distant. They can hear you, plead for you, heal you. Their bodies were the proof, and some of those bodies are here, in this church. Today the sacristan brings out a young woman’s head, carved and painted, with blue eyes and braided hair, dressed in the brocade of a wealthy lady. You know what is inside, because you have been told: the skull of one of Saint Ursula’s companions, a martyr killed at Cologne. Picture the light from candles moving on the gilding, the smell of wax and incense, the bust carried above the crowd or set on the altar. You might pray to her for a child, a cure, a safe journey. You are not looking at a portrait. You are in the presence of a person who is in heaven and here at once."
+     }
+    ]
+   },
+   "narration": [
+    {
+     "image": "main",
+     "text": "Walk around the bust if the case allows, and look at the top of the head for the hinged lid the note mentions. Then look at the face from the side: the half-open lips, and the hair falling in plaits over the shoulders. The polychrome here is unusually well preserved. Most painted wood from this period has been stripped, repainted or worn back to bare wood."
+    },
+    {
+     "image": "main",
+     "text": "The legend behind it is worth knowing in full, because it is partly a story about reading. Wikipedia’s summary says the earliest evidence of a cult of martyred virgins at Cologne is an inscription from around the year 400. The figure of eleven thousand first appears only in the late ninth century. One suggested explanation is a misreading: the letters XI. M. V., meaning ‘eleven martyred virgins’, read instead as ‘eleven thousand virgins’. Keep that in mind when you remember the fragment inside this lid, with its possible ‘XI’."
+    },
+    {
+     "image": "main",
+     "text": "The Basilica of Saint Ursula in Cologne still holds what are said to be the relics of Ursula and her companions. A seventeenth-century chapel there, the Golden Chamber, has walls lined with bones arranged in patterns and even in the shapes of Latin words. Busts like this one are how those bones travelled, given a face and a costume, out into the churches of Europe."
+    }
+   ],
+   "look_for": [
+    "The hinged lid at the top of the head.",
+    "The brocade pattern on the bodice and how the gold was applied.",
+    "The eyes: painted, not inset glass, and how alive they look from a few feet away."
+   ],
+   "images": [
+    {
+     "id": "main",
+     "kind": "lacma",
+     "lacma_id": 12166,
+     "caption": "Reliquary Bust, Flanders, Brabant, circa 1510 (LACMA)",
+     "paragraph": 0,
+     "short": "the reliquary bust",
+     "why": "The face, hair and costume, close up."
+    }
+   ],
+   "videos": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Saint_Ursula",
+    "https://en.wikipedia.org/wiki/Reliquary",
+    "https://en.wikipedia.org/wiki/Alfred_Gell"
+   ],
+   "hedged": [
+    "Brabant",
+    "Imagine",
+    "Picture"
+   ],
+   "related_in_room": [
+    {
+     "slug": "virgin-on-the-moon",
+     "title": "Virgin and Child Standing upon the Moon",
+     "why": "another carved figure that believers treated as more than an image"
+    }
+   ],
+   "nearby": [],
+   "reflection": {
+    "paragraphs": [
+     {
+      "kind": "eye",
+      "text": "Judge it as a painted surface, not as a carving. The carving is competent: the face is a little generic, the shoulders are blocky. The achievement is in the polychromy: the flesh tones, the blue eyes, the pattern of the bodice. These do the work of making a skull feel like a person. Technical difficulty and aesthetic success line up here, and this is fairly rare."
+     },
+     {
+      "kind": "interpretation",
+      "cite": "https://en.wikipedia.org/wiki/Alfred_Gell",
+      "text": "The anthropologist Alfred Gell, in Art and Agency, published in 1998 after his death, argued that artworks act on people. Through technical virtuosity they can draw out a living-presence response, in which people treat them as if they were persons, entering into relationships with them that trigger love, desire or fear."
+     },
+     {
+      "kind": "analysis",
+      "text": "This guide thinks the reliquary is the strongest case for Gell in this room, and also a test of his theory. Gell’s claim is that virtuosity produces the sense of presence. But here the presence was guaranteed in advance. A believer in 1510 thought there really was a saint’s head inside, whatever the quality of the carving. So what was the painted face for? Probably for the moments in between: for those who saw it daily and needed to keep feeling what they believed. Now the skull is gone, and only the virtuosity is left. When you feel the bust looking back at you, that is Gell’s mechanism working on its own, without the faith that once made it unnecessary."
+     }
+    ]
+   },
+   "theorists": [
+    "Alfred Gell (art as agency; the living-presence response)"
+   ],
+   "themes": [
+    "relics and presence",
+    "a legend born of a misreading"
+   ],
+   "journal_links": [
+    "Religious art and original experience"
+   ]
+  },
+  "virgin-on-the-moon": {
+   "lacma_id": 14401,
+   "title": "Virgin and Child Standing upon the Moon",
+   "confidence": "well-sourced",
+   "narration": [
+    {
+     "image": "main",
+     "text": "Start at the bottom, with the moon. Revelation 12:1 describes ‘a woman clothed with the sun, and the moon under her feet, and upon her head a crown of twelve stars.’ This carver has turned the crescent into a face, a woman in a wimple, so the Virgin is standing on a person. Then let your eye climb up the drapery. Notice how the folds break into deep, sharp-edged hollows, rather than hanging smoothly."
+    },
+    {
+     "image": "main",
+     "text": "The note says the flattened back shows this figure once stood in a larger altarpiece. It also says such altarpieces fell victim to iconoclasm during the Reformation. To get a sense of scale, read Wikipedia’s account of the Beeldenstorm, the ‘storm against images’. In the outbreaks of 1566 in the Low Countries, Calvinist crowds destroyed Catholic art and church fittings, often in unofficial or mob actions. Socially prominent laymen often took the lead. Many sculptures that survive, like this one, survive as fragments: pieces taken out of the setting that gave them meaning."
+    },
+    {
+     "image": "goa",
+     "text": "Then walk to the small Goan ivory in this room, the Enthroned Madonna. It also has a crescent moon under the Virgin’s feet, about two centuries later and on the other side of the world. LACMA’s two notes read those moons differently. Here, the moon marks the woman of the Apocalypse and the Queen of Heaven; on the ivory it is an ancient symbol of chastity. Same sign, two readings, both from the same museum."
+    }
+   ],
+   "look_for": [
+    "The face in the crescent moon at the bottom.",
+    "The goldfinch on the Child’s hand.",
+    "Deep cuts in the drapery: how much linden wood the carver removed to make the folds catch shadow."
+   ],
+   "images": [
+    {
+     "id": "main",
+     "kind": "lacma",
+     "lacma_id": 14401,
+     "caption": "Virgin and Child Standing upon the Moon, Germany, Upper Rhine, circa 1480–1500 (LACMA)",
+     "paragraph": 0,
+     "short": "the Virgin standing upon the moon",
+     "why": "The full figure, from the moon face to the veil."
+    },
+    {
+     "id": "goa",
+     "kind": "lacma",
+     "lacma_id": 59564,
+     "caption": "Enthroned Madonna and Christ Child, India, Goa, circa 1700 (LACMA)",
+     "paragraph": 2,
+     "short": "the Goan ivory Madonna, with her own crescent moon",
+     "why": "In this room: the same symbol under the Virgin’s feet, carved in ivory two centuries later."
+    }
+   ],
+   "videos": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Woman_of_the_Apocalypse",
+    "https://en.wikipedia.org/wiki/Beeldenstorm",
+    "https://collections.lacma.org/object/59564"
+   ],
+   "hedged": [],
+   "related_in_room": [
+    {
+     "slug": "goa-ivory-madonna",
+     "title": "Enthroned Madonna and Christ Child (Virgin in Majesty)",
+     "why": "two moons, two readings"
+    }
+   ],
+   "nearby": [],
+   "reflection": {
+    "paragraphs": [
+     {
+      "kind": "eye",
+      "text": "The drapery is the test. Linden is a soft, even-grained wood, which allows deep undercutting, and the carver has used it to make the cloth behave independently of the body underneath. Ask whether that independence helps the figure or overwhelms it. Below the waist, the folds are almost abstract: a cascade of ridges with little to do with legs. This is technical bravura, and it is also a style, the exuberance LACMA calls a hallmark of Southern German sculpture."
+     },
+     {
+      "kind": "fact",
+      "text": "The figure was carved to be seen from the front, as one part of a larger ensemble, and the note says such altarpieces had wings that were opened and closed at different times of the liturgical year. So for much of the year, it may have been hidden."
+     },
+     {
+      "kind": "analysis",
+      "text": "This guide’s point: a museum shows you this object in exactly the way it was never meant to be seen. It stands alone, permanently visible, and lit evenly from above, and you can walk partway around it to see the hollow back. Each of those facts undoes something in the original design. You might expect this to ruin the object, but it reveals something too. Freed from the altarpiece, the drapery reads as pure invention, a sculptor’s abstraction. Here is a link to your journal’s question about artists working within prescribed religious iconography. The pose and symbols were set; the folds were where this carver got to think. You can see a mind at work most clearly in the part the theology did not require."
+     }
+    ]
+   },
+   "theorists": [],
+   "themes": [
+    "iconoclasm and the fragment",
+    "freedom inside prescribed iconography"
+   ],
+   "journal_links": [
+    "Artistic innovation and its constraints",
+    "Abstraction outside Western modernism (drapery as invention)"
+   ]
+  },
+  "goa-ivory-madonna": {
+   "lacma_id": 59564,
+   "title": "Enthroned Madonna and Christ Child (Virgin in Majesty)",
+   "confidence": "partly-sourced",
+   "narration": [
+    {
+     "image": "main",
+     "text": "This is the smallest object among the highlights, under five inches high, so get as close as the case allows. Start with the throne, not the figures. Find the lotus-leaf crest the note describes, its beaded pearl edge and the flame-like finials, and see how the arched back frames the Virgin’s head like a halo. Then notice the pleats of her robe, cut as parallel grooves, and the way the Child stands upright on her thigh instead of sitting on her lap."
+    },
+    {
+     "image": "main",
+     "text": "Here is some background the note leaves out. Goa was the capital of Portuguese India, the center of Portugal’s trading and missionary network in Asia from the sixteenth century. Wikipedia’s survey of ivory carving also says that, in another Portuguese trading zone, the West African coast, workshops made objects in a quasi-European taste for export via the Portuguese, such as the Sapi-Portuguese ivory spoon. Goan Christian ivories belong to the same wider world, in which local carvers worked from European images for Portuguese buyers and churches. The traces of paint on the chairback are a reminder that many ivories were once colored, not left the creamy tone you see now."
+    },
+    {
+     "image": "moon",
+     "text": "Before you leave, go back to the German Virgin standing on the moon. Compare the two crescents, and the two ideas of majesty: one swirling and theatrical, the other frontal, still and symmetrical."
+    }
+   ],
+   "look_for": [
+    "The lotus-leaf crest of the throne and its pearl border.",
+    "The crescent moon under the Virgin’s feet.",
+    "Faint traces of paint on the chairback."
+   ],
+   "images": [
+    {
+     "id": "main",
+     "kind": "lacma",
+     "lacma_id": 59564,
+     "caption": "Enthroned Madonna and Christ Child (Virgin in Majesty), India, Goa, circa 1700 (LACMA)",
+     "paragraph": 0,
+     "short": "the Goan ivory Madonna",
+     "why": "The throne’s lotus crest and the standing Child, larger than you can see in the case."
+    },
+    {
+     "id": "moon",
+     "kind": "lacma",
+     "lacma_id": 14401,
+     "caption": "Virgin and Child Standing upon the Moon, Germany, Upper Rhine, circa 1480–1500 (LACMA)",
+     "paragraph": 2,
+     "short": "the German Virgin standing upon the moon",
+     "why": "In this room: the other crescent moon, and a very different idea of majesty."
+    }
+   ],
+   "videos": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Portuguese_India",
+    "https://en.wikipedia.org/wiki/Ivory_carving",
+    "https://collections.lacma.org/object/14401"
+   ],
+   "hedged": [],
+   "related_in_room": [
+    {
+     "slug": "virgin-on-the-moon",
+     "title": "Virgin and Child Standing upon the Moon",
+     "why": "two moons, two readings"
+    }
+   ],
+   "nearby": [],
+   "reflection": {
+    "paragraphs": [
+     {
+      "kind": "eye",
+      "text": "Ivory limits a carver in two ways: the size and curve of the tusk, and a grain that can split. A seated figure suits the material, because it stays compact and no limbs project. Look at how the carver used that constraint. Everything is held close to the block, and the only free-standing element, the Child, is braced against the Virgin’s body. The missing right hand shows what happens to the parts that stick out."
+     },
+     {
+      "kind": "fact",
+      "text": "LACMA describes the type as the Throne of Wisdom, sedes sapientiae, and notes two departures from it: the Virgin is uncrowned and unveiled, and the Child stands instead of sitting."
+     },
+     {
+      "kind": "analysis",
+      "text": "This guide is cautious about reading those differences as a local ‘accent’. The temptation is to say that the lotus crest is Indian and the iconography European, and that the object is a meeting of two cultures. That may be true, but the sources fetched here cannot show who carved it, what models they had, or who it was for. What you can see without speculating is simpler. In a European church, the Throne of Wisdom was usually a large object, sometimes carried in procession. This one fits in a hand. Something about how it was used changed when it was made small, though we cannot say exactly what. Your journal keeps asking about the distinction between art and craft. This is a case where the category depends on knowledge we do not have: an icon, a souvenir or a trade good could all look like this."
+     }
+    ]
+   },
+   "theorists": [],
+   "themes": [
+    "Portuguese Asia",
+    "scale and use"
+   ],
+   "journal_links": [
+    "Art versus craft"
+   ]
+  },
+  "fontana-holy-family": {
+   "lacma_id": 157849,
+   "title": "The Holy Family with Saint Catherine of Alexandria",
+   "confidence": "well-sourced",
+   "narration": [
+    {
+     "text": "This guide has no picture of this painting: LACMA does not offer an open image of it. So use the room. Find it, then stand at the distance a worshipper in a private chapel might have stood, a few paces back. Start with what the note singles out, the translucent veil. Follow it from the Virgin’s face, round her collar and down onto the Child’s thigh. Painting something you can see through, laid over skin, is one of the hardest things in oil, so check whether the flesh under it looks correctly dimmed. Then look at Catherine’s crown and brooch, and at the spiked wheel she holds."
+    },
+    {
+     "text": "Wikipedia’s biography adds the context the note doesn’t give. Fontana was baptised in Bologna in 1552, trained by her father Prospero, and is regarded as the first female career artist in Western Europe, meaning she relied on commissions for her income. Her family depended on her painting. Her husband acted as her agent and raised their eleven children. She painted a Holy Family for the Spanish royal monastery of El Escorial in 1589. In Rome, she was the first woman elected to the Accademia di San Luca."
+    },
+    {
+     "text": "On Paleotti, Wikipedia gives the Italian Discorso as 1582, with a Latin edition in 1594. While writing it he consulted artists, including Lavinia’s father Prospero. He rejected the excesses of Mannerism and favored naturalistic styles that a simple viewer could understand, a kind of ‘silent preaching’. Then compare the Rubens Holy Family in this room, painted about thirty years later. It is crowded and full of movement. Ask which of the two Paleotti would have approved of."
+    }
+   ],
+   "look_for": [
+    "The translucent veil, and the flesh and cloth seen through it.",
+    "Saint Catherine’s ring, on the hand that grips the wheel.",
+    "How close the Child sits to the front edge of the picture."
+   ],
+   "images": [],
+   "videos": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lavinia_Fontana",
+    "https://en.wikipedia.org/wiki/Gabriele_Paleotti",
+    "https://collections.lacma.org/object/15204"
+   ],
+   "hedged": [],
+   "related_in_room": [
+    {
+     "slug": "la-tour-magdalen",
+     "title": "The Magdalen with the Smoking Flame",
+     "why": "another devotional painting that rejects visual complexity, by very different means"
+    }
+   ],
+   "nearby": [],
+   "reflection": {
+    "paragraphs": [
+     {
+      "kind": "eye",
+      "text": "Fontana’s reputation was as a portraitist, and you can see it. The faces and the jewelry are observed, while the composition is fairly conventional. This is the right way round for the job. A Holy Family for a private chapel did not need compositional invention; it needed legibility and luxury. Judge it by its textiles, its pearls and its veil, and by whether the gestures read from a distance."
+     },
+     {
+      "kind": "interpretation",
+      "cite": "https://en.wikipedia.org/wiki/Gabriele_Paleotti",
+      "text": "Paleotti’s own position, as Wikipedia summarizes his Discorso, is that religious images should be historically accurate, decorous, and easy for a simple viewer to understand. In his view, a painting is a sermon delivered without words. On this view, style is a moral matter: distortion and complexity are not just bad taste, but a failure of the image’s duty to teach."
+     },
+     {
+      "kind": "analysis",
+      "text": "This guide wants to connect that with your journal’s skepticism about prescribed conventions. Fontana is a hard case for the view that constraint kills innovation. She worked fully within Paleotti’s rules, painting clear, decorous and orthodox pictures, and the innovation happened outside the frame. A woman ran a painting business, supported a family, painted altarpieces and became a member of the Roman academy. Her career was the radical thing, not her composition. It may be that the conservatism of her pictures made the career possible: an orthodox painter was a safe commission. If so, the question of artistic freedom looks different. Sometimes the price of the freedom to work at all was accepting someone else’s rules about what the work should look like."
+     }
+    ]
+   },
+   "theorists": [
+    "Gabriele Paleotti (images as silent preaching)"
+   ],
+   "themes": [
+    "the first career woman painter",
+    "clarity as a doctrine"
+   ],
+   "journal_links": [
+    "Artistic innovation and its constraints",
+    "The political economy of beauty (who makes art)"
+   ]
+  }
+ }
+}

@@ -51,14 +51,14 @@ def build():
                 shutil.copy(os.path.join(ROOT, "content", f), os.path.join(SITE, f))
             arts.append({"slug": slug, "title": a["title"], "maker": a["lacma"]["artist"], "date": a["lacma"]["date"],
                          "thumb": a["images"][0]["thumb"] if a["images"] else None, "confidence": a["confidence"],
-                         "lacma_id": a["lacma"]["lacma_id"]})
+                         "lacma_id": a["lacma"]["lacma_id"], "dont_miss": (cfg.get("dont_miss") or {}).get(slug)})
         guided = {a["lacma_id"] for a in arts}
         nearby = []
         for m in cfg.get("nearby", []):
             o = load(os.path.join(gdir, str(m["number"]), "objects.json"))
             if o:
                 nearby.append({"number": str(m["number"]), "name": o["name"], "objects": [brief(x) for x in o["objects"]]})
-        galleries.append({"number": n, "name": cfg["name"], "building": cfg.get("building", ""), "intro": cfg.get("intro"),
+        galleries.append({"number": n, "name": cfg.get("display_name") or cfg["name"], "building": cfg.get("building", ""), "intro": cfg.get("intro"),
                           "artworks": arts, "also": [brief(o) for o in objs if o["lacma_id"] not in guided],
                           "nearby": nearby})
     idx = {"generated": today(), "galleries": galleries}

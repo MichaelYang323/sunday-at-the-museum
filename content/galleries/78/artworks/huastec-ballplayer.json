@@ -1,0 +1,76 @@
+{
+  "lacma_id": 70607,
+  "title": "Woman Ballplayer",
+  "confidence": "well-sourced",
+  "narration": [
+    {
+      "image": "main",
+      "text": "Look at her from the front first, then from the side. The headdress rises nearly as high again as the body below it. Find the knee pad on her left knee, the detail the note calls the giveaway. Then look for the black paint that marks her garment, and any remaining slip on the surface."
+    },
+    {
+      "image": "main",
+      "text": "Wikipedia’s article on the ballgame adds some physical facts. The ball was solid natural rubber and weighed as much as nine pounds. Players most commonly struck it with their hips. The game probably began before 2000 BCE in tropical lowlands where the rubber tree grows, and the oldest known court, at Paso de la Amada, dates to about 1400 BCE. Imagine a nine-pound rubber ball arriving at hip height, and the knee pad suddenly makes sense."
+    },
+    {
+      "image": "main",
+      "text": "On the Huastec: according to Wikipedia, their territory lay on Mexico’s Gulf coast, in northern Veracruz and neighboring states, and the Tének or Huastec people were an early offshoot of the Maya peoples who migrated north. They are distant cousins of the Maya makers of the vase and the flint in this room."
+    }
+  ],
+  "look_for": [
+    "The knee pad on her left knee.",
+    "How tall the headdress is compared with her body.",
+    "The black paint and remaining slip on the surface."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "kind": "lacma",
+      "lacma_id": 70607,
+      "caption": "Woman Ballplayer, Huastec, Northern Veracruz, 600–900 CE (LACMA)",
+      "paragraph": 0,
+      "short": "the Huastec woman ballplayer",
+      "why": "The full figure, headdress to feet."
+    }
+  ],
+  "videos": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Mesoamerican_ballgame",
+    "https://en.wikipedia.org/wiki/Huastec_civilization"
+  ],
+  "hedged": [
+    "Imagine"
+  ],
+  "related_in_room": [
+    {
+      "slug": "ancestors-stone",
+      "title": "An Ancestor's Stone",
+      "why": "the Hero Twins, the great ballplayers of Maya myth, appear on it"
+    }
+  ],
+  "nearby": [],
+  "reflection": {
+    "paragraphs": [
+      {
+        "kind": "eye",
+        "text": "This is a modest figurine, and its quality is in the economy. A few marks say what the maker needed: a pad, a headdress, earspools, a necklace, a band of black. Judge it by whether those few signs are enough. Then notice what is missing: no yoke, no ball, no action. She is not shown playing. She is shown being a player, a status as much as an activity."
+      },
+      {
+        "kind": "fact",
+        "text": "LACMA’s note says such figurines are usually found in burials, and that the ballgame was usually played by men, except in a few regions such as the Huasteca, where women were thought to hold equal political power."
+      },
+      {
+        "kind": "analysis",
+        "text": "This guide flags the phrase ‘were thought to hold’ in that note, because it marks the limits of what we know. Ancient evidence of women’s power is often figurines like this one, and a figurine is a picture of an ideal, not a record of a society. Your journal asks who has access to prestige. Read this object as evidence that a woman could be shown in the full regalia of a sport tied to ritual and status, and buried with that image. Whether everyday Huastec women had such access is a separate question, and this object cannot answer it. That distinction, between what an image claims and what a society was like, applies to every court portrait in the museum, not just this one."
+      }
+    ]
+  },
+  "theorists": [],
+  "themes": [
+    "women in the ballgame",
+    "image versus social fact"
+  ],
+  "journal_links": [
+    "The political economy of beauty (who has access to prestige)"
+  ],
+  "slug": "huastec-ballplayer"
+}

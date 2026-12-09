@@ -1,0 +1,52 @@
+{
+  "number": "38",
+  "name": "Oceans",
+  "building": "David Geffen Galleries",
+  "fetched": "2026-12-09",
+  "objects": [
+    {
+      "lacma_id": 155806,
+      "collection_url": "https://collections.lacma.org/object/155806",
+      "artist": "Andreas Gursky",
+      "artist_bio": "Germany, Leipzig, born 1955",
+      "title": "Ocean IV",
+      "place_made": null,
+      "date": "2010",
+      "medium": "Dye coupler print",
+      "dimensions": "Frame: 134 × 98 1/4 × 2 1/2 in. (340.36 × 249.56 × 6.35 cm)",
+      "credit_line": "Anonymous gift",
+      "accession_number": "M.2011.23.2",
+      "classification": "Photographs",
+      "department": "Photography",
+      "curatorial_notes": "Andreas Gursky’s six-part series Ocean I−VI (2009−10), of which LACMA owns four including Ocean IV, was conceived during a long-distance flight from Dubai to Melbourne, as he watched the inflight system’s on-board map trace their journey across the Indian Ocean. The system recalibrated as they headed west, mapping the coastlines and then filling in the negative space as black ocean, spurring his imagination. Working with high-definition satellite photographs, augmented with online picture sources, Gursky created his own interpretations of sea and land in these dramatic, oversized photographs. They are not documentary images of specific bodies of water but expressive interpretations of the vastness of the ocean.\n\n\n\nInterested in sweeping perspectives related to globalization, Gursky’s Oceans are a departure from his engagement with man-made spaces such as retail stores, offices, and stock exchanges. His use of color, digital manipulation, and montage set him apart from his instructors Bernd and Hilla Becher of the Düsseldorf School of Photography.\n\n\n\nRebecca Morse, Curator, Wallis Annenberg Photography Department\n\n2025",
+      "provenance": null,
+      "bibliography": "Esguerra, Clarissa, and Michaela Hansen. Lee Alexander McQueen: Mind, Mythos, Muse. Los Angeles: Los Angeles County Museum of Art, 2022.",
+      "on_view_building": "David Geffen Galleries",
+      "on_view_gallery": "Oceans",
+      "location_verified": "2026-12-09",
+      "image": null
+    },
+    {
+      "lacma_id": 155863,
+      "collection_url": "https://collections.lacma.org/object/155863",
+      "artist": "Andreas Gursky",
+      "artist_bio": "Germany, Leipzig, born 1955",
+      "title": "Ocean I",
+      "place_made": null,
+      "date": "2010",
+      "medium": "Dye coupler print",
+      "dimensions": "Framed:  98 1/4 x 136 3/4 x 2 1/2 in. (249.56 x 347.35 x 6.35 cm)",
+      "credit_line": "Anonymous gift",
+      "accession_number": "M.2011.23.1",
+      "classification": "Photographs",
+      "department": "Photography",
+      "curatorial_notes": "Andreas Gursky’s six-part series Ocean I−VI (2009−10), of which LACMA owns four including Ocean I, was conceived during a long-distance flight from Dubai to Melbourne, as he watched the inflight system’s on-board map trace their journey across the Indian Ocean. The system recalibrated as they headed west, mapping the coastlines and then filling in the negative space as black ocean, spurring his imagination. Working with high-definition satellite photographs, augmented with online picture sources, Gursky created his own interpretations of sea and land in these dramatic, oversized photographs. They are not documentary images of specific bodies of water but expressive interpretations of the vastness of the ocean.\n\n\n\nInterested in sweeping perspectives related to globalization, Gursky’s Oceans are a departure from his engagement with man-made spaces such as retail stores, offices, and stock exchanges. His use of color, digital manipulation, and montage set him apart from his instructors Bernd and Hilla Becher of the Düsseldorf School of Photography.\n\n\n\nRebecca Morse, Curator, Wallis Annenberg Photography Department",
+      "provenance": null,
+      "bibliography": null,
+      "on_view_building": "David Geffen Galleries",
+      "on_view_gallery": "Oceans",
+      "location_verified": "2026-12-09",
+      "image": null
+    }
+  ]
+}

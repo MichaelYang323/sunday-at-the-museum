@@ -1,0 +1,472 @@
+{
+ "gallery": {
+  "display_name": "Stonework from Mesoamerica and the Caribbean Coast",
+  "intro": "Stone, clay and chert from three thousand years of Mesoamerica and Costa Rica: an Olmec shaman, Maya kings and their artists, a woman ballplayer, a throne shaped like a grinding stone. Six highlights, each one a different answer to the question of what a made thing could do.",
+  "dont_miss": {
+   "kawiil-eccentric-flint": "Chipped from a single piece of chert into faces in profile: one of the hardest things a knapper can make.",
+   "akan-suutz-vase": "A Maya vase with its painter’s signature, and the painter himself in the scene."
+  }
+ },
+ "artworks": {
+  "kawiil-eccentric-flint": {
+   "lacma_id": 169136,
+   "title": "K'awiil Eccentric Flint",
+   "confidence": "well-sourced",
+   "prelude": {
+    "paragraphs": [
+     {
+      "text": "Imagine a Maya city in the eighth century, at the moment a new building is about to rise. You might be a priest, or a noble allowed to watch. A pit has been opened in the floor where the new structure will stand. Into it go offerings, and among them stone blades knapped into impossible shapes, too thin and intricate to cut anything. You know where flint comes from: it forms where lightning strikes the earth. So these are pieces of lightning, and they carry the face of K’awiil, the god of lightning, maize and royal power, who was there when the world was made. Picture them being laid down, perhaps wrapped in cloth, and then sealed in under plaster and stone, never to be seen again. They are not decoration. They are protection, built into the foundation, and their value lies partly in their disappearance."
+     }
+    ]
+   },
+   "narration": [
+    {
+     "image": "main",
+     "text": "Get as close as the case allows and look along the edges, not at the outline. Every edge is made of tiny overlapping scars, each one a flake pressed off with something like the tip of an antler. Now find the faces. They are in profile along the sides, and each one is a projecting nose and chin made by taking stone away. One wrong pressure and a projection snaps off, and the whole piece is ruined. It is a little over five inches tall and about half an inch thick."
+    },
+    {
+     "image": "main",
+     "text": "Wikipedia’s article on eccentric flints says they were made from chert, chalcedony and obsidian, and are found mainly in the eastern part of the central Maya area. Most have been recovered from caches buried under monuments and buildings. At Copán, in an early temple room of the Rosalila phase, archaeologists found nine eccentrics with human figures, originally wrapped in deep blue cloth. Some have a tang at the base, which suggests they may once have been set into a handle, perhaps as the head of a scepter."
+    },
+    {
+     "image": "main",
+     "text": "The note’s further reading is a book on that same Copán cache. This one is part of a group of sixteen that may have formed a similar deposit. Here, perhaps more than anywhere in the museum, you are looking at something made never to be seen."
+    }
+   ],
+   "look_for": [
+    "The flake scars along every edge.",
+    "The profile faces: count them, and find the noses.",
+    "The thinnest point of the blade, where the light comes through."
+   ],
+   "images": [
+    {
+     "id": "main",
+     "kind": "lacma",
+     "lacma_id": 169136,
+     "caption": "K’awiil Eccentric Flint, Maya, 600–900 CE (LACMA)",
+     "paragraph": 0,
+     "short": "the K’awiil eccentric flint",
+     "why": "The full outline and the profile faces, larger than life."
+    }
+   ],
+   "videos": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Eccentric_flint",
+    "https://en.wikipedia.org/wiki/Pressure_flaking"
+   ],
+   "hedged": [
+    "Imagine",
+    "Picture"
+   ],
+   "related_in_room": [
+    {
+     "slug": "ancestors-stone",
+     "title": "An Ancestor's Stone",
+     "why": "another stone made for a dedication"
+    }
+   ],
+   "nearby": [],
+   "reflection": {
+    "paragraphs": [
+     {
+      "kind": "eye",
+      "text": "Knapping is the opposite of modeling: you can only take away, and every removal is final. That makes this one of the few objects where technical difficulty can be judged almost objectively. How thin is it? How long are the projections relative to their width? How even are the flake scars? By all three measures, this is a master’s work. Does that make it beautiful? Look at it as a silhouette, and decide whether the outline has rhythm, or whether it is simply an achievement."
+     },
+     {
+      "kind": "fact",
+      "text": "Wikipedia notes that some eccentrics were unsuitable for wearing or carrying. Many were buried in dedicatory caches, which means the finest examples were made to be hidden."
+     },
+     {
+      "kind": "analysis",
+      "text": "This guide wants to take that fact seriously, because it challenges one of your journal’s threads. You ask who has the leisure to see beauty, and how wealth restricts access to it. Here the restriction is total: the object was meant for no human viewer at all. Its audience was the building, the gods, and the act itself. This may also unsettle the idea that skill is for display. The knapper’s mastery here was spent on a gift that would disappear. We are the first audience it was not meant for, and it is a fair question whether the museum case honors that skill or betrays the purpose it was made for."
+     }
+    ]
+   },
+   "theorists": [],
+   "themes": [
+    "made to be hidden",
+    "subtractive mastery"
+   ],
+   "journal_links": [
+    "The political economy of beauty (who gets to see)"
+   ]
+  },
+  "ancestors-stone": {
+   "lacma_id": 168282,
+   "title": "An Ancestor's Stone",
+   "confidence": "well-sourced",
+   "narration": [
+    {
+     "image": "main",
+     "text": "Walk all the way around it. This is an object you have to read in sequence, and the note gives you the order: start at the cartouche with the spotted figure raising a stone, then go counterclockwise. Spend a moment on each, then finish by looking down at the portrait on top. Then look for the elements that repeat, like the serpent with a shark’s tooth, which appears both in a cartouche and in the headdress."
+    },
+    {
+     "image": "main",
+     "text": "Two outside sources help with the cartouches. Wikipedia’s article on the Maya Hero Twins says that Hunahpu is recognized by the black spots on his skin. It also says Classic rulers often claimed to be descendants of the Twins or personified them; on the Preclassic murals at San Bartolo, a king marked with a black spot on his cheek appears to play Hunahpu. As for the stone-raising event, Wikipedia’s article on Maya stelae says that stelae were raised to mark important events, especially the end of a k’atun, a twenty-year cycle. It has even been argued that a stela did not just mark a period of time; it physically embodied it."
+    },
+    {
+     "image": "main",
+     "text": "On the Emblem Glyph that may be Tikal’s: Tikal was one of the largest cities of the Classic Maya, in the Petén of northern Guatemala, probably called Yax Mutal in its own day. If the reading holds, this small sphere names one of the great political lineages of the Maya world."
+    }
+   ],
+   "look_for": [
+    "The spotted figure raising a stone.",
+    "The serpent with a shark’s tooth, both in a cartouche and in the headdress.",
+    "The jeweled breath at the ancestor’s mouth."
+   ],
+   "images": [
+    {
+     "id": "main",
+     "kind": "lacma",
+     "lacma_id": 168282,
+     "caption": "An Ancestor’s Stone, Guatemala, 200–450 CE (LACMA)",
+     "paragraph": 0,
+     "short": "the ancestor’s stone",
+     "why": "The portrait on top of the sphere, with its headdress."
+    }
+   ],
+   "videos": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Maya_Hero_Twins",
+    "https://en.wikipedia.org/wiki/Maya_stelae",
+    "https://en.wikipedia.org/wiki/Tikal"
+   ],
+   "hedged": [],
+   "related_in_room": [
+    {
+     "slug": "akan-suutz-vase",
+     "title": "Image of K'awiil Chan K'inich, Holy Lord of Dos Pilas",
+     "why": "another object that names a Maya lord, three centuries later"
+    }
+   ],
+   "nearby": [],
+   "reflection": {
+    "paragraphs": [
+     {
+      "kind": "eye",
+      "text": "Judge the carving at two scales. Up close, the incised cartouches are shallow, fine lines on a curved surface: hard to lay out, because a sphere has no flat place to draw a straight guideline. From above, the portrait is in relief, and has a different kind of authority. Ask whether one hand made both, or whether you can see a change of tool or ambition between them."
+     },
+     {
+      "kind": "fact",
+      "text": "LACMA’s note says the text is only partly deciphered, and that the Tikal reading is one of several possibilities. Wikipedia’s account of Tikal adds that in 629 the city founded Dos Pilas as a military outpost on the Pasión River. That outpost is the city named on the painted vase in this gallery."
+     },
+     {
+      "kind": "analysis",
+      "text": "This guide likes this object for what it does to the categories of image and text. The faces in the cartouches are not illustrations next to words. They are the words, and portrait, name, title and city are all written in pictures. Your journal often asks how much information an artist supplies and how much the viewer completes. Here completion takes specialist knowledge, and the scholars are still at work on it. So when you stand in front of it, you are in roughly the position of a visitor to Tikal who could not read: you can see that it says something important, but not what. That is an honest place to stand, and a good reason to go around it slowly anyway."
+     }
+    ]
+   },
+   "theorists": [],
+   "themes": [
+    "images that are writing",
+    "partly deciphered"
+   ],
+   "journal_links": [
+    "Art and perception (what the viewer must supply)"
+   ]
+  },
+  "olmec-transformation-figure": {
+   "lacma_id": 56673,
+   "title": "Crouching Man with Jaguar Features, \"Transformation Figure\"",
+   "confidence": "well-sourced",
+   "narration": [
+    {
+     "image": "main",
+     "text": "It is only about four inches tall, so bend down to its level. Look at the head first: the curve where the note says the human skin has been peeled back, and the feline features underneath. Then look at the eye sockets, empty now but once inlaid with pyrite. Imagine them catching light. Then find the red in the crevices. That is cinnabar, according to LACMA’s record."
+    },
+    {
+     "image": "main",
+     "text": "Wikipedia’s article on Olmec figurines describes the type. Many Olmec figurines combine human and animal features. Most common is the jaguar transformation figurine, with styles ranging from nearly human to almost completely jaguar, and several that seem caught in the middle of the change. They were carved, usually with some skill, from jade, serpentine, greenstone, basalt and other stones."
+    },
+    {
+     "image": "main",
+     "text": "Then look at the pose. The figure crouches, with hands on knees. Ask whether that is a resting position or the moment just before movement. Keep the size in mind too: this is a hand-held object, small enough to carry, keep in a household, or bury. Whatever it meant, it was meant to be close."
+    }
+   ],
+   "look_for": [
+    "The line where the human scalp seems to peel back.",
+    "The empty eye sockets, once inlaid with pyrite.",
+    "Red cinnabar in the crevices."
+   ],
+   "images": [
+    {
+     "id": "main",
+     "kind": "lacma",
+     "lacma_id": 56673,
+     "caption": "Crouching Man with Jaguar Features, “Transformation Figure”, Olmec, 900–400 BCE (LACMA)",
+     "paragraph": 0,
+     "short": "the Olmec transformation figure",
+     "why": "The face and head, larger than you can see them in the case."
+    }
+   ],
+   "videos": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Olmec_figurines",
+    "https://en.wikipedia.org/wiki/Olmec_were-jaguar"
+   ],
+   "hedged": [
+    "Imagine"
+   ],
+   "related_in_room": [
+    {
+     "slug": "kawiil-eccentric-flint",
+     "title": "K'awiil Eccentric Flint",
+     "why": "another small stone object made to carry a supernatural presence"
+    }
+   ],
+   "nearby": [],
+   "reflection": {
+    "paragraphs": [
+     {
+      "kind": "eye",
+      "text": "Serpentine is softer than jade but still hard to carve with stone tools, and it polishes to a waxy surface. Judge the figure by how it handles the transitions between surfaces: polished planes against incised detail, smooth body against the crisp line of the peeled scalp. On a piece this small, the authority comes from proportion rather than size. Compare the mass of the head with the body and notice how that makes it feel monumental."
+     },
+     {
+      "kind": "interpretation",
+      "cite": "https://en.wikipedia.org/wiki/Olmec_figurines",
+      "text": "Scholars do not agree on what these figures show. As Wikipedia’s survey of Olmec figurines reports, some researchers argue that they represent humans wearing animal masks or animal suits, while others think they likely represent shamans in the act of transformation."
+     },
+     {
+      "kind": "interpretation",
+      "cite": "https://en.wikipedia.org/wiki/Olmec_were-jaguar",
+      "text": "The archaeologist Peter Furst suggested that the Olmec were-jaguar image was used in households as a god and by priests or shamans as a spirit helper. In another argument, he proposed that some ‘were-jaguar’ features actually come from a native toad."
+     },
+     {
+      "kind": "analysis",
+      "text": "This guide points out that LACMA’s note takes a side in that debate: no mask, a real transformation. That is a reasonable reading, but it is an interpretation, presented with the confidence of a label. Your journal values knowing which is which. The figure itself cannot settle it. What you can judge is the sculptor’s choice to show a body in the middle of a process, which is hard to do in stone, a material that does not change."
+     }
+    ]
+   },
+   "theorists": [
+    "Peter Furst (were-jaguar as spirit helper; the toad hypothesis)"
+   ],
+   "themes": [
+    "transformation in stone",
+    "labels that take sides"
+   ],
+   "journal_links": [
+    "Religious art and original experience"
+   ]
+  },
+  "huastec-ballplayer": {
+   "lacma_id": 70607,
+   "title": "Woman Ballplayer",
+   "confidence": "well-sourced",
+   "narration": [
+    {
+     "image": "main",
+     "text": "Look at her from the front first, then from the side. The headdress rises nearly as high again as the body below it. Find the knee pad on her left knee, the detail the note calls the giveaway. Then look for the black paint that marks her garment, and any remaining slip on the surface."
+    },
+    {
+     "image": "main",
+     "text": "Wikipedia’s article on the ballgame adds some physical facts. The ball was solid natural rubber and weighed as much as nine pounds. Players most commonly struck it with their hips. The game probably began before 2000 BCE in tropical lowlands where the rubber tree grows, and the oldest known court, at Paso de la Amada, dates to about 1400 BCE. Imagine a nine-pound rubber ball arriving at hip height, and the knee pad suddenly makes sense."
+    },
+    {
+     "image": "main",
+     "text": "On the Huastec: according to Wikipedia, their territory lay on Mexico’s Gulf coast, in northern Veracruz and neighboring states, and the Tének or Huastec people were an early offshoot of the Maya peoples who migrated north. They are distant cousins of the Maya makers of the vase and the flint in this room."
+    }
+   ],
+   "look_for": [
+    "The knee pad on her left knee.",
+    "How tall the headdress is compared with her body.",
+    "The black paint and remaining slip on the surface."
+   ],
+   "images": [
+    {
+     "id": "main",
+     "kind": "lacma",
+     "lacma_id": 70607,
+     "caption": "Woman Ballplayer, Huastec, Northern Veracruz, 600–900 CE (LACMA)",
+     "paragraph": 0,
+     "short": "the Huastec woman ballplayer",
+     "why": "The full figure, headdress to feet."
+    }
+   ],
+   "videos": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mesoamerican_ballgame",
+    "https://en.wikipedia.org/wiki/Huastec_civilization"
+   ],
+   "hedged": [
+    "Imagine"
+   ],
+   "related_in_room": [
+    {
+     "slug": "ancestors-stone",
+     "title": "An Ancestor's Stone",
+     "why": "the Hero Twins, the great ballplayers of Maya myth, appear on it"
+    }
+   ],
+   "nearby": [],
+   "reflection": {
+    "paragraphs": [
+     {
+      "kind": "eye",
+      "text": "This is a modest figurine, and its quality is in the economy. A few marks say what the maker needed: a pad, a headdress, earspools, a necklace, a band of black. Judge it by whether those few signs are enough. Then notice what is missing: no yoke, no ball, no action. She is not shown playing. She is shown being a player, a status as much as an activity."
+     },
+     {
+      "kind": "fact",
+      "text": "LACMA’s note says such figurines are usually found in burials, and that the ballgame was usually played by men, except in a few regions such as the Huasteca, where women were thought to hold equal political power."
+     },
+     {
+      "kind": "analysis",
+      "text": "This guide flags the phrase ‘were thought to hold’ in that note, because it marks the limits of what we know. Ancient evidence of women’s power is often figurines like this one, and a figurine is a picture of an ideal, not a record of a society. Your journal asks who has access to prestige. Read this object as evidence that a woman could be shown in the full regalia of a sport tied to ritual and status, and buried with that image. Whether everyday Huastec women had such access is a separate question, and this object cannot answer it. That distinction, between what an image claims and what a society was like, applies to every court portrait in the museum, not just this one."
+     }
+    ]
+   },
+   "theorists": [],
+   "themes": [
+    "women in the ballgame",
+    "image versus social fact"
+   ],
+   "journal_links": [
+    "The political economy of beauty (who has access to prestige)"
+   ]
+  },
+  "akan-suutz-vase": {
+   "lacma_id": 140747,
+   "title": "Image of K'awiil Chan K'inich, Holy Lord of Dos Pilas",
+   "confidence": "partly-sourced",
+   "narration": [
+    {
+     "image": "main",
+     "text": "Walk around the vase to read the scene as a continuous band. Find the young lord on his pink throne, then the artist facing him with a brush tucked in his headwrap, then the attendant with flowers. Then look for the signature by the lord’s headdress. Stop on the colors: the purples, pinks and oranges the note credits to the Ik’ workshops. Compare them with the reds and blacks you may expect from Maya pottery."
+    },
+    {
+     "image": "main",
+     "text": "The history behind the names comes from Wikipedia’s account of Tikal. In 629, Tikal founded Dos Pilas, some 110 kilometers to the southwest, as a military outpost to control trade on the Pasión River. A four-year-old prince was put on its throne in 635. The note says the lord shown here came from either Dos Pilas or Tikal. Either way, he belongs to a dynasty that began as an offshoot of a greater one."
+    },
+    {
+     "image": "main",
+     "text": "Then go back to the painter in the scene. Signed Maya vases are rare, and this one does something rarer still: it puts an artist in the picture, sitting face to face with the lord, sharing the meal. Look at how the painter rendered himself, or a fellow artist, compared with the lord: the size of the figure, his position, his ornaments."
+    }
+   ],
+   "look_for": [
+    "The signature to the right of the lord’s headdress.",
+    "The paintbrush in the artist’s headwrap.",
+    "The pinks and purples of the Ik’ palette."
+   ],
+   "images": [
+    {
+     "id": "main",
+     "kind": "lacma",
+     "lacma_id": 140747,
+     "caption": "Akan Suutz’, Image of K’awiil Chan K’inich, Holy Lord of Dos Pilas, 741–761 CE (LACMA)",
+     "paragraph": 0,
+     "short": "Akan Suutz’s painted vase",
+     "why": "The lord on his throne and the artist facing him."
+    }
+   ],
+   "videos": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tikal"
+   ],
+   "hedged": [],
+   "related_in_room": [
+    {
+     "slug": "ancestors-stone",
+     "title": "An Ancestor's Stone",
+     "why": "an earlier Maya object that may also name the Tikal lineage"
+    }
+   ],
+   "nearby": [],
+   "reflection": {
+    "paragraphs": [
+     {
+      "kind": "eye",
+      "text": "A painted vase is a curved field, viewed a little at a time as it turns. Judge how the painter handled that. Does the scene still read when you see only a third of it? Are the figures spaced so that each one fills its own view? Then look at the line. A slip-painted line on a vessel cannot be corrected, so its confidence, as with the flint, is a direct record of skill."
+     },
+     {
+      "kind": "fact",
+      "text": "The note gives the date as 741 to 761 CE and says that where the vase was made is disputed. It is either from an Ik’-affiliated workshop or by someone who knew the Ik’ style intimately."
+     },
+     {
+      "kind": "analysis",
+      "text": "This guide takes this vase as a direct answer to one of your journal’s standing questions: who receives intellectual credit? In most of the museum, ancient makers are anonymous, and credit has gone to patrons, dynasties and cultures. Here a painter wrote his own name and painted an artist into the scene beside a holy lord, eating with him. That does not mean Maya artists in general had high status. But it does show that this painter, in this workshop, claimed authorship with the same means the lords used to claim power: an image and a name. When you speak of the ‘Ik’ style’, remember that at least one person in it insisted on being someone in particular."
+     }
+    ]
+   },
+   "theorists": [],
+   "themes": [
+    "the signed vase",
+    "artists in the picture"
+   ],
+   "journal_links": [
+    "The political economy of beauty (who receives intellectual credit)"
+   ]
+  },
+  "nicoya-metate": {
+   "lacma_id": 70565,
+   "title": "Metate with Bird Head",
+   "confidence": "well-sourced",
+   "narration": [
+    {
+     "image": "main",
+     "text": "Crouch to the level of the grinding surface, then look along it. You are checking for wear. A tool used for years would show a hollow or a polish in the middle; a ceremonial object would show little or none. Then walk to the bird-head end and look at how the head sits relative to the body. Then look at the legs. This is basalt, a hard volcanic stone, carved with stone tools."
+    },
+    {
+     "image": "main",
+     "text": "Wikipedia’s article on metates gives the Costa Rican tradition its own section. It calls carved volcanic-stone ceremonial metates one of the most unusual and complex traditions of pre-Columbian Costa Rica. Some examples show wear and others none, and these seem to have been made specifically as burial goods. Some may have been thrones rather than metates. Effigy-headed metates, with an animal’s head at one end and the grinding plate as its body, usually show a jaguar, a crocodile or a bird. The most complex type is called the flying-panel metate."
+    },
+    {
+     "image": "main",
+     "text": "Wikipedia also notes that metates are still used in parts of rural Mexico, where women grind corn for tortillas on them. So the form is older than any museum and still in use today. This object turns the most ordinary tool in a household into something worth a funeral or a throne."
+    }
+   ],
+   "look_for": [
+    "Wear on the grinding surface, or the lack of it.",
+    "The bird head: how it joins the body of the stone.",
+    "The decorated border around the grinding plate."
+   ],
+   "images": [
+    {
+     "id": "main",
+     "kind": "lacma",
+     "lacma_id": 70565,
+     "caption": "Metate with Bird Head, Costa Rica, Nicoya Peninsula, 300–700 CE (LACMA)",
+     "paragraph": 0,
+     "short": "the Nicoya metate with a bird head",
+     "why": "The whole metate in profile: head, legs and grinding plate."
+    }
+   ],
+   "videos": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Metate"
+   ],
+   "hedged": [],
+   "related_in_room": [
+    {
+     "slug": "kawiil-eccentric-flint",
+     "title": "K'awiil Eccentric Flint",
+     "why": "another tool shape made into something that could no longer be used as a tool"
+    }
+   ],
+   "nearby": [],
+   "reflection": {
+    "paragraphs": [
+     {
+      "kind": "eye",
+      "text": "Basalt is hard, dense and unforgiving, and everything here was cut and ground with stone. Judge the metate by the thinness of what the carver dared to leave: the legs, the border, the bird’s neck. Every thin part took a long time to make and could break. Compare the elaboration with that of a working tool, which needs only to be flat and heavy. All the extra work is a statement about something besides grinding."
+     },
+     {
+      "kind": "fact",
+      "text": "LACMA’s note says scholars have suggested that such metates may have served as ritual tables or as stools, that is, as thrones for elite persons during ceremonies."
+     },
+     {
+      "kind": "analysis",
+      "text": "This guide sees in the metate a sharp version of the art-versus-craft question your journal keeps asking, with a twist. Usually we ask whether a craft object deserves to be called art. Here a society seems to have asked a different question: how do you turn a craft tool into a sign of power? Its answer was to keep the tool’s shape and make it unusable through elaboration. The power comes from the reference to grinding: from maize, from work, and from the women who did that work. Whether that honors the labor or takes it over is worth asking. A throne shaped like a kitchen tool says that power rests on food. It does not say who ground the corn."
+     }
+    ]
+   },
+   "theorists": [],
+   "themes": [
+    "tool turned throne",
+    "labor behind power"
+   ],
+   "journal_links": [
+    "Art versus craft",
+    "The political economy of beauty"
+   ]
+  }
+ }
+}

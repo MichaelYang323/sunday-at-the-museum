@@ -1,0 +1,21 @@
+{
+  "number": "57",
+  "name": "Drawn to Devotion: Piety in Practice",
+  "building": "David Geffen Galleries",
+  "published": true,
+  "intro": "European devotional objects from about 1480 to 1700, and one from Portuguese Goa: things made to be prayed with, carried, opened, or knelt before. Six highlights, each one a different way an object could hold belief.",
+  "order": [
+    "la-tour-magdalen",
+    "st-lucy-triptych",
+    "reliquary-bust",
+    "virgin-on-the-moon",
+    "goa-ivory-madonna",
+    "fontana-holy-family"
+  ],
+  "nearby": [],
+  "display_name": "Drawn to Devotion: Piety in Practice",
+  "dont_miss": {
+    "la-tour-magdalen": "One of the great candlelight paintings; LACMA owns one of only two versions.",
+    "fontana-holy-family": "A rare altarpiece-scale devotion by a woman who painted for a living in the 1580s."
+  }
+}

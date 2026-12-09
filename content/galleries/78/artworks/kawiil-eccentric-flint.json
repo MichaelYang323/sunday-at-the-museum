@@ -1,0 +1,84 @@
+{
+  "lacma_id": 169136,
+  "title": "K'awiil Eccentric Flint",
+  "confidence": "well-sourced",
+  "prelude": {
+    "paragraphs": [
+      {
+        "text": "Imagine a Maya city in the eighth century, at the moment a new building is about to rise. You might be a priest, or a noble allowed to watch. A pit has been opened in the floor where the new structure will stand. Into it go offerings, and among them stone blades knapped into impossible shapes, too thin and intricate to cut anything. You know where flint comes from: it forms where lightning strikes the earth. So these are pieces of lightning, and they carry the face of K’awiil, the god of lightning, maize and royal power, who was there when the world was made. Picture them being laid down, perhaps wrapped in cloth, and then sealed in under plaster and stone, never to be seen again. They are not decoration. They are protection, built into the foundation, and their value lies partly in their disappearance."
+      }
+    ]
+  },
+  "narration": [
+    {
+      "image": "main",
+      "text": "Get as close as the case allows and look along the edges, not at the outline. Every edge is made of tiny overlapping scars, each one a flake pressed off with something like the tip of an antler. Now find the faces. They are in profile along the sides, and each one is a projecting nose and chin made by taking stone away. One wrong pressure and a projection snaps off, and the whole piece is ruined. It is a little over five inches tall and about half an inch thick."
+    },
+    {
+      "image": "main",
+      "text": "Wikipedia’s article on eccentric flints says they were made from chert, chalcedony and obsidian, and are found mainly in the eastern part of the central Maya area. Most have been recovered from caches buried under monuments and buildings. At Copán, in an early temple room of the Rosalila phase, archaeologists found nine eccentrics with human figures, originally wrapped in deep blue cloth. Some have a tang at the base, which suggests they may once have been set into a handle, perhaps as the head of a scepter."
+    },
+    {
+      "image": "main",
+      "text": "The note’s further reading is a book on that same Copán cache. This one is part of a group of sixteen that may have formed a similar deposit. Here, perhaps more than anywhere in the museum, you are looking at something made never to be seen."
+    }
+  ],
+  "look_for": [
+    "The flake scars along every edge.",
+    "The profile faces: count them, and find the noses.",
+    "The thinnest point of the blade, where the light comes through."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "kind": "lacma",
+      "lacma_id": 169136,
+      "caption": "K’awiil Eccentric Flint, Maya, 600–900 CE (LACMA)",
+      "paragraph": 0,
+      "short": "the K’awiil eccentric flint",
+      "why": "The full outline and the profile faces, larger than life."
+    }
+  ],
+  "videos": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Eccentric_flint",
+    "https://en.wikipedia.org/wiki/Pressure_flaking"
+  ],
+  "hedged": [
+    "Imagine",
+    "Picture"
+  ],
+  "related_in_room": [
+    {
+      "slug": "ancestors-stone",
+      "title": "An Ancestor's Stone",
+      "why": "another stone made for a dedication"
+    }
+  ],
+  "nearby": [],
+  "reflection": {
+    "paragraphs": [
+      {
+        "kind": "eye",
+        "text": "Knapping is the opposite of modeling: you can only take away, and every removal is final. That makes this one of the few objects where technical difficulty can be judged almost objectively. How thin is it? How long are the projections relative to their width? How even are the flake scars? By all three measures, this is a master’s work. Does that make it beautiful? Look at it as a silhouette, and decide whether the outline has rhythm, or whether it is simply an achievement."
+      },
+      {
+        "kind": "fact",
+        "text": "Wikipedia notes that some eccentrics were unsuitable for wearing or carrying. Many were buried in dedicatory caches, which means the finest examples were made to be hidden."
+      },
+      {
+        "kind": "analysis",
+        "text": "This guide wants to take that fact seriously, because it challenges one of your journal’s threads. You ask who has the leisure to see beauty, and how wealth restricts access to it. Here the restriction is total: the object was meant for no human viewer at all. Its audience was the building, the gods, and the act itself. This may also unsettle the idea that skill is for display. The knapper’s mastery here was spent on a gift that would disappear. We are the first audience it was not meant for, and it is a fair question whether the museum case honors that skill or betrays the purpose it was made for."
+      }
+    ]
+  },
+  "theorists": [],
+  "themes": [
+    "made to be hidden",
+    "subtractive mastery"
+  ],
+  "journal_links": [
+    "The political economy of beauty (who gets to see)"
+  ],
+  "slug": "kawiil-eccentric-flint"
+}

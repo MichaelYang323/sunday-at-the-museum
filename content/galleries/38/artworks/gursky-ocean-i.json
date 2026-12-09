@@ -1,0 +1,68 @@
+{
+  "lacma_id": 155863,
+  "title": "Ocean I",
+  "confidence": "well-sourced",
+  "narration": [
+    {
+      "text": "The note tells you how these pictures began. Here is how to look at them. Start far back, at least ten paces, and let Ocean I read as a map: water and land as large shapes, the way the inflight screen showed them. Then walk slowly forward until the print fills your field of view. Gursky makes his prints at the scale of a wall, and LACMA’s record gives this one, framed, as more than eight by eleven feet, so the picture changes as you approach. Notice where the dark water stops being a flat color and starts to have texture, and ask whether the edges where land meets sea look photographed or drawn."
+    },
+    {
+      "text": "This is not his first river or sea. His photograph Rhein II, of 1999, shows a straight stretch of the Rhine that reads at once as a landscape and as horizontal bands of color. In 2011 it sold at Christie’s for $4,338,500, at the time the highest price ever paid at auction for a photograph. The Ocean series pushes the same double reading further, from a river outside Düsseldorf to whole oceans seen from above, made from satellite photographs and pictures gathered online."
+    },
+    {
+      "text": "One more thing to hold as you look. Before the 1990s, Gursky did not alter his images digitally. Since then he has relied on computers to edit and combine them. The question this room asks is what kind of truth a photograph has once it no longer comes from a single moment."
+    }
+  ],
+  "look_for": [
+    "The point, as you walk toward the print, where the water stops being flat color and gains texture.",
+    "The edges where land meets water: do they look photographed or drawn?",
+    "How the black of the ocean compares with the black of the room around the frame."
+  ],
+  "images": [],
+  "videos": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Andreas_Gursky",
+    "https://en.wikipedia.org/wiki/Kendall_Walton",
+    "https://en.wikipedia.org/wiki/D%C3%BCsseldorf_School_of_Photography"
+  ],
+  "hedged": [
+    "Ansel",
+    "Adams"
+  ],
+  "related_in_room": [
+    {
+      "slug": "gursky-ocean-iv",
+      "title": "Ocean IV",
+      "why": "the same series and method, a different ocean"
+    }
+  ],
+  "nearby": [],
+  "reflection": {
+    "paragraphs": [
+      {
+        "kind": "eye",
+        "text": "How do you judge a picture like this? Not by the usual signs of a photographer’s skill, such as the decisive moment, the perfect exposure, the lucky light. Judge the joins. In a composite, the craft is in transitions you cannot find: water that thickens into shallows without a seam, a coastline whose detail stays consistent across the whole print. The technical difficulty is real, and so is the expense of printing a dye coupler photograph at this size. But neither of those is the same as aesthetic achievement. Ask whether the scale gives you something a smaller print could not."
+      },
+      {
+        "kind": "interpretation",
+        "cite": "https://en.wikipedia.org/wiki/Kendall_Walton",
+        "text": "The philosopher Kendall Walton argued that photographs are transparent. We see the world through them, he wrote, much as we see through a telescope or a mirror; looking at a photograph of someone, you really do see that person, at the moment the picture was taken."
+      },
+      {
+        "kind": "analysis",
+        "text": "Ocean I is a test of that claim, and this is this guide’s own reading. Through what, exactly, are you seeing? Not one ocean on one day: LACMA’s note says these are not documentary images of specific bodies of water. You are seeing satellite views, other people’s pictures, and Gursky’s decisions, fused. That bears directly on the question in your journal about Ansel Adams, whether a photographer discovers beauty or constructs it. Gursky has chosen construction, and the price is transparency. You no longer look through this picture; you look at it, the way you look at a painting. Whether that makes it more of an artwork or less of a photograph is the argument to have standing in front of it."
+      }
+    ]
+  },
+  "theorists": [
+    "Kendall Walton (photographic transparency)"
+  ],
+  "themes": [
+    "discovery versus construction in photography",
+    "scale and the moving viewer"
+  ],
+  "journal_links": [
+    "Photography versus painting (Ansel Adams)"
+  ],
+  "slug": "gursky-ocean-i"
+}

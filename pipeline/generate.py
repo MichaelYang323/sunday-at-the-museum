@@ -27,7 +27,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from common import CONTENT, ROOT, load, log, save  # noqa: E402
 import lacma  # noqa: E402
 
-FALLBACK = [("16", "Textiles of the Andes"), ("18", "Blue-and-White Porcelain of East Asia")]
+FALLBACK = []  # nearby galleries only when given (--nearby-names); Gallery 15 used 16 and 18
 
 
 def stage_data(n, name, nearby):

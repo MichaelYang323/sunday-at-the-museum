@@ -1,0 +1,66 @@
+{
+  "lacma_id": 157849,
+  "title": "The Holy Family with Saint Catherine of Alexandria",
+  "confidence": "well-sourced",
+  "narration": [
+    {
+      "text": "This guide has no picture of this painting: LACMA does not offer an open image of it. So use the room. Find it, then stand at the distance a worshipper in a private chapel might have stood, a few paces back. Start with what the note singles out, the translucent veil. Follow it from the Virgin’s face, round her collar and down onto the Child’s thigh. Painting something you can see through, laid over skin, is one of the hardest things in oil, so check whether the flesh under it looks correctly dimmed. Then look at Catherine’s crown and brooch, and at the spiked wheel she holds."
+    },
+    {
+      "text": "Wikipedia’s biography adds the context the note doesn’t give. Fontana was baptised in Bologna in 1552, trained by her father Prospero, and is regarded as the first female career artist in Western Europe, meaning she relied on commissions for her income. Her family depended on her painting. Her husband acted as her agent and raised their eleven children. She painted a Holy Family for the Spanish royal monastery of El Escorial in 1589. In Rome, she was the first woman elected to the Accademia di San Luca."
+    },
+    {
+      "text": "On Paleotti, Wikipedia gives the Italian Discorso as 1582, with a Latin edition in 1594. While writing it he consulted artists, including Lavinia’s father Prospero. He rejected the excesses of Mannerism and favored naturalistic styles that a simple viewer could understand, a kind of ‘silent preaching’. Then compare the Rubens Holy Family in this room, painted about thirty years later. It is crowded and full of movement. Ask which of the two Paleotti would have approved of."
+    }
+  ],
+  "look_for": [
+    "The translucent veil, and the flesh and cloth seen through it.",
+    "Saint Catherine’s ring, on the hand that grips the wheel.",
+    "How close the Child sits to the front edge of the picture."
+  ],
+  "images": [],
+  "videos": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Lavinia_Fontana",
+    "https://en.wikipedia.org/wiki/Gabriele_Paleotti",
+    "https://collections.lacma.org/object/15204"
+  ],
+  "hedged": [],
+  "related_in_room": [
+    {
+      "slug": "la-tour-magdalen",
+      "title": "The Magdalen with the Smoking Flame",
+      "why": "another devotional painting that rejects visual complexity, by very different means"
+    }
+  ],
+  "nearby": [],
+  "reflection": {
+    "paragraphs": [
+      {
+        "kind": "eye",
+        "text": "Fontana’s reputation was as a portraitist, and you can see it. The faces and the jewelry are observed, while the composition is fairly conventional. This is the right way round for the job. A Holy Family for a private chapel did not need compositional invention; it needed legibility and luxury. Judge it by its textiles, its pearls and its veil, and by whether the gestures read from a distance."
+      },
+      {
+        "kind": "interpretation",
+        "cite": "https://en.wikipedia.org/wiki/Gabriele_Paleotti",
+        "text": "Paleotti’s own position, as Wikipedia summarizes his Discorso, is that religious images should be historically accurate, decorous, and easy for a simple viewer to understand. In his view, a painting is a sermon delivered without words. On this view, style is a moral matter: distortion and complexity are not just bad taste, but a failure of the image’s duty to teach."
+      },
+      {
+        "kind": "analysis",
+        "text": "This guide wants to connect that with your journal’s skepticism about prescribed conventions. Fontana is a hard case for the view that constraint kills innovation. She worked fully within Paleotti’s rules, painting clear, decorous and orthodox pictures, and the innovation happened outside the frame. A woman ran a painting business, supported a family, painted altarpieces and became a member of the Roman academy. Her career was the radical thing, not her composition. It may be that the conservatism of her pictures made the career possible: an orthodox painter was a safe commission. If so, the question of artistic freedom looks different. Sometimes the price of the freedom to work at all was accepting someone else’s rules about what the work should look like."
+      }
+    ]
+  },
+  "theorists": [
+    "Gabriele Paleotti (images as silent preaching)"
+  ],
+  "themes": [
+    "the first career woman painter",
+    "clarity as a doctrine"
+  ],
+  "journal_links": [
+    "Artistic innovation and its constraints",
+    "The political economy of beauty (who makes art)"
+  ],
+  "slug": "fontana-holy-family"
+}

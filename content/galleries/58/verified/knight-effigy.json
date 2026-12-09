@@ -1,0 +1,148 @@
+{
+  "slug": "knight-effigy",
+  "gallery": "58",
+  "title": "Sepulchral Effigy of a Knight",
+  "lacma": {
+    "lacma_id": 13835,
+    "collection_url": "https://collections.lacma.org/object/13835",
+    "artist": "Unknown",
+    "artist_bio": null,
+    "title": "Sepulchral Effigy of a Knight",
+    "place_made": "Spain",
+    "date": "circa 1525-1540",
+    "medium": "Alabaster with traces of polychromy and gilding",
+    "dimensions": "74 × 26 × 8 in. (187.96 × 66.04 × 20.32 cm)",
+    "credit_line": "William Randolph Hearst Collection",
+    "accession_number": "49.23.16",
+    "classification": "Sculpture",
+    "on_view_building": "David Geffen Galleries",
+    "on_view_gallery": "Grandeur in Sacred Spaces",
+    "location_verified": "2026-12-09"
+  },
+  "confidence": "well-sourced",
+  "narration": [
+    {
+      "text": "This figure was made to be seen from above, lying on top of a tomb, so if you can, look down along it from the head end. Then lower your eye to the level of the edge, and notice how shallow the carving is. It is a relief more than a statue. Wikipedia’s survey of tomb effigies, or gisants, describes the usual pose: eternal repose, hands folded, head on a pillow, awaiting resurrection. Check which of those this knight follows.",
+      "image": "main"
+    },
+    {
+      "text": "Now look for the fine work. Find the scroll engraving on the armor, the chain mail at the edges, the fur lining of the cloak. Look at the badge on the turned-up brim of the cap and at the medallion on its chain. Alabaster can take this kind of fine, crisp detail. Look too for the traces of paint and gilding: in its original state the effigy was colored, not the pale stone you see now.",
+      "image": "main"
+    },
+    {
+      "text": "Then find the alabaster angel in a niche in this room. LACMA’s note on it says it comes from the tomb of Don García Osorio, a knight of the Order of Santiago, and his wife in the church of San Pedro at Ocaña. It describes how that tomb once looked: a double sarcophagus with two recumbent effigies, and side panels of angels, saints and heraldry. Don García’s own effigy is now in the Victoria and Albert Museum in London. So one Spanish tomb is now split between two continents, and this knight’s tomb is probably scattered in the same way.",
+      "image": "angel",
+      "look": {
+        "image": "angel",
+        "label": "an alabaster angel from a dismantled Spanish tomb"
+      }
+    }
+  ],
+  "look_for": [
+    "The badge on the turned-up brim of the cap.",
+    "Traces of paint and gilding in the recesses.",
+    "The pillow under the head, and whether it looks soft."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "src": "media/58/knight-effigy/1.jpg",
+      "thumb": "media/58/knight-effigy/1-thumb.jpg",
+      "caption": "Sepulchral Effigy of a Knight, Spain, circa 1525–1540 (LACMA)",
+      "short": "the alabaster knight",
+      "why": "The full effigy, from the cap to the feet.",
+      "paragraph": 0,
+      "remote_url": "https://collections-images.lacma.org/images/13835/13835-1-desktop.jpg",
+      "source_url": "https://collections.lacma.org/object/13835",
+      "license": "Public domain (LACMA open access)",
+      "license_url": null,
+      "attribution": "Museum Associates/LACMA, www.lacma.org"
+    },
+    {
+      "id": "angel",
+      "src": "media/58/knight-effigy/2.jpg",
+      "thumb": "media/58/knight-effigy/2-thumb.jpg",
+      "caption": "Angel in a Niche, fragment from the tomb of Don García Osorio, Ocaña, Spain, circa 1500–1510 (LACMA)",
+      "short": "an alabaster angel from a dismantled Spanish tomb",
+      "why": "In this room: a piece of another knight’s tomb, showing what the rest of such a monument looked like.",
+      "paragraph": 2,
+      "remote_url": "https://collections-images.lacma.org/images/13809/13809-1-desktop.jpg",
+      "source_url": "https://collections.lacma.org/object/13809",
+      "license": "Public domain (LACMA open access)",
+      "license_url": null,
+      "attribution": "Museum Associates/LACMA, www.lacma.org"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Tomb_effigy",
+      "title": "Tomb effigy - Wikipedia",
+      "fetched": "2026-12-09"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Alabaster",
+      "title": "Alabaster - Wikipedia",
+      "fetched": "2026-12-09"
+    },
+    {
+      "url": "https://collections.lacma.org/object/13809",
+      "title": "Unknown, Angel in a Niche, Fragment from the Tomb of Don Garcia Osorio from the Church of San Pedro, Ocaña, circa 1500-1510 | LACMA Collections",
+      "fetched": "2026-12-09"
+    }
+  ],
+  "related_in_room": [
+    {
+      "slug": "robbia-gabriel",
+      "title": "The Archangel Gabriel",
+      "why": "another figure separated from the setting it was made for"
+    }
+  ],
+  "nearby": [],
+  "prelude": null,
+  "reflection": {
+    "paragraphs": [
+      {
+        "text": "Alabaster’s softness makes this sort of detail easy. That is exactly why detail alone is no measure here. Judge the effigy by whether the carver understood a lying body. Look at the weight of the head on the pillow, the way the cloak falls to the sides, and the hands. Many effigies are standing figures tipped onto their backs, with drapery hanging as if gravity pulled toward the feet. Check which way gravity works here.",
+        "kind": "eye"
+      },
+      {
+        "text": "Wikipedia notes that life-size recumbent effigies began on the tombs of royalty and senior clergy before spreading to the nobility. A late medieval variant, the transi or cadaver tomb, showed the dead as a decaying corpse, sometimes on a lower level beneath a conventional effigy.",
+        "kind": "fact"
+      },
+      {
+        "text": "This is the guide’s own reading. The transi shows what this effigy leaves out. Two images of the same man were possible: the decaying body as it really was, and the idealized knight with his rank, his order and his fashionable cap. This tomb chose the second. Your journal’s formula, that economic inequality distributes the quality of the sensory world unequally, extends to the dead here. Most people of the sixteenth century got no image at all. A few got an image that fixed them at their best, in costly stone, in a church where the living would pass and pray. Today the name is lost and the tomb is gone. What survives is the costume, which is the part of him that was about status.",
+        "kind": "analysis"
+      }
+    ],
+    "words": 246
+  },
+  "listening": null,
+  "curator_note": {
+    "paragraphs": [
+      {
+        "text": "An unknown knight, his head on a pillow, hands crossed and eyes closed, rests in eternal sleep. Carved from alabaster, this sculpture once topped a funerary monument. Recumbent effigies were common elements in tomb decorations for the wealthy and aristocratic during the medieval and Renaissance periods. These objects functioned not only as sites of remembrance for friends and family but as displays of the deceased’s social status. Here, the man is dressed in scroll-engraved armor with chain mail under a fur-lined cloak. The brim of his fashionable wide cap is turned up, revealing a decorative round badge. A medallion hangs from the linked chain around his neck. While any painted or carved details on the medallion have been lost, it once would have indicated the deceased’s membership in a knightly chivalric order or possibly his familial heraldry, although his armor makes the former more likely."
+      },
+      {
+        "text": "Alabaster aligns the knight with the ruling class. Despite a resemblance to marble, it is a softer stone, thus easier to carve. Sourced locally, it was a favored material for members of the Spanish court, used for both personal devotional objects and public monumental sculptural programs, like the royal tombs of John II of Castile and Isabella of Portugal in the Cartuja de Miraflores in Burgos. An early sale catalogue lists this tomb’s origin as Navarra, Spain, an area that saw territorial disputes and partial control by Castile during the early sixteenth century. The details added to the tomb monument allowed the knight to live on in the memories of his community and encouraged the faithful to pray for his soul."
+      }
+    ],
+    "author": null,
+    "year": "2024",
+    "further_reading": [],
+    "source": "LACMA curatorial note",
+    "url": "https://collections.lacma.org/object/13835",
+    "words": 266
+  },
+  "format": 3,
+  "journal_links": [
+    "The political economy of beauty"
+  ],
+  "theorists": [],
+  "themes": [
+    "the idealized dead",
+    "dismantled tombs"
+  ],
+  "fact_check_flags": [],
+  "words": 256
+}

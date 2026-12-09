@@ -1,0 +1,90 @@
+{
+  "lacma_id": 12166,
+  "title": "Reliquary Bust",
+  "confidence": "well-sourced",
+  "prelude": {
+    "paragraphs": [
+      {
+        "image": "main",
+        "text": "Imagine a church in Brabant around 1510, on a feast day. You are a townsperson, and you believe that the saints are not distant. They can hear you, plead for you, heal you. Their bodies were the proof, and some of those bodies are here, in this church. Today the sacristan brings out a young woman’s head, carved and painted, with blue eyes and braided hair, dressed in the brocade of a wealthy lady. You know what is inside, because you have been told: the skull of one of Saint Ursula’s companions, a martyr killed at Cologne. Picture the light from candles moving on the gilding, the smell of wax and incense, the bust carried above the crowd or set on the altar. You might pray to her for a child, a cure, a safe journey. You are not looking at a portrait. You are in the presence of a person who is in heaven and here at once."
+      }
+    ]
+  },
+  "narration": [
+    {
+      "image": "main",
+      "text": "Walk around the bust if the case allows, and look at the top of the head for the hinged lid the note mentions. Then look at the face from the side: the half-open lips, and the hair falling in plaits over the shoulders. The polychrome here is unusually well preserved. Most painted wood from this period has been stripped, repainted or worn back to bare wood."
+    },
+    {
+      "image": "main",
+      "text": "The legend behind it is worth knowing in full, because it is partly a story about reading. Wikipedia’s summary says the earliest evidence of a cult of martyred virgins at Cologne is an inscription from around the year 400. The figure of eleven thousand first appears only in the late ninth century. One suggested explanation is a misreading: the letters XI. M. V., meaning ‘eleven martyred virgins’, read instead as ‘eleven thousand virgins’. Keep that in mind when you remember the fragment inside this lid, with its possible ‘XI’."
+    },
+    {
+      "image": "main",
+      "text": "The Basilica of Saint Ursula in Cologne still holds what are said to be the relics of Ursula and her companions. A seventeenth-century chapel there, the Golden Chamber, has walls lined with bones arranged in patterns and even in the shapes of Latin words. Busts like this one are how those bones travelled, given a face and a costume, out into the churches of Europe."
+    }
+  ],
+  "look_for": [
+    "The hinged lid at the top of the head.",
+    "The brocade pattern on the bodice and how the gold was applied.",
+    "The eyes: painted, not inset glass, and how alive they look from a few feet away."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "kind": "lacma",
+      "lacma_id": 12166,
+      "caption": "Reliquary Bust, Flanders, Brabant, circa 1510 (LACMA)",
+      "paragraph": 0,
+      "short": "the reliquary bust",
+      "why": "The face, hair and costume, close up."
+    }
+  ],
+  "videos": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Saint_Ursula",
+    "https://en.wikipedia.org/wiki/Reliquary",
+    "https://en.wikipedia.org/wiki/Alfred_Gell"
+  ],
+  "hedged": [
+    "Brabant",
+    "Imagine",
+    "Picture"
+  ],
+  "related_in_room": [
+    {
+      "slug": "virgin-on-the-moon",
+      "title": "Virgin and Child Standing upon the Moon",
+      "why": "another carved figure that believers treated as more than an image"
+    }
+  ],
+  "nearby": [],
+  "reflection": {
+    "paragraphs": [
+      {
+        "kind": "eye",
+        "text": "Judge it as a painted surface, not as a carving. The carving is competent: the face is a little generic, the shoulders are blocky. The achievement is in the polychromy: the flesh tones, the blue eyes, the pattern of the bodice. These do the work of making a skull feel like a person. Technical difficulty and aesthetic success line up here, and this is fairly rare."
+      },
+      {
+        "kind": "interpretation",
+        "cite": "https://en.wikipedia.org/wiki/Alfred_Gell",
+        "text": "The anthropologist Alfred Gell, in Art and Agency, published in 1998 after his death, argued that artworks act on people. Through technical virtuosity they can draw out a living-presence response, in which people treat them as if they were persons, entering into relationships with them that trigger love, desire or fear."
+      },
+      {
+        "kind": "analysis",
+        "text": "This guide thinks the reliquary is the strongest case for Gell in this room, and also a test of his theory. Gell’s claim is that virtuosity produces the sense of presence. But here the presence was guaranteed in advance. A believer in 1510 thought there really was a saint’s head inside, whatever the quality of the carving. So what was the painted face for? Probably for the moments in between: for those who saw it daily and needed to keep feeling what they believed. Now the skull is gone, and only the virtuosity is left. When you feel the bust looking back at you, that is Gell’s mechanism working on its own, without the faith that once made it unnecessary."
+      }
+    ]
+  },
+  "theorists": [
+    "Alfred Gell (art as agency; the living-presence response)"
+  ],
+  "themes": [
+    "relics and presence",
+    "a legend born of a misreading"
+  ],
+  "journal_links": [
+    "Religious art and original experience"
+  ],
+  "slug": "reliquary-bust"
+}

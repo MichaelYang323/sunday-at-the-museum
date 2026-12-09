@@ -1,0 +1,14 @@
+{
+  "number": "38",
+  "name": "Oceans",
+  "building": "David Geffen Galleries",
+  "published": true,
+  "intro": "Two of the four prints LACMA owns from Andreas Gursky’s six-part Ocean series (2009–10). Each is roughly eight by eleven feet. LACMA’s images of them are not openly licensed, so this guide has no pictures here: the room itself is the image.",
+  "order": [
+    "gursky-ocean-i",
+    "gursky-ocean-iv"
+  ],
+  "nearby": [],
+  "display_name": "Andreas Gursky: Oceans",
+  "dont_miss": {}
+}

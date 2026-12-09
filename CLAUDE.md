@@ -41,6 +41,9 @@ to `logs/run.md` instead of stopping.
    or present it only as the user's own earlier observation ("on your last visit you noted…").
 3. Select highlights (aim for 8; with limited time, fewer works done fully beats more done halfway).
    Prefer objects with curatorial notes and public-domain images. Put slugs in `gallery.json` `order`.
+   Flag 1–3 **Don't miss** works (`gallery.json` `dont_miss`: `{slug: one-line why}`): LACMA's own
+   emphasis, rarity, or quality that is easy to walk past. Simplest route: write everything in
+   `content/galleries/<n>/authored.json` and run `python3 pipeline/write_drafts.py <n> FILE` (see `docs/schema.md`).
 4. For each artwork, **research lean: a happy medium, not a treatise.** The user is not an art
    historian. LACMA's curatorial note (in `objects.json`) is the backbone and is read verbatim by the
    pipeline. Add **one to three** outside sources, in this order of preference:

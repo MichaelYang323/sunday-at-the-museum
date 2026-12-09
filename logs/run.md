@@ -1,4 +1,49 @@
-# Run log: Gallery 15, "Spanish America at the Center of the World"
+# Run log
+
+## Galleries 38, 57, 58, 78 (2026-12-09), first format-3 run
+
+Generated: 38 "Oceans" (shown as "Andreas Gursky: Oceans", 2 works), 57 "Drawn to Devotion: Piety in Practice"
+(6), 58 "Grandeur in Sacred Spaces" (5), 78 "Stonework from Mesoamerica and the Caribbean Coast" (6).
+Each work: LACMA's curatorial note read verbatim, then Beyond the note (150–300 words), then a Reflection
+(200–330 words). Preludes for 3 works (reliquary bust, Shiva bronze, eccentric flint). Voice: Kokoro af_heart.
+Fact-check: 0 unresolved flags in all 19 works. No narration repeats a 7-word run from its note.
+Don't miss: 57 La Tour, Fontana; 58 Shiva, Buonafede Nativity; 78 eccentric flint, Akan Suutz' vase;
+38 none (only two works, both from one series).
+
+**Data**
+- Gallery 38: LACMA's filter name is "Oceans", not the map name; found from object 155863.
+  Only 2 objects are confirmed on view there (Gursky's Ocean I and IV).
+- Gallery 57: dropped "Virginia da Vezzo, the Artist's Wife, as the Magdalen" (45923); its page lists
+  no gallery (lists: Collections).
+- Pipeline fix: the default nearby-gallery fallback was Gallery 15's neighbors (16, 18) and was applied to
+  every gallery. It is now empty; nearby galleries are added only when asked.
+
+**No open image (shown with a LACMA link instead)**
+- Gursky, Ocean I and Ocean IV (in copyright); Lavinia Fontana, Holy Family with Saint Catherine (157849);
+  Shiva with Uma and Skanda (30048). The guide tells you to look at the real thing instead.
+
+**Sources skipped (not on the network allowlist, or blocked); candidates to approve later**
+- metmuseum.org (Heilbrunn Timeline) returns HTTP 429 to the pipeline, so no Met essays were used.
+- philpapers.org: Nánay, "The Macro and the Micro: Andreas Gursky's Aesthetics" (Ocean prints).
+- journals.ed.ac.uk: Stemp et al. on Maya eccentrics (CC BY) (eccentric flint).
+- bulletin.rijksmuseum.nl: a horse aquamanile article (aquamanile).
+- czasopisma.marszalek.com.pl: on Chola bronzes (Shiva).
+- degruyter.com: Gunti (Chola bronzes).
+  Outside research is therefore mostly Wikipedia, plus LACMA object pages for comparisons in the room.
+- Wikipedia "Indo-Portuguese art" and "K'awiil" pages could not be fetched; the Goa ivory is marked
+  "partly sourced" and avoids claims about who carved it.
+
+**Unverified or contested**
+- Paleotti's Discorso: LACMA's note dates it 1592; Wikipedia gives 1582 (Italian) and 1594 (Latin).
+  The guide states Wikipedia's dates as Wikipedia's.
+- La Tour's other candlelit Magdalens: Wikipedia contradicts itself on which is in Washington and which in
+  New York, so the guide names the cities without assigning them.
+- Akan Suutz' vase: only one outside source (Tikal); marked "partly sourced".
+
+**Fact-check stop list**: added common sentence-opening words (Whether, Keep, Finding, Ignore, Molten,
+Stop, Signed, Does, Spend, Crouch, Usually) that were flagged as unsourced names.
+
+## Gallery 15, "Spanish America at the Center of the World"
 
 Run date: 2026-12-06 (Pacific). Locations verified against collections.lacma.org on 2026-12-06.
 
@@ -136,3 +181,20 @@ reports: `content/galleries/15/reports/`.
 **Deployment**
 - Live at https://michaelyang323.github.io/sunday-at-the-museum/ (public repo
   MichaelYang323/sunday-at-the-museum, `gh-pages` branch). The repo holds only museum content and code.
+
+## Artworks with fewer than 3 supporting images
+- fontana-holy-family: 0 images survived verification
+- goa-ivory-madonna: 2 images survived verification
+- la-tour-magdalen: 1 images survived verification
+- reliquary-bust: 1 images survived verification
+- st-lucy-triptych: 1 images survived verification
+- virgin-on-the-moon: 2 images survived verification
+- buonafede-nativity: 2 images survived verification
+- knight-effigy: 2 images survived verification
+- lion-aquamanile: 1 images survived verification
+- robbia-gabriel: 2 images survived verification
+- shiva-somaskanda: 0 images survived verification
+
+## Fact-check flags (review before trusting)
+- la-tour-magdalen: reflection3:Explaining
+- la-tour-magdalen: reflection3:Knowing

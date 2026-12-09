@@ -1,0 +1,84 @@
+{
+  "lacma_id": 56673,
+  "title": "Crouching Man with Jaguar Features, \"Transformation Figure\"",
+  "confidence": "well-sourced",
+  "narration": [
+    {
+      "image": "main",
+      "text": "It is only about four inches tall, so bend down to its level. Look at the head first: the curve where the note says the human skin has been peeled back, and the feline features underneath. Then look at the eye sockets, empty now but once inlaid with pyrite. Imagine them catching light. Then find the red in the crevices. That is cinnabar, according to LACMA’s record."
+    },
+    {
+      "image": "main",
+      "text": "Wikipedia’s article on Olmec figurines describes the type. Many Olmec figurines combine human and animal features. Most common is the jaguar transformation figurine, with styles ranging from nearly human to almost completely jaguar, and several that seem caught in the middle of the change. They were carved, usually with some skill, from jade, serpentine, greenstone, basalt and other stones."
+    },
+    {
+      "image": "main",
+      "text": "Then look at the pose. The figure crouches, with hands on knees. Ask whether that is a resting position or the moment just before movement. Keep the size in mind too: this is a hand-held object, small enough to carry, keep in a household, or bury. Whatever it meant, it was meant to be close."
+    }
+  ],
+  "look_for": [
+    "The line where the human scalp seems to peel back.",
+    "The empty eye sockets, once inlaid with pyrite.",
+    "Red cinnabar in the crevices."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "kind": "lacma",
+      "lacma_id": 56673,
+      "caption": "Crouching Man with Jaguar Features, “Transformation Figure”, Olmec, 900–400 BCE (LACMA)",
+      "paragraph": 0,
+      "short": "the Olmec transformation figure",
+      "why": "The face and head, larger than you can see them in the case."
+    }
+  ],
+  "videos": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Olmec_figurines",
+    "https://en.wikipedia.org/wiki/Olmec_were-jaguar"
+  ],
+  "hedged": [
+    "Imagine"
+  ],
+  "related_in_room": [
+    {
+      "slug": "kawiil-eccentric-flint",
+      "title": "K'awiil Eccentric Flint",
+      "why": "another small stone object made to carry a supernatural presence"
+    }
+  ],
+  "nearby": [],
+  "reflection": {
+    "paragraphs": [
+      {
+        "kind": "eye",
+        "text": "Serpentine is softer than jade but still hard to carve with stone tools, and it polishes to a waxy surface. Judge the figure by how it handles the transitions between surfaces: polished planes against incised detail, smooth body against the crisp line of the peeled scalp. On a piece this small, the authority comes from proportion rather than size. Compare the mass of the head with the body and notice how that makes it feel monumental."
+      },
+      {
+        "kind": "interpretation",
+        "cite": "https://en.wikipedia.org/wiki/Olmec_figurines",
+        "text": "Scholars do not agree on what these figures show. As Wikipedia’s survey of Olmec figurines reports, some researchers argue that they represent humans wearing animal masks or animal suits, while others think they likely represent shamans in the act of transformation."
+      },
+      {
+        "kind": "interpretation",
+        "cite": "https://en.wikipedia.org/wiki/Olmec_were-jaguar",
+        "text": "The archaeologist Peter Furst suggested that the Olmec were-jaguar image was used in households as a god and by priests or shamans as a spirit helper. In another argument, he proposed that some ‘were-jaguar’ features actually come from a native toad."
+      },
+      {
+        "kind": "analysis",
+        "text": "This guide points out that LACMA’s note takes a side in that debate: no mask, a real transformation. That is a reasonable reading, but it is an interpretation, presented with the confidence of a label. Your journal values knowing which is which. The figure itself cannot settle it. What you can judge is the sculptor’s choice to show a body in the middle of a process, which is hard to do in stone, a material that does not change."
+      }
+    ]
+  },
+  "theorists": [
+    "Peter Furst (were-jaguar as spirit helper; the toad hypothesis)"
+  ],
+  "themes": [
+    "transformation in stone",
+    "labels that take sides"
+  ],
+  "journal_links": [
+    "Religious art and original experience"
+  ],
+  "slug": "olmec-transformation-figure"
+}

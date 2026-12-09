@@ -1,0 +1,20 @@
+{
+  "number": "58",
+  "name": "Grandeur in Sacred Spaces",
+  "building": "David Geffen Galleries",
+  "published": true,
+  "intro": "Objects made for temples, chapels and tombs, from eleventh-century Tamil Nadu to Renaissance Florence and Spain. Five highlights, chosen because each one was made to move, to be moved, or to stand in for someone.",
+  "order": [
+    "shiva-somaskanda",
+    "robbia-gabriel",
+    "knight-effigy",
+    "lion-aquamanile",
+    "buonafede-nativity"
+  ],
+  "nearby": [],
+  "display_name": "Grandeur in Sacred Spaces",
+  "dont_miss": {
+    "shiva-somaskanda": "A Chola-period festival bronze: a god built to leave the temple and be carried through the streets.",
+    "buonafede-nativity": "An eight-foot altarpiece made entirely of glazed clay, shipped in pieces and reassembled."
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "lacma_id": 11935,
+  "title": "The Buonafede Nativity",
+  "confidence": "well-sourced",
+  "narration": [
+    {
+      "image": "main",
+      "text": "Stand back far enough to take in the whole frame first, with its garland of fruit, flowers and wheat. Then step close and look for the joins. LACMA’s note says works like this were made in sections and reassembled on arrival. Finding the seams tells you how the workshop divided the job, and how heavy each piece had to be for a cart or a mule."
+    },
+    {
+      "image": "main",
+      "text": "Wikipedia fills in the Buglioni story. Benedetto Buglioni was born around 1460 and probably trained young in the della Robbia workshop. Giorgio Vasari wrote that he got the secret of glazed earthenware from a woman who came out of Andrea della Robbia’s house. Benedetto served on the commission that met in January 1504 to choose a site for Michelangelo’s David. His relative Santi Buglioni was born in 1494, became his ward and pupil in 1513, and worked with him."
+    },
+    {
+      "image": "robbia",
+      "text": "Then walk to the della Robbia Gabriel and compare. That is the founding workshop at its most refined, half a century earlier: mostly white, with color held back. Here, color covers almost everything, and the scene is crowded with narrative: Joseph, the stable, the shepherds, the landscape. One way to read the difference is as a decline. Another is as a change of purpose: this is an altarpiece meant to tell a story clearly to a congregation, made by a workshop producing at scale."
+    }
+  ],
+  "look_for": [
+    "The seams between sections of the terracotta.",
+    "The wicker basket the Child lies in.",
+    "The coats of arms in the predella below."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "kind": "lacma",
+      "lacma_id": 11935,
+      "caption": "Buglioni workshop, The Buonafede Nativity, circa 1520 (LACMA)",
+      "paragraph": 0,
+      "short": "the Buonafede Nativity",
+      "why": "The whole altarpiece, frame and predella included."
+    },
+    {
+      "id": "robbia",
+      "kind": "lacma",
+      "lacma_id": 12952,
+      "caption": "Andrea della Robbia, The Archangel Gabriel, circa 1465 (LACMA)",
+      "paragraph": 2,
+      "short": "Andrea della Robbia’s Gabriel, for comparison",
+      "why": "In this room: the founding workshop’s restraint, half a century earlier."
+    }
+  ],
+  "videos": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Benedetto_Buglioni",
+    "https://en.wikipedia.org/wiki/Santi_Buglioni",
+    "https://collections.lacma.org/object/12952"
+  ],
+  "hedged": [],
+  "related_in_room": [
+    {
+      "slug": "robbia-gabriel",
+      "title": "The Archangel Gabriel",
+      "why": "the workshop that started it all"
+    }
+  ],
+  "nearby": [],
+  "reflection": {
+    "paragraphs": [
+      {
+        "kind": "eye",
+        "text": "With a work made in sections, judge the whole and the parts separately. The parts include the faces, the sheaves of wheat in the frame, and the brickwork of the stable. Some of these were very likely repeated from molds or patterns; look for any that seem stamped out rather than modeled. The whole is a question of whether the scene reads clearly from where a congregation stood. Notice how the colors are spread: blue sky, green ground, white figures. Ask whether that helps you find the story or flattens it."
+      },
+      {
+        "kind": "fact",
+        "text": "LACMA’s note says the predella shows the patron’s saints, Leonard and Benedict, and his coats of arms. Abbot Leonardo di Giovanni Buonafede is documented as commissioning several glazed terracottas from the Buglioni workshop."
+      },
+      {
+        "kind": "analysis",
+        "text": "This guide thinks the story of the ‘secret’ matters more than it seems. Vasari tells it as gossip: a woman from the della Robbia house leaking a technique. But it shows that, in this world, a glaze recipe was a commercial asset, guarded like a trade secret, and that the prestige of the della Robbia name rested partly on a monopoly that leaked. Your journal asks who receives intellectual credit. Here the credit went to the family that invented the method. The unnamed woman who carried it out of the house got none, and the workshop that spread it got less. Meanwhile, the competition made glazed altarpieces cheap enough for an abbot to order several."
+      }
+    ]
+  },
+  "theorists": [],
+  "themes": [
+    "trade secrets and workshops",
+    "made in sections, shipped and reassembled"
+  ],
+  "journal_links": [
+    "The political economy of beauty (who receives intellectual credit)"
+  ],
+  "slug": "buonafede-nativity"
+}

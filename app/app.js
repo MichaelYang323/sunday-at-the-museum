@@ -27,7 +27,7 @@
   function tile(a) {
     const seen = visited()[a.slug] ? ' visited' : '';
     return `<a class="tile" href="#/a/${a.slug}"><div class="ph">${a.thumb ? `<img loading="lazy" src="${a.thumb}" alt="">` : ''}</div>
-      <div class="t${seen}">${esc(a.title)}</div><div class="m">${esc(a.maker || '')}${a.date ? ' · ' + esc(a.date) : ''}
+      <div class="t${seen}">${a.dont_miss ? '<span class="star" title="Don’t miss">★</span> ' : ''}${esc(a.title)}</div><div class="m">${esc(a.maker || '')}${a.date ? ' · ' + esc(a.date) : ''}
       ${a.confidence === 'lightly sourced' ? ' <span class="badge">lightly sourced</span>' : ''}</div></a>`;
   }
 
@@ -93,6 +93,11 @@
       `<p class="para" data-i="${i}">${p.kind ? `<span class="kind">${esc(KIND[p.kind] || p.kind)}</span>` : ''}${esc(p.text)}${p.cite ? ` <a class="cite" href="${esc(p.cite)}" rel="noopener">source</a>` : ''}</p>`).join('')}</div>`;
   }
 
+  function noteMeta(n) {
+    const by = [n.author, n.year].filter(Boolean).join(', ');
+    return `${by ? `<p class="note">— ${esc(by)}</p>` : ''}${(n.further_reading || []).length ? `<p class="note">Further reading: ${n.further_reading.map(esc).join(' ')}</p>` : ''}`;
+  }
+
   async function artwork(slug) {
     const d = await index();
     let art;
@@ -100,6 +105,8 @@
     const v = visited(); v[slug] = new Date().toISOString(); store.set('visited', v);
     const bm = bookmarks().includes(slug);
     const L = art.lacma;
+    const gEntry = (d.galleries.find(x => x.number === String(art.gallery)) || { artworks: [] }).artworks.find(x => x.slug === slug);
+    const dm = gEntry && gEntry.dont_miss;
     const tracks = tracksOf(art);
     const total = tracks.reduce((s, t) => s + (t.duration || 0), 0);
     const byId = id => art.images.find(i => i.id === id);
@@ -113,7 +120,9 @@
       <p class="kicker">Gallery ${esc(art.gallery)}${art.confidence === 'lightly sourced' ? ' · <span class="badge">lightly sourced</span>' : ''}</p>
       <h1>${esc(art.title)}</h1>
       <p class="sub">${esc(L.artist || '')}${L.date ? ' · ' + esc(L.date) : ''}</p>
-      <figure class="hero"><img id="hero" src="${esc(first ? first.src : '')}" alt="${esc(first ? first.caption : '')}">
+      ${dm ? `<p class="dontmiss"><strong>★ Don’t miss.</strong> ${esc(dm)}</p>` : ''}
+      ${first ? '' : `<p class="noimg">No openly licensed image of this work, so look at it in the gallery, or <a href="${esc(L.collection_url || '')}" rel="noopener">see it on LACMA’s site</a>.</p>`}
+      <figure class="hero"${first ? '' : ' hidden'}><img id="hero" src="${esc(first ? first.src : '')}" alt="${esc(first ? first.caption : '')}">
         <figcaption class="cap" id="cap"></figcaption></figure>
       <div class="actions">
         <button class="btn primary" id="listen">▶ Play all${total ? ' · ' + fmt(total) : ''}</button>
@@ -121,7 +130,7 @@
       </div>
       ${tracks.length > 1 ? `<nav class="modnav">${tracks.map(t => `<a href="#m-${t.id}" data-jump="${t.id}">${esc(t.label)}</a>`).join(' · ')}${art.images.length ? ' · <a href="#m-more" data-jump="more">See more</a>' : ''}</nav>` : ''}
       ${art.prelude ? head('prelude', 'Step back in time', 'An imaginative reconstruction of the object’s original world, built from the sources below. The details are typical of the time, not a record of any one person.') + transcript(art, 'prelude') : ''}
-      ${art.curator_note ? head('note', 'Curators’ note', `Written by LACMA’s curators, unchanged. <a href="${esc(art.curator_note.url || L.collection_url || '')}" rel="noopener">View on LACMA</a>`) + transcript(art, 'note') : ''}
+      ${art.curator_note ? head('note', 'Curators’ note', `Written by LACMA’s curators, unchanged. <a href="${esc(art.curator_note.url || L.collection_url || '')}" rel="noopener">View on LACMA</a>`) + transcript(art, 'note') + noteMeta(art.curator_note) : ''}
       ${art.curator_note ? head('narration', 'Beyond the note', 'What other sources add, and where to look.') : head('narration', 'Narration')}${transcript(art, 'narration')}
       ${art.reflection ? head('reflection', 'Reflection', 'Labels mark what is documented, what scholars argue, and what is this guide’s own analysis.') + transcript(art, 'reflection') : ''}
       <h2 id="m-more">See more</h2>

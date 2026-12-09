@@ -1,0 +1,74 @@
+{
+  "lacma_id": 27101,
+  "title": "Triptych of Madonna and Child with Angels; Donor and His Patron Saint Peter Martyr; and Saint Jerome and His Lion",
+  "confidence": "well-sourced",
+  "narration": [
+    {
+      "image": "main",
+      "text": "The note gives you the date clue. Go and test it yourself. Look through the windows behind the angels and find the towers of Bruges in the distance. The Belfry still stands in the city’s market square. Wikipedia’s history of it says its octagonal upper stage was added between 1483 and 1487. So the question to ask of the painted tower is simple: does it have that top yet? This is how art historians date this painter’s work. According to Wikipedia, many of his pictures show the Bruges skyline, and they can be dated by how far the belfry’s construction had gone."
+    },
+    {
+      "image": "main",
+      "text": "The painter has no name. His working name comes from an altarpiece of 1480 in the church of Saint James in Bruges, and some twenty-five to thirty-five paintings have been attributed to him. He was certainly influenced by Hans Memling. Wikipedia also lists his signature habits: pomegranate motifs, and women with oval faces and large eyelids. Check the Virgin’s face against that description."
+    },
+    {
+      "image": "main",
+      "text": "Then look at the floor and the textiles. The cloth hanging behind the Virgin, the tiled floor running into depth, and the carpet are where a Bruges painter showed what oil paint could do. Finally, find the lion at Jerome’s feet, and compare its realism with the people. He clearly worked from a pattern, not from life."
+    }
+  ],
+  "look_for": [
+    "The Belfry in the distant skyline: is the octagonal top there?",
+    "The donor’s hands and face beside the saints: is he painted with the same care?",
+    "Jerome’s lion: how convincing is it next to the human figures?"
+  ],
+  "images": [
+    {
+      "id": "main",
+      "kind": "lacma",
+      "lacma_id": 27101,
+      "caption": "Master of the St. Lucy Legend, Triptych of Madonna and Child with Angels, Donor and Saints, before 1483 (LACMA)",
+      "paragraph": 0,
+      "short": "the St. Lucy Master’s triptych",
+      "why": "All three panels, so you can find the Bruges skyline and the donor."
+    }
+  ],
+  "videos": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Master_of_the_Legend_of_Saint_Lucy",
+    "https://en.wikipedia.org/wiki/Belfry_of_Bruges"
+  ],
+  "hedged": [],
+  "related_in_room": [
+    {
+      "slug": "virgin-on-the-moon",
+      "title": "Virgin and Child Standing upon the Moon",
+      "why": "made in the same decades for the same kind of altar, but carved rather than painted"
+    }
+  ],
+  "nearby": [],
+  "reflection": {
+    "paragraphs": [
+      {
+        "kind": "fact",
+        "text": "The donor here paid for his own salvation insurance. LACMA’s note says the triptych helped solicit prayers for him in perpetuity after death. That made it a financial arrangement as much as an aesthetic one, and the painter priced and organized his work around it: a recognizable patron, a recognizable city, recognizable saints."
+      },
+      {
+        "kind": "eye",
+        "text": "Judge the work by what a Bruges workshop sold, which was finish. Look at the folds of the Virgin’s red mantle. Look at how the floor tiles shrink toward the back. Look at the reflections, if you can find them. This is a painter at the second rank of a great tradition, and that is useful to see. His faces are a bit standard and his lion is a bit absurd. But his surfaces are superb, because the city’s whole market for devotional pictures expected them to be."
+      },
+      {
+        "kind": "analysis",
+        "text": "Here is a thread from your journal: who commissions art, who makes it, and who receives the credit. All three answers show here at once. The commissioner kneels inside the picture, in the company of saints. The maker is anonymous; we know him only by a nickname taken from another work. And the credit has gone, in a sense, to the city. Five centuries later the most precise piece of information in the painting is the height of a municipal tower. The donor bought eternal remembrance, but nobody knows his name, while the building he could see from his window dates the picture to within a few years. That is a strange outcome, and an honest one about what pictures preserve."
+      }
+    ]
+  },
+  "theorists": [],
+  "themes": [
+    "dating by architecture",
+    "anonymous makers and named patrons"
+  ],
+  "journal_links": [
+    "The political economy of beauty (who commissions, who receives credit)"
+  ],
+  "slug": "st-lucy-triptych"
+}

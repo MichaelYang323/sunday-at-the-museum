@@ -1,0 +1,74 @@
+{
+  "lacma_id": 70565,
+  "title": "Metate with Bird Head",
+  "confidence": "well-sourced",
+  "narration": [
+    {
+      "image": "main",
+      "text": "Crouch to the level of the grinding surface, then look along it. You are checking for wear. A tool used for years would show a hollow or a polish in the middle; a ceremonial object would show little or none. Then walk to the bird-head end and look at how the head sits relative to the body. Then look at the legs. This is basalt, a hard volcanic stone, carved with stone tools."
+    },
+    {
+      "image": "main",
+      "text": "Wikipedia’s article on metates gives the Costa Rican tradition its own section. It calls carved volcanic-stone ceremonial metates one of the most unusual and complex traditions of pre-Columbian Costa Rica. Some examples show wear and others none, and these seem to have been made specifically as burial goods. Some may have been thrones rather than metates. Effigy-headed metates, with an animal’s head at one end and the grinding plate as its body, usually show a jaguar, a crocodile or a bird. The most complex type is called the flying-panel metate."
+    },
+    {
+      "image": "main",
+      "text": "Wikipedia also notes that metates are still used in parts of rural Mexico, where women grind corn for tortillas on them. So the form is older than any museum and still in use today. This object turns the most ordinary tool in a household into something worth a funeral or a throne."
+    }
+  ],
+  "look_for": [
+    "Wear on the grinding surface, or the lack of it.",
+    "The bird head: how it joins the body of the stone.",
+    "The decorated border around the grinding plate."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "kind": "lacma",
+      "lacma_id": 70565,
+      "caption": "Metate with Bird Head, Costa Rica, Nicoya Peninsula, 300–700 CE (LACMA)",
+      "paragraph": 0,
+      "short": "the Nicoya metate with a bird head",
+      "why": "The whole metate in profile: head, legs and grinding plate."
+    }
+  ],
+  "videos": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Metate"
+  ],
+  "hedged": [],
+  "related_in_room": [
+    {
+      "slug": "kawiil-eccentric-flint",
+      "title": "K'awiil Eccentric Flint",
+      "why": "another tool shape made into something that could no longer be used as a tool"
+    }
+  ],
+  "nearby": [],
+  "reflection": {
+    "paragraphs": [
+      {
+        "kind": "eye",
+        "text": "Basalt is hard, dense and unforgiving, and everything here was cut and ground with stone. Judge the metate by the thinness of what the carver dared to leave: the legs, the border, the bird’s neck. Every thin part took a long time to make and could break. Compare the elaboration with that of a working tool, which needs only to be flat and heavy. All the extra work is a statement about something besides grinding."
+      },
+      {
+        "kind": "fact",
+        "text": "LACMA’s note says scholars have suggested that such metates may have served as ritual tables or as stools, that is, as thrones for elite persons during ceremonies."
+      },
+      {
+        "kind": "analysis",
+        "text": "This guide sees in the metate a sharp version of the art-versus-craft question your journal keeps asking, with a twist. Usually we ask whether a craft object deserves to be called art. Here a society seems to have asked a different question: how do you turn a craft tool into a sign of power? Its answer was to keep the tool’s shape and make it unusable through elaboration. The power comes from the reference to grinding: from maize, from work, and from the women who did that work. Whether that honors the labor or takes it over is worth asking. A throne shaped like a kitchen tool says that power rests on food. It does not say who ground the corn."
+      }
+    ]
+  },
+  "theorists": [],
+  "themes": [
+    "tool turned throne",
+    "labor behind power"
+  ],
+  "journal_links": [
+    "Art versus craft",
+    "The political economy of beauty"
+  ],
+  "slug": "nicoya-metate"
+}

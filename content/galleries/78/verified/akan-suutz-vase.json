@@ -1,0 +1,120 @@
+{
+  "slug": "akan-suutz-vase",
+  "gallery": "78",
+  "title": "Image of K'awiil Chan K'inich, Holy Lord of Dos Pilas",
+  "lacma": {
+    "lacma_id": 140747,
+    "collection_url": "https://collections.lacma.org/object/140747",
+    "artist": "Akan Suutz'",
+    "artist_bio": "Maya (Ik'a, now Motul de San José, Guatemala), active 8th century",
+    "title": "Image of K'awiil Chan K'inich, Holy Lord of Dos Pilas",
+    "place_made": "Guatemala, Petén, Motul de San José or vicinity",
+    "date": "741–761 CE",
+    "medium": "Engobe-painted earthenware with postfire pigment",
+    "dimensions": "Height:  7 1/8 in. (18.1 cm); Diameter:  5 1/8 in. (13.02 cm)",
+    "credit_line": "Purchased with funds provided by Camilla Chandler Frost",
+    "accession_number": "M.2010.115.12",
+    "classification": "Ceramics",
+    "on_view_building": "David Geffen Galleries",
+    "on_view_gallery": "Stonework from Mesoamerica and the Caribbean Coast",
+    "location_verified": "2026-12-09"
+  },
+  "confidence": "partly-sourced",
+  "narration": [
+    {
+      "text": "Walk around the vase to read the scene as a continuous band. Find the young lord on his pink throne, then the artist facing him with a brush tucked in his headwrap, then the attendant with flowers. Then look for the signature by the lord’s headdress. Stop on the colors: the purples, pinks and oranges the note credits to the Ik’ workshops. Compare them with the reds and blacks you may expect from Maya pottery.",
+      "image": "main"
+    },
+    {
+      "text": "The history behind the names comes from Wikipedia’s account of Tikal. In 629, Tikal founded Dos Pilas, some 110 kilometers to the southwest, as a military outpost to control trade on the Pasión River. A four-year-old prince was put on its throne in 635. The note says the lord shown here came from either Dos Pilas or Tikal. Either way, he belongs to a dynasty that began as an offshoot of a greater one.",
+      "image": "main"
+    },
+    {
+      "text": "Then go back to the painter in the scene. Signed Maya vases are rare, and this one does something rarer still: it puts an artist in the picture, sitting face to face with the lord, sharing the meal. Look at how the painter rendered himself, or a fellow artist, compared with the lord: the size of the figure, his position, his ornaments.",
+      "image": "main"
+    }
+  ],
+  "look_for": [
+    "The signature to the right of the lord’s headdress.",
+    "The paintbrush in the artist’s headwrap.",
+    "The pinks and purples of the Ik’ palette."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "src": "media/78/akan-suutz-vase/1.jpg",
+      "thumb": "media/78/akan-suutz-vase/1-thumb.jpg",
+      "caption": "Akan Suutz’, Image of K’awiil Chan K’inich, Holy Lord of Dos Pilas, 741–761 CE (LACMA)",
+      "short": "Akan Suutz’s painted vase",
+      "why": "The lord on his throne and the artist facing him.",
+      "paragraph": 0,
+      "remote_url": "https://collections-images.lacma.org/images/140747/140747-1-desktop.jpg",
+      "source_url": "https://collections.lacma.org/object/140747",
+      "license": "Public domain (LACMA open access)",
+      "license_url": null,
+      "attribution": "Museum Associates/LACMA, www.lacma.org"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Tikal",
+      "title": "Tikal - Wikipedia",
+      "fetched": "2026-12-09"
+    }
+  ],
+  "related_in_room": [
+    {
+      "slug": "ancestors-stone",
+      "title": "An Ancestor's Stone",
+      "why": "an earlier Maya object that may also name the Tikal lineage"
+    }
+  ],
+  "nearby": [],
+  "prelude": null,
+  "reflection": {
+    "paragraphs": [
+      {
+        "text": "A painted vase is a curved field, viewed a little at a time as it turns. Judge how the painter handled that. Does the scene still read when you see only a third of it? Are the figures spaced so that each one fills its own view? Then look at the line. A slip-painted line on a vessel cannot be corrected, so its confidence, as with the flint, is a direct record of skill.",
+        "kind": "eye"
+      },
+      {
+        "text": "The note gives the date as 741 to 761 CE and says that where the vase was made is disputed. It is either from an Ik’-affiliated workshop or by someone who knew the Ik’ style intimately.",
+        "kind": "fact"
+      },
+      {
+        "text": "This guide takes this vase as a direct answer to one of your journal’s standing questions: who receives intellectual credit? In most of the museum, ancient makers are anonymous, and credit has gone to patrons, dynasties and cultures. Here a painter wrote his own name and painted an artist into the scene beside a holy lord, eating with him. That does not mean Maya artists in general had high status. But it does show that this painter, in this workshop, claimed authorship with the same means the lords used to claim power: an image and a name. When you speak of the ‘Ik’ style’, remember that at least one person in it insisted on being someone in particular.",
+        "kind": "analysis"
+      }
+    ],
+    "words": 228
+  },
+  "listening": null,
+  "curator_note": {
+    "paragraphs": [
+      {
+        "text": "This drinking vase exemplifies the sophisticated polychrome ceramic tradition of the Ik’ polity, a Classic Maya political center likely based at the site of Motul de San José, Guatemala. The interrelated workshops that produced Ik’-style pottery developed a vibrant palette of purples, pinks, reds, and oranges to paint historic events and people with striking realism and depth. Though there is debate regarding where this vessel was produced, its style fits squarely within the Ik’ tradition. It was either made in an affiliated workshop or by an artist intimately familiar with its aesthetic program and techniques."
+      },
+      {
+        "text": "The vase depicts a coming-of-age ceremony held in honor of K’awiil Chan K’inich, a young lord of either Dos Pilas or Tikal. He sits cross-legged atop a pink throne, bedecked in a headdress of verdant quetzal feathers, his neck and limbs laden with jade jewelry. An artist, adorned with a Spondylus shell palette pendant and a paintbrush in his headwrap, sits facing the young lord; another attendant, bouquet of flowers in hand, stands behind the artist. The three figures share a banquet of food and drink. To the right of the lord’s headdress, a rare artist signature names Akan Suutz’ as the painter of the scene."
+      }
+    ],
+    "author": "Alyce de Carteret",
+    "year": "2024",
+    "further_reading": [],
+    "source": "LACMA curatorial note",
+    "url": "https://collections.lacma.org/object/140747",
+    "words": 201
+  },
+  "format": 3,
+  "journal_links": [
+    "The political economy of beauty (who receives intellectual credit)"
+  ],
+  "theorists": [],
+  "themes": [
+    "the signed vase",
+    "artists in the picture"
+  ],
+  "fact_check_flags": [],
+  "words": 211
+}

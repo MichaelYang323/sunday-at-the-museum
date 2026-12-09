@@ -149,7 +149,8 @@ def label(mod, art):
 def track_segments(mod, art):
     segs = []
     if mod == "note":
-        segs.append(("text", f"{art['title']}. The curators’ note, from LACMA."))
+        by = art["curator_note"].get("author")
+        segs.append(("text", f"{art['title']}. The curators’ note, from LACMA" + (f", by {by}." if by else ".")))
         paras = art["curator_note"]["paragraphs"]
     elif mod == "narration":
         segs.append(("text", "Beyond the note." if art.get("curator_note") else f"{art['title']}."))

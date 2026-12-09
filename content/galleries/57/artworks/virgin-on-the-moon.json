@@ -1,0 +1,85 @@
+{
+  "lacma_id": 14401,
+  "title": "Virgin and Child Standing upon the Moon",
+  "confidence": "well-sourced",
+  "narration": [
+    {
+      "image": "main",
+      "text": "Start at the bottom, with the moon. Revelation 12:1 describes ‘a woman clothed with the sun, and the moon under her feet, and upon her head a crown of twelve stars.’ This carver has turned the crescent into a face, a woman in a wimple, so the Virgin is standing on a person. Then let your eye climb up the drapery. Notice how the folds break into deep, sharp-edged hollows, rather than hanging smoothly."
+    },
+    {
+      "image": "main",
+      "text": "The note says the flattened back shows this figure once stood in a larger altarpiece. It also says such altarpieces fell victim to iconoclasm during the Reformation. To get a sense of scale, read Wikipedia’s account of the Beeldenstorm, the ‘storm against images’. In the outbreaks of 1566 in the Low Countries, Calvinist crowds destroyed Catholic art and church fittings, often in unofficial or mob actions. Socially prominent laymen often took the lead. Many sculptures that survive, like this one, survive as fragments: pieces taken out of the setting that gave them meaning."
+    },
+    {
+      "image": "goa",
+      "text": "Then walk to the small Goan ivory in this room, the Enthroned Madonna. It also has a crescent moon under the Virgin’s feet, about two centuries later and on the other side of the world. LACMA’s two notes read those moons differently. Here, the moon marks the woman of the Apocalypse and the Queen of Heaven; on the ivory it is an ancient symbol of chastity. Same sign, two readings, both from the same museum."
+    }
+  ],
+  "look_for": [
+    "The face in the crescent moon at the bottom.",
+    "The goldfinch on the Child’s hand.",
+    "Deep cuts in the drapery: how much linden wood the carver removed to make the folds catch shadow."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "kind": "lacma",
+      "lacma_id": 14401,
+      "caption": "Virgin and Child Standing upon the Moon, Germany, Upper Rhine, circa 1480–1500 (LACMA)",
+      "paragraph": 0,
+      "short": "the Virgin standing upon the moon",
+      "why": "The full figure, from the moon face to the veil."
+    },
+    {
+      "id": "goa",
+      "kind": "lacma",
+      "lacma_id": 59564,
+      "caption": "Enthroned Madonna and Christ Child, India, Goa, circa 1700 (LACMA)",
+      "paragraph": 2,
+      "short": "the Goan ivory Madonna, with her own crescent moon",
+      "why": "In this room: the same symbol under the Virgin’s feet, carved in ivory two centuries later."
+    }
+  ],
+  "videos": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Woman_of_the_Apocalypse",
+    "https://en.wikipedia.org/wiki/Beeldenstorm",
+    "https://collections.lacma.org/object/59564"
+  ],
+  "hedged": [],
+  "related_in_room": [
+    {
+      "slug": "goa-ivory-madonna",
+      "title": "Enthroned Madonna and Christ Child (Virgin in Majesty)",
+      "why": "two moons, two readings"
+    }
+  ],
+  "nearby": [],
+  "reflection": {
+    "paragraphs": [
+      {
+        "kind": "eye",
+        "text": "The drapery is the test. Linden is a soft, even-grained wood, which allows deep undercutting, and the carver has used it to make the cloth behave independently of the body underneath. Ask whether that independence helps the figure or overwhelms it. Below the waist, the folds are almost abstract: a cascade of ridges with little to do with legs. This is technical bravura, and it is also a style, the exuberance LACMA calls a hallmark of Southern German sculpture."
+      },
+      {
+        "kind": "fact",
+        "text": "The figure was carved to be seen from the front, as one part of a larger ensemble, and the note says such altarpieces had wings that were opened and closed at different times of the liturgical year. So for much of the year, it may have been hidden."
+      },
+      {
+        "kind": "analysis",
+        "text": "This guide’s point: a museum shows you this object in exactly the way it was never meant to be seen. It stands alone, permanently visible, and lit evenly from above, and you can walk partway around it to see the hollow back. Each of those facts undoes something in the original design. You might expect this to ruin the object, but it reveals something too. Freed from the altarpiece, the drapery reads as pure invention, a sculptor’s abstraction. Here is a link to your journal’s question about artists working within prescribed religious iconography. The pose and symbols were set; the folds were where this carver got to think. You can see a mind at work most clearly in the part the theology did not require."
+      }
+    ]
+  },
+  "theorists": [],
+  "themes": [
+    "iconoclasm and the fragment",
+    "freedom inside prescribed iconography"
+  ],
+  "journal_links": [
+    "Artistic innovation and its constraints",
+    "Abstraction outside Western modernism (drapery as invention)"
+  ],
+  "slug": "virgin-on-the-moon"
+}

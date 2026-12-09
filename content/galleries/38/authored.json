@@ -1,0 +1,72 @@
+{
+  "gallery": {
+    "display_name": "Andreas Gursky: Oceans",
+    "intro": "Two of the four prints LACMA owns from Andreas Gursky’s six-part Ocean series (2009–10). Each is roughly eight by eleven feet. LACMA’s images of them are not openly licensed, so this guide has no pictures here: the room itself is the image.",
+    "dont_miss": {}
+  },
+  "artworks": {
+    "gursky-ocean-i": {
+      "lacma_id": 155863,
+      "title": "Ocean I",
+      "confidence": "well-sourced",
+      "narration": [
+        {"text": "The note tells you how these pictures began. Here is how to look at them. Start far back, at least ten paces, and let Ocean I read as a map: water and land as large shapes, the way the inflight screen showed them. Then walk slowly forward until the print fills your field of view. Gursky makes his prints at the scale of a wall, and LACMA’s record gives this one, framed, as more than eight by eleven feet, so the picture changes as you approach. Notice where the dark water stops being a flat color and starts to have texture, and ask whether the edges where land meets sea look photographed or drawn."},
+        {"text": "This is not his first river or sea. His photograph Rhein II, of 1999, shows a straight stretch of the Rhine that reads at once as a landscape and as horizontal bands of color. In 2011 it sold at Christie’s for $4,338,500, at the time the highest price ever paid at auction for a photograph. The Ocean series pushes the same double reading further, from a river outside Düsseldorf to whole oceans seen from above, made from satellite photographs and pictures gathered online."},
+        {"text": "One more thing to hold as you look. Before the 1990s, Gursky did not alter his images digitally. Since then he has relied on computers to edit and combine them. The question this room asks is what kind of truth a photograph has once it no longer comes from a single moment."}
+      ],
+      "look_for": [
+        "The point, as you walk toward the print, where the water stops being flat color and gains texture.",
+        "The edges where land meets water: do they look photographed or drawn?",
+        "How the black of the ocean compares with the black of the room around the frame."
+      ],
+      "images": [],
+      "videos": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andreas_Gursky",
+        "https://en.wikipedia.org/wiki/Kendall_Walton",
+        "https://en.wikipedia.org/wiki/D%C3%BCsseldorf_School_of_Photography"
+      ],
+      "hedged": ["Ansel", "Adams"],
+      "related_in_room": [{"slug": "gursky-ocean-iv", "title": "Ocean IV", "why": "the same series and method, a different ocean"}],
+      "nearby": [],
+      "reflection": {"paragraphs": [
+        {"kind": "eye", "text": "How do you judge a picture like this? Not by the usual signs of a photographer’s skill, such as the decisive moment, the perfect exposure, the lucky light. Judge the joins. In a composite, the craft is in transitions you cannot find: water that thickens into shallows without a seam, a coastline whose detail stays consistent across the whole print. The technical difficulty is real, and so is the expense of printing a dye coupler photograph at this size. But neither of those is the same as aesthetic achievement. Ask whether the scale gives you something a smaller print could not."},
+        {"kind": "interpretation", "cite": "https://en.wikipedia.org/wiki/Kendall_Walton", "text": "The philosopher Kendall Walton argued that photographs are transparent. We see the world through them, he wrote, much as we see through a telescope or a mirror; looking at a photograph of someone, you really do see that person, at the moment the picture was taken."},
+        {"kind": "analysis", "text": "Ocean I is a test of that claim, and this is this guide’s own reading. Through what, exactly, are you seeing? Not one ocean on one day: LACMA’s note says these are not documentary images of specific bodies of water. You are seeing satellite views, other people’s pictures, and Gursky’s decisions, fused. That bears directly on the question in your journal about Ansel Adams, whether a photographer discovers beauty or constructs it. Gursky has chosen construction, and the price is transparency. You no longer look through this picture; you look at it, the way you look at a painting. Whether that makes it more of an artwork or less of a photograph is the argument to have standing in front of it."}
+      ]},
+      "theorists": ["Kendall Walton (photographic transparency)"],
+      "themes": ["discovery versus construction in photography", "scale and the moving viewer"],
+      "journal_links": ["Photography versus painting (Ansel Adams)"]
+    },
+    "gursky-ocean-iv": {
+      "lacma_id": 155806,
+      "title": "Ocean IV",
+      "confidence": "well-sourced",
+      "narration": [
+        {"text": "You have just heard the same note as for Ocean I, so use Ocean IV for a different exercise: compare. Stand between the two prints and look from one to the other. They were made by the same method, from the same kinds of material, in the same years. What differs is the arrangement of land and water and the distribution of dark and light. Notice which one your eye settles into and which one keeps it moving. That difference is composition, and it is entirely Gursky’s, because nothing in these pictures is where a camera happened to find it."},
+        {"text": "LACMA’s note sets the oceans against Gursky’s better-known subjects: retail stores, offices, stock exchanges. Wikipedia’s summary of his work describes him as drawn to large, anonymous, man-made spaces, the crowds, consumer goods, and infrastructure of global capitalism, rendered as an all-over, hyper-detailed image field. Keep that in mind here. The oceans look like the opposite subject, nature without people. But they began on a long-haul flight, in an airline’s map of a route between two global hubs, Dubai and Melbourne. The view is the view of globalization from its own seat."}
+      ],
+      "look_for": [
+        "Which of the two prints holds your eye still, and which keeps it moving.",
+        "How much of the picture is water, and whether that proportion feels chosen."
+      ],
+      "images": [],
+      "videos": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andreas_Gursky",
+        "https://en.wikipedia.org/wiki/D%C3%BCsseldorf_School_of_Photography"
+      ],
+      "hedged": [],
+      "related_in_room": [{"slug": "gursky-ocean-i", "title": "Ocean I", "why": "the same series and method, a different ocean"}],
+      "nearby": [],
+      "reflection": {"paragraphs": [
+        {"kind": "fact", "text": "Gursky trained in Düsseldorf with Bernd Becher. The Düsseldorf school that grew from the Bechers’ class is known for large-format prints, serial typologies, and a detached documentary style. LACMA’s note says his color, digital manipulation, and montage set him apart from his teachers."},
+        {"kind": "interpretation", "cite": "https://en.wikipedia.org/wiki/Andreas_Gursky", "text": "Not every critic is persuaded. Writing in The New Yorker, Peter Schjeldahl called pictures like these vast, splashy, entertaining, and literally unbelievable. It is worth taking the last word seriously rather than as an insult: a photograph you cannot believe is a photograph that has stopped asking for belief."},
+        {"kind": "analysis", "text": "Here is a challenge from your own journal, offered as this guide’s analysis. You have written that economic inequality distributes the quality of the sensory world unequally. The ocean is about the most shared sight there is. Yet this view of it was born in a long-haul cabin, and Gursky’s prints are among the most expensive photographs on the market. The picture turns a common good into a rare object. Is that a critique of globalization, or one of its luxury products? Gursky does not say, and the picture is better for not saying. Before you leave, step back to the doorway and decide which you are looking at: the sea, or the price of seeing it this way."}
+      ]},
+      "theorists": [],
+      "themes": ["globalization seen from above", "composition without a found subject", "the price of a shared sight"],
+      "journal_links": ["Political economy of beauty: inequality and the sensory world"]
+    }
+  }
+}

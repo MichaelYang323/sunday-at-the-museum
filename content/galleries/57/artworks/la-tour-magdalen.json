@@ -1,0 +1,79 @@
+{
+  "lacma_id": 30854,
+  "title": "The Magdalen with the Smoking Flame",
+  "confidence": "well-sourced",
+  "narration": [
+    {
+      "image": "main",
+      "text": "Stand back first, far enough that the room’s light competes with the painting’s. Almost everything in it is brown and black, so the picture works by a handful of lit edges: the brow, the shoulder and blouse, the hand on the skull, the rim of the glass lamp. Wikipedia’s account of La Tour calls this tenebrism, the hard contrast of light and shadow he learned from Caravaggio’s example, and says he made it into something quieter and entirely his own: mystery, grandeur and silence rather than violence."
+    },
+    {
+      "image": "main",
+      "text": "Now step close and look at the flame itself. A thin plume of dark smoke rises from it, which is where the painting’s title comes from. Then find the hand under the chin, and notice that her face is turned away into profile and half shadow. You are not invited to read her expression. You are invited to look where she looks."
+    },
+    {
+      "image": "main",
+      "text": "Two facts make this picture more interesting. First, it has a twin. There are two versions, this one and one in the Louvre, and they differ in small things, such as the books on the table and the shape of the flame. At least two other La Tour paintings of the Magdalene by candlelight survive, one in Washington and one in New York, so this was a subject he returned to and adjusted. Second, these quiet pictures were painted in a loud decade. In the 1630s, during the Thirty Years War, La Tour spent time in Paris working for Cardinal Richelieu and painted for Louis XIII, who named him painter-in-ordinary to the king."
+    }
+  ],
+  "look_for": [
+    "The plume of smoke above the flame, and how far up the canvas it goes before it disappears.",
+    "Light passing through the glass lamp: where it is brightest and where the glass itself is visible.",
+    "Her bare feet at the lower right, almost lost in the dark."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "kind": "lacma",
+      "lacma_id": 30854,
+      "caption": "Georges de La Tour, The Magdalen with the Smoking Flame, circa 1635–37 (LACMA)",
+      "paragraph": 0,
+      "short": "La Tour’s Magdalen with the Smoking Flame",
+      "why": "The whole painting, for finding the smoke, the lamp and the hand on the skull."
+    }
+  ],
+  "videos": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Magdalene_with_the_Smoking_Flame",
+    "https://en.wikipedia.org/wiki/Georges_de_La_Tour",
+    "https://en.wikipedia.org/wiki/Ernst_Gombrich"
+  ],
+  "hedged": [],
+  "related_in_room": [
+    {
+      "slug": "fontana-holy-family",
+      "title": "The Holy Family with Saint Catherine of Alexandria",
+      "why": "another devotional picture built for clarity, with a very different idea of what clarity means"
+    }
+  ],
+  "nearby": [],
+  "reflection": {
+    "paragraphs": [
+      {
+        "kind": "eye",
+        "text": "How do you judge a candlelight painting? Not by the flame, which is the easy part. Judge the edges that the flame does not reach. La Tour has to decide, inch by inch, where a form dissolves into the dark and where it must survive: the curve of the shoulder, the back of the hand, the skull’s dome. Too much edge and the darkness turns into a flat black backdrop; too little and the figure falls apart. Notice too how little modeling the face gets. Most of the effort went elsewhere."
+      },
+      {
+        "kind": "interpretation",
+        "cite": "https://en.wikipedia.org/wiki/Ernst_Gombrich",
+        "text": "Ernst Gombrich, in Art and Illusion, described painting as making and matching: the artist starts from a learned schema and corrects it, step by step, against what is being represented. His wider point was that the beholder completes the picture too, by bringing expectations to it."
+      },
+      {
+        "kind": "analysis",
+        "text": "This guide’s reading: La Tour withholds just enough for that to happen. Your journal returns to Rembrandt’s selective illumination and to pictures that hand the brain incomplete information. Here the darkness is not an absence. You fill it with a room, a table edge, a body under the skirt, because the few lit edges tell you where things must be. The religious content works the same way. The original devotional feeling may not come back from knowing the iconography. But the painting does not depend on a viewer sharing Mary’s belief. It asks you to do what she is doing, which is to stare at one small light until everything else goes quiet. That is an experience you can actually have here, standing in front of it, and it may be the closest a modern viewer gets."
+      }
+    ]
+  },
+  "theorists": [
+    "Ernst Gombrich (making and matching; the beholder completes the image)"
+  ],
+  "themes": [
+    "selective illumination",
+    "devotion you can share without belief"
+  ],
+  "journal_links": [
+    "Art and perception (Rembrandt’s selective illumination)",
+    "Religious art and original experience"
+  ],
+  "slug": "la-tour-magdalen"
+}

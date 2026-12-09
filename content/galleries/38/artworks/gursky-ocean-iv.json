@@ -1,0 +1,59 @@
+{
+  "lacma_id": 155806,
+  "title": "Ocean IV",
+  "confidence": "well-sourced",
+  "narration": [
+    {
+      "text": "You have just heard the same note as for Ocean I, so use Ocean IV for a different exercise: compare. Stand between the two prints and look from one to the other. They were made by the same method, from the same kinds of material, in the same years. What differs is the arrangement of land and water and the distribution of dark and light. Notice which one your eye settles into and which one keeps it moving. That difference is composition, and it is entirely Gursky’s, because nothing in these pictures is where a camera happened to find it."
+    },
+    {
+      "text": "LACMA’s note sets the oceans against Gursky’s better-known subjects: retail stores, offices, stock exchanges. Wikipedia’s summary of his work describes him as drawn to large, anonymous, man-made spaces, the crowds, consumer goods, and infrastructure of global capitalism, rendered as an all-over, hyper-detailed image field. Keep that in mind here. The oceans look like the opposite subject, nature without people. But they began on a long-haul flight, in an airline’s map of a route between two global hubs, Dubai and Melbourne. The view is the view of globalization from its own seat."
+    }
+  ],
+  "look_for": [
+    "Which of the two prints holds your eye still, and which keeps it moving.",
+    "How much of the picture is water, and whether that proportion feels chosen."
+  ],
+  "images": [],
+  "videos": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Andreas_Gursky",
+    "https://en.wikipedia.org/wiki/D%C3%BCsseldorf_School_of_Photography"
+  ],
+  "hedged": [],
+  "related_in_room": [
+    {
+      "slug": "gursky-ocean-i",
+      "title": "Ocean I",
+      "why": "the same series and method, a different ocean"
+    }
+  ],
+  "nearby": [],
+  "reflection": {
+    "paragraphs": [
+      {
+        "kind": "fact",
+        "text": "Gursky trained in Düsseldorf with Bernd Becher. The Düsseldorf school that grew from the Bechers’ class is known for large-format prints, serial typologies, and a detached documentary style. LACMA’s note says his color, digital manipulation, and montage set him apart from his teachers."
+      },
+      {
+        "kind": "interpretation",
+        "cite": "https://en.wikipedia.org/wiki/Andreas_Gursky",
+        "text": "Not every critic is persuaded. Writing in The New Yorker, Peter Schjeldahl called pictures like these vast, splashy, entertaining, and literally unbelievable. It is worth taking the last word seriously rather than as an insult: a photograph you cannot believe is a photograph that has stopped asking for belief."
+      },
+      {
+        "kind": "analysis",
+        "text": "Here is a challenge from your own journal, offered as this guide’s analysis. You have written that economic inequality distributes the quality of the sensory world unequally. The ocean is about the most shared sight there is. Yet this view of it was born in a long-haul cabin, and Gursky’s prints are among the most expensive photographs on the market. The picture turns a common good into a rare object. Is that a critique of globalization, or one of its luxury products? Gursky does not say, and the picture is better for not saying. Before you leave, step back to the doorway and decide which you are looking at: the sea, or the price of seeing it this way."
+      }
+    ]
+  },
+  "theorists": [],
+  "themes": [
+    "globalization seen from above",
+    "composition without a found subject",
+    "the price of a shared sight"
+  ],
+  "journal_links": [
+    "Political economy of beauty: inequality and the sensory world"
+  ],
+  "slug": "gursky-ocean-iv"
+}

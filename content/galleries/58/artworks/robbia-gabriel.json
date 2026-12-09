@@ -1,0 +1,84 @@
+{
+  "lacma_id": 12952,
+  "title": "The Archangel Gabriel",
+  "confidence": "well-sourced",
+  "narration": [
+    {
+      "image": "main",
+      "text": "Find Gabriel’s partner first, the Virgin of the Annunciation, and stand between them. The note says these were probably shown at a distance from each other. So the space you are standing in is part of the work: the message crosses it. Look at Gabriel’s face and then at Mary’s, and judge whether the two figures still speak to each other as they stand now."
+    },
+    {
+      "image": "virgin",
+      "text": "Then get close to the glaze. Wikipedia says Luca della Robbia developed his tin-glazed terracotta in the early 1440s, and that his large workshop made both cheaper works cast from molds in several versions and more expensive pieces modeled one by one. Figures at this scale, made as a pair for a particular chapel, belong to the second kind. Look for the places where the glaze pooled thicker in the folds. Look also at the color: mostly the white glaze, used like marble, with color only where it counts."
+    },
+    {
+      "image": "main",
+      "text": "Andrea, who took over from Luca, is best known in Florence for the reliefs of swaddled babies, white on a blue ground, on the front of the Foundling Hospital, made around 1490. According to Wikipedia, they are modeled with such skill and variety that no two are alike. Keep that in mind when you compare these two faces with the molded Madonna reliefs the workshop also sold in quantity."
+    }
+  ],
+  "look_for": [
+    "Where the glaze pooled thicker in the drapery folds.",
+    "Gabriel’s bent legs and the sense of a body that has just landed.",
+    "How much of each figure is white and how much is colored."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "kind": "lacma",
+      "lacma_id": 12952,
+      "caption": "Andrea della Robbia, The Archangel Gabriel, circa 1465 (LACMA)",
+      "paragraph": 0,
+      "short": "Andrea della Robbia’s Archangel Gabriel",
+      "why": "The whole figure, to see the stance and the glaze."
+    },
+    {
+      "id": "virgin",
+      "kind": "lacma",
+      "lacma_id": 12808,
+      "caption": "Andrea della Robbia, The Virgin of the Annunciation, circa 1465 (LACMA)",
+      "paragraph": 1,
+      "short": "the Virgin of the Annunciation, Gabriel’s partner",
+      "why": "In this room: the other half of the Annunciation."
+    }
+  ],
+  "videos": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Luca_della_Robbia",
+    "https://en.wikipedia.org/wiki/Andrea_della_Robbia",
+    "https://collections.lacma.org/object/12808"
+  ],
+  "hedged": [],
+  "related_in_room": [
+    {
+      "slug": "buonafede-nativity",
+      "title": "The Buonafede Nativity",
+      "why": "the same technique two generations on, at the scale of a whole altarpiece"
+    }
+  ],
+  "nearby": [],
+  "reflection": {
+    "paragraphs": [
+      {
+        "kind": "eye",
+        "text": "Glazed terracotta is easy to underrate, because it looks like pottery. Judge it on two fronts. First the modeling, which was done in soft clay before firing and has to survive shrinkage and two trips through the kiln without cracking or slumping. Then the glaze, which must coat evenly over deep undercuts. A figure of this size, in one material, with a crisp edge on every fold, is a technical feat equal to carving marble. Whether it is equally beautiful is the real question."
+      },
+      {
+        "kind": "fact",
+        "text": "Wikipedia’s biography of Luca says his glazes made his works both more expressive and more durable, and that he is noted for charm rather than the drama of some contemporaries."
+      },
+      {
+        "kind": "analysis",
+        "text": "This guide thinks ‘charm’ is the key to the art-versus-craft question your journal keeps returning to. The della Robbia studio is the case. Its methods were those of a craft workshop: molds, kilns, family secrets, editions. Its products sat in churches beside marble. The hierarchy that ranks marble above clay did not come from the objects. It came from materials, from labor that was easy to see, and later from collectors and historians. Look at Gabriel and ask what marble would have added. Probably gravity and permanence of a certain kind, and less color. What the clay adds is color, lightness, and something like warmth. Whether you call that charm or call it beauty may say more about your hierarchy than about the figure."
+      }
+    ]
+  },
+  "theorists": [],
+  "themes": [
+    "glazed clay as high art",
+    "the space between Annunciation figures"
+  ],
+  "journal_links": [
+    "Art versus craft"
+  ],
+  "slug": "robbia-gabriel"
+}

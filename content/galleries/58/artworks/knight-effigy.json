@@ -1,0 +1,84 @@
+{
+  "lacma_id": 13835,
+  "title": "Sepulchral Effigy of a Knight",
+  "confidence": "well-sourced",
+  "narration": [
+    {
+      "image": "main",
+      "text": "This figure was made to be seen from above, lying on top of a tomb, so if you can, look down along it from the head end. Then lower your eye to the level of the edge, and notice how shallow the carving is. It is a relief more than a statue. Wikipedia’s survey of tomb effigies, or gisants, describes the usual pose: eternal repose, hands folded, head on a pillow, awaiting resurrection. Check which of those this knight follows."
+    },
+    {
+      "image": "main",
+      "text": "Now look for the fine work. Find the scroll engraving on the armor, the chain mail at the edges, the fur lining of the cloak. Look at the badge on the turned-up brim of the cap and at the medallion on its chain. Alabaster can take this kind of fine, crisp detail. Look too for the traces of paint and gilding: in its original state the effigy was colored, not the pale stone you see now."
+    },
+    {
+      "image": "angel",
+      "text": "Then find the alabaster angel in a niche in this room. LACMA’s note on it says it comes from the tomb of Don García Osorio, a knight of the Order of Santiago, and his wife in the church of San Pedro at Ocaña. It describes how that tomb once looked: a double sarcophagus with two recumbent effigies, and side panels of angels, saints and heraldry. Don García’s own effigy is now in the Victoria and Albert Museum in London. So one Spanish tomb is now split between two continents, and this knight’s tomb is probably scattered in the same way."
+    }
+  ],
+  "look_for": [
+    "The badge on the turned-up brim of the cap.",
+    "Traces of paint and gilding in the recesses.",
+    "The pillow under the head, and whether it looks soft."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "kind": "lacma",
+      "lacma_id": 13835,
+      "caption": "Sepulchral Effigy of a Knight, Spain, circa 1525–1540 (LACMA)",
+      "paragraph": 0,
+      "short": "the alabaster knight",
+      "why": "The full effigy, from the cap to the feet."
+    },
+    {
+      "id": "angel",
+      "kind": "lacma",
+      "lacma_id": 13809,
+      "caption": "Angel in a Niche, fragment from the tomb of Don García Osorio, Ocaña, Spain, circa 1500–1510 (LACMA)",
+      "paragraph": 2,
+      "short": "an alabaster angel from a dismantled Spanish tomb",
+      "why": "In this room: a piece of another knight’s tomb, showing what the rest of such a monument looked like."
+    }
+  ],
+  "videos": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Tomb_effigy",
+    "https://en.wikipedia.org/wiki/Alabaster",
+    "https://collections.lacma.org/object/13809"
+  ],
+  "hedged": [],
+  "related_in_room": [
+    {
+      "slug": "robbia-gabriel",
+      "title": "The Archangel Gabriel",
+      "why": "another figure separated from the setting it was made for"
+    }
+  ],
+  "nearby": [],
+  "reflection": {
+    "paragraphs": [
+      {
+        "kind": "eye",
+        "text": "Alabaster’s softness makes this sort of detail easy. That is exactly why detail alone is no measure here. Judge the effigy by whether the carver understood a lying body. Look at the weight of the head on the pillow, the way the cloak falls to the sides, and the hands. Many effigies are standing figures tipped onto their backs, with drapery hanging as if gravity pulled toward the feet. Check which way gravity works here."
+      },
+      {
+        "kind": "fact",
+        "text": "Wikipedia notes that life-size recumbent effigies began on the tombs of royalty and senior clergy before spreading to the nobility. A late medieval variant, the transi or cadaver tomb, showed the dead as a decaying corpse, sometimes on a lower level beneath a conventional effigy."
+      },
+      {
+        "kind": "analysis",
+        "text": "This is the guide’s own reading. The transi shows what this effigy leaves out. Two images of the same man were possible: the decaying body as it really was, and the idealized knight with his rank, his order and his fashionable cap. This tomb chose the second. Your journal’s formula, that economic inequality distributes the quality of the sensory world unequally, extends to the dead here. Most people of the sixteenth century got no image at all. A few got an image that fixed them at their best, in costly stone, in a church where the living would pass and pray. Today the name is lost and the tomb is gone. What survives is the costume, which is the part of him that was about status."
+      }
+    ]
+  },
+  "theorists": [],
+  "themes": [
+    "the idealized dead",
+    "dismantled tombs"
+  ],
+  "journal_links": [
+    "The political economy of beauty"
+  ],
+  "slug": "knight-effigy"
+}

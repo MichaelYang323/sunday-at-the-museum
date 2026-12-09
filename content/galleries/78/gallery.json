@@ -1,0 +1,21 @@
+{
+  "number": "78",
+  "name": "Stonework from Mesoamerica and the Caribbean Coast",
+  "building": "David Geffen Galleries",
+  "published": true,
+  "intro": "Stone, clay and chert from three thousand years of Mesoamerica and Costa Rica: an Olmec shaman, Maya kings and their artists, a woman ballplayer, a throne shaped like a grinding stone. Six highlights, each one a different answer to the question of what a made thing could do.",
+  "order": [
+    "kawiil-eccentric-flint",
+    "ancestors-stone",
+    "olmec-transformation-figure",
+    "huastec-ballplayer",
+    "akan-suutz-vase",
+    "nicoya-metate"
+  ],
+  "nearby": [],
+  "display_name": "Stonework from Mesoamerica and the Caribbean Coast",
+  "dont_miss": {
+    "kawiil-eccentric-flint": "Chipped from a single piece of chert into faces in profile: one of the hardest things a knapper can make.",
+    "akan-suutz-vase": "A Maya vase with its painter’s signature, and the painter himself in the scene."
+  }
+}
