@@ -256,15 +256,80 @@
   "words": 485,
   "audio": {
     "src": "audio/15/guatemala-shell-furniture.mp3",
-    "duration": 188.2,
+    "duration": 206.3,
     "paragraph_starts": [
-      3.49,
-      46.84,
-      83.93,
-      119.85,
-      156.25
+      3.57,
+      47.64,
+      84.12,
+      126.42,
+      168.83
     ],
-    "hash": "c4608655046f",
+    "hash": "15d863e3d970",
     "voice": "en_US-lessac-high.onnx"
-  }
+  },
+  "tracks": [
+    {
+      "id": "prelude",
+      "label": "Step back in time",
+      "src": "audio/15/guatemala-shell-furniture-prelude.mp3",
+      "duration": 58.8,
+      "paragraph_starts": [
+        0.0,
+        30.62
+      ],
+      "cues": [],
+      "hash": "5dc1bcabca85",
+      "voice": "en_US-lessac-high.onnx"
+    },
+    {
+      "id": "narration",
+      "label": "Narration",
+      "src": "audio/15/guatemala-shell-furniture.mp3",
+      "duration": 206.3,
+      "paragraph_starts": [
+        3.57,
+        47.64,
+        84.12,
+        126.42,
+        168.83
+      ],
+      "cues": [
+        {
+          "t": 84.12,
+          "para": 2,
+          "image": "table",
+          "label": "the side table covered in shell hearts and leaves"
+        },
+        {
+          "t": 126.42,
+          "para": 3,
+          "image": "box",
+          "label": "the inside of the octagonal sewing box"
+        },
+        {
+          "t": 168.83,
+          "para": 4,
+          "image": "atril",
+          "label": "the missal stand with the monogram IHS"
+        }
+      ],
+      "hash": "15d863e3d970",
+      "voice": "en_US-lessac-high.onnx"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/15/guatemala-shell-furniture-reflection.mp3",
+      "duration": 150.2,
+      "paragraph_starts": [
+        0.0,
+        45.23,
+        72.82,
+        102.35
+      ],
+      "cues": [],
+      "hash": "1e244b522edc",
+      "voice": "en_US-lessac-high.onnx"
+    }
+  ]
 }
