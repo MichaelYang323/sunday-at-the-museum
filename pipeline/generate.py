@@ -4,14 +4,17 @@
 
 Stages, in order (each is re-runnable and idempotent):
   data     fetch LACMA on-view objects for the gallery (and nearby galleries)
+  journal  print journal/journal.md, generated-log.md and app-history.json: the writer MUST read
+           this before drafting (editorial principles, voice, earlier visits, theorists already used)
   drafts   list which artworks still need an authored draft (the research &
            writing step, done by Claude Code following CLAUDE.md)
   verify   resolve/verify images, videos, citations; fact-check narration
   voice    generate MP3 narration locally (Piper, or macOS `say`)
   build    assemble site/
+  log      append "Generated: <gallery>" to journal/generated-log.md (works, themes, theorists)
   deploy   push site/ to the gh-pages branch (scripts/deploy.sh)
 
-With no --stage it runs data -> drafts -> verify -> voice -> build -> deploy,
+With no --stage it runs data -> journal -> drafts -> verify -> voice -> build -> log -> deploy,
 stopping after `drafts` if drafts are missing (so Claude can write them, then
 re-run). Problems are logged to logs/run.md; the pipeline does not stop for them.
 """
@@ -57,6 +60,26 @@ def stage_drafts(n):
     return True
 
 
+def stage_log(n, name):
+    """Append a Generated entry built from the verified artworks' theorists and themes."""
+    import json
+    import tempfile
+    cfg = load(os.path.join(CONTENT, "galleries", n, "gallery.json"))
+    works, themes, theorists = [], [], []
+    for slug in cfg.get("order", []):
+        v = load(os.path.join(CONTENT, "galleries", n, "verified", slug + ".json"))
+        if not v:
+            continue
+        works.append(v["title"])
+        themes += [t for t in v.get("themes", []) if t not in themes]
+        theorists += [t for t in v.get("theorists", []) if t not in theorists]
+    e = {"gallery": n, "name": name, "works": works, "themes": themes, "theorists": theorists}
+    with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as f:
+        json.dump(e, f)
+    run([sys.executable, "pipeline/journal.py", "log-generated", f.name])
+    os.remove(f.name)
+
+
 def run(cmd):
     print("$", " ".join(cmd))
     return subprocess.run(cmd, cwd=ROOT).returncode == 0
@@ -73,12 +96,16 @@ def main():
     nearby = FALLBACK
     if a.nearby_names:
         nearby = [tuple(x.split("=", 1)) for x in a.nearby_names.split(";")]
-    stages = [a.stage] if a.stage else ["data", "drafts", "verify", "voice", "build", "deploy"]
+    stages = [a.stage] if a.stage else ["data", "journal", "drafts", "verify", "voice", "build", "log", "deploy"]
     py = sys.executable
     for s in stages:
         print(f"\n=== {s} ===")
         if s == "data":
             stage_data(a.number, a.name, nearby)
+        elif s == "journal":
+            run([py, "pipeline/journal.py", "context"])
+        elif s == "log":
+            stage_log(a.number, a.name)
         elif s == "drafts":
             if not stage_drafts(a.number) and not a.stage:
                 print("Stopping: write drafts, then re-run with --stage verify (or the full command).")

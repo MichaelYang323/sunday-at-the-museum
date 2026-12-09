@@ -4,11 +4,26 @@
   "title": "Noble Woman with Her Black Slave",
   "confidence": "well-sourced",
   "narration": [
-    {"image": "main", "text": "Two women stand beside a heap of fruit so large it looks almost like a dream: tropical fruits as big as the figures’ heads. This painting, and its companion hanging beside it, come not from Mexico but from Quito, in today’s Ecuador. They were painted around 1783 by Vicente Albán, a Quito master active in the last decades of the eighteenth century, and they are among the rarest images in the gallery. Ilona Katzew, LACMA’s curator, has counted over a hundred and twenty sets of Mexican casta paintings, but only two sets of these Ecuadorean types were ever made."},
-    {"image": "main", "text": "Look first at the noblewoman. She is painted in a stark, almost exaggerated white, meant to set her apart from the enslaved woman beside her. Her clothing is a catalogue of colonial luxury: a regional petticoat, the pollera, with gold decoration, finely embroidered silk stockings, a string of pearls, which carried associations with the riches of the Americas, and a gold crucifix and oval reliquary to announce that she is Catholic and therefore, in the logic of the time, civilized. The enslaved woman, a conventional status symbol for her owner, is more modestly dressed and barefoot, a deliberate marker of her lower rank."},
-    {"image": "companion", "text": "Now find the black flowers on the noblewoman’s skirt, and the dark hat in her hand. They were not black. When LACMA’s conservators examined the painting, scientists found that these details had been painted in metallic silver, which over time turned into silver sulfide, a change that cannot be reversed. Imagine the picture as it first looked, glinting with real silver and gold: an image of a colony of unsurpassable riches. The conservators found something else, too. The bluish avocados are not original either. Their green was mixed from blue and yellow pigments, and the yellow faded, leaving blue behind."},
-    {"image": "mutis", "text": "Why the giant fruit? In Europe it was widely believed that the Americas were a hot place where nature and people alike ripened and spoiled quickly. These paintings answer that idea by showing well-dressed local people beside an extravagantly fertile land. A painted key in the lower part of each canvas once identified the trees and fruits, like labels in a natural history book. The second, signed set, now in the Museo de América in Madrid, was sent to Spain’s Royal Cabinet of Natural History in the late eighteenth century, and scholars have linked it with the botanist José Celestino Mutis, who led a royal expedition in New Granada and produced thousands of images of its plants. LACMA’s two paintings are the long-missing pair from the first set, acquired in 2014."},
-    {"image": "companion", "text": "Before you move on, look at the companion, Indian Woman in Special Attire. Her costume joins Andean and European elements: a silver pin, the tupu, fastening her mantle, a band of tocapu, geometric motifs associated with rank, and a small bag for coca leaves. X-rays revealed a herringbone pattern in the mantle, likely a shimmering textile called tornasol, ‘turns to the sun.’ Then walk to Gallery 16, Textiles of the Andes, where tunics and bags woven more than a thousand years earlier show how deep those weaving traditions run. Finally, compare these figures with the Mexican casta paintings in this room: two very different ways of turning people into types."}
+    {
+      "image": "main",
+      "text": "Two women stand beside a heap of fruit so large it looks almost like a dream: tropical fruits as big as the figures’ heads. This painting, and its companion hanging beside it, come not from Mexico but from Quito, in today’s Ecuador. They were painted around 1783 by Vicente Albán, a Quito master active in the last decades of the eighteenth century, and they are among the rarest images in the gallery. Ilona Katzew, LACMA’s curator, has counted over a hundred and twenty sets of Mexican casta paintings, but only two sets of these Ecuadorean types were ever made."
+    },
+    {
+      "image": "main",
+      "text": "Look first at the noblewoman. She is painted in a stark, almost exaggerated white, meant to set her apart from the enslaved woman beside her. Her clothing is a catalogue of colonial luxury: a regional petticoat, the pollera, with gold decoration, finely embroidered silk stockings, a string of pearls, which carried associations with the riches of the Americas, and a gold crucifix and oval reliquary to announce that she is Catholic and therefore, in the logic of the time, civilized. The enslaved woman, a conventional status symbol for her owner, is more modestly dressed and barefoot, a deliberate marker of her lower rank."
+    },
+    {
+      "image": "companion",
+      "text": "Now find the black flowers on the noblewoman’s skirt, and the dark hat in her hand. They were not black. When LACMA’s conservators examined the painting, scientists found that these details had been painted in metallic silver, which over time turned into silver sulfide, a change that cannot be reversed. Imagine the picture as it first looked, glinting with real silver and gold: an image of a colony of unsurpassable riches. The conservators found something else, too. The bluish avocados are not original either. Their green was mixed from blue and yellow pigments, and the yellow faded, leaving blue behind."
+    },
+    {
+      "image": "mutis",
+      "text": "Why the giant fruit? In Europe it was widely believed that the Americas were a hot place where nature and people alike ripened and spoiled quickly. These paintings answer that idea by showing well-dressed local people beside an extravagantly fertile land. A painted key in the lower part of each canvas once identified the trees and fruits, like labels in a natural history book. The second, signed set, now in the Museo de América in Madrid, was sent to Spain’s Royal Cabinet of Natural History in the late eighteenth century, and scholars have linked it with the botanist José Celestino Mutis, who led a royal expedition in New Granada and produced thousands of images of its plants. LACMA’s two paintings are the long-missing pair from the first set, acquired in 2014."
+    },
+    {
+      "image": "companion",
+      "text": "Before you move on, look at the companion, Indian Woman in Special Attire. Her costume joins Andean and European elements: a silver pin, the tupu, fastening her mantle, a band of tocapu, geometric motifs associated with rank, and a small bag for coca leaves. X-rays revealed a herringbone pattern in the mantle, likely a shimmering textile called tornasol, ‘turns to the sun.’ Then walk to Gallery 16, Textiles of the Andes, where tunics and bags woven more than a thousand years earlier show how deep those weaving traditions run. Finally, compare these figures with the Mexican casta paintings in this room: two very different ways of turning people into types."
+    }
   ],
   "look_for": [
     "The blackened flowers on the skirt: originally painted in silver.",
@@ -18,9 +33,33 @@
     "Avocados turned bluish as a yellow pigment faded."
   ],
   "images": [
-    {"id": "main", "kind": "lacma", "lacma_id": 199041, "caption": "Vicente Albán, Noble Woman with Her Black Slave, circa 1783 (LACMA)", "paragraph": 0},
-    {"id": "companion", "kind": "lacma", "lacma_id": 199042, "caption": "Vicente Albán, Indian Woman in Special Attire, circa 1783, the companion in this room (LACMA)", "paragraph": 2},
-    {"id": "mutis", "kind": "commons", "file": "File:Vicente Albán - Indio Yumbo de Maynas - Museo de América 00076.jpg", "caption": "Vicente Albán, Indio Yumbo de Maynas, from the second, signed set, Museo de América, Madrid", "paragraph": 3}
+    {
+      "id": "main",
+      "kind": "lacma",
+      "lacma_id": 199041,
+      "caption": "Vicente Albán, Noble Woman with Her Black Slave, circa 1783 (LACMA)",
+      "paragraph": 0,
+      "short": "Albán’s Noble Woman with Her Black Slave",
+      "why": "The painting in full, useful for checking details up close."
+    },
+    {
+      "id": "companion",
+      "kind": "lacma",
+      "lacma_id": 199042,
+      "caption": "Vicente Albán, Indian Woman in Special Attire, circa 1783, the companion in this room (LACMA)",
+      "paragraph": 2,
+      "short": "Albán’s companion, Indian Woman in Special Attire",
+      "why": "The other half of the pair, hanging beside it: Andean dress and markers of rank instead of European luxury."
+    },
+    {
+      "id": "mutis",
+      "kind": "commons",
+      "file": "File:Vicente Albán - Indio Yumbo de Maynas - Museo de América 00076.jpg",
+      "caption": "Vicente Albán, Indio Yumbo de Maynas, from the second, signed set, Museo de América, Madrid",
+      "paragraph": 3,
+      "short": "a figure from Albán’s second, signed set",
+      "why": "From the set sent to Spain’s Royal Cabinet of Natural History, where these paintings worked as a catalogue of types."
+    }
   ],
   "videos": [],
   "sources": [
@@ -29,15 +68,70 @@
     "https://unframed.lacma.org/node/1501",
     "https://unframed.lacma.org/node/1505",
     "https://en.wikipedia.org/wiki/Vicente_Alb%C3%A1n",
-    "https://collections.lacma.org/object/33952"
+    "https://collections.lacma.org/object/33952",
+    "https://en.wikipedia.org/wiki/Conspicuous_consumption",
+    "https://en.wikipedia.org/wiki/Sumptuary_law",
+    "https://unframed.lacma.org/node/698",
+    "https://unframed.lacma.org/node/1552",
+    "https://collections.lacma.org/object/226849",
+    "https://en.wikipedia.org/wiki/Quito_School"
   ],
   "hedged": [],
   "related_in_room": [
-    {"title": "Indian Woman in Special Attire (companion)", "why": "the pair to this painting, with Andean dress elements"},
-    {"slug": "cabrera-casta-albina", "title": "From Spaniard and Morisca, Albino Girl", "why": "the Mexican casta genre these paintings are often compared with"}
+    {
+      "title": "Indian Woman in Special Attire (companion)",
+      "why": "the pair to this painting, with Andean dress elements"
+    },
+    {
+      "slug": "cabrera-casta-albina",
+      "title": "From Spaniard and Morisca, Albino Girl",
+      "why": "the Mexican casta genre these paintings are often compared with"
+    }
   ],
   "nearby": [
-    {"gallery": "16", "title": "Bag for Coca Leaves, 600–800", "url": "https://collections.lacma.org/object/33952", "why": "an ancient Andean coca bag, like the one the Indian woman carries"},
-    {"gallery": "16", "title": "Four-Cornered Hat, 600–800", "url": "https://collections.lacma.org/object/37408", "why": "Andean weaving long before the colonial period"}
+    {
+      "gallery": "16",
+      "title": "Bag for Coca Leaves, 600–800",
+      "url": "https://collections.lacma.org/object/33952",
+      "why": "an ancient Andean coca bag, like the one the Indian woman carries"
+    },
+    {
+      "gallery": "16",
+      "title": "Four-Cornered Hat, 600–800",
+      "url": "https://collections.lacma.org/object/37408",
+      "why": "Andean weaving long before the colonial period"
+    }
+  ],
+  "reflection": {
+    "paragraphs": [
+      {
+        "kind": "eye",
+        "text": "What would a conservator want you to see? That this painting has changed color since 1783, in two ways. The black flowers and hat were painted in metallic silver, which turned into silver sulfide; the bluish avocados lost the yellow that once made them green. The picture in front of you is darker and colder than the one Albán painted. A connoisseur adjusts for that, mentally restoring the glint of silver against the white of the noblewoman’s dress. Ask, too, what is hard here and what is good. The pearls and embroidery are technically demanding. The striking decision is the stark, exaggerated white of the noblewoman’s skin, which is not observation but argument."
+      },
+      {
+        "kind": "fact",
+        "text": "Documented: Vicente Albán painted two sets of these Ecuadorean types around 1783. The second, signed set went to Spain’s Royal Cabinet of Natural History, and scholars have linked it to the botanist José Celestino Mutis. Sumptuary laws are laws that regulate consumption, made to restrain luxury and extravagance, particularly in dress. In New Spain, as LACMA explains for the casta paintings in this room, they barred Black women from Spanish-style dress."
+      },
+      {
+        "kind": "interpretation",
+        "text": "Thorstein Veblen, from your journal’s vocabulary, coined the term conspicuous consumption in 1899 for acquiring luxury goods as a public display of economic power. This painting is almost an illustration: the pollera with gold, the silk stockings, the pearls, and a human being displayed as property beside them. On your last visit, you noted that the Qing court robe complicated Veblen, because there court rank, not money alone, seemed to decide who could wear certain ornament."
+      },
+      {
+        "kind": "analysis",
+        "text": "Read the two women as a sentence about who may display what. The noblewoman displays wealth, and also her right to display it. The enslaved woman’s modest dress and bare feet display the limit of that right for others. Here my reading departs from Veblen. He described the new rich of the industrial age competing through spending. In colonial Quito the competition was not open; law and custom shaped who could compete at all. Conspicuous consumption was a privilege of rank before it was a strategy of wealth. That makes this less a portrait of luxury than a portrait of permission, and it puts the Quito noblewoman closer to the Qing court than to Veblen’s new rich."
+      }
+    ]
+  },
+  "theorists": [
+    "Thorstein Veblen (conspicuous consumption), revisited with sumptuary law"
+  ],
+  "themes": [
+    "display and permission",
+    "conservation changes what we see"
+  ],
+  "journal_links": [
+    "5 Veblen",
+    "Visit 5 Qing chaopao",
+    "4B political economy of beauty"
   ]
 }

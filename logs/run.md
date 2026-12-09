@@ -2,6 +2,56 @@
 
 Run date: 2026-12-06 (Pacific). Locations verified against collections.lacma.org on 2026-12-06.
 
+## Version 2 update (2026-12-09)
+
+Added (nothing in v1 was removed): the journal (`journal/`), and for each artwork a prelude ("Step back in
+time"), a reflection with Connoisseur's eye, a Listening track, Look cues with a chime, See more, notes,
+and Export my history. There are also three commands: Generate gallery, Update journal and Import history.
+All 10 v1 narrations passed verification again and were kept word for word.
+
+**Gallery 15 retrofit**
+- Preludes for 6 of 10 works: biombo, Guadalupe, Ildephonsus, batea, Guatemalan furniture, nautilus cup.
+  Skipped for the two casta entries, the Albán portrait and the Pasto chest. For those, a "you are there"
+  scene would either invent a viewer the sources don't support, or ask you to imagine yourself into a
+  racial classification system. The reflection handles them better.
+- Reflections for all 10, with each paragraph labeled Connoisseur's eye, Documented, Scholarship or
+  Original analysis. Frameworks used are listed in `journal/generated-log.md`.
+- Fact-check: 0 unresolved flags in every module (narration, prelude, reflection, image captions, listening).
+- Listening: 1 of 10. The biombo has a CC BY-SA 4.0 Commons field recording of Chapultepec
+  (Luis Alvaz, 2019), transcoded to MP3.
+
+**Dropped**
+- Images: Doré's *Arachne* (batea) and *Barniz de Pasto.jpg* (Pasto chest). Both failed to download from
+  Commons (rate limiting, and a file name that could not be confirmed).
+- Listening candidates: Internet Archive colonial-music items (no license stated), and a Commons
+  recording of a Cristóbal de Morales piece that turned out to be a synthetic "virtual singer" (rejected as filler).
+  No suitable licensed recording was found for the other 9 works, so they have no Listening track.
+- Claims cut because no fetched source supported them: Quijano described by nationality; Hacking's
+  "making up people" phrase; specific content of Kubler's book (rephrased with a hedge); "raised gesso"
+  on the Guadalupe (not in LACMA's record); Qing sumptuary details; Antonello Gerbi (no fetchable page).
+
+**Unverified**
+- Listening (biombo): the Commons description mentions music in the park, but I could not confirm which
+  minutes of the 16-minute recording carry it. The track is labeled as a soundscape, not as music, and it
+  adds 16 minutes to Play all for that artwork (skip it with ⏭).
+- Journal facts are treated as unverified. Earlier-visit connections in the reflections either rest on
+  LACMA pages fetched in this run (tiger-motif trunk 151297, Ryukyu dish 33889, chaopao 226849,
+  palledar 284429, Ardabil carpet 15378) or are framed as your own observation.
+- Guatemalan furniture and Pasto chest remain "lightly sourced" (author's call, unchanged from v1).
+
+**iOS 16 (iPhone X)**
+- `scripts/compat_check.py`: no JS/CSS newer than Safari 16.0.
+- `scripts/test_ios16.js` (Playwright WebKit, iPhone X viewport, iOS 16 user agent) passed locally and
+  against the live GitHub Pages site. See the result lines below.
+- Not testable here: real Safari 16; automatic advance to the next track while the screen is locked
+  (iOS may pause between tracks; ⏭ on the lock screen continues); iOS dictation in the notes box
+  (it is a plain textarea, so the keyboard microphone should work).
+
+**Privacy**
+- `journal/journal.md` and `journal/app-history.json` are gitignored because the repository is public.
+  They exist only in this session's working copy. Keep your own copy of the journal: a new session will
+  need it pasted again ("Update journal" or a full journal paste). `journal/generated-log.md` is also kept local, because it quotes the journal.
+
 ## Summary
 - LACMA lists **38 objects** on view under this gallery name (all in the section
   "Lacquer and Shells in Asia and Latin America"). That is at least 8, so Galleries 16 and 18 were not needed as
@@ -37,22 +87,6 @@ reports: `content/galleries/15/reports/`.
 - incensario urn (M.2010.115.577)
 - Desk (M.2024.155.1)
 - Dish (Pan) with Scholars in a Landscape (AC1996.117.1)
-
-## Automated pipeline log (latest verify run)
-### Dropped images (unreachable or not open)
-- batea-arachne-athena: {"id": "spider", "kind": "commons", "file": "File:Gustave Dor\u00e9 - Dante Alighieri - Purgatorio - Plate 37 (Canto XII - Arachne).jpg", "paragraph": 0}
-- biombo-indian-wedding: https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Danza_de_los_voladores.jpg/500px-Danza_de_los_voladores.jpg failed to download/decode
-- pasto-chest: {"id": "pasto", "kind": "commons", "file": "File:Barniz de Pasto.jpg", "paragraph": 1}
-
-## Dropped during this run (earlier verification passes)
-- Wikimedia Commons images dropped after rate limiting (HTTP 429) or a non-standard thumbnail size (HTTP 400):
-  Gustave Doré's *Arachne* (batea), a Danza de los Voladores photo (second image, biombo),
-  *Barniz de Pasto.jpg* (Pasto chest; the file name could not be confirmed).
-  Cabrera's *15. Coyote* (Commons) survived and appears only in the image list, not in the narration slideshow.
-- Citations dropped because the site refused automated fetches: smarthistory.org (HTTP 403), metmuseum.org
-  web pages (HTTP 429), slam.org (connection failed). None of these are cited.
-- Video search found no verifiable LACMA video for these works. Two official UNESCO videos (Voladores; Pasto
-  varnish) were verified with YouTube oEmbed and linked.
 
 ## Limitations found (data, rights, audio, deployment)
 
@@ -95,13 +129,5 @@ reports: `content/galleries/15/reports/`.
   The service worker answers byte-range requests so Safari can play cached audio offline.
 
 **Deployment**
-- GitHub was not reachable from this session (the GitHub token was invalid and no repository was
-  connected), so the site could not be pushed to GitHub Pages here. Everything is committed locally
-  and `scripts/deploy.sh` does the push once a repo exists (see README). A private claude.ai page
-  was published as a stopgap preview. It plays audio but cannot install to the Home Screen or work
-  offline, because service workers are blocked in that viewer.
-- GitHub Pages on a private repository needs a paid plan. A public repo is fine: it contains
-  only museum content and code, nothing personal.
-
-## Stopgap preview
-- Published 2026-12-06T19:36:58Z as a private claude.ai page: https://claude.ai/artifact/JWczwdtQ2mSR3qdeMYbjm5 (online only; that viewer blocks service workers, so no offline mode or Home Screen install).
+- Live at https://michaelyang323.github.io/sunday-at-the-museum/ (public repo
+  MichaelYang323/sunday-at-the-museum, `gh-pages` branch). The repo holds only museum content and code.

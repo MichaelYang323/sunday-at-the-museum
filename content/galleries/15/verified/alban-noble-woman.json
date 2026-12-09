@@ -31,15 +31,27 @@
     },
     {
       "text": "Now find the black flowers on the noblewoman’s skirt, and the dark hat in her hand. They were not black. When LACMA’s conservators examined the painting, scientists found that these details had been painted in metallic silver, which over time turned into silver sulfide, a change that cannot be reversed. Imagine the picture as it first looked, glinting with real silver and gold: an image of a colony of unsurpassable riches. The conservators found something else, too. The bluish avocados are not original either. Their green was mixed from blue and yellow pigments, and the yellow faded, leaving blue behind.",
-      "image": "companion"
+      "image": "companion",
+      "look": {
+        "image": "companion",
+        "label": "Albán’s companion, Indian Woman in Special Attire"
+      }
     },
     {
       "text": "Why the giant fruit? In Europe it was widely believed that the Americas were a hot place where nature and people alike ripened and spoiled quickly. These paintings answer that idea by showing well-dressed local people beside an extravagantly fertile land. A painted key in the lower part of each canvas once identified the trees and fruits, like labels in a natural history book. The second, signed set, now in the Museo de América in Madrid, was sent to Spain’s Royal Cabinet of Natural History in the late eighteenth century, and scholars have linked it with the botanist José Celestino Mutis, who led a royal expedition in New Granada and produced thousands of images of its plants. LACMA’s two paintings are the long-missing pair from the first set, acquired in 2014.",
-      "image": "mutis"
+      "image": "mutis",
+      "look": {
+        "image": "mutis",
+        "label": "a figure from Albán’s second, signed set"
+      }
     },
     {
       "text": "Before you move on, look at the companion, Indian Woman in Special Attire. Her costume joins Andean and European elements: a silver pin, the tupu, fastening her mantle, a band of tocapu, geometric motifs associated with rank, and a small bag for coca leaves. X-rays revealed a herringbone pattern in the mantle, likely a shimmering textile called tornasol, ‘turns to the sun.’ Then walk to Gallery 16, Textiles of the Andes, where tunics and bags woven more than a thousand years earlier show how deep those weaving traditions run. Finally, compare these figures with the Mexican casta paintings in this room: two very different ways of turning people into types.",
-      "image": "companion"
+      "image": "companion",
+      "look": {
+        "image": "companion",
+        "label": "Albán’s companion, Indian Woman in Special Attire"
+      }
     }
   ],
   "look_for": [
@@ -55,6 +67,8 @@
       "src": "media/15/alban-noble-woman/1.jpg",
       "thumb": "media/15/alban-noble-woman/1-thumb.jpg",
       "caption": "Vicente Albán, Noble Woman with Her Black Slave, circa 1783 (LACMA)",
+      "short": "Albán’s Noble Woman with Her Black Slave",
+      "why": "The painting in full, useful for checking details up close.",
       "paragraph": 0,
       "remote_url": "https://collections-images.lacma.org/images/199041/199041-1-desktop.jpg",
       "source_url": "https://collections.lacma.org/object/199041",
@@ -67,6 +81,8 @@
       "src": "media/15/alban-noble-woman/2.jpg",
       "thumb": "media/15/alban-noble-woman/2-thumb.jpg",
       "caption": "Vicente Albán, Indian Woman in Special Attire, circa 1783, the companion in this room (LACMA)",
+      "short": "Albán’s companion, Indian Woman in Special Attire",
+      "why": "The other half of the pair, hanging beside it: Andean dress and markers of rank instead of European luxury.",
       "paragraph": 2,
       "remote_url": "https://collections-images.lacma.org/images/199042/199042-1-desktop.jpg",
       "source_url": "https://collections.lacma.org/object/199042",
@@ -79,6 +95,8 @@
       "src": "media/15/alban-noble-woman/3.jpg",
       "thumb": "media/15/alban-noble-woman/3-thumb.jpg",
       "caption": "Vicente Albán, Indio Yumbo de Maynas, from the second, signed set, Museo de América, Madrid",
+      "short": "a figure from Albán’s second, signed set",
+      "why": "From the set sent to Spain’s Royal Cabinet of Natural History, where these paintings worked as a catalogue of types.",
       "paragraph": 3,
       "remote_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Vicente_Alb%C3%A1n_-_Indio_Yumbo_de_Maynas_-_Museo_de_Am%C3%A9rica_00076.jpg/1280px-Vicente_Alb%C3%A1n_-_Indio_Yumbo_de_Maynas_-_Museo_de_Am%C3%A9rica_00076.jpg",
       "source_url": "https://commons.wikimedia.org/wiki/File:Vicente_Alb%C3%A1n_-_Indio_Yumbo_de_Maynas_-_Museo_de_Am%C3%A9rica_00076.jpg",
@@ -118,6 +136,36 @@
       "url": "https://collections.lacma.org/object/33952",
       "title": "Unknown, Bag for Coca Leaves, 600-800 | LACMA Collections",
       "fetched": "2026-12-06"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Conspicuous_consumption",
+      "title": "Conspicuous consumption - Wikipedia",
+      "fetched": "2026-12-09"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sumptuary_law",
+      "title": "Sumptuary law - Wikipedia",
+      "fetched": "2026-12-09"
+    },
+    {
+      "url": "https://unframed.lacma.org/node/698",
+      "title": "New Acquisition: Three Casta Paintings by Juan Patricio Morlete Ruiz | Unframed",
+      "fetched": "2026-12-06"
+    },
+    {
+      "url": "https://unframed.lacma.org/node/1552",
+      "title": "Why an Albino? Some Notes On Our New Casta Painting by Miguel Cabrera | Unframed",
+      "fetched": "2026-12-06"
+    },
+    {
+      "url": "https://collections.lacma.org/object/226849",
+      "title": "Unknown, Man's Formal Court Robe (Chaopao), Qing dynasty (1644-1912), Kangxi reign (1661-1722), 18th century | LACMA Collections",
+      "fetched": "2026-12-09"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Quito_School",
+      "title": "Quito school - Wikipedia",
+      "fetched": "2026-12-09"
     }
   ],
   "related_in_room": [
@@ -145,19 +193,106 @@
       "why": "Andean weaving long before the colonial period"
     }
   ],
+  "prelude": null,
+  "reflection": {
+    "paragraphs": [
+      {
+        "text": "What would a conservator want you to see? That this painting has changed color since 1783, in two ways. The black flowers and hat were painted in metallic silver, which turned into silver sulfide; the bluish avocados lost the yellow that once made them green. The picture in front of you is darker and colder than the one Albán painted. A connoisseur adjusts for that, mentally restoring the glint of silver against the white of the noblewoman’s dress. Ask, too, what is hard here and what is good. The pearls and embroidery are technically demanding. The striking decision is the stark, exaggerated white of the noblewoman’s skin, which is not observation but argument.",
+        "kind": "eye"
+      },
+      {
+        "text": "Documented: Vicente Albán painted two sets of these Ecuadorean types around 1783. The second, signed set went to Spain’s Royal Cabinet of Natural History, and scholars have linked it to the botanist José Celestino Mutis. Sumptuary laws are laws that regulate consumption, made to restrain luxury and extravagance, particularly in dress. In New Spain, as LACMA explains for the casta paintings in this room, they barred Black women from Spanish-style dress.",
+        "kind": "fact"
+      },
+      {
+        "text": "Thorstein Veblen, from your journal’s vocabulary, coined the term conspicuous consumption in 1899 for acquiring luxury goods as a public display of economic power. This painting is almost an illustration: the pollera with gold, the silk stockings, the pearls, and a human being displayed as property beside them. On your last visit, you noted that the Qing court robe complicated Veblen, because there court rank, not money alone, seemed to decide who could wear certain ornament.",
+        "kind": "interpretation"
+      },
+      {
+        "text": "Read the two women as a sentence about who may display what. The noblewoman displays wealth, and also her right to display it. The enslaved woman’s modest dress and bare feet display the limit of that right for others. Here my reading departs from Veblen. He described the new rich of the industrial age competing through spending. In colonial Quito the competition was not open; law and custom shaped who could compete at all. Conspicuous consumption was a privilege of rank before it was a strategy of wealth. That makes this less a portrait of luxury than a portrait of permission, and it puts the Quito noblewoman closer to the Qing court than to Veblen’s new rich.",
+        "kind": "analysis"
+      }
+    ],
+    "words": 377
+  },
+  "listening": null,
+  "journal_links": [
+    "5 Veblen",
+    "Visit 5 Qing chaopao",
+    "4B political economy of beauty"
+  ],
+  "theorists": [
+    "Thorstein Veblen (conspicuous consumption), revisited with sumptuary law"
+  ],
+  "themes": [
+    "display and permission",
+    "conservation changes what we see"
+  ],
   "fact_check_flags": [],
   "words": 543,
   "audio": {
     "src": "audio/15/alban-noble-woman.mp3",
-    "duration": 209.5,
+    "duration": 231.4,
     "paragraph_starts": [
-      2.87,
-      38.4,
-      78.52,
-      116.32,
-      165.68
+      2.75,
+      38.72,
+      79.01,
+      124.39,
+      181.2
     ],
-    "hash": "cfd9033892c2",
+    "hash": "f1de4ff1fadc",
     "voice": "en_US-lessac-high.onnx"
-  }
+  },
+  "tracks": [
+    {
+      "id": "narration",
+      "label": "Narration",
+      "src": "audio/15/alban-noble-woman.mp3",
+      "duration": 231.4,
+      "paragraph_starts": [
+        2.75,
+        38.72,
+        79.01,
+        124.39,
+        181.2
+      ],
+      "cues": [
+        {
+          "t": 79.01,
+          "para": 2,
+          "image": "companion",
+          "label": "Albán’s companion, Indian Woman in Special Attire"
+        },
+        {
+          "t": 124.39,
+          "para": 3,
+          "image": "mutis",
+          "label": "a figure from Albán’s second, signed set"
+        },
+        {
+          "t": 181.2,
+          "para": 4,
+          "image": "companion",
+          "label": "Albán’s companion, Indian Woman in Special Attire"
+        }
+      ],
+      "hash": "f1de4ff1fadc",
+      "voice": "en_US-lessac-high.onnx"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/15/alban-noble-woman-reflection.mp3",
+      "duration": 148.3,
+      "paragraph_starts": [
+        0.0,
+        44.22,
+        75.9,
+        107.11
+      ],
+      "cues": [],
+      "hash": "8b85de12a251",
+      "voice": "en_US-lessac-high.onnx"
+    }
+  ]
 }

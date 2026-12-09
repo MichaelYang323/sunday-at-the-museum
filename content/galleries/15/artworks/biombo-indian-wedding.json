@@ -41,41 +41,54 @@
       "kind": "lacma",
       "lacma_id": 125773,
       "caption": "Folding Screen with Indian Wedding, Mitote, and Flying Pole, Mexico, circa 1660–1690 (LACMA)",
-      "paragraph": 0
+      "paragraph": 0,
+      "short": "the whole four-panel screen",
+      "why": "The full screen, to follow the wedding, the mitote, and the flying pole from panel to panel."
     },
     {
       "id": "voladores",
       "kind": "commons",
       "file": "File:Voladores de Papantla en Cholula - Mayo 2019.jpg",
       "caption": "Voladores performing in Cholula, Puebla, 2019",
-      "paragraph": 2
+      "paragraph": 2,
+      "short": "the voladores performing today",
+      "why": "The ritual as it is still performed: four flyers descend on ropes while a fifth plays flute and drum at the top."
     },
     {
       "id": "voladores2",
       "kind": "commons",
       "file": "File:Danza de los voladores.jpg",
       "caption": "Papantla Flyers performing in Cholula, Puebla",
-      "paragraph": 2
+      "paragraph": 2,
+      "short": "the Papantla flyers in mid-descent",
+      "why": "Another view of the ritual today."
     },
     {
       "id": "batea",
       "kind": "lacma",
       "lacma_id": 151637,
       "caption": "Batea with Arachne and Athena, circa 1760, in this room (LACMA)",
-      "paragraph": 5
+      "paragraph": 5,
+      "short": "the batea with Arachne, in this room",
+      "why": "Another object in this room that sets daily-life scenes beside imported imagery."
     }
   ],
   "videos": [
     {
       "title": "Ritual ceremony of the Voladores",
       "url": "https://www.youtube.com/watch?v=DINkrYj3GpY",
-      "provider": "UNESCO on YouTube"
+      "provider": "UNESCO on YouTube",
+      "why": "UNESCO’s film of the ritual, to see the flying pole in motion."
     }
   ],
   "sources": [
     "https://collections.lacma.org/object/125773",
     "https://en.wikipedia.org/wiki/Danza_de_los_Voladores",
-    "https://collections.lacma.org/object/151637"
+    "https://collections.lacma.org/object/151637",
+    "https://en.wikipedia.org/wiki/Contact_zone",
+    "https://en.wikipedia.org/wiki/By%C5%8Dbu",
+    "https://collections.lacma.org/object/15378",
+    "https://commons.wikimedia.org/wiki/File:Paisaje_sonoro_en_Chapultepec,_CDMX.wav"
   ],
   "hedged": [],
   "related_in_room": [
@@ -97,5 +110,54 @@
       "url": "https://collections.lacma.org/object/185421",
       "why": "Japanese porcelain of the screen’s era"
     }
+  ],
+  "prelude": {
+    "paragraphs": [
+      {
+        "text": "It is a feast day in New Spain, sometime in the later 1600s, and you are a guest at an Indigenous wedding. The couple has just come out of the church. The sacrament is Christian, and everyone in town understands that it is meant to be seen. But the celebration that follows draws on older habits. Outside the bride’s house, Spaniards in fashionable mid-century clothes stand among the crowd. Dancers in lavish costumes begin a mitote, and one of them plays the part of Motecuzoma, the Aztec emperor, remembered here as a figure in a dance. Someone tosses a log high into the air."
+      },
+      {
+        "text": "Then your eye goes up the flying pole. Men climb it, and at the top one of them stays behind, dancing and playing a flute and drum while the others launch themselves into the air on ropes and descend. According to one myth, the ritual began as a plea to the gods to end a drought. You do not need to believe that to feel the crowd hold its breath. Now step out of the scene. The painter who recorded this day probably did not expect anyone at the wedding to see the result. The screen was likely made for export to Europe, a folding window onto a world its buyers would never visit."
+      }
+    ]
+  },
+  "reflection": {
+    "paragraphs": [
+      {
+        "kind": "eye",
+        "text": "Start where a connoisseur would: with the format. This is oil on canvas, mounted as four panels, about five and a half feet high and ten feet wide. A painter working on a hinged surface has a problem that a framed picture never poses: the picture will fold. Look at how the composition is shared out so that each panel can hold its own episode, the church on the right, the bride’s house on the left, the dancers and the pole between them, while the whole still reads as one continuous festival when the screen stands open. Some Mexican screens borrowed gold clouds from Japanese byōbu to cut between scenes. Look for how this painter makes the transitions. The difficulty here is organizational rather than virtuosic: dozens of small figures, legible at a distance, across a surface that zigzags in space."
+      },
+      {
+        "kind": "fact",
+        "text": "The documented facts are few but pointed. LACMA reads the choice of subject as a message: by picturing one of the most important Christian sacraments, the screen shows that the conversion of the Indigenous population had succeeded. And the dance it shows is still alive. UNESCO named the voladores ceremony an Intangible Cultural Heritage, and the ritual is today strongly associated with the Totonac people around Papantla, though it did not originate with them."
+      },
+      {
+        "kind": "interpretation",
+        "text": "The literary scholar Mary Louise Pratt gave a name to places like the plaza on this screen. In a 1991 lecture called Arts of the Contact Zone, she described social spaces where cultures meet, clash and grapple with each other, often in contexts of highly asymmetrical relations of power. She was interested in what she called transculturation: the process by which members of subordinated groups select and invent from materials handed to them by a dominant culture."
+      },
+      {
+        "kind": "analysis",
+        "text": "Here is my own reading, offered as a hypothesis. The screen is a contact zone twice over. Inside the picture, a Christian wedding and a dance that remembers Motecuzoma share one afternoon. Outside it, the picture is itself a translation for foreign eyes: a Japanese format, European oil paint, Mexican subject, and probably buyers in Europe. Pratt would ask who controls the description. The painter shows the mitote and the flying pole, which a European buyer might find exotic, framed by the sacrament that proves the colony’s success. That double message may be the screen’s real subject: a spectacle of difference, made safe by conversion. One more thing for your journal’s question about museums. A screen is furniture, meant to fold, stand, and divide a room. Like the Ardabil carpet, which LACMA says would have been rolled out on special occasions, this screen has become something to look at rather than something to live around."
+      }
+    ]
+  },
+  "listening": {
+    "file": "File:Paisaje sonoro en Chapultepec, CDMX.wav",
+    "title": "Soundscape in Chapultepec Park, Mexico City, with the voladores of Papantla (2019, full recording)",
+    "why": "An unedited sixteen-minute field recording made near the Museo de Antropología in Mexico City. According to its maker, you can hear the music of the voladores of Papantla among birds, traffic, and people. It is a modern public performance, not a reconstruction of the 1600s, but it is the sound world of the ritual painted on this screen. I could not confirm by ear which passages carry the flute and drum most clearly, so it is offered whole: leave it playing while you look.",
+    "channels": 1,
+    "bitrate": "48k"
+  },
+  "theorists": [
+    "Mary Louise Pratt (contact zone)"
+  ],
+  "themes": [
+    "contact zone",
+    "images made for export",
+    "the museum as a change of function"
+  ],
+  "journal_links": [
+    "4H museum as institution",
+    "Visit 5 Ardabil Carpet"
   ]
 }

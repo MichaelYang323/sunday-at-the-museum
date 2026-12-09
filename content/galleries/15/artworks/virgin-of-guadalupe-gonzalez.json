@@ -41,35 +41,45 @@
       "kind": "lacma",
       "lacma_id": 158374,
       "caption": "Miguel González, The Virgin of Guadalupe, circa 1690 (LACMA)",
-      "paragraph": 0
+      "paragraph": 0,
+      "short": "González’s Virgin of Guadalupe",
+      "why": "The painting in full, with its four vignettes and lacquer-like frame."
     },
     {
       "id": "galleon",
       "kind": "commons",
       "file": "File:Galleon after González Cabrera Bueno 1734.png",
       "caption": "A Spanish (Manila) galleon, engraving after González Cabrera Bueno’s navigation manual, Manila, 1734",
-      "paragraph": 2
+      "paragraph": 2,
+      "short": "a Manila galleon",
+      "why": "The ships that carried Asian goods, and the taste for shell and lacquer, between Manila and Acapulco."
     },
     {
       "id": "conquest",
       "kind": "commons",
       "file": "File:Recibimiento de Moctezuma (enconchado) - Serie de la Conquista de México - 1698 - Miguel y Juan González.jpg",
       "caption": "Juan and Miguel González, Reception of Moctezuma, from an enconchado series of the Conquest of Mexico",
-      "paragraph": 3
+      "paragraph": 3,
+      "short": "the González family’s Reception of Moctezuma",
+      "why": "The same family’s shell technique applied to the history of the conquest."
     },
     {
       "id": "detail",
       "kind": "commons",
       "file": "File:Inmaculada Concepción (enconchado) - siglo XVII - Anónimo.jpg",
       "caption": "Immaculate Conception, enconchado by an unidentified New Spanish painter: compare its shell-inlaid robe and frame",
-      "paragraph": 4
+      "paragraph": 4,
+      "short": "an enconchado Immaculate Conception",
+      "why": "Compare its shell-inlaid robe and frame with González’s."
     },
     {
       "id": "franzmayer",
       "kind": "commons",
       "file": "File:Virgen de Guadalupe (enconchado) - 1725 - Museo Franz Mayer.jpg",
       "caption": "Another enconchado Virgin of Guadalupe, unidentified artist, Museo Franz Mayer, Mexico City",
-      "paragraph": 5
+      "paragraph": 5,
+      "short": "another enconchado Guadalupe, in Mexico City",
+      "why": "A second shell-inlaid version of the same image: the Guadalupe was made to be copied."
     }
   ],
   "videos": [],
@@ -80,7 +90,13 @@
     "https://en.wikipedia.org/wiki/Enconchado",
     "https://en.wikipedia.org/wiki/Our_Lady_of_Guadalupe",
     "https://en.wikipedia.org/wiki/Manila_galleon",
-    "https://collections.lacma.org/object/226638"
+    "https://collections.lacma.org/object/226638",
+    "https://en.wikipedia.org/wiki/Basilica_of_Our_Lady_of_Guadalupe",
+    "https://en.wikipedia.org/wiki/David_Freedberg",
+    "https://en.wikipedia.org/wiki/Hans_Belting",
+    "https://en.wikipedia.org/wiki/The_Work_of_Art_in_the_Age_of_Mechanical_Reproduction",
+    "https://en.wikipedia.org/wiki/Nacre",
+    "https://collections.lacma.org/object/200971"
   ],
   "hedged": [
     "Litany",
@@ -105,5 +121,49 @@
       "url": "https://collections.lacma.org/object/20497",
       "why": "Chinese porcelain of the kind the galleons carried"
     }
+  ],
+  "prelude": {
+    "paragraphs": [
+      {
+        "text": "Imagine yourself in New Spain around 1690. Illness and early death are ordinary facts of life, medicine can promise little, and the most reliable help you know of comes from heaven, through those who intercede there. North of Mexico City, at the Hill of Tepeyac, a sanctuary has grown up around a cloth that, you have been told all your life, carries an image no human hand painted: the Virgin as she appeared to Juan Diego in 1531, imprinted on his cloak as proof for the bishop. Pilgrims go there. They still do, by the millions, above all in the days around her feast on December 12."
+      },
+      {
+        "text": "Now picture this painting wherever its first owner kept it, probably lit by candles or lamps. As you move, the shell under the paint catches the flame and loses it, so the Virgin’s robe seems to stir. Around her, four small scenes tell the story you already know by heart. For you, this would not be a picture about her so much as a way of being near her."
+      }
+    ]
+  },
+  "reflection": {
+    "paragraphs": [
+      {
+        "kind": "eye",
+        "text": "Begin with the connoisseur’s question: what is the shell doing, physically? Mother-of-pearl, or nacre, is built from tiny plates of aragonite about half a micrometer thick, close to the wavelength of visible light, so its layers reinforce some colors and cancel others depending on the angle. That is why the color moves when you do. The painter had to control an effect he could not fully see from any one position, using thin glazes that let some of the shimmer through and suppress the rest. A strong enconchado is not the one with the most shell, but the one where the shimmer falls where the meaning is. Check where González lets it show, and where he keeps conventional oil paint. The craft of cutting and setting the shell is real difficulty; the achievement lies in that choice."
+      },
+      {
+        "kind": "fact",
+        "text": "What is documented: LACMA calls Our Lady of Guadalupe one of the most reproduced images of the Christian world. In 1752, Miguel Cabrera, whose casta painting hangs in this room, was allowed to examine the cloth at Tepeyac in order to make three copies, and in 1756 he published his account of it as Maravilla Americana. In Catholic tradition, the image was miraculously imprinted in 1531; modern historians describe the cloth as a colonial-era painted image."
+      },
+      {
+        "kind": "interpretation",
+        "text": "Two scholars help here. David Freedberg, in The Power of Images from 1989, studied how people actually respond to images, and is known for work on psychological responses to art, on iconoclasm, and on censorship. Hans Belting, in Likeness and Presence from 1990, asked us to understand images as actors with their own agency, which give meaning to their contexts rather than only taking meaning from them. For a devout viewer in 1690, this painting was not about the Virgin. It was a means of her presence."
+      },
+      {
+        "kind": "analysis",
+        "text": "Now a challenge to one of your journal’s frameworks. Walter Benjamin argued in 1935 that mechanical reproduction devalues the aura, the uniqueness, of a work of art. The Guadalupe runs the other way. Each painted copy, this one included, pointed back to a single original at Tepeyac, and the more copies circulated, the more that original mattered. Reproduction built the aura instead of eroding it. One reason may be that these copies were handmade, each carrying devotion of its own. A deeper one is that the original’s authority never rested on artistic uniqueness at all, but on the claim that no artist made it. Your own extension of Benjamin, that mass-produced imitations can make originals look clichéd, may still apply to you here. If the Guadalupe looks familiar to the point of kitsch, that is the souvenir trade talking, not this panel. Try judging it as what it was built to be: a channel, not a picture."
+      }
+    ]
+  },
+  "theorists": [
+    "David Freedberg (response)",
+    "Hans Belting (image as presence)",
+    "Walter Benjamin (aura), challenged"
+  ],
+  "themes": [
+    "sacred images as presence",
+    "copies that strengthen an original",
+    "optics of nacre"
+  ],
+  "journal_links": [
+    "4F religious art and original experience",
+    "5 Benjamin"
   ]
 }

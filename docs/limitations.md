@@ -39,10 +39,17 @@
   The service worker answers byte-range requests so Safari can play cached audio offline.
 
 **Deployment**
-- GitHub was not reachable from this session (the GitHub token was invalid and no repository was
-  connected), so the site could not be pushed to GitHub Pages here. Everything is committed locally
-  and `scripts/deploy.sh` does the push once a repo exists (see README). A private claude.ai page
-  was published as a stopgap preview. It plays audio but cannot install to the Home Screen or work
-  offline, because service workers are blocked in that viewer.
-- GitHub Pages on a private repository needs a paid plan. A public repo is fine: it contains
-  only museum content and code, nothing personal.
+- Deployed from the public repo `MichaelYang323/sunday-at-the-museum` (`gh-pages` branch) to
+  GitHub Pages. The repo contains only museum content and code. The journal and app history are
+  gitignored because they are personal.
+
+**Version 2 (modules, journal, history)**
+- Prelude, narration, reflection and listening are separate MP3 tracks. Play all auto-advances on
+  `ended`. With the screen locked, iOS 16 may not start the next track by itself. If it stops, ⏭ on
+  the lock screen (Media Session nexttrack) or the app's ⏭ continues.
+- The look chime is baked into the narration MP3, so it plays wherever the narration plays.
+- Listening uses Wikimedia Commons audio only (Internet Archive items usually lack a license).
+  Recordings are transcoded to MP3 because iOS 16 Safari cannot play Ogg/Opus.
+- Tests run in Playwright WebKit with an iOS 16 user agent at iPhone X size. That is a modern WebKit,
+  not Safari 16 itself, so `scripts/compat_check.py` also blocks syntax newer than Safari 16.
+- Notes live in the phone's localStorage. Clearing Safari website data erases them, so export them now and then.

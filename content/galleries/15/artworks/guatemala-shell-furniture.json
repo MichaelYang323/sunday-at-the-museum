@@ -4,11 +4,26 @@
   "title": "Shell and Tortoiseshell Furniture from Guatemala",
   "confidence": "lightly sourced",
   "narration": [
-    {"image": "main", "text": "Some objects in this room were long misidentified, and this chest on its matching stand is one of them. Its geometric and floral patterns are built from small sheets of mother-of-pearl and tortoiseshell, with ivory and mirror glass, laid over wood. Because the materials and the designs vaguely resemble Asian decorative arts, scholars once suggested that pieces like this arrived on the Manila galleons, the Spanish ships that sailed each year between the Philippines and Mexico. LACMA now follows a different answer: archival and material evidence suggests that such works were made in Guatemala, where mother-of-pearl and tortoiseshell were harvested locally and prized, and then exported to Mexico and Peru."},
-    {"image": "main", "text": "LACMA calls this chest an enconchado, the same word used for the shell-inlaid paintings by Miguel González and Nicolás Correa elsewhere in this room. Here the technique belongs to furniture rather than painting, and there is no image to read, only shimmer and pattern. Move around the chest and watch the shell flash as the angle changes, then notice the darker, warmer tortoiseshell set against it. The chest’s own journey is long: LACMA records it in a private collection in Mexico, then with a family in Madrid, then with a dealer in Paris, before it came to the museum in 2009."},
-    {"image": "table", "text": "Now find the small side table and the sewing boxes nearby, covered in hearts, leaves, and flowers of shell. In Lima, LACMA explains, tables and sewing boxes like these furnished the salón de estrado, a parlor that served as a domestic space for women, where the ladies of the house and their guests reclined on cushions and tapestries instead of sitting on chairs. Imagine these pieces at floor level, at the center of a social world that belonged to women. The side table’s later history ran through Buenos Aires, where it is recorded in the collection of Celedonio Pereda."},
-    {"image": "box", "text": "Look inside the octagonal sewing box if it is open. Its interior is painted in imitation lacquer, evoking Chinese aesthetics, and dominated by a gilded, crowned, double-headed eagle, a symbol of the Spanish monarchy and also of the Augustinian order. Around it bloom tulips, flowers that originated on Turkish mountainsides and were grown in the courtly gardens of sultans, that became a European obsession and a big business from the mid-sixteenth century. One small box gathers Turkish flowers, imitation lacquer in a Chinese manner, and a Spanish royal eagle."},
-    {"image": "atril", "text": "Finally, look for the missal stand and the towering cabinet made in the same tradition. The stand, which held the book a priest read from at Mass, bears the Jesuit monogram IHS among carnations and tulips. The cabinet, modeled on German, Flemish, and Iberian designs, was one of the ‘towers of riches’ meant to dazzle at first sight. Together they show local artists reworking European and Asian sources in their own materials, the same conversation you can follow in the Mexican lacquer and Pasto varnish nearby."}
+    {
+      "image": "main",
+      "text": "Some objects in this room were long misidentified, and this chest on its matching stand is one of them. Its geometric and floral patterns are built from small sheets of mother-of-pearl and tortoiseshell, with ivory and mirror glass, laid over wood. Because the materials and the designs vaguely resemble Asian decorative arts, scholars once suggested that pieces like this arrived on the Manila galleons, the Spanish ships that sailed each year between the Philippines and Mexico. LACMA now follows a different answer: archival and material evidence suggests that such works were made in Guatemala, where mother-of-pearl and tortoiseshell were harvested locally and prized, and then exported to Mexico and Peru."
+    },
+    {
+      "image": "main",
+      "text": "LACMA calls this chest an enconchado, the same word used for the shell-inlaid paintings by Miguel González and Nicolás Correa elsewhere in this room. Here the technique belongs to furniture rather than painting, and there is no image to read, only shimmer and pattern. Move around the chest and watch the shell flash as the angle changes, then notice the darker, warmer tortoiseshell set against it. The chest’s own journey is long: LACMA records it in a private collection in Mexico, then with a family in Madrid, then with a dealer in Paris, before it came to the museum in 2009."
+    },
+    {
+      "image": "table",
+      "text": "Now find the small side table and the sewing boxes nearby, covered in hearts, leaves, and flowers of shell. In Lima, LACMA explains, tables and sewing boxes like these furnished the salón de estrado, a parlor that served as a domestic space for women, where the ladies of the house and their guests reclined on cushions and tapestries instead of sitting on chairs. Imagine these pieces at floor level, at the center of a social world that belonged to women. The side table’s later history ran through Buenos Aires, where it is recorded in the collection of Celedonio Pereda."
+    },
+    {
+      "image": "box",
+      "text": "Look inside the octagonal sewing box if it is open. Its interior is painted in imitation lacquer, evoking Chinese aesthetics, and dominated by a gilded, crowned, double-headed eagle, a symbol of the Spanish monarchy and also of the Augustinian order. Around it bloom tulips, flowers that originated on Turkish mountainsides and were grown in the courtly gardens of sultans, that became a European obsession and a big business from the mid-sixteenth century. One small box gathers Turkish flowers, imitation lacquer in a Chinese manner, and a Spanish royal eagle."
+    },
+    {
+      "image": "atril",
+      "text": "Finally, look for the missal stand and the towering cabinet made in the same tradition. The stand, which held the book a priest read from at Mass, bears the Jesuit monogram IHS among carnations and tulips. The cabinet, modeled on German, Flemish, and Iberian designs, was one of the ‘towers of riches’ meant to dazzle at first sight. Together they show local artists reworking European and Asian sources in their own materials, the same conversation you can follow in the Mexican lacquer and Pasto varnish nearby."
+    }
   ],
   "look_for": [
     "Mother-of-pearl against darker tortoiseshell: change your angle and watch it flash.",
@@ -17,10 +32,42 @@
     "The Jesuit monogram IHS on the missal stand."
   ],
   "images": [
-    {"id": "main", "kind": "lacma", "lacma_id": 149965, "caption": "Chest with Matching Stand, Guatemala (for export, possibly Peru), 18th century (LACMA)", "paragraph": 0},
-    {"id": "table", "kind": "lacma", "lacma_id": 256660, "caption": "Side Table (Mesilla), Guatemala (for export, possibly Peru), last third of the 18th century (LACMA)", "paragraph": 2},
-    {"id": "box", "kind": "lacma", "lacma_id": 274205, "caption": "Sewing or Jewelry Box, Guatemala (for export, possibly Peru), last third of the 18th century (LACMA)", "paragraph": 3},
-    {"id": "atril", "kind": "lacma", "lacma_id": 259589, "caption": "Missal Stand (Atril), Guatemala (for export, possibly Peru), 18th century (LACMA)", "paragraph": 4}
+    {
+      "id": "main",
+      "kind": "lacma",
+      "lacma_id": 149965,
+      "caption": "Chest with Matching Stand, Guatemala (for export, possibly Peru), 18th century (LACMA)",
+      "paragraph": 0,
+      "short": "the chest on its matching stand",
+      "why": "The chest and stand in full: geometry built from shell, tortoiseshell, ivory, and mirror glass."
+    },
+    {
+      "id": "table",
+      "kind": "lacma",
+      "lacma_id": 256660,
+      "caption": "Side Table (Mesilla), Guatemala (for export, possibly Peru), last third of the 18th century (LACMA)",
+      "paragraph": 2,
+      "short": "the side table covered in shell hearts and leaves",
+      "why": "A piece made for a Lima parlor, meant to be seen from cushions on the floor."
+    },
+    {
+      "id": "box",
+      "kind": "lacma",
+      "lacma_id": 274205,
+      "caption": "Sewing or Jewelry Box, Guatemala (for export, possibly Peru), last third of the 18th century (LACMA)",
+      "paragraph": 3,
+      "short": "the inside of the octagonal sewing box",
+      "why": "The imitation lacquer, crowned double-headed eagle, and tulips described in the narration."
+    },
+    {
+      "id": "atril",
+      "kind": "lacma",
+      "lacma_id": 259589,
+      "caption": "Missal Stand (Atril), Guatemala (for export, possibly Peru), 18th century (LACMA)",
+      "paragraph": 4,
+      "short": "the missal stand with the monogram IHS",
+      "why": "Shell inlay in the service of the Mass, made in the same tradition."
+    }
   ],
   "videos": [],
   "sources": [
@@ -32,14 +79,74 @@
     "https://collections.lacma.org/object/280446",
     "https://collections.lacma.org/object/158374",
     "https://collections.lacma.org/object/226638",
-    "https://collections.lacma.org/object/140683"
+    "https://collections.lacma.org/object/140683",
+    "https://en.wikipedia.org/wiki/Nacre",
+    "https://en.wikipedia.org/wiki/Tortoiseshell_material",
+    "https://en.wikipedia.org/wiki/Ornament_and_Crime",
+    "https://collections.lacma.org/object/151297"
   ],
   "hedged": [],
   "related_in_room": [
-    {"slug": "pasto-chest", "title": "Chest (Cofre) in Barniz de Pasto", "why": "another local answer to Asian lacquer"},
-    {"slug": "nautilus-cup", "title": "Nautilus Cup", "why": "shell as global luxury"}
+    {
+      "slug": "pasto-chest",
+      "title": "Chest (Cofre) in Barniz de Pasto",
+      "why": "another local answer to Asian lacquer"
+    },
+    {
+      "slug": "nautilus-cup",
+      "title": "Nautilus Cup",
+      "why": "shell as global luxury"
+    }
   ],
   "nearby": [
-    {"gallery": "18", "title": "Large Bowl (Wan) with Lotuses and Floral Scrolls, middle Ming dynasty", "url": "https://collections.lacma.org/object/32077", "why": "the Chinese luxury goods these works were once confused with"}
+    {
+      "gallery": "18",
+      "title": "Large Bowl (Wan) with Lotuses and Floral Scrolls, middle Ming dynasty",
+      "url": "https://collections.lacma.org/object/32077",
+      "why": "the Chinese luxury goods these works were once confused with"
+    }
+  ],
+  "prelude": {
+    "paragraphs": [
+      {
+        "text": "You are a woman of a well-to-do household in Lima in the later 1700s, and this is your room. In the salón de estrado, the parlor where the women of the house receive their guests, no one sits on chairs. You recline on cushions and tapestries, close to the floor, and the furniture is made to be seen from there: a small side table, sewing boxes, a chest, all glittering with shell. The shell and tortoiseshell were harvested in Guatemala, worked there, and shipped to you."
+      },
+      {
+        "text": "From your cushion, the hearts and leaves of shell are at eye level, and as the light shifts through the room, the mother-of-pearl flashes and dims. You open a sewing box and find, painted inside, a gilded, crowned, double-headed eagle among tulips. This room is a domestic space for women, and its luxury is a language you and your guests read fluently: who owns these things, who has the leisure to sit among them, and who made them, far away."
+      }
+    ]
+  },
+  "reflection": {
+    "paragraphs": [
+      {
+        "kind": "eye",
+        "text": "Two materials, two problems. Mother-of-pearl is nacre: stacked plates of aragonite whose thickness is close to the wavelength of light, which is why its color shifts with the angle of view. Tortoiseshell, mostly from the hawksbill sea turtle, was prepared by separating the plates with heat, softening them by boiling in salt water, and flattening them in a press. Two pieces could be fused with a hot iron, but carelessness destroyed the color. A connoisseur looks at the fit of the pieces, the regularity of the geometry, and how the warm, translucent tortoiseshell is set against the cold flash of the shell. The difficulty is high, and the pleasure is optical rather than pictorial: there is nothing to read, only an effect to experience."
+      },
+      {
+        "kind": "fact",
+        "text": "Documented: LACMA says archival and material evidence suggests these works originated in Guatemala, where mother-of-pearl and tortoiseshell were harvested locally and prized, and that many were exported to Mexico and Peru. And in its label for the Tibetan trunk with a tiger, which you saw on your last visit, LACMA notes that Tibetan furniture designers were much freer to express their creativity than the makers of canonical painting and sculpture."
+      },
+      {
+        "kind": "interpretation",
+        "text": "Adolf Loos would have disliked this room. In his lecture Ornament and Crime, first given in Vienna in 1910, he argued that ornament makes objects go out of style, so the effort spent on it is wasted, a kind of crime. He went further, calling ornament degenerate and comparing it to the tattooing of the Papuan, whom he placed below the modern European on a scale of civilization. The essay became a founding text for modernist plainness."
+      },
+      {
+        "kind": "analysis",
+        "text": "Here I would challenge both Loos and the familiar ranking of fine over decorative art. These pieces were made for use, a table, a sewing box, a missal stand, and the ornament is the work, not something added to it. The tiger trunk makes the same point from across the world: the furniture painter had more freedom than the temple painter because furniture ranked lower. Loos’s argument also rests on a hierarchy of peoples, which should make us suspicious of the hierarchy of objects that came with it. The better question here is not whether the labor was wasted, but whose labor it was: the people who harvested the shell and turtle, the inlayers in Guatemala, and the women in Lima with the leisure to recline among it. The ornament is labor made visible, and unequally rewarded."
+      }
+    ]
+  },
+  "theorists": [
+    "Adolf Loos (Ornament and Crime), as a foil"
+  ],
+  "themes": [
+    "ornament as labor",
+    "women’s domestic space",
+    "optical pleasure without narrative"
+  ],
+  "journal_links": [
+    "Visit 5 Tibetan tiger trunk",
+    "4D art versus craft",
+    "4A mother-of-pearl"
   ]
 }

@@ -1,5 +1,5 @@
 # Verification report: saint-ildephonsus-correa
-Run: 2026-12-06
+Run: 2026-12-09
 
 - image ok: main -> Public domain (LACMA open access) (https://collections.lacma.org/object/226638)
 - image ok: elgreco -> Public domain (https://commons.wikimedia.org/wiki/File:Ildefonso_de_Toledo_(cropped).jpg)
@@ -11,3 +11,5 @@ Run: 2026-12-06
 - none
 
 Narration length: 527 words
+Prelude length: 185 words
+Reflection length: 372 words

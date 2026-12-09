@@ -4,11 +4,26 @@
   "title": "From Spaniard and Morisca, Albino Girl",
   "confidence": "well-sourced",
   "narration": [
-    {"image": "main", "text": "This is one of the tenderest family scenes in the gallery, and one of the most unsettling once you know what it was made to do. A mother hands her small daughter to the father, who turns toward them, a cigarette in his lips and a second one tucked behind his ear. The painter is Miguel Cabrera, in his lifetime the most celebrated painter in New Spain, and he made it in 1763 as number six in a set of sixteen. The inscription names the people not as individuals but as types: a Spaniard, a morisca woman of Spanish and African ancestry, and their albina, or albino, daughter."},
-    {"image": "set5", "text": "This is a casta painting, a genre invented in eighteenth-century Mexico. Spaniards born in Spain and in the Americas, Indigenous people, and Africans, many brought over as slaves, all lived in New Spain, and a large share of the population was of mixed descent. Sets like this one, made largely for European viewers, arranged that mixing into an orderly ladder, family by family, with Spaniards always at the top. LACMA’s curator Ilona Katzew points out a European suspicion that every inhabitant of the Americas, whatever their race, was somehow degraded, which threatened the claim of Spaniards to rule. Casta painting answered with a soothing fiction: a mixed society, yes, but one bound by love and kept in hierarchy."},
-    {"image": "main", "text": "Now look closely at the clothes, because Cabrera lavished attention on them. The mother wears an Indian cotton skirt with flowers, a Mexican rebozo, or shawl, and a European blouse with lace cuffs; a painted tassel seems to dangle right over the skirt. The father wears the leather coat of the dragones de cuera, soldiers stationed on the northern frontier, with a silver-inlaid gun beside him and a knife hidden in his trousers. And the tobacco is no accident. Tobacco was a staple of the Americas that yielded great revenue to the Spanish crown. Even the canvas has a history: it is still attached to the Asian-inspired scroll case used to ship it from Mexico to Spain."},
-    {"image": "main", "text": "Why an albino child? In the eighteenth century, albinism was poorly understood and much debated. One theory held that albinos could be born only to darker parents, essentially people of African descent, and Cabrera’s set follows it: in the previous canvas, a Spaniard and a mulata produce a morisca, like this mother. Some writers even argued that albinos showed darker bodies could revert to whiteness. Katzew reads the painting’s insistence on African ancestry as a sign of colonial anxiety about skin color, racial boundaries, and the slave trade. There is one more layer. LACMA notes that Cabrera, who was of mixed background though recorded as Spanish, used loose brushwork for the faces of the father and child, but blended the mother’s skin to a high finish. What did that choice mean to him? We can only wonder."},
-    {"image": "morlete", "text": "This picture’s survival is its own story. Of Cabrera’s sixteen canvases, eight are in the Museo de América in Madrid, and this one was among two whose whereabouts were unknown until it resurfaced in California and came to LACMA in 2015. Nearby in this room hang three casta paintings by Cabrera’s contemporary Juan Patricio Morlete Ruiz, another member of the painting academy of the mid-eighteenth century. One shows the same pairing, a Spaniard and a morisca with their albino child, so you can compare two painters treating the same formula side by side. Notice in both the still lifes of local fruit, which present the land as a place of boundless natural wonder, even as the inscriptions sort its people by rank."}
+    {
+      "image": "main",
+      "text": "This is one of the tenderest family scenes in the gallery, and one of the most unsettling once you know what it was made to do. A mother hands her small daughter to the father, who turns toward them, a cigarette in his lips and a second one tucked behind his ear. The painter is Miguel Cabrera, in his lifetime the most celebrated painter in New Spain, and he made it in 1763 as number six in a set of sixteen. The inscription names the people not as individuals but as types: a Spaniard, a morisca woman of Spanish and African ancestry, and their albina, or albino, daughter."
+    },
+    {
+      "image": "set5",
+      "text": "This is a casta painting, a genre invented in eighteenth-century Mexico. Spaniards born in Spain and in the Americas, Indigenous people, and Africans, many brought over as slaves, all lived in New Spain, and a large share of the population was of mixed descent. Sets like this one, made largely for European viewers, arranged that mixing into an orderly ladder, family by family, with Spaniards always at the top. LACMA’s curator Ilona Katzew points out a European suspicion that every inhabitant of the Americas, whatever their race, was somehow degraded, which threatened the claim of Spaniards to rule. Casta painting answered with a soothing fiction: a mixed society, yes, but one bound by love and kept in hierarchy."
+    },
+    {
+      "image": "main",
+      "text": "Now look closely at the clothes, because Cabrera lavished attention on them. The mother wears an Indian cotton skirt with flowers, a Mexican rebozo, or shawl, and a European blouse with lace cuffs; a painted tassel seems to dangle right over the skirt. The father wears the leather coat of the dragones de cuera, soldiers stationed on the northern frontier, with a silver-inlaid gun beside him and a knife hidden in his trousers. And the tobacco is no accident. Tobacco was a staple of the Americas that yielded great revenue to the Spanish crown. Even the canvas has a history: it is still attached to the Asian-inspired scroll case used to ship it from Mexico to Spain."
+    },
+    {
+      "image": "main",
+      "text": "Why an albino child? In the eighteenth century, albinism was poorly understood and much debated. One theory held that albinos could be born only to darker parents, essentially people of African descent, and Cabrera’s set follows it: in the previous canvas, a Spaniard and a mulata produce a morisca, like this mother. Some writers even argued that albinos showed darker bodies could revert to whiteness. Katzew reads the painting’s insistence on African ancestry as a sign of colonial anxiety about skin color, racial boundaries, and the slave trade. There is one more layer. LACMA notes that Cabrera, who was of mixed background though recorded as Spanish, used loose brushwork for the faces of the father and child, but blended the mother’s skin to a high finish. What did that choice mean to him? We can only wonder."
+    },
+    {
+      "image": "morlete",
+      "text": "This picture’s survival is its own story. Of Cabrera’s sixteen canvases, eight are in the Museo de América in Madrid, and this one was among two whose whereabouts were unknown until it resurfaced in California and came to LACMA in 2015. Nearby in this room hang three casta paintings by Cabrera’s contemporary Juan Patricio Morlete Ruiz, another member of the painting academy of the mid-eighteenth century. One shows the same pairing, a Spaniard and a morisca with their albino child, so you can compare two painters treating the same formula side by side. Notice in both the still lifes of local fruit, which present the land as a place of boundless natural wonder, even as the inscriptions sort its people by rank."
+    }
   ],
   "look_for": [
     "The second cigarette behind the father’s ear, and the cigarette packet nearby.",
@@ -17,10 +32,42 @@
     "The difference in brushwork between the mother’s face and the father’s and child’s."
   ],
   "images": [
-    {"id": "main", "kind": "lacma", "lacma_id": 200971, "caption": "Miguel Cabrera, 6. From Spaniard and Morisca, Albino Girl, 1763 (LACMA)", "paragraph": 0},
-    {"id": "set5", "kind": "commons", "file": "File:Cabrera Pintura de Castas.jpg", "caption": "Miguel Cabrera, 5. From Spaniard and Mulatta, Morisca, from the same 1763 set (private collection, Mexico)", "paragraph": 1},
-    {"id": "coyote", "kind": "commons", "file": "File:Cabrera 15 Coyote.jpg", "caption": "Miguel Cabrera, 15. From Mestizo and Indian, Coyote, from the same 1763 set", "paragraph": 3},
-    {"id": "morlete", "kind": "lacma", "lacma_id": 160464, "caption": "Juan Patricio Morlete Ruiz, VII. From Spaniard and Morisca, Albino, circa 1760, in this room (LACMA)", "paragraph": 4}
+    {
+      "id": "main",
+      "kind": "lacma",
+      "lacma_id": 200971,
+      "caption": "Miguel Cabrera, 6. From Spaniard and Morisca, Albino Girl, 1763 (LACMA)",
+      "paragraph": 0,
+      "short": "Cabrera’s Albino Girl",
+      "why": "The painting in full."
+    },
+    {
+      "id": "set5",
+      "kind": "commons",
+      "file": "File:Cabrera Pintura de Castas.jpg",
+      "caption": "Miguel Cabrera, 5. From Spaniard and Mulatta, Morisca, from the same 1763 set (private collection, Mexico)",
+      "paragraph": 1,
+      "short": "number five from Cabrera’s set",
+      "why": "The canvas before this one, in which a Spaniard and a mulata produce a morisca, like the mother here."
+    },
+    {
+      "id": "coyote",
+      "kind": "commons",
+      "file": "File:Cabrera 15 Coyote.jpg",
+      "caption": "Miguel Cabrera, 15. From Mestizo and Indian, Coyote, from the same 1763 set",
+      "paragraph": 3,
+      "short": "number fifteen, Mestizo and Indian, Coyote",
+      "why": "A later canvas from the same 1763 set, showing how far the ladder extends."
+    },
+    {
+      "id": "morlete",
+      "kind": "lacma",
+      "lacma_id": 160464,
+      "caption": "Juan Patricio Morlete Ruiz, VII. From Spaniard and Morisca, Albino, circa 1760, in this room (LACMA)",
+      "paragraph": 4,
+      "short": "Morlete Ruiz’s version of the same pairing",
+      "why": "In this room: the same Spaniard and morisca with their albino child, painted around 1760 by Cabrera’s contemporary."
+    }
   ],
   "videos": [],
   "sources": [
@@ -28,15 +75,67 @@
     "https://unframed.lacma.org/node/1552",
     "https://unframed.lacma.org/node/698",
     "https://en.wikipedia.org/wiki/Miguel_Cabrera_(painter)",
-    "https://collections.lacma.org/object/160464"
+    "https://collections.lacma.org/object/160464",
+    "https://en.wikipedia.org/wiki/Ian_Hacking",
+    "https://en.wikipedia.org/wiki/Casta",
+    "https://en.wikipedia.org/wiki/Michel_Foucault",
+    "https://en.wikipedia.org/wiki/Jacques_Ranci%C3%A8re"
   ],
-  "hedged": ["California"],
+  "hedged": [
+    "California"
+  ],
   "related_in_room": [
-    {"title": "Juan Patricio Morlete Ruiz, three casta paintings (VII, IX, X)", "why": "the same genre by Cabrera’s contemporary, including the same Spaniard-and-morisca pairing"},
-    {"slug": "alban-noble-woman", "title": "Noble Woman with Her Black Slave", "why": "an Andean counterpart: types of people beside giant fruit"},
-    {"slug": "virgin-of-guadalupe-gonzalez", "title": "The Virgin of Guadalupe", "why": "Cabrera later wrote an expert study of the Guadalupe image (Maravilla americana, 1756)"}
+    {
+      "title": "Juan Patricio Morlete Ruiz, three casta paintings (VII, IX, X)",
+      "why": "the same genre by Cabrera’s contemporary, including the same Spaniard-and-morisca pairing"
+    },
+    {
+      "slug": "alban-noble-woman",
+      "title": "Noble Woman with Her Black Slave",
+      "why": "an Andean counterpart: types of people beside giant fruit"
+    },
+    {
+      "slug": "virgin-of-guadalupe-gonzalez",
+      "title": "The Virgin of Guadalupe",
+      "why": "Cabrera later wrote an expert study of the Guadalupe image (Maravilla americana, 1756)"
+    }
   ],
   "nearby": [
-    {"gallery": "16", "title": "Man's Tunic, 600–850", "url": "https://collections.lacma.org/object/28725", "why": "Andean textiles that predate the colonial era by centuries"}
+    {
+      "gallery": "16",
+      "title": "Man's Tunic, 600–850",
+      "url": "https://collections.lacma.org/object/28725",
+      "why": "Andean textiles that predate the colonial era by centuries"
+    }
+  ],
+  "reflection": {
+    "paragraphs": [
+      {
+        "kind": "eye",
+        "text": "Begin with what sets Cabrera apart. Look at how he separates textures: the printed cotton of the skirt, the lace at the cuffs, the leather of the soldier’s coat, the silver inlay on the gun. Then look at the faces. LACMA notes that he painted the father’s and the child’s faces with loose brushwork but blended the mother’s skin to a high finish. That is a deliberate change of technique within one canvas, the kind of thing a connoisseur notices before the subject. Technical skill is everywhere here. The aesthetic achievement is narrower: the child is handed between the two adults, so the composition itself acts out the transfer the inscription is about."
+      },
+      {
+        "kind": "fact",
+        "text": "What is documented: casta paintings were produced largely in eighteenth-century Mexico. Historians now use the term sistema de castas for the social hierarchy with Spaniards at the top, though archival research shows it was not a rigid system. The categories had legal consequences. Mestizos and Spaniards were exempt from tribute but subject to the Inquisition, while Indigenous people paid tribute and were exempt from it, and people sometimes tried to pass from one category to another."
+      },
+      {
+        "kind": "interpretation",
+        "text": "The philosopher Ian Hacking, who died in 2023, offers a framework made for this problem. He called his approach to the human sciences dynamic nominalism: a historical study of the mutual interactions, over time, between the phenomena of the human world and our conceptions and classifications of them. His essay on the looping effects of human kinds names the core idea. Classifying people is not like classifying rocks, because the people classified, and the classifications, keep acting on each other."
+      },
+      {
+        "kind": "analysis",
+        "text": "Here is my own reading. Casta paintings look like the purest case of classification imposed from above, but the people of New Spain and these labels were in a loop. The categories were too many and too fine to administer, and the legal stakes gave people reasons to move between them. The paintings may be less a record of how society worked than an attempt to freeze a loop that would not hold still. Your journal distinguishes Foucault’s power that constitutes subjects from Rancière’s distribution of the sensible. Hacking sits between them: classification does make up kinds of people, but people answer back, and the answer changes the classification. Cabrera’s tenderness may belong to that answer, a dignity the labels did not grant."
+      }
+    ]
+  },
+  "theorists": [
+    "Ian Hacking (looping effects, dynamic nominalism)"
+  ],
+  "themes": [
+    "classification and its feedback",
+    "technique as meaning (brushwork)"
+  ],
+  "journal_links": [
+    "5 Foucault vs Rancière"
   ]
 }

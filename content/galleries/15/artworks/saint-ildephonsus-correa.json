@@ -37,35 +37,45 @@
       "kind": "lacma",
       "lacma_id": 226638,
       "caption": "Attributed to Nicolás Correa, The Imposition of the Chasuble on Saint Ildephonsus, circa 1700 (LACMA)",
-      "paragraph": 0
+      "paragraph": 0,
+      "short": "Correa’s Saint Ildephonsus",
+      "why": "The panel in full."
     },
     {
       "id": "elgreco",
       "kind": "commons",
       "file": "File:Ildefonso de Toledo (cropped).jpg",
       "caption": "El Greco, Saint Ildefonsus (detail), Illescas: the same saint as Spain imagined him",
-      "paragraph": 1
+      "paragraph": 1,
+      "short": "El Greco’s Saint Ildefonsus",
+      "why": "How Spain pictured the same saint, in El Greco’s painting at Illescas."
     },
     {
       "id": "nanban",
       "kind": "lacma",
       "lacma_id": 89651,
       "caption": "Nanban Basin with Seashell Design, Japan, Momoyama period, 16th century, in this room (LACMA)",
-      "paragraph": 3
+      "paragraph": 3,
+      "short": "the Nanban basin with its seashell design",
+      "why": "In this room: Japanese lacquer of the kind that shaped the look of enconchados."
     },
     {
       "id": "met",
       "kind": "met",
       "object_id": 888078,
       "caption": "Attributed to Miguel González, The Adoration of the Magi, enconchado (The Metropolitan Museum of Art)",
-      "paragraph": 2
+      "paragraph": 2,
+      "short": "González’s Adoration of the Magi, at the Met",
+      "why": "Another enconchado, attributed to Miguel González, for comparing how much shell each painter lets show."
     },
     {
       "id": "conquest",
       "kind": "commons",
       "file": "File:Enconchado Conquista de México.JPG",
       "caption": "Enconchado panel from a Conquest of Mexico series, Museo de América, Madrid",
-      "paragraph": 4
+      "paragraph": 4,
+      "short": "an enconchado from a Conquest of Mexico series",
+      "why": "Shell used for history rather than devotion, from a series in the Museo de América, Madrid."
     }
   ],
   "videos": [],
@@ -76,7 +86,12 @@
     "https://en.wikipedia.org/wiki/Juan_Correa",
     "https://collections.lacma.org/object/89651",
     "https://collections.lacma.org/object/158374",
-    "https://collectionapi.metmuseum.org/public/collection/v1/objects/888078"
+    "https://collectionapi.metmuseum.org/public/collection/v1/objects/888078",
+    "https://en.wikipedia.org/wiki/Maurice_Merleau-Ponty",
+    "https://en.wikipedia.org/wiki/Nacre",
+    "https://en.wikipedia.org/wiki/Iridescence",
+    "https://en.wikipedia.org/wiki/Chasuble",
+    "https://collections.lacma.org/object/226849"
   ],
   "hedged": [],
   "related_in_room": [
@@ -97,5 +112,47 @@
       "url": "https://collections.lacma.org/object/40433",
       "why": "Asian export ceramics of the galleon era"
     }
+  ],
+  "prelude": {
+    "paragraphs": [
+      {
+        "text": "It is the eve of the Feast of the Annunciation in seventh-century Toledo, and your bishop, Ildephonsus, is known for a book he wrote in praise of the Virgin. The story you will tell for the rest of your life is the one this painting tells. A radiant light fills the church. Most of the worshippers flee. Ildephonsus stays, kneeling with a few deacons, and sees Mary descend with a choir of angels and vest him with a chasuble, the outermost garment a priest wears at Mass, taken from her son’s treasury. For centuries afterward, pilgrims will come to Toledo to see the stone where she stepped."
+      },
+      {
+        "text": "Now move forward a thousand years and across an ocean, to New Spain around 1700, where this panel was made. You might see it by candlelight, like the old woman in the picture who holds a candle as a witness. As the flame moves, the shell beneath the paint wakes and fades, and the vestment in Mary’s hands seems to give off its own light. The miracle is about light, and the object was built to perform it."
+      }
+    ]
+  },
+  "reflection": {
+    "paragraphs": [
+      {
+        "kind": "eye",
+        "text": "What would an expert look at first? The joins. Shell comes in small, flat pieces, and a painting is a continuous surface, so the enconchado painter has to hide a mosaic under a picture. Look closely and you may find the edges of the pieces showing as faint lines under the glazes. Then think about direction. Because the color of nacre comes from layers of aragonite close to the wavelength of light, it depends on the angle of view and of illumination, so the painter could not predict exactly what you would see from where you stand. The technical risk is real. The aesthetic decision is the interesting part: the shell is concentrated where the story is about light."
+      },
+      {
+        "kind": "fact",
+        "text": "The documented part is short. LACMA attributes the panel to Nicolás Correa, around 1700, in oil on canvas on wood inlaid with mother-of-pearl. The cult of Ildephonsus underwent a resurgence in the sixteenth and seventeenth centuries, particularly in the Iberian world, and enconchados reached their peak between roughly 1680 and 1700."
+      },
+      {
+        "kind": "interpretation",
+        "text": "The framework I would bring is Maurice Merleau-Ponty’s. In his Phenomenology of Perception, first published in French in 1945, he set the body-subject, the perceiving body, against the detached thinking mind of Descartes, and argued that perception is not the causal product of atomic sensations. An enconchado almost demonstrates the view. You cannot see it from nowhere. Its appearance exists only for a body at a particular angle, and it changes as you shift your weight."
+      },
+      {
+        "kind": "analysis",
+        "text": "Your journal lists mother-of-pearl and metallic textiles among the materials whose appearance changes with viewing position, and you saw a superb case on your last visit: the Kangxi-period court robe, with its metallic-thread patterning. Here is my reading, offered as analysis. The robe and this panel use the same optical behavior to make different claims about where authority comes from. On the robe, moving light belongs to the display of the court. Here, it stages a revelation from heaven. And if you do not share the faith, the enconchado still offers a way in. You do not need to accept the miracle to experience the effect it was designed to simulate: a light that seems to come from inside the image rather than fall on it."
+      }
+    ]
+  },
+  "theorists": [
+    "Maurice Merleau-Ponty (embodied perception)"
+  ],
+  "themes": [
+    "shimmer and the moving viewer",
+    "light as miracle",
+    "optics shared with court textiles"
+  ],
+  "journal_links": [
+    "4A perception, mother-of-pearl and metallic textiles",
+    "Visit 5 Qing chaopao"
   ]
 }

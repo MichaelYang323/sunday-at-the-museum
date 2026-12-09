@@ -12,7 +12,6 @@
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   let INDEX = null;
   const cache = {};
-  let current = null; // artwork currently loaded in the player
 
   async function getJSON(url) {
     if (cache[url]) return cache[url];
@@ -61,7 +60,7 @@
     const urls = [];
     for (const a of g.artworks) {
       const art = await getJSON(`data/artworks/${a.slug}.json`);
-      urls.push(`data/artworks/${a.slug}.json`, art.audio?.src, ...art.images.map(i => i.src)) ;
+      urls.push(`data/artworks/${a.slug}.json`, ...tracksOf(art).map(t => t.src), ...art.images.map(i => i.src), ...art.images.map(i => i.thumb));
     }
     const list = urls.filter(Boolean);
     let done = 0;
@@ -75,6 +74,24 @@
 
   function fmt(t) { t = Math.max(0, t | 0); return `${(t / 60) | 0}:${String(t % 60).padStart(2, '0')}`; }
 
+  const KIND = { eye: 'Connoisseur’s eye', fact: 'Documented', interpretation: 'Scholarship', analysis: 'Original analysis' };
+  const notes = () => store.get('notes', {});
+
+  // Track list for an artwork: Prelude → Narration → Reflection → Listening (v1 data: narration only)
+  function tracksOf(art) {
+    const t = (art.tracks && art.tracks.length) ? art.tracks.slice() :
+      (art.audio ? [Object.assign({ id: 'narration', label: 'Narration', cues: [] }, art.audio)] : []);
+    if (art.listening) t.push({ id: 'listening', label: 'Listening', src: art.listening.src, duration: art.listening.duration, paragraph_starts: [], cues: [] });
+    return t;
+  }
+  const parasOf = (art, id) => id === 'narration' ? art.narration : ((art[id] && art[id].paragraphs) || []);
+
+  function transcript(art, id) {
+    return `<div class="transcript" data-track="${id}">${parasOf(art, id).map((p, i) =>
+      `${p.look ? `<p class="lookline" data-i="${i}">Look: ${esc(p.look.label)}</p>` : ''}` +
+      `<p class="para" data-i="${i}">${p.kind ? `<span class="kind">${esc(KIND[p.kind] || p.kind)}</span>` : ''}${esc(p.text)}</p>`).join('')}</div>`;
+  }
+
   async function artwork(slug) {
     const d = await index();
     let art;
@@ -82,21 +99,40 @@
     const v = visited(); v[slug] = new Date().toISOString(); store.set('visited', v);
     const bm = bookmarks().includes(slug);
     const L = art.lacma;
-    const imgFor = p => art.images.find(i => i.id === (art.narration[p]?.image)) || art.images[0];
-    const first = imgFor(0);
+    const tracks = tracksOf(art);
+    const total = tracks.reduce((s, t) => s + (t.duration || 0), 0);
+    const byId = id => art.images.find(i => i.id === id);
+    const first = art.images[0];
+    const head = (id, title, sub) => {
+      const t = tracks.find(x => x.id === id);
+      return `<h2 class="modhead" id="m-${id}"><span>${title}</span>${t ? `<button class="chip" data-play="${id}" aria-label="Play ${title}">▶ ${fmt(t.duration)}</button>` : ''}</h2>${sub ? `<p class="note">${sub}</p>` : ''}`;
+    };
+    const myNote = (notes()[slug] || {}).text || '';
     view.innerHTML = `
       <p class="kicker">Gallery ${esc(art.gallery)}${art.confidence === 'lightly sourced' ? ' · <span class="badge">lightly sourced</span>' : ''}</p>
       <h1>${esc(art.title)}</h1>
       <p class="sub">${esc(L.artist || '')}${L.date ? ' · ' + esc(L.date) : ''}</p>
-      <figure class="hero"><img id="hero" src="${esc(first?.src || '')}" alt="${esc(first?.caption || '')}">
+      <figure class="hero"><img id="hero" src="${esc(first ? first.src : '')}" alt="${esc(first ? first.caption : '')}">
         <figcaption class="cap" id="cap"></figcaption></figure>
       <div class="actions">
-        <button class="btn primary" id="listen">▶ Listen${art.audio?.duration ? ' · ' + fmt(art.audio.duration) : ''}</button>
+        <button class="btn primary" id="listen">▶ Play all${total ? ' · ' + fmt(total) : ''}</button>
         <button class="btn" id="bm">${bm ? '★ Bookmarked' : '☆ Bookmark'}</button>
       </div>
-      <h2>Narration</h2>
-      <div class="transcript">${art.narration.map((p, i) => `<p data-i="${i}">${esc(p.text)}</p>`).join('')}</div>
-      ${art.look_for?.length ? `<h2>Look closely</h2><ul class="look">${art.look_for.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
+      ${tracks.length > 1 ? `<nav class="modnav">${tracks.map(t => `<a href="#m-${t.id}" data-jump="${t.id}">${esc(t.label)}</a>`).join(' · ')}${art.images.length ? ' · <a href="#m-more" data-jump="more">See more</a>' : ''}</nav>` : ''}
+      ${art.prelude ? head('prelude', 'Step back in time', 'An imaginative reconstruction of the object’s original world, built from the sources below. The details are typical of the time, not a record of any one person.') + transcript(art, 'prelude') : ''}
+      ${head('narration', 'Narration')}${transcript(art, 'narration')}
+      ${art.reflection ? head('reflection', 'Reflection', 'Labels mark what is documented, what scholars argue, and what is this guide’s own analysis.') + transcript(art, 'reflection') : ''}
+      <h2 id="m-more">See more</h2>
+      <ul class="more">${art.images.map((i, k) => `<li><button class="thumb" data-k="${k}" aria-label="Show ${esc(i.short || i.caption)}"><img loading="lazy" src="${esc(i.thumb)}" alt=""></button>
+          <div><strong>${esc(i.short || i.caption)}</strong>${i.why ? `<br>${esc(i.why)}` : ''}
+          <div class="lic">${esc(i.caption)}. ${esc(i.attribution)}. <a href="${esc(i.source_url)}" rel="noopener">${esc(i.license)}</a></div></div></li>`).join('')}
+        ${(art.videos || []).map(x => `<li><span class="vid" aria-hidden="true">▶</span><div><strong><a href="${esc(x.url)}" rel="noopener">${esc(x.title)}</a></strong> <span class="lic">(video, ${esc(x.provider || 'link')}${x.duration ? ', ' + esc(x.duration) : ''})</span>${x.why ? `<br>${esc(x.why)}` : ''}</div></li>`).join('')}</ul>
+      ${art.listening ? `${head('listening', 'Listening')}<p><strong>${esc(art.listening.title)}</strong>${art.listening.excerpt ? ' (excerpt)' : ''}</p><p>${esc(art.listening.why)}</p>
+        <p class="lic">${esc(art.listening.attribution)}${art.listening.recorded ? ', recorded ' + esc(art.listening.recorded) : ''}. <a href="${esc(art.listening.source_url)}" rel="noopener">${esc(art.listening.license)}</a></p>` : ''}
+      <h2>My notes</h2>
+      <textarea id="note" class="notebox" rows="4" placeholder="Type or dictate what you notice…">${esc(myNote)}</textarea>
+      <p class="note" id="notesaved">${myNote ? 'Saved on this phone.' : 'Notes stay on this phone. Export them from ☆.'}</p>
+      ${art.look_for && art.look_for.length ? `<h2>Look closely</h2><ul class="look">${art.look_for.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
       <h2>Object</h2>
       <dl class="facts">
         ${[['Maker', L.artist], ['Date', L.date], ['Place', L.place_made], ['Medium', L.medium], ['Size', L.dimensions],
@@ -104,20 +140,15 @@
           .filter(r => r[1]).map(r => `<dt>${r[0]}</dt><dd>${esc(r[1])}</dd>`).join('')}
         <dt>Record</dt><dd><a href="${esc(L.collection_url)}" rel="noopener">collections.lacma.org</a></dd>
       </dl>
-      ${art.related_in_room?.length ? `<h2>Related in this room</h2><div class="grid">${art.related_in_room.map(r => {
+      ${art.related_in_room && art.related_in_room.length ? `<h2>Related in this room</h2><div class="grid">${art.related_in_room.map(r => {
           const a = allArtworks().find(x => x.slug === r.slug);
           return a ? tile(a) : `<div class="tile"><div class="t">${esc(r.title)}</div><div class="m">${esc(r.why || '')}</div></div>`;
         }).join('')}</div>${art.related_in_room.map(r => r.why ? `<p class="note"><em>${esc(r.title)}</em>: ${esc(r.why)}</p>` : '').join('')}` : ''}
-      ${art.nearby?.length ? `<h2>Nearby galleries</h2><ul class="also">${art.nearby.map(n =>
+      ${art.nearby && art.nearby.length ? `<h2>Nearby galleries</h2><ul class="also">${art.nearby.map(n =>
           `<li><strong>Gallery ${esc(n.gallery)}</strong>: <a href="${esc(n.url)}" rel="noopener">${esc(n.title)}</a>${n.why ? ' (' + esc(n.why) + ')' : ''}</li>`).join('')}</ul>` : ''}
-      ${art.videos?.length ? `<h2>Watch</h2><ul class="also video">${art.videos.map(x =>
-          `<li><a href="${esc(x.url)}" rel="noopener">${esc(x.title)}</a> <span class="note">(${esc(x.provider)}${x.duration ? ', ' + esc(x.duration) : ''})</span></li>`).join('')}</ul>` : ''}
-      <h2>Images</h2><ul class="imgs">${art.images.map((i, k) =>
-          `<li><button class="thumb" data-k="${k}" aria-label="Show image"><img loading="lazy" src="${esc(i.thumb)}" alt=""></button>
-           <span>${esc(i.caption)}. ${esc(i.attribution)}. <a href="${esc(i.source_url)}" rel="noopener">${esc(i.license)}</a></span></li>`).join('')}</ul>
       <h2>Sources</h2><ul class="sources">${art.sources.map(s =>
           `<li><a href="${esc(s.url)}" rel="noopener">${esc(s.title)}</a> <span>(fetched ${esc(s.fetched)})</span></li>`).join('')}</ul>
-      <p class="note">Narration written and fact-checked automatically against the sources above (${esc(art.confidence)}). Voice: synthetic.</p>`;
+      <p class="note">Written and fact-checked automatically against the sources above (${esc(art.confidence)}). Voice: synthetic.</p>`;
 
     const hero = $('#hero'), cap = $('#cap');
     const showImage = (img) => {
@@ -127,51 +158,117 @@
     };
     showImage(first);
     view.querySelectorAll('.thumb').forEach(b => b.onclick = () => { showImage(art.images[+b.dataset.k]); hero.scrollIntoView({ behavior: 'smooth' }); });
-    const paras = [...view.querySelectorAll('.transcript p')];
-    let lastP = -1;
-    const highlight = (i) => {
-      if (i === lastP) return; lastP = i;
-      paras.forEach((p, j) => p.classList.toggle('on', j === i));
-      showImage(imgFor(i));
+    view.querySelectorAll('[data-jump]').forEach(a => a.onclick = (e) => { e.preventDefault(); const el = $('#m-' + a.dataset.jump); if (el) el.scrollIntoView({ behavior: 'smooth' }); });
+
+    // which image is current for track id at paragraph i (carry forward within the track)
+    const imageAt = (id, i) => {
+      const ps = parasOf(art, id);
+      for (let k = i; k >= 0; k--) if (ps[k] && ps[k].image) return byId(ps[k].image);
+      return id === 'narration' ? first : null;
     };
-    const starts = art.audio?.paragraph_starts || [];
-    const paraAt = t => { let i = 0; starts.forEach((s, j) => { if (t >= s) i = j; }); return i; };
-    view._onTime = () => { if (current === slug) highlight(paraAt(audio.currentTime)); };
-    paras.forEach((p, i) => p.onclick = () => {
-      if (current !== slug) loadAudio(art, slug);
-      audio.currentTime = (starts[i] || 0) + 0.01; audio.play(); highlight(i);
+    let last = '';
+    const highlight = (id, i) => {
+      const key = id + ':' + i;
+      if (key === last) return; last = key;
+      view.querySelectorAll('.transcript .para, .transcript .lookline').forEach(p => p.classList.remove('on'));
+      const box = view.querySelector(`.transcript[data-track="${id}"]`);
+      if (box) box.querySelectorAll(`[data-i="${i}"]`).forEach(p => p.classList.add('on'));
+      const img = imageAt(id, i);
+      if (img) showImage(img);
+    };
+    const paraAt = (t, starts) => { let i = 0; (starts || []).forEach((s, j) => { if (t >= s) i = j; }); return i; };
+    view._onTime = () => {
+      if (!player.art || player.slug !== slug) return;
+      const tr = player.tracks[player.idx];
+      if (!tr || !tr.paragraph_starts || !tr.paragraph_starts.length) return;
+      highlight(tr.id, paraAt(audio.currentTime, tr.paragraph_starts));
+    };
+    view.querySelectorAll('.transcript').forEach(box => {
+      const id = box.dataset.track;
+      box.querySelectorAll('[data-i]').forEach(p => p.onclick = () => {
+        const k = tracks.findIndex(t => t.id === id);
+        if (k < 0) return;
+        const i = +p.dataset.i;
+        playTrack(art, slug, k, ((tracks[k].paragraph_starts || [])[i] || 0) + 0.01, false);
+        highlight(id, i);
+      });
     });
-    $('#listen').onclick = () => { if (current !== slug) loadAudio(art, slug); audio.play(); };
+    view.querySelectorAll('[data-play]').forEach(b => b.onclick = () => {
+      const k = tracks.findIndex(t => t.id === b.dataset.play);
+      if (k >= 0) playTrack(art, slug, k, 0, false);
+    });
+    $('#listen').onclick = () => {
+      if (player.slug === slug && player.all && !audio.paused) return;
+      playTrack(art, slug, 0, 0, true);
+    };
     $('#bm').onclick = (e) => {
       let b = bookmarks();
-      b = b.includes(slug) ? b.filter(x => x !== slug) : [...b, slug];
+      b = b.includes(slug) ? b.filter(x => x !== slug) : b.concat([slug]);
       store.set('bookmarks', b);
       e.target.textContent = b.includes(slug) ? '★ Bookmarked' : '☆ Bookmark';
     };
-    if (current === slug) highlight(paraAt(audio.currentTime));
+    let tmr = null;
+    $('#note').addEventListener('input', (e) => {
+      clearTimeout(tmr);
+      tmr = setTimeout(() => {
+        const n = notes(); const text = e.target.value;
+        if (text.trim()) n[slug] = { text, updated: new Date().toISOString(), title: art.title, gallery: art.gallery };
+        else delete n[slug];
+        store.set('notes', n);
+        $('#notesaved').textContent = 'Saved on this phone.';
+      }, 400);
+    });
+    if (player.slug === slug) view._onTime();
   }
 
-  function loadAudio(art, slug) {
-    if (!art.audio?.src) return;
-    current = slug;
-    audio.src = art.audio.src;
+  // ---- Player: one <audio>, a playlist of module tracks per artwork ----
+  const player = { art: null, slug: null, tracks: [], idx: 0, all: false, cue: -1 };
+
+  function playTrack(art, slug, k, at, all) {
+    const tr = tracksOf(art)[k];
+    if (!tr) return;
+    const same = player.slug === slug && player.idx === k && audio.getAttribute('src') === tr.src;
+    Object.assign(player, { art, slug, tracks: tracksOf(art), idx: k, all, cue: -1 });
+    if (!same) { audio.src = tr.src; }
     audio.playbackRate = store.get('rate', 1);
     $('#player').hidden = false;
-    $('#p-title').textContent = art.title;
+    $('#p-title').textContent = `${tr.label} · ${art.title}`;
+    $('#p-next').hidden = k >= player.tracks.length - 1;
+    hideLook();
+    const go = () => { if (at) { try { audio.currentTime = at; } catch (e) {} } audio.play().catch(() => {}); };
+    if (!same && at) audio.addEventListener('loadedmetadata', function f() { audio.removeEventListener('loadedmetadata', f); go(); });
+    else go();
+    if (!same && at) audio.play().catch(() => {});
     if ('mediaSession' in navigator) {
-      navigator.mediaSession.metadata = new MediaMetadata({ title: art.title, artist: art.lacma.artist || '', album: 'Gallery ' + art.gallery,
+      navigator.mediaSession.metadata = new MediaMetadata({ title: `${tr.label}: ${art.title}`, artist: art.lacma.artist || '', album: 'Gallery ' + art.gallery,
         artwork: art.images[0] ? [{ src: art.images[0].src, sizes: '512x512', type: 'image/jpeg' }] : [] });
-      navigator.mediaSession.setActionHandler('seekbackward', () => audio.currentTime -= 15);
-      navigator.mediaSession.setActionHandler('seekforward', () => audio.currentTime += 15);
-      navigator.mediaSession.setActionHandler('play', () => audio.play());
-      navigator.mediaSession.setActionHandler('pause', () => audio.pause());
+      const set = (a, f) => { try { navigator.mediaSession.setActionHandler(a, f); } catch (e) {} };
+      set('seekbackward', () => { audio.currentTime = Math.max(0, audio.currentTime - 15); });
+      set('seekforward', () => { audio.currentTime += 15; });
+      set('play', () => audio.play());
+      set('pause', () => audio.pause());
+      set('nexttrack', k < player.tracks.length - 1 ? () => playTrack(art, slug, player.idx + 1, 0, player.all) : null);
+      set('previoustrack', k > 0 ? () => playTrack(art, slug, player.idx - 1, 0, player.all) : null);
     }
   }
+
+  const lookEl = $('#p-look');
+  let lookTimer = null;
+  function hideLook() { lookEl.hidden = true; clearTimeout(lookTimer); }
+  function showLook(cue) {
+    const img = player.art.images.find(i => i.id === cue.image);
+    lookEl.innerHTML = `${img ? `<img src="${esc(img.thumb)}" alt="">` : ''}<span><strong>Look:</strong> ${esc(cue.label)}</span>`;
+    lookEl.hidden = false;
+    clearTimeout(lookTimer);
+    lookTimer = setTimeout(hideLook, 12000);
+  }
+  lookEl.onclick = () => { const h = $('#hero'); if (h && player.slug === (location.hash.split('/')[2] || '')) h.scrollIntoView({ behavior: 'smooth' }); else location.hash = '#/a/' + player.slug; hideLook(); };
 
   // Player controls
   const RATES = [0.85, 1, 1.15, 1.3, 1.5];
   $('#p-play').onclick = () => audio.paused ? audio.play() : audio.pause();
   $('#p-back').onclick = () => { audio.currentTime = Math.max(0, audio.currentTime - 15); };
+  $('#p-next').onclick = () => { if (player.art) playTrack(player.art, player.slug, player.idx + 1, 0, player.all); };
   $('#p-rate').onclick = () => {
     const r = RATES[(RATES.indexOf(audio.playbackRate) + 1) % RATES.length] || 1;
     audio.playbackRate = r; store.set('rate', r); $('#p-rate').textContent = r + '×';
@@ -179,12 +276,20 @@
   $('#p-rate').textContent = store.get('rate', 1) + '×';
   const seek = $('#p-seek');
   seek.oninput = () => { if (audio.duration) audio.currentTime = seek.value / 100 * audio.duration; };
-  audio.addEventListener('play', () => $('#p-play').textContent = '❚❚');
-  audio.addEventListener('pause', () => $('#p-play').textContent = '▶');
+  audio.addEventListener('play', () => { $('#p-play').textContent = '❚❚'; $('#p-play').setAttribute('aria-label', 'Pause'); });
+  audio.addEventListener('pause', () => { $('#p-play').textContent = '▶'; $('#p-play').setAttribute('aria-label', 'Play'); });
+  audio.addEventListener('ended', () => {
+    if (player.all && player.idx < player.tracks.length - 1) playTrack(player.art, player.slug, player.idx + 1, 0, true);
+  });
   audio.addEventListener('timeupdate', () => {
     if (audio.duration) seek.value = audio.currentTime / audio.duration * 100;
     $('#p-time').textContent = `${fmt(audio.currentTime)} / ${fmt(audio.duration || 0)}`;
-    view._onTime?.();
+    const tr = player.tracks[player.idx];
+    if (tr && tr.cues && tr.cues.length) {
+      let c = -1; tr.cues.forEach((q, j) => { if (audio.currentTime >= q.t) c = j; });
+      if (c !== player.cue) { player.cue = c; if (c >= 0 && audio.currentTime - tr.cues[c].t < 3) showLook(tr.cues[c]); }
+    }
+    if (view._onTime) view._onTime();
   });
 
   async function search() {
@@ -205,15 +310,40 @@
     $('#q').oninput = run; run(); $('#q').focus();
   }
 
+  function exportData() {
+    const all = allArtworks();
+    const info = slug => { const a = all.find(x => x.slug === slug); return a ? { title: a.title, gallery: a.gallery } : {}; };
+    return {
+      app: 'sunday-at-the-museum', version: 2, exported: new Date().toISOString(),
+      visited: Object.entries(visited()).map(([slug, at]) => Object.assign({ slug }, info(slug), { at })),
+      bookmarks: bookmarks().map(slug => Object.assign({ slug }, info(slug))),
+      notes: Object.entries(notes()).map(([slug, n]) => Object.assign({ slug }, info(slug), n))
+    };
+  }
+
   async function saved() {
     await index();
     const all = allArtworks();
     const b = bookmarks().map(s => all.find(a => a.slug === s)).filter(Boolean);
     const v = Object.entries(visited()).sort((a, b) => b[1].localeCompare(a[1])).map(([s, t]) => ({ a: all.find(x => x.slug === s), t })).filter(x => x.a);
+    const ns = Object.entries(notes()).map(([s, n]) => ({ a: all.find(x => x.slug === s), n })).filter(x => x.a);
     view.innerHTML = `<h1>Bookmarks</h1>${b.length ? `<div class="grid">${b.map(tile).join('')}</div>` : '<p class="note">Nothing bookmarked yet.</p>'}
-      <h2>History</h2>${v.length ? `<ul class="also">${v.map(x => `<li><a href="#/a/${x.a.slug}">${esc(x.a.title)}</a> <span class="note">${new Date(x.t).toLocaleDateString()}</span></li>`).join('')}</ul>
-      <button class="btn" id="clr">Clear history</button>` : '<p class="note">No visits yet.</p>'}`;
-    $('#clr')?.addEventListener('click', () => { store.set('visited', {}); saved(); });
+      <h2>My notes</h2>${ns.length ? `<ul class="also">${ns.map(x => `<li><a href="#/a/${x.a.slug}">${esc(x.a.title)}</a>: ${esc(x.n.text)}</li>`).join('')}</ul>` : '<p class="note">No notes yet. Each artwork page has a notes box.</p>'}
+      <h2>History</h2>${v.length ? `<ul class="also">${v.map(x => `<li><a href="#/a/${x.a.slug}">${esc(x.a.title)}</a> <span class="note">${new Date(x.t).toLocaleDateString()}</span></li>`).join('')}</ul>` : '<p class="note">No visits yet.</p>'}
+      <h2>Export</h2>
+      <div class="actions"><button class="btn primary" id="exp">Export my history</button>${v.length ? '<button class="btn" id="clr">Clear history</button>' : ''}</div>
+      <p class="note" id="expnote">Copies your visited works, bookmarks, and notes as text. Paste it to Claude with “Import history”.</p>
+      <textarea id="expbox" class="notebox" rows="6" readonly hidden></textarea>`;
+    $('#exp').onclick = async () => {
+      const text = JSON.stringify(exportData(), null, 1);
+      const box = $('#expbox');
+      box.value = text; box.hidden = false;
+      let ok = false;
+      try { if (navigator.clipboard && navigator.clipboard.writeText) { await navigator.clipboard.writeText(text); ok = true; } } catch (e) {}
+      if (!ok) { box.focus(); box.select(); box.setSelectionRange(0, text.length); try { ok = document.execCommand('copy'); } catch (e) {} }
+      $('#expnote').textContent = ok ? 'Copied. Paste it to Claude with “Import history”.' : 'Select the text below and copy it, then paste it to Claude with “Import history”.';
+    };
+    const clr = $('#clr'); if (clr) clr.onclick = () => { if (confirm('Clear visit history? Bookmarks and notes stay.')) { store.set('visited', {}); saved(); } };
   }
 
   function notFound() { view.innerHTML = '<h1>Not found</h1><p><a href="#/">Back to galleries</a></p>'; }

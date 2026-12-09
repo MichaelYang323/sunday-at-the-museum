@@ -4,11 +4,26 @@
   "title": "Three Casta Paintings by Juan Patricio Morlete Ruiz",
   "confidence": "well-sourced",
   "narration": [
-    {"image": "ix", "text": "Three families stroll through lush landscapes, beautifully dressed, beside heaps of fruit. At first glance these canvases could be pages from a fashion album. They are three scenes from a set of sixteen casta paintings by Juan Patricio Morlete Ruiz, painted around 1760, and they came to LACMA together in 2011 as a gift of the museum’s Collectors Committee. Morlete Ruiz was an influential member of the painting academy founded in Mexico in the mid-eighteenth century, an artist, in Ilona Katzew’s words, deeply attuned to pictorial innovation. The numbers at the bottom, seven, nine, and ten, give each scene its place in the sequence."},
-    {"image": "ix", "text": "Start with number nine, and read the inscription before the picture. A Spanish man and an albino woman produce a child labeled torna atrás, ‘return backwards.’ In the logic of the genre, albinos were wrongly believed to descend from people of African ancestry, so their child was said to recede in the racial hierarchy, away from the supposed whiteness of Spaniards. Now look at the painting, which tells a gentler story than its caption. The mother nurses her darker child. Her skirt blooms with red flowers painted with cochineal, the famous red dye made from insects that live on cactus, and a striped rebozo covers her chest. The father carries a sword, a privilege colonial law reserved for Spaniards."},
-    {"image": "x", "text": "Number ten pushes the classification further still. Its label, tente en el aire, ‘hold yourself suspended in midair,’ is one more label for a family said to have ‘regressed’ from the Spanish pole. The Spanish father wears an elegant overgarment and carries a sword and a thin hunting horn. The mother wears an overblouse associated with women of African descent and an extravagant full skirt, while the son is shown barefoot to mark his lower standing. As Katzew points out, the genre’s premise was that Spanish and Indigenous mixture could produce ‘pure’ Spaniards again within three generations, while mixture with Africans could not. That is the hard logic hidden inside the charm."},
-    {"image": "vii", "text": "Why paint such ideas so beautifully? Many Europeans believed that the hot climate of the Americas made everyone born there degenerate, whatever their race, a charge that threatened the standing of colonial Spaniards. Casta painting replied with lavish natural abundance, local fruit like avocados, and an orderly society bound by family tenderness, with Spaniards always at the top. Katzew calls this tension between what the inscriptions say and what the paintings show the most compelling thing about the genre."},
-    {"image": "cabrera", "text": "Now find number seven, which shows a Spaniard and a morisca with their albino son, and then walk to Miguel Cabrera’s painting of the very same pairing, made in 1763. Compare the two artists. Morlete Ruiz sets his families in elaborate landscapes; Cabrera’s scene is famous for its tenderness. Both lavish attention on fabric. The mother in number seven wears an overblouse fastened with ribbons and brooches, a fashion that grew up in response to sumptuary laws barring Black women from Spanish-style dress. Clothing, in these pictures, is never just clothing."}
+    {
+      "image": "ix",
+      "text": "Three families stroll through lush landscapes, beautifully dressed, beside heaps of fruit. At first glance these canvases could be pages from a fashion album. They are three scenes from a set of sixteen casta paintings by Juan Patricio Morlete Ruiz, painted around 1760, and they came to LACMA together in 2011 as a gift of the museum’s Collectors Committee. Morlete Ruiz was an influential member of the painting academy founded in Mexico in the mid-eighteenth century, an artist, in Ilona Katzew’s words, deeply attuned to pictorial innovation. The numbers at the bottom, seven, nine, and ten, give each scene its place in the sequence."
+    },
+    {
+      "image": "ix",
+      "text": "Start with number nine, and read the inscription before the picture. A Spanish man and an albino woman produce a child labeled torna atrás, ‘return backwards.’ In the logic of the genre, albinos were wrongly believed to descend from people of African ancestry, so their child was said to recede in the racial hierarchy, away from the supposed whiteness of Spaniards. Now look at the painting, which tells a gentler story than its caption. The mother nurses her darker child. Her skirt blooms with red flowers painted with cochineal, the famous red dye made from insects that live on cactus, and a striped rebozo covers her chest. The father carries a sword, a privilege colonial law reserved for Spaniards."
+    },
+    {
+      "image": "x",
+      "text": "Number ten pushes the classification further still. Its label, tente en el aire, ‘hold yourself suspended in midair,’ is one more label for a family said to have ‘regressed’ from the Spanish pole. The Spanish father wears an elegant overgarment and carries a sword and a thin hunting horn. The mother wears an overblouse associated with women of African descent and an extravagant full skirt, while the son is shown barefoot to mark his lower standing. As Katzew points out, the genre’s premise was that Spanish and Indigenous mixture could produce ‘pure’ Spaniards again within three generations, while mixture with Africans could not. That is the hard logic hidden inside the charm."
+    },
+    {
+      "image": "vii",
+      "text": "Why paint such ideas so beautifully? Many Europeans believed that the hot climate of the Americas made everyone born there degenerate, whatever their race, a charge that threatened the standing of colonial Spaniards. Casta painting replied with lavish natural abundance, local fruit like avocados, and an orderly society bound by family tenderness, with Spaniards always at the top. Katzew calls this tension between what the inscriptions say and what the paintings show the most compelling thing about the genre."
+    },
+    {
+      "image": "cabrera",
+      "text": "Now find number seven, which shows a Spaniard and a morisca with their albino son, and then walk to Miguel Cabrera’s painting of the very same pairing, made in 1763. Compare the two artists. Morlete Ruiz sets his families in elaborate landscapes; Cabrera’s scene is famous for its tenderness. Both lavish attention on fabric. The mother in number seven wears an overblouse fastened with ribbons and brooches, a fashion that grew up in response to sumptuary laws barring Black women from Spanish-style dress. Clothing, in these pictures, is never just clothing."
+    }
   ],
   "look_for": [
     "The Roman numerals and inscriptions at the bottom of each canvas.",
@@ -18,10 +33,42 @@
     "Compare number VII with Cabrera’s painting of the same pairing."
   ],
   "images": [
-    {"id": "ix", "kind": "lacma", "lacma_id": 160480, "caption": "Juan Patricio Morlete Ruiz, IX. From Spaniard and Albino Woman, Return Backwards, circa 1760 (LACMA)", "paragraph": 0},
-    {"id": "x", "kind": "lacma", "lacma_id": 160481, "caption": "Juan Patricio Morlete Ruiz, X. From Spaniard and Return Backwards, Hold Yourself Suspended in Midair, circa 1760 (LACMA)", "paragraph": 2},
-    {"id": "vii", "kind": "lacma", "lacma_id": 160464, "caption": "Juan Patricio Morlete Ruiz, VII. From Spaniard and Morisca, Albino, circa 1760 (LACMA)", "paragraph": 3},
-    {"id": "cabrera", "kind": "lacma", "lacma_id": 200971, "caption": "Miguel Cabrera, 6. From Spaniard and Morisca, Albino Girl, 1763, in this room (LACMA)", "paragraph": 4}
+    {
+      "id": "ix",
+      "kind": "lacma",
+      "lacma_id": 160480,
+      "caption": "Juan Patricio Morlete Ruiz, IX. From Spaniard and Albino Woman, Return Backwards, circa 1760 (LACMA)",
+      "paragraph": 0,
+      "short": "number nine, Return Backwards",
+      "why": "Start here: the inscription names the child torna atrás."
+    },
+    {
+      "id": "x",
+      "kind": "lacma",
+      "lacma_id": 160481,
+      "caption": "Juan Patricio Morlete Ruiz, X. From Spaniard and Return Backwards, Hold Yourself Suspended in Midair, circa 1760 (LACMA)",
+      "paragraph": 2,
+      "short": "number ten, Hold Yourself Suspended in Midair",
+      "why": "The next step in the sequence, with the barefoot son."
+    },
+    {
+      "id": "vii",
+      "kind": "lacma",
+      "lacma_id": 160464,
+      "caption": "Juan Patricio Morlete Ruiz, VII. From Spaniard and Morisca, Albino, circa 1760 (LACMA)",
+      "paragraph": 3,
+      "short": "number seven, Spaniard and Morisca, Albino",
+      "why": "The pairing that Cabrera also painted, for a side-by-side comparison."
+    },
+    {
+      "id": "cabrera",
+      "kind": "lacma",
+      "lacma_id": 200971,
+      "caption": "Miguel Cabrera, 6. From Spaniard and Morisca, Albino Girl, 1763, in this room (LACMA)",
+      "paragraph": 4,
+      "short": "Cabrera’s painting of the same pairing",
+      "why": "In this room: Cabrera’s 1763 version, famous for its tenderness."
+    }
   ],
   "videos": [],
   "sources": [
@@ -30,14 +77,59 @@
     "https://collections.lacma.org/object/160464",
     "https://unframed.lacma.org/node/698",
     "https://collections.lacma.org/object/200971",
-    "https://unframed.lacma.org/node/1552"
+    "https://unframed.lacma.org/node/1552",
+    "https://en.wikipedia.org/wiki/Coloniality_of_power"
   ],
   "hedged": [],
   "related_in_room": [
-    {"slug": "cabrera-casta-albina", "title": "From Spaniard and Morisca, Albino Girl", "why": "Cabrera’s version of the same pairing"},
-    {"slug": "alban-noble-woman", "title": "Noble Woman with Her Black Slave", "why": "types of people beside local abundance, from Quito"}
+    {
+      "slug": "cabrera-casta-albina",
+      "title": "From Spaniard and Morisca, Albino Girl",
+      "why": "Cabrera’s version of the same pairing"
+    },
+    {
+      "slug": "alban-noble-woman",
+      "title": "Noble Woman with Her Black Slave",
+      "why": "types of people beside local abundance, from Quito"
+    }
   ],
   "nearby": [
-    {"gallery": "16", "title": "Man's Tunic, 600–850", "url": "https://collections.lacma.org/object/28725", "why": "Andean dress long before colonial classification"}
+    {
+      "gallery": "16",
+      "title": "Man's Tunic, 600–850",
+      "url": "https://collections.lacma.org/object/28725",
+      "why": "Andean dress long before colonial classification"
+    }
+  ],
+  "reflection": {
+    "paragraphs": [
+      {
+        "kind": "eye",
+        "text": "A connoisseur comparing Morlete Ruiz with Cabrera would start with the settings. Morlete Ruiz puts his families in elaborate landscapes, with heaps of fruit in front of them. Look at how the fruit is painted as a still life inside the scene, a separate genre doing separate work: it advertises the land’s abundance. Then look at the numbers and inscriptions. They are painted with the same care as the clothing, and they are where the meaning is fixed. Separate two kinds of skill here: the descriptive skill of a striped rebozo or cochineal-red flowers, and the compositional skill of making a classification feel like a stroll."
+      },
+      {
+        "kind": "fact",
+        "text": "Documented: these are three of a set of sixteen, painted around 1760, which came to LACMA in 2011. As Ilona Katzew summarizes the genre’s premise, Spanish and Indigenous mixture could return to ‘pure’ Spanish status within three generations, while mixture with Africans could not."
+      },
+      {
+        "kind": "interpretation",
+        "text": "Aníbal Quijano, whose idea of the coloniality of power is already in your journal, argued that colonial power in Latin America produced a caste system with Spaniards at the top and the conquered at the bottom, justified by phenotype and a presumed difference of culture. He called race a calculated creation of colonialists, and he insisted the hierarchy was not merely symbolic but economic: a racial division of labor was built around it."
+      },
+      {
+        "kind": "analysis",
+        "text": "Quijano helps explain why these paintings are so beautiful, and that beauty is a challenge to an idea in your journal. You have written that economic inequality distributes the quality of the sensory world unequally. Casta paintings do something stranger: they lavish sensory richness on the people at the bottom of the ladder too. The barefoot son in number ten is beautifully painted. But the richness is not given to the sitters, who were types, not patrons. It is given to the buyer, for whom the whole hierarchy becomes an attractive spectacle. The beauty works for the classifier. That is my reading, and it suggests a refinement of your formula: power decides not only who gets beautiful things, but who gets to enjoy looking at whom."
+      }
+    ]
+  },
+  "theorists": [
+    "Aníbal Quijano (coloniality of power)"
+  ],
+  "themes": [
+    "beauty in the service of hierarchy",
+    "who gets to look at whom"
+  ],
+  "journal_links": [
+    "4B political economy of beauty",
+    "5 Quijano"
   ]
 }

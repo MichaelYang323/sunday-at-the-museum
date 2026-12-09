@@ -31,11 +31,19 @@
     },
     {
       "text": "Lacquer in Michoacán was not borrowed from Asia; it had its own ancient roots. Before the Spanish arrived, artists made protective, decorated coatings from a waxy substance taken from the aje insect, mixed with chia seed oil and powdered minerals, often on gourds used for drinking chocolate. After the conquest, Indigenous craftsmen adapted the technique to new European forms like chests, trunks, and trays. Then, as Chinese and Japanese lacquer arrived on the Manila galleons, and Europe went wild for imitation lacquer, Michoacán workshops absorbed Asian motifs into their own repertoire. Pátzcuaro became an acclaimed center, especially for deep trays like this one, and a De la Cerda family still makes lacquerware there today.",
-      "image": "lacquer"
+      "image": "lacquer",
+      "look": {
+        "image": "lacquer",
+        "label": "the lacquered trunk from Peribán"
+      }
     },
     {
       "text": "Who owned such a thing? De la Cerda made more than a dozen large trays for the marquesa of Cruillas, wife of Joaquín de Montserrat, viceroy of New Spain from 1760, for her to take home to Spain. Trays like these were versatile showpieces, and they carried an image of New Spain back to Europe. Before you leave, find the other batea in this room, with a fête galante, a scene of elegant outdoor leisure, and the lacquered trunk from Peribán nearby, decorated with mounted horsemen, a Spanish royal coat of arms, and local birds and pomegranates. Together they show Michoacán lacquer speaking to Europe and Asia at once, in its own accent.",
-      "image": "fete"
+      "image": "fete",
+      "look": {
+        "image": "fete",
+        "label": "the second batea, with a fête galante"
+      }
     }
   ],
   "look_for": [
@@ -50,6 +58,8 @@
       "src": "media/15/batea-arachne-athena/1.jpg",
       "thumb": "media/15/batea-arachne-athena/1-thumb.jpg",
       "caption": "Attributed to José Manuel de la Cerda, Batea with Arachne and Athena, circa 1760 (LACMA)",
+      "short": "the batea seen from above",
+      "why": "The whole tray, to trace the ring of daily-life scenes around Arachne.",
       "paragraph": 0,
       "remote_url": "https://collections-images.lacma.org/images/151637/151637-1-desktop.jpg",
       "source_url": "https://collections.lacma.org/object/151637",
@@ -62,6 +72,8 @@
       "src": "media/15/batea-arachne-athena/2.jpg",
       "thumb": "media/15/batea-arachne-athena/2-thumb.jpg",
       "caption": "Trunk (Baúl), Peribán, Michoacán, second half of the 17th century, in this room (LACMA)",
+      "short": "the lacquered trunk from Peribán",
+      "why": "Another Michoacán lacquer in this room, from a workshop town that has since disappeared.",
       "paragraph": 2,
       "remote_url": "https://collections-images.lacma.org/images/207711/207711-1-desktop.jpg",
       "source_url": "https://collections.lacma.org/object/207711",
@@ -74,6 +86,8 @@
       "src": "media/15/batea-arachne-athena/3.jpg",
       "thumb": "media/15/batea-arachne-athena/3-thumb.jpg",
       "caption": "Batea (Tray) with Fête Galante, circa 1760–1780, in this room (LACMA)",
+      "short": "the second batea, with a fête galante",
+      "why": "A companion tray in this room that swaps myth for a European scene of elegant leisure.",
       "paragraph": 3,
       "remote_url": "https://collections-images.lacma.org/images/265461/265461-1-desktop.jpg",
       "source_url": "https://collections.lacma.org/object/265461",
@@ -108,6 +122,11 @@
       "url": "https://en.wikipedia.org/wiki/Arachne",
       "title": "Arachne - Wikipedia",
       "fetched": "2026-12-06"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/George_Kubler",
+      "title": "George Kubler - Wikipedia",
+      "fetched": "2026-12-09"
     }
   ],
   "related_in_room": [
@@ -133,18 +152,120 @@
       "why": "Chinese landscapes of the kind that inspired the tray’s Asian scenery"
     }
   ],
+  "prelude": {
+    "paragraphs": [
+      {
+        "text": "You are the marquesa of Cruillas, wife of the viceroy of New Spain, and your husband’s term began in 1760. When you sail home to Spain, you will take more than a dozen great lacquered trays like this one, made for you by José Manuel de la Cerda, an Indigenous artist of Michoacán. Imagine them unpacked in a Spanish house. Your guests lean over the glossy surface and find a Greek weaver at her loom, ringed by willows, cranes, and Asian-style houses, and beyond them a colonial world in miniature: a cockfight, a bullfight, hunters, dancers, and someone serving pulque."
+      },
+      {
+        "text": "To your guests it may look like the lacquer that every European court was imitating. You know it is something else, made by artists whose lacquer tradition is older than the Spanish presence in Mexico. The tray is a souvenir, a status object, and a portable argument that New Spain could produce marvels of its own."
+      }
+    ],
+    "words": 156
+  },
+  "reflection": {
+    "paragraphs": [
+      {
+        "text": "Look at the surface the way a lacquer specialist would. Michoacán lacquer is built in layers: aje, a waxy substance from an insect, or chia oil, mixed with powdered dolomite, then colored with natural pigments such as indigo for blue and charcoal for black. Two colors cannot go on side by side at the same time, because they would smudge; each is applied, dried, and burnished in turn. For decoration an inlay technique is sometimes used, hollowing a slight depression and filling it with colored lacquer. A connoisseur looks at the crispness of those edges and the evenness of the surface across a tray almost three feet wide, where any flaw shows. Much of the difficulty is invisible: the wood must be sanded fine before any lacquering begins.",
+        "kind": "eye"
+      },
+      {
+        "text": "Documented: in Ovid’s Metamorphoses, Arachne challenges Minerva to a weaving contest. Minerva finds that Arachne’s tapestry mocks the gods, beats her with her shuttle, and, after Arachne hangs herself in shame, turns her into a spider out of pity. LACMA attributes the tray to José Manuel de la Cerda, an Indigenous artist, and calls it an example of the creative reinvention of lacquered luxury goods in New Spain.",
+        "kind": "fact"
+      },
+      {
+        "text": "George Kubler, the Yale art historian who also wrote on the art of ancient America and on Mexico, published The Shape of Time in 1962. Its subtitle states the program: Remarks on the History of Things. As I read it, Kubler wanted a history of made objects as a whole, and the book influenced artists such as Donald Judd and Robert Smithson. It is a useful corrective in a room like this, where the hierarchy of painting over furniture makes little sense.",
+        "kind": "interpretation"
+      },
+      {
+        "text": "The Arachne myth is a story about craft and authority. A mortal weaver matches a goddess in skill and is punished not for bad work but for what her work says. Now consider who made this tray: an Indigenous artist in a colonial society, working in a medium Europe treated as decoration, picturing a craftswoman who out-wove the gods. I cannot tell you that de la Cerda meant anything by it; the subject may simply have come from a print. But the irony is real, and it speaks to the question of art and craft in your journal. The tray’s ambition is not smaller than a painting’s. It sets myth, nature, and society in one ordered world, in a material that Europe, with its fashion for chinoiserie and japanning, could only imitate.",
+        "kind": "analysis"
+      }
+    ],
+    "words": 410
+  },
+  "listening": null,
+  "journal_links": [
+    "4D art versus craft"
+  ],
+  "theorists": [
+    "George Kubler (history of things)"
+  ],
+  "themes": [
+    "art versus craft",
+    "myth of craft and authority",
+    "lacquer technique"
+  ],
   "fact_check_flags": [],
   "words": 445,
   "audio": {
     "src": "audio/15/batea-arachne-athena.mp3",
-    "duration": 176.0,
+    "duration": 187.5,
     "paragraph_starts": [
-      3.09,
-      42.44,
-      86.71,
-      134.36
+      3.06,
+      42.75,
+      87.94,
+      139.81
     ],
-    "hash": "d19904c9ddad",
+    "hash": "4673cbe2d74b",
     "voice": "en_US-lessac-high.onnx"
-  }
+  },
+  "tracks": [
+    {
+      "id": "prelude",
+      "label": "Step back in time",
+      "src": "audio/15/batea-arachne-athena-prelude.mp3",
+      "duration": 57.7,
+      "paragraph_starts": [
+        0.0,
+        38.8
+      ],
+      "cues": [],
+      "hash": "82bc3a30e663",
+      "voice": "en_US-lessac-high.onnx"
+    },
+    {
+      "id": "narration",
+      "label": "Narration",
+      "src": "audio/15/batea-arachne-athena.mp3",
+      "duration": 187.5,
+      "paragraph_starts": [
+        3.06,
+        42.75,
+        87.94,
+        139.81
+      ],
+      "cues": [
+        {
+          "t": 87.94,
+          "para": 2,
+          "image": "lacquer",
+          "label": "the lacquered trunk from Peribán"
+        },
+        {
+          "t": 139.81,
+          "para": 3,
+          "image": "fete",
+          "label": "the second batea, with a fête galante"
+        }
+      ],
+      "hash": "4673cbe2d74b",
+      "voice": "en_US-lessac-high.onnx"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/15/batea-arachne-athena-reflection.mp3",
+      "duration": 151.0,
+      "paragraph_starts": [
+        0.0,
+        46.19,
+        73.25,
+        104.24
+      ],
+      "cues": [],
+      "hash": "5e2459e76276",
+      "voice": "en_US-lessac-high.onnx"
+    }
+  ]
 }

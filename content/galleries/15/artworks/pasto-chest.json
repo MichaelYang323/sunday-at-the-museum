@@ -33,35 +33,44 @@
       "kind": "lacma",
       "lacma_id": 140683,
       "caption": "Chest (Cofre), Pasto, Colombia, 17th–18th century, wood, barniz de Pasto, and silver fittings (LACMA)",
-      "paragraph": 0
+      "paragraph": 0,
+      "short": "the Pasto chest",
+      "why": "The chest in full, with its crowd of real and imaginary creatures."
     },
     {
       "id": "guatemala",
       "kind": "lacma",
       "lacma_id": 149965,
       "caption": "Chest with Matching Stand, Guatemala, 18th century, inlaid with tortoiseshell and mother-of-pearl, in this room (LACMA)",
-      "paragraph": 3
+      "paragraph": 3,
+      "short": "the Guatemalan shell chest in this room",
+      "why": "Another answer to the taste for Asian luxury, made with shell instead of resin."
     },
     {
       "id": "almohadilla",
       "kind": "lacma",
       "lacma_id": 139988,
       "caption": "Sewing Box (Almohadilla), Pátzcuaro, circa 1810, in this room (LACMA)",
-      "paragraph": 3
+      "paragraph": 3,
+      "short": "a lacquered sewing box from Pátzcuaro",
+      "why": "Michoacán lacquer from around 1810, the Mexican counterpart to Pasto varnish."
     },
     {
       "id": "pasto",
       "kind": "commons",
       "file": "File:Barniz de Pasto.jpg",
       "caption": "Barniz de Pasto work from Pasto, Colombia",
-      "paragraph": 1
+      "paragraph": 1,
+      "short": "barniz de Pasto made today",
+      "why": "The technique still practiced in Pasto: colored resin sheets cut and applied to wood."
     }
   ],
   "videos": [
     {
       "title": "Traditional knowledge and techniques associated with Pasto Varnish mopa-mopa of Putumayo and Nariño",
       "url": "https://www.youtube.com/watch?v=lrWkkSkQVR0",
-      "provider": "UNESCO on YouTube"
+      "provider": "UNESCO on YouTube",
+      "why": "UNESCO’s film on Pasto varnish, showing the resin being stretched and cut."
     }
   ],
   "sources": [
@@ -70,7 +79,11 @@
     "https://collections.lacma.org/object/139988",
     "https://collections.lacma.org/object/151637",
     "https://en.wikipedia.org/wiki/Pasto,_Colombia",
-    "https://en.wikipedia.org/wiki/Manila_galleon"
+    "https://en.wikipedia.org/wiki/Manila_galleon",
+    "https://en.wikipedia.org/wiki/Transculturation",
+    "https://collections.lacma.org/object/33889",
+    "https://collections.lacma.org/object/45221",
+    "https://collections.lacma.org/object/226849"
   ],
   "hedged": [
     "Andes"
@@ -97,5 +110,38 @@
       "url": "https://collections.lacma.org/object/34203",
       "why": "far older Andean craft"
     }
+  ],
+  "reflection": {
+    "paragraphs": [
+      {
+        "kind": "eye",
+        "text": "To see what an expert sees, get as close as the case allows and look for edges. Because barniz de Pasto is made from sheets of resin cut into shapes and bonded with heat, each color is a separate cut piece, not a brushstroke. Fine work shows thin, even sheets and crisp cut edges. Then find the silver. Where the colored resin lies over silver leaf, light passes through and comes back with a metallic sheen. The technical feat is the control of a sticky natural material stretched thin. The aesthetic one is deciding where to let the silver show."
+      },
+      {
+        "kind": "fact",
+        "text": "Documented: the resin comes from the leaf buds of the mopa mopa tree. Artists treated and dyed it, made it into sheets, cut designs from them, and applied them with heat, producing a durable, waterproof surface. The chest’s creatures, birds, monkeys, unicorns, dragons, and snail-like beings, come from Indigenous, Asian, and European sources. In this same room are lacquer pieces from the Ryukyu Islands, black lacquer with mother-of-pearl inlay, including a dish with two dragons chasing a flaming pearl."
+      },
+      {
+        "kind": "interpretation",
+        "text": "The Cuban anthropologist Fernando Ortiz coined the word transculturation in 1940. He wanted something better than acculturation, acquiring another culture, or deculturation, losing one. Transculturation names the creation of new cultural phenomena when cultures merge and converge. Ortiz did not pretend the process was equal: he called the devastating effects of Spanish colonialism on Cuba’s Indigenous peoples a failed transculturation."
+      },
+      {
+        "kind": "analysis",
+        "text": "This chest is close to a textbook case of what Ortiz meant, and it also tests him. Its dragons are not faithful copies of Chinese ones; they arrive beside unicorns from Europe and creatures from local imagery, rendered in a resin from the Andes over American silver. Find the Ryukyu dish nearby, with its two dragons and flaming pearl, the motif you admired on the Qing court robe on your last visit. Beside it, the Pasto dragon looks less like an imitation than a cousin raised in a different household. A question for you: is this chest a response to Asian lacquer, as most labels frame it, or an Andean technique that found, in the fashion for Asian lacquer, a market for itself? The chest alone cannot settle that. But the second framing gives the makers more credit, and the first may simply repeat the European buyer’s point of view."
+      }
+    ]
+  },
+  "theorists": [
+    "Fernando Ortiz (transculturation)"
+  ],
+  "themes": [
+    "transculturation",
+    "who gets credit for invention",
+    "dragons across the Pacific"
+  ],
+  "journal_links": [
+    "Visit 5 Qing chaopao (flaming pearl)",
+    "Visit 5 Ryukyu lacquer",
+    "5 Quijano (credit)"
   ]
 }

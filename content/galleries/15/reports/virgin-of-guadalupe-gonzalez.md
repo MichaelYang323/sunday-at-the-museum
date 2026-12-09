@@ -1,5 +1,5 @@
 # Verification report: virgin-of-guadalupe-gonzalez
-Run: 2026-12-06
+Run: 2026-12-09
 
 - image ok: main -> Public domain (LACMA open access) (https://collections.lacma.org/object/158374)
 - image ok: galleon -> Public domain (https://commons.wikimedia.org/wiki/File:Galleon_after_Gonz%C3%A1lez_Cabrera_Bueno_1734.png)
@@ -11,3 +11,5 @@ Run: 2026-12-06
 - none
 
 Narration length: 646 words
+Prelude length: 176 words
+Reflection length: 457 words

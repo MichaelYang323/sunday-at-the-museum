@@ -1,0 +1,113 @@
+{
+"alban-noble-woman": {
+ "sources_add": ["https://en.wikipedia.org/wiki/Conspicuous_consumption", "https://en.wikipedia.org/wiki/Sumptuary_law", "https://unframed.lacma.org/node/698", "https://unframed.lacma.org/node/1552", "https://collections.lacma.org/object/226849", "https://en.wikipedia.org/wiki/Quito_School"],
+ "reflection": {"paragraphs": [
+  {"kind": "eye", "text": "What would a conservator want you to see? That this painting has changed color since 1783, in two ways. The black flowers and hat were painted in metallic silver, which turned into silver sulfide; the bluish avocados lost the yellow that once made them green. The picture in front of you is darker and colder than the one Albán painted. A connoisseur adjusts for that, mentally restoring the glint of silver against the white of the noblewoman’s dress. Ask, too, what is hard here and what is good. The pearls and embroidery are technically demanding. The striking decision is the stark, exaggerated white of the noblewoman’s skin, which is not observation but argument."},
+  {"kind": "fact", "text": "Documented: Vicente Albán painted two sets of these Ecuadorean types around 1783. The second, signed set went to Spain’s Royal Cabinet of Natural History, and scholars have linked it to the botanist José Celestino Mutis. Sumptuary laws are laws that regulate consumption, made to restrain luxury and extravagance, particularly in dress. In New Spain, as LACMA explains for the casta paintings in this room, they barred Black women from Spanish-style dress."},
+  {"kind": "interpretation", "text": "Thorstein Veblen, from your journal’s vocabulary, coined the term conspicuous consumption in 1899 for acquiring luxury goods as a public display of economic power. This painting is almost an illustration: the pollera with gold, the silk stockings, the pearls, and a human being displayed as property beside them. On your last visit, you noted that the Qing court robe complicated Veblen, because there court rank, not money alone, seemed to decide who could wear certain ornament."},
+  {"kind": "analysis", "text": "Read the two women as a sentence about who may display what. The noblewoman displays wealth, and also her right to display it. The enslaved woman’s modest dress and bare feet display the limit of that right for others. Here my reading departs from Veblen. He described the new rich of the industrial age competing through spending. In colonial Quito the competition was not open; law and custom shaped who could compete at all. Conspicuous consumption was a privilege of rank before it was a strategy of wealth. That makes this less a portrait of luxury than a portrait of permission, and it puts the Quito noblewoman closer to the Qing court than to Veblen’s new rich."}
+ ]},
+ "images": {
+  "main": ["Albán’s Noble Woman with Her Black Slave", "The painting in full, useful for checking details up close."],
+  "companion": ["Albán’s companion, Indian Woman in Special Attire", "The other half of the pair, hanging beside it: Andean dress and markers of rank instead of European luxury."],
+  "mutis": ["a figure from Albán’s second, signed set", "From the set sent to Spain’s Royal Cabinet of Natural History, where these paintings worked as a catalogue of types."]
+ },
+ "theorists": ["Thorstein Veblen (conspicuous consumption), revisited with sumptuary law"],
+ "themes": ["display and permission", "conservation changes what we see"],
+ "journal_links": ["5 Veblen", "Visit 5 Qing chaopao", "4B political economy of beauty"],
+ "hedged": []
+},
+
+"batea-arachne-athena": {
+ "sources_add": ["https://en.wikipedia.org/wiki/George_Kubler"],
+ "prelude": {"paragraphs": [
+  {"text": "You are the marquesa of Cruillas, wife of the viceroy of New Spain, and your husband’s term began in 1760. When you sail home to Spain, you will take more than a dozen great lacquered trays like this one, made for you by José Manuel de la Cerda, an Indigenous artist of Michoacán. Imagine them unpacked in a Spanish house. Your guests lean over the glossy surface and find a Greek weaver at her loom, ringed by willows, cranes, and Asian-style houses, and beyond them a colonial world in miniature: a cockfight, a bullfight, hunters, dancers, and someone serving pulque."},
+  {"text": "To your guests it may look like the lacquer that every European court was imitating. You know it is something else, made by artists whose lacquer tradition is older than the Spanish presence in Mexico. The tray is a souvenir, a status object, and a portable argument that New Spain could produce marvels of its own."}
+ ]},
+ "reflection": {"paragraphs": [
+  {"kind": "eye", "text": "Look at the surface the way a lacquer specialist would. Michoacán lacquer is built in layers: aje, a waxy substance from an insect, or chia oil, mixed with powdered dolomite, then colored with natural pigments such as indigo for blue and charcoal for black. Two colors cannot go on side by side at the same time, because they would smudge; each is applied, dried, and burnished in turn. For decoration an inlay technique is sometimes used, hollowing a slight depression and filling it with colored lacquer. A connoisseur looks at the crispness of those edges and the evenness of the surface across a tray almost three feet wide, where any flaw shows. Much of the difficulty is invisible: the wood must be sanded fine before any lacquering begins."},
+  {"kind": "fact", "text": "Documented: in Ovid’s Metamorphoses, Arachne challenges Minerva to a weaving contest. Minerva finds that Arachne’s tapestry mocks the gods, beats her with her shuttle, and, after Arachne hangs herself in shame, turns her into a spider out of pity. LACMA attributes the tray to José Manuel de la Cerda, an Indigenous artist, and calls it an example of the creative reinvention of lacquered luxury goods in New Spain."},
+  {"kind": "interpretation", "text": "George Kubler, the Yale art historian who also wrote on the art of ancient America and on Mexico, published The Shape of Time in 1962. Its subtitle states the program: Remarks on the History of Things. As I read it, Kubler wanted a history of made objects as a whole, and the book influenced artists such as Donald Judd and Robert Smithson. It is a useful corrective in a room like this, where the hierarchy of painting over furniture makes little sense."},
+  {"kind": "analysis", "text": "The Arachne myth is a story about craft and authority. A mortal weaver matches a goddess in skill and is punished not for bad work but for what her work says. Now consider who made this tray: an Indigenous artist in a colonial society, working in a medium Europe treated as decoration, picturing a craftswoman who out-wove the gods. I cannot tell you that de la Cerda meant anything by it; the subject may simply have come from a print. But the irony is real, and it speaks to the question of art and craft in your journal. The tray’s ambition is not smaller than a painting’s. It sets myth, nature, and society in one ordered world, in a material that Europe, with its fashion for chinoiserie and japanning, could only imitate."}
+ ]},
+ "images": {
+  "main": ["the batea seen from above", "The whole tray, to trace the ring of daily-life scenes around Arachne."],
+  "lacquer": ["the lacquered trunk from Peribán", "Another Michoacán lacquer in this room, from a workshop town that has since disappeared."],
+  "fete": ["the second batea, with a fête galante", "A companion tray in this room that swaps myth for a European scene of elegant leisure."],
+  "spider": ["Doré’s Arachne", "How a European illustrator imagined Arachne’s transformation."]
+ },
+ "theorists": ["George Kubler (history of things)"],
+ "themes": ["art versus craft", "myth of craft and authority", "lacquer technique"],
+ "journal_links": ["4D art versus craft"],
+ "hedged": []
+},
+
+"pasto-chest": {
+ "sources_add": ["https://en.wikipedia.org/wiki/Transculturation", "https://collections.lacma.org/object/33889", "https://collections.lacma.org/object/45221", "https://collections.lacma.org/object/226849"],
+ "reflection": {"paragraphs": [
+  {"kind": "eye", "text": "To see what an expert sees, get as close as the case allows and look for edges. Because barniz de Pasto is made from sheets of resin cut into shapes and bonded with heat, each color is a separate cut piece, not a brushstroke. Fine work shows thin, even sheets and crisp cut edges. Then find the silver. Where the colored resin lies over silver leaf, light passes through and comes back with a metallic sheen. The technical feat is the control of a sticky natural material stretched thin. The aesthetic one is deciding where to let the silver show."},
+  {"kind": "fact", "text": "Documented: the resin comes from the leaf buds of the mopa mopa tree. Artists treated and dyed it, made it into sheets, cut designs from them, and applied them with heat, producing a durable, waterproof surface. The chest’s creatures, birds, monkeys, unicorns, dragons, and snail-like beings, come from Indigenous, Asian, and European sources. In this same room are lacquer pieces from the Ryukyu Islands, black lacquer with mother-of-pearl inlay, including a dish with two dragons chasing a flaming pearl."},
+  {"kind": "interpretation", "text": "The Cuban anthropologist Fernando Ortiz coined the word transculturation in 1940. He wanted something better than acculturation, acquiring another culture, or deculturation, losing one. Transculturation names the creation of new cultural phenomena when cultures merge and converge. Ortiz did not pretend the process was equal: he called the devastating effects of Spanish colonialism on Cuba’s Indigenous peoples a failed transculturation."},
+  {"kind": "analysis", "text": "This chest is close to a textbook case of what Ortiz meant, and it also tests him. Its dragons are not faithful copies of Chinese ones; they arrive beside unicorns from Europe and creatures from local imagery, rendered in a resin from the Andes over American silver. Find the Ryukyu dish nearby, with its two dragons and flaming pearl, the motif you admired on the Qing court robe on your last visit. Beside it, the Pasto dragon looks less like an imitation than a cousin raised in a different household. A question for you: is this chest a response to Asian lacquer, as most labels frame it, or an Andean technique that found, in the fashion for Asian lacquer, a market for itself? The chest alone cannot settle that. But the second framing gives the makers more credit, and the first may simply repeat the European buyer’s point of view."}
+ ]},
+ "images": {
+  "main": ["the Pasto chest", "The chest in full, with its crowd of real and imaginary creatures."],
+  "guatemala": ["the Guatemalan shell chest in this room", "Another answer to the taste for Asian luxury, made with shell instead of resin."],
+  "almohadilla": ["a lacquered sewing box from Pátzcuaro", "Michoacán lacquer from around 1810, the Mexican counterpart to Pasto varnish."],
+  "pasto": ["barniz de Pasto made today", "The technique still practiced in Pasto: colored resin sheets cut and applied to wood."]
+ },
+ "videos": {"https://www.youtube.com/watch?v=lrWkkSkQVR0": "UNESCO’s film on Pasto varnish, showing the resin being stretched and cut."},
+ "theorists": ["Fernando Ortiz (transculturation)"],
+ "themes": ["transculturation", "who gets credit for invention", "dragons across the Pacific"],
+ "journal_links": ["Visit 5 Qing chaopao (flaming pearl)", "Visit 5 Ryukyu lacquer", "5 Quijano (credit)"],
+ "hedged": []
+},
+
+"guatemala-shell-furniture": {
+ "sources_add": ["https://en.wikipedia.org/wiki/Nacre", "https://en.wikipedia.org/wiki/Tortoiseshell_material", "https://en.wikipedia.org/wiki/Ornament_and_Crime", "https://collections.lacma.org/object/151297"],
+ "prelude": {"paragraphs": [
+  {"text": "You are a woman of a well-to-do household in Lima in the later 1700s, and this is your room. In the salón de estrado, the parlor where the women of the house receive their guests, no one sits on chairs. You recline on cushions and tapestries, close to the floor, and the furniture is made to be seen from there: a small side table, sewing boxes, a chest, all glittering with shell. The shell and tortoiseshell were harvested in Guatemala, worked there, and shipped to you."},
+  {"text": "From your cushion, the hearts and leaves of shell are at eye level, and as the light shifts through the room, the mother-of-pearl flashes and dims. You open a sewing box and find, painted inside, a gilded, crowned, double-headed eagle among tulips. This room is a domestic space for women, and its luxury is a language you and your guests read fluently: who owns these things, who has the leisure to sit among them, and who made them, far away."}
+ ]},
+ "reflection": {"paragraphs": [
+  {"kind": "eye", "text": "Two materials, two problems. Mother-of-pearl is nacre: stacked plates of aragonite whose thickness is close to the wavelength of light, which is why its color shifts with the angle of view. Tortoiseshell, mostly from the hawksbill sea turtle, was prepared by separating the plates with heat, softening them by boiling in salt water, and flattening them in a press. Two pieces could be fused with a hot iron, but carelessness destroyed the color. A connoisseur looks at the fit of the pieces, the regularity of the geometry, and how the warm, translucent tortoiseshell is set against the cold flash of the shell. The difficulty is high, and the pleasure is optical rather than pictorial: there is nothing to read, only an effect to experience."},
+  {"kind": "fact", "text": "Documented: LACMA says archival and material evidence suggests these works originated in Guatemala, where mother-of-pearl and tortoiseshell were harvested locally and prized, and that many were exported to Mexico and Peru. And in its label for the Tibetan trunk with a tiger, which you saw on your last visit, LACMA notes that Tibetan furniture designers were much freer to express their creativity than the makers of canonical painting and sculpture."},
+  {"kind": "interpretation", "text": "Adolf Loos would have disliked this room. In his lecture Ornament and Crime, first given in Vienna in 1910, he argued that ornament makes objects go out of style, so the effort spent on it is wasted, a kind of crime. He went further, calling ornament degenerate and comparing it to the tattooing of the Papuan, whom he placed below the modern European on a scale of civilization. The essay became a founding text for modernist plainness."},
+  {"kind": "analysis", "text": "Here I would challenge both Loos and the familiar ranking of fine over decorative art. These pieces were made for use, a table, a sewing box, a missal stand, and the ornament is the work, not something added to it. The tiger trunk makes the same point from across the world: the furniture painter had more freedom than the temple painter because furniture ranked lower. Loos’s argument also rests on a hierarchy of peoples, which should make us suspicious of the hierarchy of objects that came with it. The better question here is not whether the labor was wasted, but whose labor it was: the people who harvested the shell and turtle, the inlayers in Guatemala, and the women in Lima with the leisure to recline among it. The ornament is labor made visible, and unequally rewarded."}
+ ]},
+ "images": {
+  "main": ["the chest on its matching stand", "The chest and stand in full: geometry built from shell, tortoiseshell, ivory, and mirror glass."],
+  "table": ["the side table covered in shell hearts and leaves", "A piece made for a Lima parlor, meant to be seen from cushions on the floor."],
+  "box": ["the inside of the octagonal sewing box", "The imitation lacquer, crowned double-headed eagle, and tulips described in the narration."],
+  "atril": ["the missal stand with the monogram IHS", "Shell inlay in the service of the Mass, made in the same tradition."]
+ },
+ "theorists": ["Adolf Loos (Ornament and Crime), as a foil"],
+ "themes": ["ornament as labor", "women’s domestic space", "optical pleasure without narrative"],
+ "journal_links": ["Visit 5 Tibetan tiger trunk", "4D art versus craft", "4A mother-of-pearl"],
+ "hedged": []
+},
+
+"nautilus-cup": {
+ "sources_add": ["https://en.wikipedia.org/wiki/Logarithmic_spiral", "https://en.wikipedia.org/wiki/Arjun_Appadurai", "https://collections.lacma.org/object/284429", "https://en.wikipedia.org/wiki/Augustus_II_the_Strong"],
+ "prelude": {"paragraphs": [
+  {"text": "You are a guest at the Saxon court in Dresden, around 1720, and you have been shown into a room of treasures. It is a world in small. Paintings and sculpture stand beside scientific instruments, minerals, and things made with impossible skill, and you are meant to understand the collection as a universe in miniature, and its owner as the one who commands it. On a stand of gilded silver sits a shell from distant seas, its spiral catching the light, crowned by a winged dragon."},
+  {"text": "You are told that the shell is a divine creation and the mount a triumph of human ingenuity, and together they show the reach of the prince who owns both. No one will ever drink from it. In 1723, Augustus the Strong will found the Green Vault in rooms of Dresden Castle. You are looking, in other words, at one of the ancestors of the museum you are standing in."}
+ ]},
+ "reflection": {"paragraphs": [
+  {"kind": "eye", "text": "Separate the two makers. Nature made the shell: its chambers follow an approximately logarithmic spiral, a curve whose shape stays the same as it grows. The goldsmith made everything else, gilded silver, enamel, gemstones, and the winged dragon, all fitted to a natural object never designed to be mounted. That fit is the technical challenge. A shell is irregular and fragile; the mount must hold it securely and still look as if it belongs. Judge the mount by how much of the shell it lets you see, and ask whether the dragon adds to the spiral or competes with it."},
+  {"kind": "fact", "text": "Documented: the logarithmic spiral is self-similar, and a cutaway of a nautilus shell shows chambers arranged in an approximately logarithmic one. Jacob Bernoulli called the curve spira mirabilis, the marvelous spiral. LACMA calls this cup a purely ornamental trophy for display, and notes that the chambered nautilus is now threatened by overfishing."},
+  {"kind": "interpretation", "text": "The anthropologist Arjun Appadurai argued, in The Social Life of Things in 1986, that commodities do not only have economic value; they have political value and social lives. Follow this shell’s life: a living animal; a traded rarity; a mounted wonder in a prince’s treasury; a museum object; and now, for its species, part of the reason it is in danger."},
+  {"kind": "analysis", "text": "Your journal records the visual analogy you drew between the nested ornament of the Kashmiri shawl and the Mandelbrot set, and is careful to call it only an analogy. The nautilus is where the analogy turns literal. The logarithmic spiral really is self-similar, and mathematicians find the same curve in sections of the Mandelbrot set. The shawl’s makers built their hierarchy of forms by design, in pieces woven by several weavers and then joined, as LACMA describes for the palledar. The nautilus grows its geometry. Here is my analysis: the Kunstkammer prized the shell because it seemed designed without a designer, which is why collectors read it as divine. You can keep the wonder and drop the theology. Self-similar growth is what simple rules repeated over time produce, and the goldsmith’s mount is a second rule system, symmetrical and imposed, set against the shell’s grown one."}
+ ]},
+ "images": {
+  "main": ["the nautilus cup", "The cup in full: shell, gilded silver mount, and winged dragon."],
+  "aic": ["a nautilus cup from about 1600, in Chicago", "An earlier cup, possibly from Augsburg, its mounts reworked in the 1800s when the taste returned."],
+  "greenvault": ["Dresden Castle, home of the Green Vault", "Where Augustus the Strong founded the Green Vault in 1723, a few years after this cup was made."],
+  "plate": ["the mother-of-pearl plate from Gujarat", "In this room: shell worked in western India for the Portuguese market, another dialect of the same global luxury."]
+ },
+ "theorists": ["Arjun Appadurai (social life of things)"],
+ "themes": ["grown versus imposed geometry", "Kunstkammer as museum ancestor", "the cost of wonder"],
+ "journal_links": ["4E abstraction, Kashmiri shawl and Mandelbrot", "Visit 5 palledar"],
+ "hedged": []
+}
+}

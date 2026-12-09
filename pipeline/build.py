@@ -43,8 +43,12 @@ def build():
                 for p in (i["src"], i["thumb"]):
                     os.makedirs(os.path.dirname(os.path.join(SITE, p)), exist_ok=True)
                     shutil.copy(os.path.join(ROOT, "content", p), os.path.join(SITE, p))
-            os.makedirs(os.path.dirname(os.path.join(SITE, a["audio"]["src"])), exist_ok=True)
-            shutil.copy(os.path.join(ROOT, "content", a["audio"]["src"]), os.path.join(SITE, a["audio"]["src"]))
+            files = [t["src"] for t in a.get("tracks", [])] or [a["audio"]["src"]]
+            if a.get("listening"):
+                files.append(a["listening"]["src"])
+            for f in files:
+                os.makedirs(os.path.dirname(os.path.join(SITE, f)), exist_ok=True)
+                shutil.copy(os.path.join(ROOT, "content", f), os.path.join(SITE, f))
             arts.append({"slug": slug, "title": a["title"], "maker": a["lacma"]["artist"], "date": a["lacma"]["date"],
                          "thumb": a["images"][0]["thumb"] if a["images"] else None, "confidence": a["confidence"],
                          "lacma_id": a["lacma"]["lacma_id"]})

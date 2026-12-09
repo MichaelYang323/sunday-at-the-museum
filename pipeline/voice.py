@@ -7,6 +7,7 @@ stored (the app uses them to change images and highlight the transcript).
 Falls back to macOS `say` if Piper is not installed. Skips unchanged text.
 """
 import hashlib
+import json
 import os
 import shutil
 import subprocess
@@ -43,35 +44,51 @@ def synth(text, out_wav):
         raise RuntimeError("No local TTS found (install piper-tts or run on macOS)")
 
 
-def run(gallery, slug):
-    vp = os.path.join(CONTENT, "galleries", str(gallery), "verified", slug + ".json")
-    art = load(vp)
-    if not art:
+CHIME = os.path.join(ROOT, "content", "audio", "chime.wav")
+
+
+def ensure_chime(rate):
+    """A soft two-partial bell (C6 + G6, exponential decay), quiet relative to speech."""
+    if os.path.exists(CHIME):
         return
-    paras = [speakable(p["text"]) for p in art["narration"]]
-    intro = f"{art['title']}."
-    h = hashlib.sha1(("\n".join([intro] + paras) + VOICE + LENGTH_SCALE).encode()).hexdigest()[:12]
-    rel = f"audio/{gallery}/{slug}.mp3"
-    mp3 = os.path.join(ROOT, "content", rel)
-    if art.get("audio", {}).get("hash") == h and os.path.exists(mp3):
-        print(f"{slug}: audio up to date")
-        return
+    os.makedirs(os.path.dirname(CHIME), exist_ok=True)
+    expr = "0.16*exp(-4.5*t)*sin(2*PI*1046.5*t)+0.08*exp(-6*t)*sin(2*PI*1568*t)"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", f"aevalsrc={expr}:s={rate}:d=0.9",
+                    "-ac", "1", "-c:a", "pcm_s16le", CHIME], check=True)
+
+
+def look_line(label):
+    return f"If you look at your screen, you'll see {label}."
+
+
+def render(segments, mp3):
+    """segments: list of (kind, value) where kind is 'text' (paragraph start), 'say', 'chime'.
+    Returns (duration, paragraph_starts, cue_times)."""
     with tempfile.TemporaryDirectory() as td:
-        frames, starts, rate, t = [], [], None, 0.0
-        for i, text in enumerate([intro] + paras):
-            w = os.path.join(td, f"{i}.wav")
-            synth(text, w)
-            with wave.open(w) as f:
-                rate = f.getframerate()
-                params = f.getparams()
-                data = f.readframes(f.getnframes())
-            if i > 0:
+        frames, starts, cues, rate, params, t = [], [], [], None, None, 0.0
+        for n, seg in enumerate(segments):
+            kind, val = seg[0], seg[1]
+            if kind == "para":          # marks the start of a paragraph (before its chime/look line)
                 starts.append(round(t, 2))
+                continue
+            if kind == "cue":
+                cues.append(round(t, 2))
+                continue
+            if kind == "chime":
+                ensure_chime(rate or 22050)
+                w = CHIME
+            else:
+                w = os.path.join(td, f"{n}.wav")
+                synth(speakable(val), w)
+            with wave.open(w) as f:
+                rate = rate or f.getframerate()
+                params = params or f.getparams()
+                data = f.readframes(f.getnframes())
             frames.append(data)
             t += len(data) / (2 * rate)
-            gap = b"\x00\x00" * int(rate * GAP)
-            frames.append(gap)
-            t += GAP
+            gap = GAP if kind == "text" else (0.25 if kind == "chime" else 0.35)
+            frames.append(b"\x00\x00" * int(rate * gap))
+            t += gap
         allw = os.path.join(td, "all.wav")
         with wave.open(allw, "wb") as f:
             f.setparams(params)
@@ -80,10 +97,59 @@ def run(gallery, slug):
         os.makedirs(os.path.dirname(mp3), exist_ok=True)
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", allw, "-ac", "1", "-b:a", "64k",
                         "-af", "loudnorm=I=-18:TP=-2", mp3], check=True)
-    art["audio"] = {"src": rel, "duration": round(t, 1), "paragraph_starts": starts, "hash": h,
-                    "voice": os.path.basename(VOICE)}
+    return round(t, 1), starts, cues
+
+
+LABELS = {"prelude": "Step back in time", "narration": "Narration", "reflection": "Reflection"}
+
+
+def track_segments(mod, art):
+    segs = []
+    if mod == "narration":
+        segs.append(("text", f"{art['title']}."))
+        paras = art["narration"]
+    else:
+        paras = art[mod]["paragraphs"]
+    for p in paras:
+        segs.append(("para", None))
+        if p.get("look"):
+            segs += [("cue", None), ("chime", None), ("say", look_line(p["look"]["label"]))]
+        segs.append(("text", p["text"]))
+    return segs
+
+
+def run(gallery, slug):
+    vp = os.path.join(CONTENT, "galleries", str(gallery), "verified", slug + ".json")
+    art = load(vp)
+    if not art:
+        return
+    old = {t["id"]: t for t in art.get("tracks", [])}
+    tracks = []
+    for mod in ("prelude", "narration", "reflection"):
+        if mod != "narration" and not art.get(mod):
+            continue
+        segs = track_segments(mod, art)
+        h = hashlib.sha1((json.dumps(segs) + VOICE + LENGTH_SCALE + "chime1").encode()).hexdigest()[:12]
+        rel = f"audio/{gallery}/{slug}.mp3" if mod == "narration" else f"audio/{gallery}/{slug}-{mod}.mp3"
+        mp3 = os.path.join(ROOT, "content", rel)
+        if old.get(mod, {}).get("hash") == h and os.path.exists(mp3):
+            tracks.append(old[mod])
+            print(f"{slug} {mod}: up to date")
+            continue
+        dur, starts, cue_t = render(segs, mp3)
+        paras = art["narration"] if mod == "narration" else art[mod]["paragraphs"]
+        cues, k = [], 0
+        for i, p in enumerate(paras):
+            if p.get("look"):
+                cues.append({"t": cue_t[k], "para": i, "image": p["look"]["image"], "label": p["look"]["label"]})
+                k += 1
+        tracks.append({"id": mod, "label": LABELS[mod], "src": rel, "duration": dur, "paragraph_starts": starts,
+                       "cues": cues, "hash": h, "voice": os.path.basename(VOICE)})
+        print(f"{slug} {mod}: {rel} {dur / 60:.1f} min, {len(cues)} look cues")
+    art["tracks"] = tracks
+    n = next(t for t in tracks if t["id"] == "narration")
+    art["audio"] = {k: n[k] for k in ("src", "duration", "paragraph_starts", "hash", "voice")}  # v1 compatibility
     save(vp, art)
-    print(f"{slug}: {rel} {t / 60:.1f} min")
 
 
 if __name__ == "__main__":

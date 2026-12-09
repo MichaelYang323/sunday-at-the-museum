@@ -1,5 +1,5 @@
 # Verification report: batea-arachne-athena
-Run: 2026-12-06
+Run: 2026-12-09
 
 - image ok: main -> Public domain (LACMA open access) (https://collections.lacma.org/object/151637)
 - image ok: lacquer -> Public domain (LACMA open access) (https://collections.lacma.org/object/207711)
@@ -10,3 +10,5 @@ Run: 2026-12-06
 - none
 
 Narration length: 445 words
+Prelude length: 156 words
+Reflection length: 410 words

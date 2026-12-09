@@ -24,11 +24,13 @@
 </header>
 <main id="view" tabindex="-1"></main>
 <div id="player" class="player" hidden>
+  <button id="p-look" class="p-look" hidden></button>
   <div class="player-title" id="p-title"></div>
   <input type="range" id="p-seek" min="0" max="100" value="0" step="0.1" aria-label="Position">
   <div class="player-row">
     <button id="p-back" aria-label="Back 15 seconds">↺ 15</button>
     <button id="p-play" class="play" aria-label="Play">▶</button>
+    <button id="p-next" aria-label="Skip to next section">⏭</button>
     <button id="p-rate" aria-label="Playback speed">1×</button>
     <span id="p-time" class="time">0:00</span>
   </div>

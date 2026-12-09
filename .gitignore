@@ -3,3 +3,8 @@ tools/voices/*.onnx
 __pycache__/
 site/
 *.pyc
+journal/journal.md
+journal/app-history.json
+journal/.backups/
+journal/inbox/
+journal/generated-log.md

@@ -1,5 +1,5 @@
 # Verification report: pasto-chest
-Run: 2026-12-06
+Run: 2026-12-09
 
 - image ok: main -> Public domain (LACMA open access) (https://collections.lacma.org/object/140683)
 - image ok: guatemala -> Public domain (LACMA open access) (https://collections.lacma.org/object/149965)
@@ -11,3 +11,4 @@ Run: 2026-12-06
 - none
 
 Narration length: 406 words
+Reflection length: 389 words

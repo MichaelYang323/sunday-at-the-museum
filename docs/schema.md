@@ -53,7 +53,12 @@ content/
 | narration | `{text, image}`[] | paragraphs, 400–650 words total; `image` is an image `id` shown while that paragraph plays |
 | look_for | string[] | things to look for up close |
 | images | Image[] | 3–6 supporting images (see below) |
-| videos | `{title, url, provider, duration?}`[] | 0–3 links (YouTube/Vimeo/other); checked, never downloaded |
+| videos | `{title, url, provider, duration?, why}`[] | 0–3 links (YouTube/Vimeo/other); checked, never downloaded; `why` = one-sentence relevance (See more) |
+| prelude | `{text, image?}`[] | optional "Step back in time", 130–240 words, second person; imagined details framed as such |
+| reflection | `{kind, text, image?}`[] | 280–600 words; `kind` ∈ `eye` (Connoisseur's eye), `fact`, `interpretation`, `analysis` |
+| listening | `{file, title, why, start?, max_seconds?, channels?, bitrate?}` | optional; Wikimedia Commons audio only, openly licensed; transcoded to MP3 (iOS 16 has no Ogg) |
+| theorists, themes | string[] | logged to `journal/generated-log.md` |
+| journal_links | string[] | earlier-visit connections used (for the log) |
 | sources | string[] | URLs of pages **fetched in this run** (cache/pages); others are dropped |
 | hedged | string[] | tokens the author has deliberately hedged in the text (exempt from fact-check flags) |
 | related_in_room | `{slug?, title, why}`[] | other works in the same gallery |
@@ -68,7 +73,13 @@ content/
 - `met` + `object_id`: The Met Open Access (isPublicDomain must be true)
 - `aic` + `object_id`: Art Institute of Chicago (is_public_domain must be true)
 
-`paragraph` is the index of the narration paragraph the image belongs to.
+`paragraph` is the index of the narration paragraph the image belongs to. v2 adds `short` (noun phrase:
+spoken as "If you look at your screen, you'll see <short>" and shown as **Look: <short>**; default is the
+caption up to the first comma) and `why` (one sentence for See more).
+
+Authored module files `content/galleries/<n>/v2-modules*.json` are merged with
+`pipeline/merge_modules.py`: `{slug: {sources_add[], prelude[], reflection[], listening{}, theorists[],
+themes[], journal_links[], hedged[], images: {id: [short, why]}, videos: {url: why}}}`.
 
 ## verified/<slug>.json (what the app reads)
 
@@ -82,7 +93,21 @@ Draft fields, plus:
 | sources[] | `{url, title, fetched}` |
 | fact_check_flags | tokens (years, names) not found in any cited source |
 | words | narration word count |
-| audio | `{src, duration, paragraph_starts[], hash, voice}` (added by voice.py); `paragraph_starts[i]` is the second at which paragraph *i* starts in the MP3 |
+| audio | `{src, duration, paragraph_starts[], hash, voice}` (narration track, kept for v1 compatibility) |
+| narration[i].look | `{image, label}` when the image changes at paragraph *i* (chime + Look line) |
+| prelude / reflection | as drafted, with `look` added the same way |
+| listening | `{src, duration, title, why, license, license_url, attribution, source_url, recorded, excerpt}` |
+| tracks | `[{id: prelude\|narration\|reflection, label, src, duration, paragraph_starts[], cues: [{t, para, image, label}], hash, voice}]` (voice.py); the app appends listening as a last track |
+
+## Journal files (`journal/`)
+
+- `journal.md`: the user's journal (private, gitignored). Read by every generation run; facts in it are unverified.
+- `generated-log.md` (private, gitignored): one `## Generated: Gallery N, Name (date)` entry per run (works, themes, theorists, moves).
+- `app-history.json`: merged app exports (private): `{visited: {slug: {title, gallery, at}}, bookmarks[], notes: {slug: {text, updated, title, gallery}}}`.
+
+## Export JSON (app → "Export my history")
+
+`{app: "sunday-at-the-museum", version: 2, exported, visited: [{slug, title, gallery, at}], bookmarks: [slug], notes: {slug: {text, updated, title, gallery}}}`
 
 ## site/data/index.json (built)
 

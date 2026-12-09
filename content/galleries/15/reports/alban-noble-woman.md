@@ -1,5 +1,5 @@
 # Verification report: alban-noble-woman
-Run: 2026-12-06
+Run: 2026-12-09
 
 - image ok: main -> Public domain (LACMA open access) (https://collections.lacma.org/object/199041)
 - image ok: companion -> Public domain (LACMA open access) (https://collections.lacma.org/object/199042)
@@ -9,3 +9,4 @@ Run: 2026-12-06
 - none
 
 Narration length: 543 words
+Reflection length: 377 words

@@ -35,7 +35,11 @@
     },
     {
       "text": "Now place the chest in the conversation this room is staging. All around you are answers to the same European craving for Asian luxury. From Michoacán in Mexico come lacquered trays and trunks built on an ancient Indigenous lacquer tradition. From Guatemala come chests, sewing boxes, and a towering cabinet inlaid with mother-of-pearl and tortoiseshell, works once assumed to have come from Asia on the galleons, though archival and material evidence now points to workshops in Guatemala using locally harvested shell. And from Japan and China come the genuine lacquer boxes that set the standard. Walk among them and ask a simple question of each: what is local here, and what is borrowed?",
-      "image": "guatemala"
+      "image": "guatemala",
+      "look": {
+        "image": "guatemala",
+        "label": "the Guatemalan shell chest in this room"
+      }
     }
   ],
   "look_for": [
@@ -50,6 +54,8 @@
       "src": "media/15/pasto-chest/1.jpg",
       "thumb": "media/15/pasto-chest/1-thumb.jpg",
       "caption": "Chest (Cofre), Pasto, Colombia, 17th–18th century, wood, barniz de Pasto, and silver fittings (LACMA)",
+      "short": "the Pasto chest",
+      "why": "The chest in full, with its crowd of real and imaginary creatures.",
       "paragraph": 0,
       "remote_url": "https://collections-images.lacma.org/images/140683/140683-1-desktop.jpg",
       "source_url": "https://collections.lacma.org/object/140683",
@@ -62,6 +68,8 @@
       "src": "media/15/pasto-chest/2.jpg",
       "thumb": "media/15/pasto-chest/2-thumb.jpg",
       "caption": "Chest with Matching Stand, Guatemala, 18th century, inlaid with tortoiseshell and mother-of-pearl, in this room (LACMA)",
+      "short": "the Guatemalan shell chest in this room",
+      "why": "Another answer to the taste for Asian luxury, made with shell instead of resin.",
       "paragraph": 3,
       "remote_url": "https://collections-images.lacma.org/images/149965/149965-1-desktop.jpg",
       "source_url": "https://collections.lacma.org/object/149965",
@@ -74,6 +82,8 @@
       "src": "media/15/pasto-chest/3.jpg",
       "thumb": "media/15/pasto-chest/3-thumb.jpg",
       "caption": "Sewing Box (Almohadilla), Pátzcuaro, circa 1810, in this room (LACMA)",
+      "short": "a lacquered sewing box from Pátzcuaro",
+      "why": "Michoacán lacquer from around 1810, the Mexican counterpart to Pasto varnish.",
       "paragraph": 3,
       "remote_url": "https://collections-images.lacma.org/images/139988/139988-1-desktop.jpg",
       "source_url": "https://collections.lacma.org/object/139988",
@@ -86,7 +96,8 @@
     {
       "title": "Traditional knowledge and techniques associated with Pasto Varnish mopa-mopa of Putumayo and Nariño",
       "url": "https://www.youtube.com/watch?v=lrWkkSkQVR0",
-      "provider": "UNESCO on YouTube"
+      "provider": "UNESCO on YouTube",
+      "why": "UNESCO’s film on Pasto varnish, showing the resin being stretched and cut."
     }
   ],
   "sources": [
@@ -119,6 +130,26 @@
       "url": "https://en.wikipedia.org/wiki/Manila_galleon",
       "title": "Manila galleon - Wikipedia",
       "fetched": "2026-12-06"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Transculturation",
+      "title": "Transculturation - Wikipedia",
+      "fetched": "2026-12-09"
+    },
+    {
+      "url": "https://collections.lacma.org/object/33889",
+      "title": "Unknown, Dish with Two Dragons Chasing a Flaming Pearl, about 1700-1800 | LACMA Collections",
+      "fetched": "2026-12-06"
+    },
+    {
+      "url": "https://collections.lacma.org/object/45221",
+      "title": "Unknown, Chest with Figures, Flowers, and Birds, about 1650-1750 | LACMA Collections",
+      "fetched": "2026-12-06"
+    },
+    {
+      "url": "https://collections.lacma.org/object/226849",
+      "title": "Unknown, Man's Formal Court Robe (Chaopao), Qing dynasty (1644-1912), Kangxi reign (1661-1722), 18th century | LACMA Collections",
+      "fetched": "2026-12-09"
     }
   ],
   "related_in_room": [
@@ -143,6 +174,42 @@
       "url": "https://collections.lacma.org/object/34203",
       "why": "far older Andean craft"
     }
+  ],
+  "prelude": null,
+  "reflection": {
+    "paragraphs": [
+      {
+        "text": "To see what an expert sees, get as close as the case allows and look for edges. Because barniz de Pasto is made from sheets of resin cut into shapes and bonded with heat, each color is a separate cut piece, not a brushstroke. Fine work shows thin, even sheets and crisp cut edges. Then find the silver. Where the colored resin lies over silver leaf, light passes through and comes back with a metallic sheen. The technical feat is the control of a sticky natural material stretched thin. The aesthetic one is deciding where to let the silver show.",
+        "kind": "eye"
+      },
+      {
+        "text": "Documented: the resin comes from the leaf buds of the mopa mopa tree. Artists treated and dyed it, made it into sheets, cut designs from them, and applied them with heat, producing a durable, waterproof surface. The chest’s creatures, birds, monkeys, unicorns, dragons, and snail-like beings, come from Indigenous, Asian, and European sources. In this same room are lacquer pieces from the Ryukyu Islands, black lacquer with mother-of-pearl inlay, including a dish with two dragons chasing a flaming pearl.",
+        "kind": "fact"
+      },
+      {
+        "text": "The Cuban anthropologist Fernando Ortiz coined the word transculturation in 1940. He wanted something better than acculturation, acquiring another culture, or deculturation, losing one. Transculturation names the creation of new cultural phenomena when cultures merge and converge. Ortiz did not pretend the process was equal: he called the devastating effects of Spanish colonialism on Cuba’s Indigenous peoples a failed transculturation.",
+        "kind": "interpretation"
+      },
+      {
+        "text": "This chest is close to a textbook case of what Ortiz meant, and it also tests him. Its dragons are not faithful copies of Chinese ones; they arrive beside unicorns from Europe and creatures from local imagery, rendered in a resin from the Andes over American silver. Find the Ryukyu dish nearby, with its two dragons and flaming pearl, the motif you admired on the Qing court robe on your last visit. Beside it, the Pasto dragon looks less like an imitation than a cousin raised in a different household. A question for you: is this chest a response to Asian lacquer, as most labels frame it, or an Andean technique that found, in the fashion for Asian lacquer, a market for itself? The chest alone cannot settle that. But the second framing gives the makers more credit, and the first may simply repeat the European buyer’s point of view.",
+        "kind": "analysis"
+      }
+    ],
+    "words": 389
+  },
+  "listening": null,
+  "journal_links": [
+    "Visit 5 Qing chaopao (flaming pearl)",
+    "Visit 5 Ryukyu lacquer",
+    "5 Quijano (credit)"
+  ],
+  "theorists": [
+    "Fernando Ortiz (transculturation)"
+  ],
+  "themes": [
+    "transculturation",
+    "who gets credit for invention",
+    "dragons across the Pacific"
   ],
   "fact_check_flags": [],
   "words": 406,

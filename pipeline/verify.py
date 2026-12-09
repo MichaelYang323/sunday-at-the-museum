@@ -42,7 +42,7 @@ Indian Indigenous Christian Catholic Virgin Saint God Christ Jesus Gallery Galle
 Lean Turn Follow Start Take Let Imagine Consider Most Many Much Not No Nothing Even Just Only Both Either Neither Such
 Pacific Atlantic Ocean New Old World Spaniard Spaniards Africa African Peru Philippines Manila Acapulco Europeans
 So Enjoy Together Find Nearby Finally Perhaps Stand Turn Move Notice Watch Start Then Instead Meanwhile Today Later Earlier Again Still Yes Note Remember Picture Think Compare Walk Seen Seen
-Black White Look Listen First Second Third Last Next Behind Beside Between Across Around Along Near Far Left Right""".split())
+Visit Visits Documented Someone Judge Check Illness Separate Begin Read Ask Here Black White Look Listen First Second Third Last Next Behind Beside Between Across Around Along Near Far Left Right""".split())
 
 
 def lacma_record(gallery, lacma_id):
@@ -151,8 +151,53 @@ def resolve_image(gallery, slug, img, n):
         log("Dropped images (unreachable or not open)", f"{slug}: {res['url']} failed to download/decode")
         return None
     return {"id": img["id"], "src": rel, "thumb": rel.replace(".jpg", "-thumb.jpg"), "caption": img["caption"],
+            "short": img.get("short") or img["caption"].split(",")[0], "why": img.get("why", ""),
             "paragraph": img.get("paragraph"), "remote_url": res["url"], "source_url": res["source_url"],
             "license": res["license"], "license_url": res.get("license_url"), "attribution": res["attribution"]}
+
+
+def resolve_listening(gallery, slug, L):
+    """Download an openly licensed Commons recording, transcode to MP3 (iOS 16 cannot play Ogg).
+    Returns the verified listening record or None (logged)."""
+    import subprocess
+    info = commons_info([L["file"]]).get(L["file"])
+    if not info or not license_ok(info["license"]):
+        log("Dropped listening (license unclear or file missing)", f"{slug}: {L['file']} ({(info or {}).get('license')})")
+        return None
+    orig = info["original"].split("?")[0]
+    head, name = orig.rsplit("/", 1)
+    cands = [] if name.lower().endswith(".mp3") else [
+        head.replace("/wikipedia/commons/", "/wikipedia/commons/transcoded/") + f"/{name}/{name}.mp3"]
+    cands.append(orig)
+    rel = f"audio/{gallery}/{slug}-listening.mp3"
+    dest = os.path.join(ROOT, "content", rel)
+    if not os.path.exists(dest):
+        for u in cands:
+            st, b = fetch(u, binary=True, max_age_hours=24 * 30)
+            if st == 200 and b:
+                tmp = dest + ".src"
+                os.makedirs(os.path.dirname(dest), exist_ok=True)
+                open(tmp, "wb").write(b)
+                cmd = ["ffmpeg", "-y", "-loglevel", "error"]
+                if L.get("start"):
+                    cmd += ["-ss", str(L["start"])]
+                cmd += ["-i", tmp]
+                if L.get("max_seconds"):
+                    cmd += ["-t", str(L["max_seconds"]), "-af", f"afade=t=out:st={max(0, L['max_seconds'] - 4)}:d=4"]
+                cmd += ["-ac", str(L.get("channels", 2)), "-b:a", L.get("bitrate", "96k"), dest]
+                ok = subprocess.run(cmd).returncode == 0
+                os.remove(tmp)
+                if ok:
+                    break
+        if not os.path.exists(dest):
+            log("Dropped listening (download failed)", f"{slug}: {L['file']}")
+            return None
+    dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", dest],
+                               capture_output=True, text=True).stdout.strip() or 0)
+    return {"src": rel, "duration": round(dur, 1), "title": L["title"], "why": L.get("why", ""),
+            "license": info["license"], "license_url": info.get("license_url"),
+            "attribution": (info.get("artist") or "Unknown") + " via Wikimedia Commons", "source_url": info["file_page"],
+            "recorded": info.get("date"), "excerpt": bool(L.get("max_seconds") or L.get("start"))}
 
 
 def check_video(v):
@@ -171,31 +216,59 @@ def check_video(v):
     return False
 
 
-def fact_check(draft, rec):
-    """Return list of (paragraph index, token) not found in any cited source text."""
+def module_texts(draft, image_ids=None):
+    """(module, index, text) for every paragraph that is spoken or shown (only surviving images)."""
+    out = [("narration", i, p["text"]) for i, p in enumerate(draft["narration"])]
+    out += [("prelude", i, p["text"]) for i, p in enumerate((draft.get("prelude") or {}).get("paragraphs", []))]
+    out += [("reflection", i, p["text"]) for i, p in enumerate((draft.get("reflection") or {}).get("paragraphs", []))]
+    imgs = [im for im in draft.get("images", []) if image_ids is None or im["id"] in image_ids]
+    out += [("image-why", i, im.get("why", "")) for i, im in enumerate(imgs)]
+    out += [("look", i, im.get("short", "")) for i, im in enumerate(imgs)]
+    if draft.get("listening"):
+        out.append(("listening", 0, draft["listening"].get("why", "")))
+    return out
+
+
+TAG = {"narration": "p", "prelude": "prelude", "reflection": "reflection", "image-why": "img", "look": "look",
+       "listening": "listening"}
+
+
+def _known(w, corpus_l):
+    """A token is supported if it, each part of a hyphenated compound, or a simple demonym base is in the corpus."""
+    w = w.lower().removesuffix("’s").removesuffix("'s")
+    if w in corpus_l:
+        return True
+    if "-" in w:
+        return all(_known(x, corpus_l) or x.capitalize() in STOP or x in ("style", "period", "era", "century")
+                   for x in w.split("-") if x)
+    return any(len(w) - k >= 4 and w[:-k] in corpus_l for k in (1, 2)) and w.endswith(("an", "n"))
+
+
+def fact_check(draft, rec, image_ids=None):
+    """Return list of (label, token) not found in any cited source text, across every module."""
     corpus = " ".join(cached_text(u) for u in draft["sources"])
     corpus += " " + " ".join(str(v) for v in rec.values() if isinstance(v, str))
     corpus_l = corpus.lower()
     hedged = [h.lower() for h in draft.get("hedged", [])]
     missing = []
-    for i, p in enumerate(draft["narration"]):
-        text = p["text"]
+    for mod, i, text in module_texts(draft, image_ids):
+        label = f"{TAG[mod]}{i + 1}"
         years = set(re.findall(r"\b(1[0-9]{3}|[5-9][0-9]{2})s?\b", text))
         names = set(re.findall(r"\b([A-ZÁÉÍÓÚÑ][a-záéíóúñüA-Z'’-]{2,}(?:\s+(?:de|del|la|los|y|of|the|von|van)?\s*[A-ZÁÉÍÓÚÑ][a-záéíóúñü'’-]+)*)", text))
         for y in years:
             if y not in corpus:
-                missing.append((i, y))
+                missing.append((label, y))
         for nm in names:
             parts = [w for w in re.split(r"\s+", nm) if w[0].isupper() and w not in STOP]
             for w in parts:
                 w2 = w.strip("’'")
-                if w2.lower().removesuffix("’s").removesuffix("'s") not in corpus_l and w2 not in STOP:
-                    missing.append((i, w2))
+                if not _known(w2, corpus_l) and w2 not in STOP:
+                    missing.append((label, w2))
     out = []
-    for i, tok in sorted(set(missing)):
+    for lab, tok in sorted(set(missing)):
         if any(tok.lower() in h for h in hedged):
             continue
-        out.append((i, tok))
+        out.append((lab, tok))
     return out
 
 
@@ -238,19 +311,19 @@ def verify(gallery, slug):
     videos = []
     for v in draft.get("videos", []):
         if check_video(v):
-            videos.append(v)
+            videos.append({k: v[k] for k in ("title", "url", "provider", "duration", "why") if v.get(k)})
             report.append(f"- video ok: {v['url']}")
         else:
             log("Dropped videos (failed check)", f"{slug}: {v['url']}")
             report.append(f"- video DROPPED: {v['url']}")
 
     # Fact check
-    miss = fact_check(draft, rec)
+    miss = fact_check(draft, rec, ids)
     report.append("")
     report.append("## Fact check (tokens not found in cited sources)")
-    report += [f"- para {i + 1}: {tok}" for i, tok in miss] or ["- none"]
+    report += [f"- {lab}: {tok}" for lab, tok in miss] or ["- none"]
     if miss:
-        log("Fact-check flags (review before trusting)", f"{slug}: " + ", ".join(f"p{i + 1}:{t}" for i, t in miss))
+        log("Fact-check flags (review before trusting)", f"{slug}: " + ", ".join(f"{lab}:{t}" for lab, t in miss))
 
     words = sum(len(p["text"].split()) for p in draft["narration"])
     report.append(f"\nNarration length: {words} words")
@@ -267,6 +340,40 @@ def verify(gallery, slug):
         p["image"] = p["image"] or last
         last = p["image"]
 
+    # Look cues: when the narration moves to a different image, the app shows "Look: <short>" and the
+    # audio plays a chime and says "If you look at your screen, you'll see <short>."
+    shorts = {i["id"]: i["short"] for i in images}
+    for k, p in enumerate(narration):
+        if k > 0 and p["image"] != narration[k - 1]["image"] and p["image"]:
+            p["look"] = {"image": p["image"], "label": shorts[p["image"]]}
+
+    def module(name, wmin, wmax):
+        m = draft.get(name)
+        if not m:
+            return None
+        paras = []
+        prev = None
+        for p in m["paragraphs"]:
+            q = {"text": p["text"]}
+            if p.get("kind"):
+                q["kind"] = p["kind"]
+            if p.get("image") in ids:
+                q["image"] = p["image"]
+                if p["image"] != prev:
+                    q["look"] = {"image": p["image"], "label": shorts[p["image"]]}
+                prev = p["image"]
+            paras.append(q)
+        w = sum(len(p["text"].split()) for p in paras)
+        report.append(f"{name.capitalize()} length: {w} words")
+        if not wmin <= w <= wmax:
+            log(f"{name.capitalize()} length outside {wmin}-{wmax} words", f"{slug}: {w} words")
+        return {"paragraphs": paras, "words": w}
+
+    listening = None
+    if draft.get("listening"):
+        listening = resolve_listening(gallery, slug, draft["listening"])
+        report.append(f"- listening: {'ok ' + listening['license'] if listening else 'DROPPED'}")
+
     out = {
         "slug": slug, "gallery": str(gallery), "title": draft.get("title") or rec["title"],
         "lacma": {k: rec.get(k) for k in ("lacma_id", "collection_url", "artist", "artist_bio", "title", "place_made",
@@ -275,7 +382,10 @@ def verify(gallery, slug):
         "confidence": draft.get("confidence") if not miss else "lightly sourced",
         "narration": narration, "look_for": draft.get("look_for", []), "images": images, "videos": videos,
         "sources": sources, "related_in_room": draft.get("related_in_room", []), "nearby": draft.get("nearby", []),
-        "fact_check_flags": [f"p{i + 1}:{t}" for i, t in miss], "words": words,
+        "prelude": module("prelude", 130, 240), "reflection": module("reflection", 280, 600), "listening": listening,
+        "journal_links": draft.get("journal_links", []), "theorists": draft.get("theorists", []),
+        "themes": draft.get("themes", []),
+        "fact_check_flags": [f"{lab}:{t}" for lab, t in miss], "words": words,
     }
     if len(images) < 3:
         log("Artworks with fewer than 3 supporting images", f"{slug}: {len(images)} images survived verification")
@@ -287,8 +397,8 @@ def verify(gallery, slug):
     open(os.path.join(gdir, "reports", slug + ".md"), "w").write("\n".join(report) + "\n")
     print(f"{slug}: {len(images)} images, {len(videos)} videos, {len(sources)} sources, {words} words, "
           f"{len(miss)} fact flags -> {out['confidence']}")
-    for i, t in miss:
-        print(f"   flag p{i + 1}: {t}")
+    for lab, t in miss:
+        print(f"   flag {lab}: {t}")
     return out
 
 
