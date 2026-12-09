@@ -1,15 +1,24 @@
 /* End-to-end check in Playwright WebKit at iPhone X size with an iOS 16 Safari user agent.
-   Usage: node scripts/test_ios16.js [base-url]   (default http://localhost:8765/)
+   Usage: node scripts/test_ios16.js            serves site/ itself on :8765 and tests offline mode
+          node scripts/test_ios16.js URL        tests a deployed site (offline step skipped: it needs
+                                                to stop the server; Playwright's setOffline breaks
+                                                service-worker responses in WebKit, so it is not used)
    Needs: Playwright with the WebKit browser installed. Exit code 1 on any failure.
    Note: Playwright's WebKit is a current engine, not Safari 16; scripts/compat_check.py
    covers language features newer than Safari 16. */
 const { webkit, devices } = require('playwright');
+const path = require('path');
+const LOCAL = !process.argv[2];
 const BASE = process.argv[2] || 'http://localhost:8765/';
+let server = null;
+if (LOCAL) server = require('child_process').spawn('python3', ['-m', 'http.server', '8765'],
+  { cwd: path.join(__dirname, '..', 'site'), stdio: 'ignore' });
 const UA = 'Mozilla/5.0 (iPhone; CPU iPhone OS 16_7_10 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.6 Mobile/15E148 Safari/604.1';
 const results = [];
 const ok = (name, cond, extra = '') => { results.push([cond ? 'PASS' : 'FAIL', name, extra]); };
 
 (async () => {
+  if (server) await new Promise(r => setTimeout(r, 1000));
   const browser = await webkit.launch();
   const ctx = await browser.newContext({ ...devices['iPhone X'], userAgent: UA, colorScheme: 'dark' });
   const page = await ctx.newPage();
@@ -100,16 +109,17 @@ const ok = (name, cond, extra = '') => { results.push([cond ? 'PASS' : 'FAIL', n
   ok('service worker active', sw);
   await page.click('#dl');
   await page.waitForFunction(() => /Saved/.test(document.getElementById('dlnote').textContent), null, { timeout: 180000 });
-  await ctx.setOffline(true);
-  await page.goto(BASE + '#/a/nautilus-cup'); await page.waitForSelector('#listen', { timeout: 15000 });
+  if (LOCAL) {
+  server.kill(); await new Promise(r => setTimeout(r, 500));
+  await page.goto(BASE); await page.goto(BASE + '#/a/nautilus-cup'); await page.waitForSelector('#listen', { timeout: 15000 });
   ok('artwork loads offline', (await page.textContent('h1')).includes('Nautilus'));
   const offAudio = await page.evaluate(async () => { const r = await fetch('audio/15/nautilus-cup-reflection.mp3', { headers: { Range: 'bytes=0-99' } }); return r.status; });
   ok('reflection audio served offline with byte range', offAudio === 206, String(offAudio));
-  await ctx.setOffline(false);
+  } else ok('offline step skipped for a remote URL (run locally)', true);
 
   ok('no JavaScript errors', errors.length === 0, errors.join(' | '));
   await page.screenshot({ path: process.env.SHOT || 'iphone-x-test.png' });
   await browser.close();
   for (const r of results) console.log(r[0], r[1], r[2] ? `(${r[2]})` : '');
   process.exit(results.some(r => r[0] === 'FAIL') ? 1 : 0);
-})().catch(e => { console.error(e); process.exit(1); });
+})().catch(e => { console.error(e); if (server) server.kill(); process.exit(1); });

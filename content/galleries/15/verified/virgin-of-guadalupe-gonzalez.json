@@ -279,16 +279,88 @@
   "words": 646,
   "audio": {
     "src": "audio/15/virgin-of-guadalupe-gonzalez.mp3",
-    "duration": 251.5,
+    "duration": 276.2,
     "paragraph_starts": [
-      2.2,
-      43.62,
-      103.56,
-      152.92,
-      194.23,
-      227.97
+      2.15,
+      43.24,
+      102.69,
+      156.62,
+      205.4,
+      245.95
     ],
-    "hash": "085c8cb50868",
+    "hash": "147103219152",
     "voice": "en_US-lessac-high.onnx"
-  }
+  },
+  "tracks": [
+    {
+      "id": "prelude",
+      "label": "Step back in time",
+      "src": "audio/15/virgin-of-guadalupe-gonzalez-prelude.mp3",
+      "duration": 62.7,
+      "paragraph_starts": [
+        0.0,
+        39.58
+      ],
+      "cues": [],
+      "hash": "379bbda3b841",
+      "voice": "en_US-lessac-high.onnx"
+    },
+    {
+      "id": "narration",
+      "label": "Narration",
+      "src": "audio/15/virgin-of-guadalupe-gonzalez.mp3",
+      "duration": 276.2,
+      "paragraph_starts": [
+        2.15,
+        43.24,
+        102.69,
+        156.62,
+        205.4,
+        245.95
+      ],
+      "cues": [
+        {
+          "t": 102.69,
+          "para": 2,
+          "image": "galleon",
+          "label": "a Manila galleon"
+        },
+        {
+          "t": 156.62,
+          "para": 3,
+          "image": "conquest",
+          "label": "the González family’s Reception of Moctezuma"
+        },
+        {
+          "t": 205.4,
+          "para": 4,
+          "image": "detail",
+          "label": "an enconchado Immaculate Conception"
+        },
+        {
+          "t": 245.95,
+          "para": 5,
+          "image": "franzmayer",
+          "label": "another enconchado Guadalupe, in Mexico City"
+        }
+      ],
+      "hash": "147103219152",
+      "voice": "en_US-lessac-high.onnx"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/15/virgin-of-guadalupe-gonzalez-reflection.mp3",
+      "duration": 174.4,
+      "paragraph_starts": [
+        0.0,
+        46.69,
+        79.66,
+        115.01
+      ],
+      "cues": [],
+      "hash": "a1f51aa58d76",
+      "voice": "en_US-lessac-high.onnx"
+    }
+  ]
 }

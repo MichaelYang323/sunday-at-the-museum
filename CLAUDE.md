@@ -67,7 +67,7 @@ to `logs/run.md` instead of stopping.
 6. `python3 pipeline/generate.py <n> "<name>" --stage verify`, then read the flags.
    Fix every flagged token (rewrite, cite, or add to `hedged` only if the text hedges it). Re-run.
 7. Run `voice` and `build`, then `python3 scripts/compat_check.py` and
-   `node scripts/test_ios16.js` against a local server (see README). **The app must keep working on
+   `node scripts/test_ios16.js` (serves `site/` itself; see README). **The app must keep working on
    the user's iPhone X (Safari, iOS 16)**: no JS/CSS newer than Safari 16.0.
 8. `--stage log` (appends to `journal/generated-log.md`; add a "moves" line by hand if useful), then
    `deploy`. Update `logs/run.md` (dropped, unverified, still broken on iOS), commit, push.

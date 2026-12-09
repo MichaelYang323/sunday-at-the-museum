@@ -113,12 +113,10 @@ python3 scripts/compat_check.py
 ```
 
 ```bash
-cd site && python3 -m http.server 8765
+node scripts/test_ios16.js
 ```
 
-```bash
-node scripts/test_ios16.js http://localhost:8765/
-```
+(With no URL it serves `site/` itself and also tests offline mode; give the live URL to test the deployed site.)
 
 ```bash
 python3 pipeline/generate.py 16 "Textiles of the Andes" --stage log
