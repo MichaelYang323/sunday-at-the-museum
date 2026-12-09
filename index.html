@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sunday at the Museum</title>
+<meta name="theme-color" content="#14110f" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f6f1e9" media="(prefers-color-scheme: light)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Museum">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <a href="#/" class="brand" aria-label="Home">Sunday at the Museum</a>
+  <nav>
+    <a href="#/search" aria-label="Search" class="iconbtn">⌕</a>
+    <a href="#/saved" aria-label="Bookmarks and history" class="iconbtn">☆</a>
+  </nav>
+</header>
+<main id="view" tabindex="-1"></main>
+<div id="player" class="player" hidden>
+  <button id="p-look" class="p-look" hidden></button>
+  <div class="player-title" id="p-title"></div>
+  <input type="range" id="p-seek" min="0" max="100" value="0" step="0.1" aria-label="Position">
+  <div class="player-row">
+    <button id="p-back" aria-label="Back 15 seconds">↺ 15</button>
+    <button id="p-play" class="play" aria-label="Play">▶</button>
+    <button id="p-next" aria-label="Skip to next section">⏭</button>
+    <button id="p-rate" aria-label="Playback speed">1×</button>
+    <span id="p-time" class="time">0:00</span>
+  </div>
+  <audio id="audio" preload="metadata"></audio>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

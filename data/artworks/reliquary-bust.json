@@ -1,0 +1,222 @@
+{
+  "slug": "reliquary-bust",
+  "gallery": "57",
+  "title": "Reliquary Bust",
+  "lacma": {
+    "lacma_id": 12166,
+    "collection_url": "https://collections.lacma.org/object/12166",
+    "artist": "Unknown",
+    "artist_bio": null,
+    "title": "Reliquary Bust",
+    "place_made": "Flanders, Brabant",
+    "date": "circa 1510",
+    "medium": "Polychromed and gilded wood with hinged, fabric-lined lid on top of head",
+    "dimensions": "16 1/2 × 15 × 7 in. (41.91 × 38.1 × 17.78 cm)",
+    "credit_line": "William Randolph Hearst Collection",
+    "accession_number": "48.24.19",
+    "classification": "Sculpture",
+    "on_view_building": "Collections",
+    "on_view_gallery": "Drawn to Devotion: Piety in Practice",
+    "location_verified": "2026-12-09"
+  },
+  "confidence": "well-sourced",
+  "narration": [
+    {
+      "text": "Walk around the bust if the case allows, and look at the top of the head for the hinged lid the note mentions. Then look at the face from the side: the half-open lips, and the hair falling in plaits over the shoulders. The polychrome here is unusually well preserved. Most painted wood from this period has been stripped, repainted or worn back to bare wood.",
+      "image": "main"
+    },
+    {
+      "text": "The legend behind it is worth knowing in full, because it is partly a story about reading. Wikipedia’s summary says the earliest evidence of a cult of martyred virgins at Cologne is an inscription from around the year 400. The figure of eleven thousand first appears only in the late ninth century. One suggested explanation is a misreading: the letters XI. M. V., meaning ‘eleven martyred virgins’, read instead as ‘eleven thousand virgins’. Keep that in mind when you remember the fragment inside this lid, with its possible ‘XI’.",
+      "image": "main"
+    },
+    {
+      "text": "The Basilica of Saint Ursula in Cologne still holds what are said to be the relics of Ursula and her companions. A seventeenth-century chapel there, the Golden Chamber, has walls lined with bones arranged in patterns and even in the shapes of Latin words. Busts like this one are how those bones travelled, given a face and a costume, out into the churches of Europe.",
+      "image": "main"
+    }
+  ],
+  "look_for": [
+    "The hinged lid at the top of the head.",
+    "The brocade pattern on the bodice and how the gold was applied.",
+    "The eyes: painted, not inset glass, and how alive they look from a few feet away."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "src": "media/57/reliquary-bust/1.jpg",
+      "thumb": "media/57/reliquary-bust/1-thumb.jpg",
+      "caption": "Reliquary Bust, Flanders, Brabant, circa 1510 (LACMA)",
+      "short": "the reliquary bust",
+      "why": "The face, hair and costume, close up.",
+      "paragraph": 0,
+      "remote_url": "https://collections-images.lacma.org/images/12166/12166-1-desktop.jpg",
+      "source_url": "https://collections.lacma.org/object/12166",
+      "license": "Public domain (LACMA open access)",
+      "license_url": null,
+      "attribution": "Museum Associates/LACMA, www.lacma.org"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Saint_Ursula",
+      "title": "Saint Ursula - Wikipedia",
+      "fetched": "2026-12-09"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Reliquary",
+      "title": "Reliquary - Wikipedia",
+      "fetched": "2026-12-09"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Alfred_Gell",
+      "title": "Alfred Gell - Wikipedia",
+      "fetched": "2026-12-09"
+    }
+  ],
+  "related_in_room": [
+    {
+      "slug": "virgin-on-the-moon",
+      "title": "Virgin and Child Standing upon the Moon",
+      "why": "another carved figure that believers treated as more than an image"
+    }
+  ],
+  "nearby": [],
+  "prelude": {
+    "paragraphs": [
+      {
+        "text": "Imagine a church in Brabant around 1510, on a feast day. You are a townsperson, and you believe that the saints are not distant. They can hear you, plead for you, heal you. Their bodies were the proof, and some of those bodies are here, in this church. Today the sacristan brings out a young woman’s head, carved and painted, with blue eyes and braided hair, dressed in the brocade of a wealthy lady. You know what is inside, because you have been told: the skull of one of Saint Ursula’s companions, a martyr killed at Cologne. Picture the light from candles moving on the gilding, the smell of wax and incense, the bust carried above the crowd or set on the altar. You might pray to her for a child, a cure, a safe journey. You are not looking at a portrait. You are in the presence of a person who is in heaven and here at once.",
+        "image": "main",
+        "look": {
+          "image": "main",
+          "label": "the reliquary bust"
+        }
+      }
+    ],
+    "words": 159
+  },
+  "reflection": {
+    "paragraphs": [
+      {
+        "text": "Judge it as a painted surface, not as a carving. The carving is competent: the face is a little generic, the shoulders are blocky. The achievement is in the polychromy: the flesh tones, the blue eyes, the pattern of the bodice. These do the work of making a skull feel like a person. Technical difficulty and aesthetic success line up here, and this is fairly rare.",
+        "kind": "eye"
+      },
+      {
+        "text": "The anthropologist Alfred Gell, in Art and Agency, published in 1998 after his death, argued that artworks act on people. Through technical virtuosity they can draw out a living-presence response, in which people treat them as if they were persons, entering into relationships with them that trigger love, desire or fear.",
+        "kind": "interpretation",
+        "cite": "https://en.wikipedia.org/wiki/Alfred_Gell"
+      },
+      {
+        "text": "This guide thinks the reliquary is the strongest case for Gell in this room, and also a test of his theory. Gell’s claim is that virtuosity produces the sense of presence. But here the presence was guaranteed in advance. A believer in 1510 thought there really was a saint’s head inside, whatever the quality of the carving. So what was the painted face for? Probably for the moments in between: for those who saw it daily and needed to keep feeling what they believed. Now the skull is gone, and only the virtuosity is left. When you feel the bust looking back at you, that is Gell’s mechanism working on its own, without the faith that once made it unnecessary.",
+        "kind": "analysis"
+      }
+    ],
+    "words": 237
+  },
+  "listening": null,
+  "curator_note": {
+    "paragraphs": [
+      {
+        "text": "With softly painted blue eyes, elaborately plaited hair, and luxurious costume, this polychromed reliquary was designed to enliven the sacred contents once hidden within. Objects such as this are part of a long tradition in devotional art of creating elaborate containers to house holy relics, like a piece of the True Cross or a saint’s finger bone. In Catholic practice, these relics were thought to represent the entire body of the saint, an idea called pars pro toto (Latin: “part for the whole”), allowing holy figures to exist fully in multiple places at once despite their bodily fragmentation. Reliquaries thus became vehicles for prayer, intercession, and miracle making."
+      },
+      {
+        "text": "While some reliquaries visually reveal their contents, this one conceals and contains. A latch at the top of the bust’s head opens to reveal a hollow cavity once filled with a skull purportedly belonging to a Christian martyr. Clues to the saint’s identity survive on a fragmented inscription inside the latch: the first letters of the word caput (“capu”), Latin for “head,” and possibly the letters “XI.” Inscriptions preserved on similar reliquary busts, such as one of Saint Balbina (67.155.23), have led scholars to conclude that LACMA’s bust likely represents an attendant of Saint Ursula. According to legend, the Christian British princess Ursula undertook a pilgrimage to Rome accompanied by 11,000 virgins, all of whom were slaughtered as they passed through Cologne."
+      },
+      {
+        "text": "Reliquaries like this could be placed on altars or set into architectural niches, or even processed on specific feast days. Here, the exceptionally preserved polychrome paint and realistic costume not only honor the glory of the saint contained within but evoke feelings of awe and intimacy in the viewer."
+      }
+    ],
+    "author": null,
+    "year": null,
+    "further_reading": [],
+    "source": "LACMA curatorial note",
+    "url": "https://collections.lacma.org/object/12166",
+    "words": 279
+  },
+  "format": 3,
+  "journal_links": [
+    "Religious art and original experience"
+  ],
+  "theorists": [
+    "Alfred Gell (art as agency; the living-presence response)"
+  ],
+  "themes": [
+    "relics and presence",
+    "a legend born of a misreading"
+  ],
+  "fact_check_flags": [],
+  "words": 220,
+  "tracks": [
+    {
+      "id": "prelude",
+      "label": "Step back in time",
+      "src": "audio/57/reliquary-bust-prelude.mp3",
+      "duration": 55.2,
+      "paragraph_starts": [
+        0.0
+      ],
+      "cues": [
+        {
+          "t": 0.0,
+          "para": 0,
+          "image": "main",
+          "label": "the reliquary bust"
+        }
+      ],
+      "hash": "6ca66cd4c2a7",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "note",
+      "label": "Curators’ note",
+      "src": "audio/57/reliquary-bust-note.mp3",
+      "duration": 122.8,
+      "paragraph_starts": [
+        3.89,
+        50.66,
+        101.91
+      ],
+      "cues": [],
+      "hash": "1d2efd9d571d",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "narration",
+      "label": "Beyond the note",
+      "src": "audio/57/reliquary-bust.mp3",
+      "duration": 86.5,
+      "paragraph_starts": [
+        1.89,
+        24.36,
+        62.17
+      ],
+      "cues": [],
+      "hash": "48bbc2e4432f",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/57/reliquary-bust-reflection.mp3",
+      "duration": 91.1,
+      "paragraph_starts": [
+        0.0,
+        24.07,
+        47.3
+      ],
+      "cues": [],
+      "hash": "48754d570828",
+      "voice": "kokoro:af_heart"
+    }
+  ],
+  "audio": {
+    "src": "audio/57/reliquary-bust.mp3",
+    "duration": 86.5,
+    "paragraph_starts": [
+      1.89,
+      24.36,
+      62.17
+    ],
+    "hash": "48bbc2e4432f",
+    "voice": "kokoro:af_heart"
+  }
+}
