@@ -23,5 +23,8 @@
     {
       "number": "18"
     }
-  ]
+  ],
+  "tts": {
+    "engine": "piper"
+  }
 }

@@ -23,14 +23,25 @@ Live site: https://michaelyang323.github.io/sunday-at-the-museum/
 ## Setup (once)
 
 ```bash
-python3 -m pip install piper-tts pillow numpy
+python3 -m pip install kokoro-onnx soundfile piper-tts pillow numpy
 ```
+
+Narration voice for new galleries is Kokoro "Heart" (free, open source, runs offline):
+
+```bash
+mkdir -p tools/voices && cd tools/voices && for f in kokoro-v1.0.onnx voices-v1.0.bin; do curl -L -o $f "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$f"; done
+```
+
+Gallery 15 keeps its Piper voice (pinned with `"tts": {"engine": "piper"}` in its `gallery.json`), so
+Piper is still needed to re-voice it:
 
 ```bash
 mkdir -p tools/voices && cd tools/voices && for f in en_US-lessac-high.onnx en_US-lessac-high.onnx.json; do curl -L -o $f "https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/lessac/high/$f"; done
 ```
 
-`ffmpeg` must be installed. On a Mac without Piper, `voice.py` falls back to `say`.
+`ffmpeg` must be installed. If Kokoro is missing, `voice.py` falls back to Piper and logs it; on a Mac
+without Piper it falls back to `say`. To change the voice for one gallery, add e.g.
+`"tts": {"engine": "kokoro", "voice": "af_heart", "speed": 0.92}` to its `gallery.json`.
 
 ## The journal (long-term memory)
 

@@ -1,4 +1,8 @@
-"""Generate narration MP3s locally with Piper TTS (free, offline, no API key).
+"""Generate module MP3s locally (free, offline, no API key).
+
+Engines: Kokoro (default for new galleries; voice af_heart) or Piper (Gallery 15). A gallery can pin its
+engine in gallery.json: "tts": {"engine": "piper"} or {"engine": "kokoro", "voice": "af_heart", "speed": 0.92}.
+Override for a run with TTS_ENGINE=piper|kokoro.
 
 Usage: python3 pipeline/voice.py <gallery-number> [slug ...]
 
@@ -19,6 +23,9 @@ sys.path.insert(0, os.path.dirname(__file__))
 from common import CONTENT, ROOT, load, log, save  # noqa: E402
 
 VOICE = os.environ.get("PIPER_VOICE", os.path.join(ROOT, "tools", "voices", "en_US-lessac-high.onnx"))
+KOKORO_DIR = os.environ.get("KOKORO_DIR", os.path.join(ROOT, "tools", "voices"))
+TTS = {"engine": os.environ.get("TTS_ENGINE", "kokoro"), "voice": "af_heart", "speed": 0.92, "lang": "en-us"}
+_kokoro = None
 GAP = 0.8  # seconds of silence between paragraphs
 LENGTH_SCALE = os.environ.get("PIPER_LENGTH_SCALE", "1.1")  # >1 = slower, calmer docent pace
 
@@ -32,7 +39,24 @@ def speakable(t):
     return t
 
 
+def kokoro_ready():
+    try:
+        import kokoro_onnx, soundfile  # noqa: F401
+    except ImportError:
+        return False
+    return all(os.path.exists(os.path.join(KOKORO_DIR, f)) for f in ("kokoro-v1.0.onnx", "voices-v1.0.bin"))
+
+
 def synth(text, out_wav):
+    global _kokoro
+    if TTS["engine"] == "kokoro":
+        import soundfile as sf
+        if _kokoro is None:
+            from kokoro_onnx import Kokoro
+            _kokoro = Kokoro(os.path.join(KOKORO_DIR, "kokoro-v1.0.onnx"), os.path.join(KOKORO_DIR, "voices-v1.0.bin"))
+        samples, sr = _kokoro.create(text, voice=TTS["voice"], speed=float(TTS["speed"]), lang=TTS.get("lang", "en-us"))
+        sf.write(out_wav, samples, sr, subtype="PCM_16")
+        return
     if shutil.which("piper") and os.path.exists(VOICE):
         subprocess.run(["piper", "-m", VOICE, "-f", out_wav, "--sentence-silence", "0.4", "--length-scale", LENGTH_SCALE],
                        input=text.encode(), check=True, capture_output=True)
@@ -47,14 +71,24 @@ def synth(text, out_wav):
 CHIME = os.path.join(ROOT, "content", "audio", "chime.wav")
 
 
+def chime_path(rate):
+    return CHIME if rate == 22050 else CHIME.replace(".wav", f"-{rate}.wav")
+
+
+def engine_rate():
+    return 24000 if TTS["engine"] == "kokoro" else 22050
+
+
 def ensure_chime(rate):
     """A soft two-partial bell (C6 + G6, exponential decay), quiet relative to speech."""
-    if os.path.exists(CHIME):
-        return
-    os.makedirs(os.path.dirname(CHIME), exist_ok=True)
+    path = chime_path(rate)
+    if os.path.exists(path):
+        return path
+    os.makedirs(os.path.dirname(path), exist_ok=True)
     expr = "0.16*exp(-4.5*t)*sin(2*PI*1046.5*t)+0.08*exp(-6*t)*sin(2*PI*1568*t)"
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", f"aevalsrc={expr}:s={rate}:d=0.9",
-                    "-ac", "1", "-c:a", "pcm_s16le", CHIME], check=True)
+                    "-ac", "1", "-c:a", "pcm_s16le", path], check=True)
+    return path
 
 
 def look_line(label):
@@ -75,8 +109,7 @@ def render(segments, mp3):
                 cues.append(round(t, 2))
                 continue
             if kind == "chime":
-                ensure_chime(rate or 22050)
-                w = CHIME
+                w = ensure_chime(rate or engine_rate())
             else:
                 w = os.path.join(td, f"{n}.wav")
                 synth(speakable(val), w)
@@ -98,6 +131,10 @@ def render(segments, mp3):
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", allw, "-ac", "1", "-b:a", "64k",
                         "-af", "loudnorm=I=-18:TP=-2", mp3], check=True)
     return round(t, 1), starts, cues
+
+
+def voice_name():
+    return os.path.basename(VOICE) if TTS["engine"] == "piper" else f"kokoro:{TTS['voice']}"
 
 
 LABELS = {"prelude": "Step back in time", "narration": "Narration", "reflection": "Reflection"}
@@ -129,7 +166,9 @@ def run(gallery, slug):
         if mod != "narration" and not art.get(mod):
             continue
         segs = track_segments(mod, art)
-        h = hashlib.sha1((json.dumps(segs) + VOICE + LENGTH_SCALE + "chime1").encode()).hexdigest()[:12]
+        voice_key = (VOICE + LENGTH_SCALE) if TTS["engine"] == "piper" else \
+            f"kokoro:{TTS['voice']}:{TTS['speed']}"
+        h = hashlib.sha1((json.dumps(segs) + voice_key + "chime1").encode()).hexdigest()[:12]
         rel = f"audio/{gallery}/{slug}.mp3" if mod == "narration" else f"audio/{gallery}/{slug}-{mod}.mp3"
         mp3 = os.path.join(ROOT, "content", rel)
         if old.get(mod, {}).get("hash") == h and os.path.exists(mp3):
@@ -144,7 +183,7 @@ def run(gallery, slug):
                 cues.append({"t": cue_t[k], "para": i, "image": p["look"]["image"], "label": p["look"]["label"]})
                 k += 1
         tracks.append({"id": mod, "label": LABELS[mod], "src": rel, "duration": dur, "paragraph_starts": starts,
-                       "cues": cues, "hash": h, "voice": os.path.basename(VOICE)})
+                       "cues": cues, "hash": h, "voice": voice_name()})
         print(f"{slug} {mod}: {rel} {dur / 60:.1f} min, {len(cues)} look cues")
     art["tracks"] = tracks
     n = next(t for t in tracks if t["id"] == "narration")
@@ -154,6 +193,14 @@ def run(gallery, slug):
 
 if __name__ == "__main__":
     g = sys.argv[1]
+    gj = load(os.path.join(CONTENT, "galleries", g, "gallery.json")) or {}
+    if "TTS_ENGINE" not in os.environ:
+        TTS.update(gj.get("tts", {}))
+    if TTS["engine"] == "kokoro" and not kokoro_ready():
+        log("Audio", f"Gallery {g}: Kokoro not installed (see README); fell back to Piper for this run")
+        print("Kokoro not installed; falling back to Piper")
+        TTS["engine"] = "piper"
+    print(f"Voice: {voice_name()}")
     vdir = os.path.join(CONTENT, "galleries", g, "verified")
     slugs = sys.argv[2:] or [f[:-5] for f in sorted(os.listdir(vdir)) if f.endswith(".json")]
     for s in slugs:

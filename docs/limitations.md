@@ -31,6 +31,8 @@
   downloaded or embedded.
 
 **Audio**
+- From Gallery 16 on, narration uses Kokoro (voice "Heart"), which sounds clearly more natural than Piper.
+  Gallery 15 keeps its Piper audio. Rendering takes about real time (a gallery is roughly an hour).
 - macOS `say` is not available in a Linux cloud container, so narration uses Piper (free, offline,
   open-source neural TTS; voice "lessac", high quality). Some Spanish and Nahuatl names
   (Motecuzoma, Zumárraga, Ildephonsus) are pronounced with an English accent.

@@ -8,3 +8,4 @@ journal/app-history.json
 journal/.backups/
 journal/inbox/
 journal/generated-log.md
+tools/voices/*.bin
