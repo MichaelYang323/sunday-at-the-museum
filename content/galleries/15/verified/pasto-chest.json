@@ -215,14 +215,53 @@
   "words": 406,
   "audio": {
     "src": "audio/15/pasto-chest.mp3",
-    "duration": 154.3,
+    "duration": 158.9,
     "paragraph_starts": [
-      3.05,
-      37.99,
-      72.21,
-      111.28
+      2.95,
+      38.34,
+      71.68,
+      110.81
     ],
-    "hash": "f473a2c71a80",
+    "hash": "a93b30ba7fea",
     "voice": "en_US-lessac-high.onnx"
-  }
+  },
+  "tracks": [
+    {
+      "id": "narration",
+      "label": "Narration",
+      "src": "audio/15/pasto-chest.mp3",
+      "duration": 158.9,
+      "paragraph_starts": [
+        2.95,
+        38.34,
+        71.68,
+        110.81
+      ],
+      "cues": [
+        {
+          "t": 110.81,
+          "para": 3,
+          "image": "guatemala",
+          "label": "the Guatemalan shell chest in this room"
+        }
+      ],
+      "hash": "a93b30ba7fea",
+      "voice": "en_US-lessac-high.onnx"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/15/pasto-chest-reflection.mp3",
+      "duration": 151.6,
+      "paragraph_starts": [
+        0.0,
+        35.69,
+        69.63,
+        99.16
+      ],
+      "cues": [],
+      "hash": "11c4351a84d2",
+      "voice": "en_US-lessac-high.onnx"
+    }
+  ]
 }
