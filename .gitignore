@@ -3,10 +3,9 @@ tools/voices/*.onnx
 __pycache__/
 site/
 *.pyc
-journal/journal.md
-journal/app-history.json
-journal/.backups/
-journal/inbox/
-journal/generated-log.md
 tools/voices/*.bin
 iphone-x-test.png
+# The journal is a clone of the PRIVATE sunday-journal repo: never commit any of it here
+journal/
+journal.clone-tmp/
+journal.pre-split/

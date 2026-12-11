@@ -15,9 +15,10 @@ they clearly improve quality (Dec 2026). Hosting stays on GitHub Pages.
 - `scripts/deploy.sh`: push `site/` to the `gh-pages` branch.
 - `logs/run.md`: problems from the latest run (dropped, unverified, broken, limitations).
 - `cache/`: fetched pages (gitignored). Only URLs fetched (HTTP 200) here may be cited.
-- `journal/`: `journal.md` (the user's journal + docent spec; private, gitignored), `generated-log.md`
-  (what each gallery used; private, gitignored), `app-history.json` (imported app exports; private, gitignored).
-  `pipeline/journal.py` manages all three.
+- `journal/`: a clone of the **private** repo `sunday-journal` (this public repo ignores all of `journal/`).
+  Holds `journal.md` (the user's journal + docent spec), `generated-log.md` (what each gallery used),
+  `app-history.json` (imported app exports). `pipeline/journal.py` manages all three and pulls/pushes the
+  private repo itself (`journal.py pull|push|status`). Never copy journal content into this repo.
 - `pipeline/merge_modules.py`: merges an authored `v2-modules*.json` (prelude, reflection, listening,
   image short/why, video why) into the drafts without touching narration.
 - `scripts/compat_check.py` (no features newer than Safari 16) and `scripts/test_ios16.js`
@@ -94,13 +95,13 @@ to `logs/run.md` instead of stopping.
 
 ## Command 2: "Update journal"
 The user pastes new visit notes. Save them to a temporary file and run
-`python3 pipeline/journal.py update FILE`. Never rewrite existing history; a full replacement only via
-`journal.py save` when the user provides a whole new journal. Do not commit `journal.md`.
+`python3 pipeline/journal.py update FILE` (it pushes to the private repo). Never rewrite existing history; a full replacement only via
+`journal.py save` when the user provides a whole new journal. Do not commit `journal.md` to this repo.
 
 ## Command 3: "Import history"
 The user pastes the JSON from the app's Export my history. Save it to a temporary file and run
 `python3 pipeline/journal.py import-history FILE`. It merges into `journal/app-history.json` and appends
-notable notes to `journal.md`. Do not commit either file.
+notable notes to `journal.md`, then pushes both to the private repo. Do not commit either file to this repo.
 
 ## Conventions
 - Never invent artworks, sources, images, or locations. Unverifiable → leave out and log it.
