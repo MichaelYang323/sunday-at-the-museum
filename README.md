@@ -47,7 +47,7 @@ without Piper it falls back to `say`. To change the voice for one gallery, add e
 
 `journal/journal.md` is your cumulative museum journal and the docent specification. The pipeline
 reads it before writing any gallery (`--stage journal`). `journal/generated-log.md` records what
-each generated gallery used (works, themes, theorists, moves) so later galleries vary.
+each generated gallery used (works, themes, theorists, moves) so later galleries can build on earlier ones.
 `journal/app-history.json` holds your imported app history.
 
 Privacy: `journal.md`, `generated-log.md` and `app-history.json` are **not committed** (see `.gitignore`), because the

@@ -60,8 +60,8 @@ content/
 | videos | `{title, url, provider, duration?, why}`[] | 0–3 links (YouTube/Vimeo/other); checked, never downloaded; `why` = one-sentence relevance (See more) |
 | prelude | `{text, image?}`[] | optional "Step back in time", 130–240 words, second person; imagined details framed as such |
 | reflection | `{kind, text, image?}`[] | 280–600 words; `kind` ∈ `eye` (Connoisseur's eye), `fact`, `interpretation`, `analysis` |
-| listening | `{file, title, why, start?, max_seconds?, channels?, bitrate?}` | optional; Wikimedia Commons audio only, openly licensed; transcoded to MP3 (iOS 16 has no Ogg) |
-| theorists, themes | string[] | logged to `journal/generated-log.md` |
+| listening | `{file, archive?, title, why, start?, max_seconds?, channels?, bitrate?}` | optional; openly licensed audio, transcoded to MP3 (iOS 16 has no Ogg). Commons: `file` = `File:...`. Internet Archive: `archive` = item identifier, `file` = file name in the item; license read from the item's `licenseurl` (PD, CC0, CC BY, CC BY-SA only). Musopen recordings via their Commons or Archive copies |
+| theorists, themes | string[] | logged to `journal/generated-log.md` (for continuity, not avoidance) |
 | journal_links | string[] | earlier-visit connections used (for the log) |
 | sources | string[] | URLs of pages **fetched in this run** (cache/pages); others are dropped |
 | hedged | string[] | tokens the author has deliberately hedged in the text (exempt from fact-check flags) |

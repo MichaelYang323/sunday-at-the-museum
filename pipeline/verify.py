@@ -159,19 +159,71 @@ def resolve_image(gallery, slug, img, n):
             "license": res["license"], "license_url": res.get("license_url"), "attribution": res["attribution"]}
 
 
-def resolve_listening(gallery, slug, L):
-    """Download an openly licensed Commons recording, transcode to MP3 (iOS 16 cannot play Ogg).
-    Returns the verified listening record or None (logged)."""
-    import subprocess
+IA_LICENSES = [  # (pattern in an Internet Archive licenseurl, display license); NC and ND are not open
+    (r"creativecommons\.org/publicdomain/zero", "CC0"),
+    (r"creativecommons\.org/publicdomain/mark", "Public domain"),
+    (r"creativecommons\.org/licenses/by-sa/([0-9.]+)", "CC BY-SA {}"),
+    (r"creativecommons\.org/licenses/by/([0-9.]+)", "CC BY {}"),
+]
+
+
+def ia_license(url):
+    """Map an Internet Archive licenseurl to an open license name, or None (missing, NC, ND, other)."""
+    for pat, name in IA_LICENSES:
+        m = re.search(pat, url or "", re.I)
+        if m:
+            return name.format(*m.groups())
+    return None
+
+
+def listening_source(L):
+    """Look up a listening recording's license and download candidates.
+    Commons: `file` is "File:...". Internet Archive: `archive` is the item identifier and `file` the file
+    name inside it (Musopen recordings are taken from their copies on Commons or the Internet Archive).
+    Returns a dict, or (None, reason)."""
+    if L.get("archive"):
+        ident = L["archive"]
+        st, body = fetch("https://archive.org/metadata/" + urllib.parse.quote(ident), max_age_hours=72)
+        if st != 200:
+            return None, f"metadata HTTP {st}"
+        meta = json.loads(body)
+        md = meta.get("metadata", {})
+        lic_url = md.get("licenseurl")
+        lic = ia_license(lic_url)
+        if not lic:
+            return None, f"license {lic_url or 'not stated'}"
+        names = {f.get("name") for f in meta.get("files", [])}
+        if L.get("file") not in names:
+            return None, "file not in item"
+        creator = md.get("creator")
+        creator = "; ".join(creator) if isinstance(creator, list) else creator
+        return {"license": lic, "license_url": lic_url, "date": md.get("date"),
+                "attribution": (creator or "Unknown") + " via the Internet Archive",
+                "source_url": "https://archive.org/details/" + ident,
+                "cands": ["https://archive.org/download/" + ident + "/" + urllib.parse.quote(L["file"])]}, None
     info = commons_info([L["file"]]).get(L["file"])
     if not info or not license_ok(info["license"]):
-        log("Dropped listening (license unclear or file missing)", f"{slug}: {L['file']} ({(info or {}).get('license')})")
-        return None
+        return None, f"license {(info or {}).get('license')}"
     orig = info["original"].split("?")[0]
     head, name = orig.rsplit("/", 1)
     cands = [] if name.lower().endswith(".mp3") else [
         head.replace("/wikipedia/commons/", "/wikipedia/commons/transcoded/") + f"/{name}/{name}.mp3"]
     cands.append(orig)
+    return {"license": info["license"], "license_url": info.get("license_url"), "date": info.get("date"),
+            "attribution": (info.get("artist") or "Unknown") + " via Wikimedia Commons",
+            "source_url": info["file_page"], "cands": cands}, None
+
+
+def resolve_listening(gallery, slug, L):
+    """Download an openly licensed recording (Wikimedia Commons or the Internet Archive), transcode to MP3
+    (iOS 16 cannot play Ogg). Returns the verified listening record or None (logged)."""
+    import subprocess
+    label = (L.get("archive", "") + "/" if L.get("archive") else "") + L.get("file", "")
+    src = listening_source(L)
+    if src[0] is None:
+        log("Dropped listening (license unclear or file missing)", f"{slug}: {label} ({src[1]})")
+        return None
+    info, cands = src[0], src[0]["cands"]
     rel = f"audio/{gallery}/{slug}-listening.mp3"
     dest = os.path.join(ROOT, "content", rel)
     if not os.path.exists(dest):
@@ -193,13 +245,13 @@ def resolve_listening(gallery, slug, L):
                 if ok:
                     break
         if not os.path.exists(dest):
-            log("Dropped listening (download failed)", f"{slug}: {L['file']}")
+            log("Dropped listening (download failed)", f"{slug}: {label}")
             return None
     dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", dest],
                                capture_output=True, text=True).stdout.strip() or 0)
     return {"src": rel, "duration": round(dur, 1), "title": L["title"], "why": L.get("why", ""),
             "license": info["license"], "license_url": info.get("license_url"),
-            "attribution": (info.get("artist") or "Unknown") + " via Wikimedia Commons", "source_url": info["file_page"],
+            "attribution": info["attribution"], "source_url": info["source_url"],
             "recorded": info.get("date"), "excerpt": bool(L.get("max_seconds") or L.get("start"))}
 
 

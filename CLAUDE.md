@@ -34,7 +34,9 @@ to `logs/run.md` instead of stopping.
    `--nearby-names "16=Textiles of the Andes;18=Blue-and-White Porcelain of East Asia"`.
 2. **Read the journal first**: `python3 pipeline/journal.py context`. Follow its editorial
    principles, voice, aesthetic preferences, recurring investigations, and theoretical vocabulary.
-   Read `generated-log.md` and do not repeat the same theorists or moves soon. Use `app-history.json`
+   Read `generated-log.md` for the theorists and moves earlier galleries used. Returning to a theorist
+   is welcome when it builds continuity (say so: "as with the Chola bronze last week…"); avoid only
+   reusing the same move or argument by habit. Use `app-history.json`
    notes. Draw real connections to works already seen, only where they fit; never force a theme.
    **Facts in the journal are unverified**: before stating one (a date, technique, attribution, or
    location), fetch a source that confirms it (e.g. the LACMA object page); otherwise leave it out,
@@ -80,9 +82,11 @@ to `logs/run.md` instead of stopping.
      as analysis), `analysis` (this guide's own, said to be so). Prefer quoting a scholar's real argument
      over synthesizing one. At most one framework; connect to the user's earlier visits where it fits;
      challenge assumptions where warranted; no excessive praise or automatic reverence.
-   - **Listening** (optional): only an openly licensed recording (Wikimedia Commons file) that genuinely
-     aids understanding, e.g. period music or place-specific sound. Never mixed under narration.
-     Internet Archive items without a license are not usable. Skip if none; log it.
+   - **Listening** (optional): an openly licensed recording (public domain, CC0, CC BY, CC BY-SA) that
+     genuinely aids understanding, e.g. period music or place-specific sound. Sources: Wikimedia Commons
+     (`sources.py commons`), the Internet Archive (`sources.py archive`; only items whose license field is
+     open, never NC/ND or unstated), and Musopen recordings via their Commons or Internet Archive copies.
+     Never mixed under narration. Skip if none; log it.
    - Every name, date, and attribution in any module must come from a fetched source.
 6. `python3 pipeline/generate.py <n> "<name>" --stage verify`, then read the flags.
    Fix every flagged token (rewrite, cite, or add to `hedged` only if the text hedges it). Re-run.

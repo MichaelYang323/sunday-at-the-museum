@@ -50,7 +50,7 @@
   `ended`. With the screen locked, iOS 16 may not start the next track by itself. If it stops, ⏭ on
   the lock screen (Media Session nexttrack) or the app's ⏭ continues.
 - The look chime is baked into the narration MP3, so it plays wherever the narration plays.
-- Listening uses Wikimedia Commons audio only (Internet Archive items usually lack a license).
+- Listening draws on Wikimedia Commons and the Internet Archive (Musopen via their copies there). Archive items need an open license field; many have none, and those are skipped. archive.org must be on the network allowlist.
   Recordings are transcoded to MP3 because iOS 16 Safari cannot play Ogg/Opus.
 - Tests run in Playwright WebKit with an iOS 16 user agent at iPhone X size. That is a modern WebKit,
   not Safari 16 itself, so `scripts/compat_check.py` also blocks syntax newer than Safari 16.
