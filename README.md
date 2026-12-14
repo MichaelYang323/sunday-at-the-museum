@@ -43,16 +43,45 @@ mkdir -p tools/voices && cd tools/voices && for f in en_US-lessac-high.onnx en_U
 without Piper it falls back to `say`. To change the voice for one gallery, add e.g.
 `"tts": {"engine": "kokoro", "voice": "af_heart", "speed": 0.92}` to its `gallery.json`.
 
-## The journal (long-term memory)
+## The journal (long-term memory) and the two-repo setup
 
-`journal/journal.md` is your cumulative museum journal and the docent specification. The pipeline
-reads it before writing any gallery (`--stage journal`). `journal/generated-log.md` records what
-each generated gallery used (works, themes, theorists, moves) so later galleries vary.
-`journal/app-history.json` holds your imported app history.
+This project uses two GitHub repos:
 
-Privacy: `journal.md`, `generated-log.md` and `app-history.json` are **not committed** (see `.gitignore`), because the
-GitHub repo is public. Keep your own copy of the journal; if this project is opened in a fresh
-environment, start with "Update journal" or paste the full journal again.
+| Repo | Visibility | Holds |
+|---|---|---|
+| `sunday-at-the-museum` (this one) | **public** (GitHub Pages needs it) | the app, pipeline, content, deploys to `gh-pages` |
+| `sunday-journal` | **private** | `journal.md`, `generated-log.md`, `app-history.json` |
+
+`journal.md` is your cumulative museum journal and the docent specification. The pipeline reads it
+before writing any gallery (`--stage journal`). `generated-log.md` records what each generated
+gallery used (works, themes, theorists, moves) so later galleries vary. `app-history.json` holds
+your imported app history.
+
+The private repo is cloned into `journal/` inside this repo. This repo's `.gitignore` ignores all of
+`journal/`, so nothing in it can be committed here or deployed; the files keep the same paths the
+pipeline always used (`journal/journal.md`, and so on).
+
+```bash
+python3 pipeline/journal.py pull     # clone sunday-journal into journal/ (or pull it)
+python3 pipeline/journal.py status   # where the journal comes from, and whether it is synced
+python3 pipeline/journal.py push     # commit and push journal/ changes to sunday-journal
+```
+
+You rarely need these by hand: `context` pulls first, and `save`, `update`, `import-history` and
+`log-generated` pull before and commit and push to the private repo after. If the private repo
+can't be reached, they still write locally and note it in `logs/run.md`; run `push` later.
+
+The private repo's URL is this repo's origin with the name `sunday-journal`
+(`https://github.com/<you>/sunday-journal`). Set `SUNDAY_JOURNAL_REPO` to use another URL or path.
+
+### One-time setup
+
+1. On GitHub, create an empty **private** repo named `sunday-journal` (no README).
+2. For Claude Code on the web, add it to the environment or project alongside this repo, so the
+   session can clone and push it. Locally, your normal git credentials are enough.
+3. Run `python3 pipeline/journal.py pull`. Any journal files already in `journal/` (for example an
+   older `generated-log.md`) are moved into the clone and pushed on the next write.
+4. Say "Update journal" or give Claude the full journal; it runs `journal.py save`, which pushes it.
 
 ## Page structure (from Gallery 16 on)
 

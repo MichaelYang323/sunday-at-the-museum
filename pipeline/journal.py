@@ -1,6 +1,10 @@
 """The museum journal: long-term memory for the content pipeline.
 
-Files (all in journal/):
+The journal lives in a separate PRIVATE GitHub repo (default: <owner>/sunday-journal, the owner taken
+from this repo's origin; override with SUNDAY_JOURNAL_REPO). It is cloned into journal/, which this
+public repo ignores entirely, so journal content can never be committed here or deployed.
+
+Files (all in journal/, i.e. at the root of the private repo):
   journal.md          the user's cumulative museum journal + docent specification (theirs; never rewritten)
   generated-log.md    one entry per generated gallery: works, themes, theorists (so later galleries vary)
   app-history.json    merged exports from the app's "Export my history" button
@@ -13,11 +17,18 @@ Commands
   python3 pipeline/journal.py import-history FILE     "Import history": merge exported app JSON, append notable notes
   python3 pipeline/journal.py log-generated FILE.json append a "Generated: <gallery>" entry
   python3 pipeline/journal.py theorists               list theorists already used (from generated-log.md)
+  python3 pipeline/journal.py pull                    clone the private journal repo into journal/, or pull it
+  python3 pipeline/journal.py push [MESSAGE]          commit and push journal/ changes to the private repo
+  python3 pipeline/journal.py status                  show where the journal comes from and whether it is synced
+
+save, update, import-history and log-generated pull first and push afterwards (best effort: if the
+private repo is unreachable they still write locally and log the problem). context pulls first.
 """
 import json
 import os
 import re
 import shutil
+import subprocess
 import sys
 from datetime import datetime, timezone
 
@@ -30,6 +41,95 @@ GENLOG = os.path.join(JDIR, "generated-log.md")
 HISTORY = os.path.join(JDIR, "app-history.json")
 PLACEHOLDER_MARK = "<!-- PLACEHOLDER: journal not yet provided -->"
 IPHONE_LINE = "Works on iPhone X, iOS 16."
+PRIVATE_IGNORE = ".backups/\ninbox/\n"
+
+
+# ---------- the private journal repo ----------
+
+def _git(*args, cwd=JDIR, check=False):
+    return subprocess.run(["git", *args], cwd=cwd, capture_output=True, text=True, check=check)
+
+
+def repo_url():
+    if os.environ.get("SUNDAY_JOURNAL_REPO"):
+        return os.environ["SUNDAY_JOURNAL_REPO"]
+    origin = _git("remote", "get-url", "origin", cwd=ROOT).stdout.strip()
+    m = re.search(r"^(.*[/:])[^/:]+?(\.git)?/?$", origin)
+    return (m.group(1) + "sunday-journal") if m else ""
+
+
+def is_repo():
+    return os.path.isdir(os.path.join(JDIR, ".git"))
+
+
+def cmd_pull(quiet=False):
+    """Clone the private repo into journal/ (moving any loose local files into it), or pull it."""
+    url = repo_url()
+    if is_repo():
+        if not _git("ls-remote", "--heads", "origin").stdout.strip():
+            return  # private repo is still empty: nothing to pull
+        r = _git("pull", "--ff-only", "--quiet")
+        if r.returncode:
+            log("Journal", f"could not pull the private journal repo: {r.stderr.strip()[:200]}")
+            print("journal pull FAILED (using the local copy):", r.stderr.strip()[:200])
+        elif not quiet:
+            print("journal/ is up to date with the private repo")
+        return
+    if not url:
+        log("Journal", "no private journal repo configured (set SUNDAY_JOURNAL_REPO)")
+        return
+    tmp = JDIR + ".clone-tmp"
+    shutil.rmtree(tmp, ignore_errors=True)
+    r = subprocess.run(["git", "clone", "--quiet", url, tmp], capture_output=True, text=True)
+    if r.returncode:
+        log("Journal", f"could not clone the private journal repo {url}: {r.stderr.strip()[:200]}")
+        print("journal clone FAILED (using any local copy):", r.stderr.strip()[:200])
+        return
+    # keep loose files written before the split (e.g. generated-log.md) unless the repo already has them
+    if os.path.isdir(JDIR):
+        for name in os.listdir(JDIR):
+            src, dst = os.path.join(JDIR, name), os.path.join(tmp, name)
+            if not os.path.exists(dst):
+                shutil.move(src, dst)
+            else:
+                print(f"kept the private repo's {name}; local copy left in {JDIR}.pre-split/")
+                os.makedirs(JDIR + ".pre-split", exist_ok=True)
+                shutil.move(src, os.path.join(JDIR + ".pre-split", name))
+        os.rmdir(JDIR)
+    os.rename(tmp, JDIR)
+    if not os.path.exists(os.path.join(JDIR, ".gitignore")):
+        open(os.path.join(JDIR, ".gitignore"), "w").write(PRIVATE_IGNORE)
+    print(f"cloned the private journal repo into journal/")
+
+
+def cmd_push(message=None):
+    if not is_repo():
+        log("Journal", "journal/ is not a clone of the private repo; changes are local only (run journal.py pull)")
+        print("journal/ is not the private repo; nothing pushed")
+        return
+    _git("add", "-A")
+    if not _git("status", "--porcelain").stdout.strip():
+        print("journal: nothing to push")
+        return
+    _git("-c", "user.name=Sunday at the Museum", "-c", "user.email=journal@localhost",
+         "commit", "--quiet", "-m", message or f"Journal update {today()}")
+    r = _git("push", "--quiet")
+    if r.returncode:
+        r = _git("push", "--quiet", "-u", "origin", "HEAD")
+    if r.returncode:
+        log("Journal", f"journal committed locally but push failed: {r.stderr.strip()[:200]}")
+        print("journal push FAILED (committed locally):", r.stderr.strip()[:200])
+    else:
+        print("journal pushed to the private repo")
+
+
+def cmd_status():
+    print("private repo:", repo_url() or "(none)")
+    print("journal/:", "clone of the private repo" if is_repo() else "NOT a clone (local files only)")
+    if is_repo():
+        print(_git("status", "--short", "--branch").stdout.strip())
+    for p in (JOURNAL, GENLOG, HISTORY):
+        print(f"  {os.path.basename(p)}: {'present' if os.path.exists(p) else 'missing'}")
 
 
 def today():
@@ -187,10 +287,24 @@ def cmd_context():
     print("\nTheorists already used (vary them):", ", ".join(used) or "none")
 
 
+def synced(fn, message):
+    """Pull the private repo, run a write command, then commit and push it."""
+    def run(*a):
+        cmd_pull(quiet=True)
+        fn(*a)
+        cmd_push(message)
+    return run
+
+
 if __name__ == "__main__":
     if len(sys.argv) < 2:
         sys.exit(__doc__)
     c, args = sys.argv[1], sys.argv[2:]
-    {"context": lambda: cmd_context(), "save": lambda: cmd_save(args[0]), "update": lambda: cmd_update(args[0]),
-     "import-history": lambda: cmd_import_history(args[0]), "log-generated": lambda: cmd_log_generated(args[0]),
-     "theorists": lambda: print("\n".join(theorists()))}[c]()
+    {"context": lambda: (cmd_pull(quiet=True), cmd_context()),
+     "save": lambda: synced(cmd_save, "Save full journal")(args[0]),
+     "update": lambda: synced(cmd_update, f"Update journal {today()}")(args[0]),
+     "import-history": lambda: synced(cmd_import_history, f"Import app history {today()}")(args[0]),
+     "log-generated": lambda: synced(cmd_log_generated, "Log generated gallery")(args[0]),
+     "theorists": lambda: print("\n".join(theorists())),
+     "pull": lambda: cmd_pull(), "push": lambda: cmd_push(" ".join(args) or None),
+     "status": lambda: cmd_status()}[c]()
