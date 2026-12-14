@@ -15,9 +15,10 @@ they clearly improve quality (Dec 2026). Hosting stays on GitHub Pages.
 - `scripts/deploy.sh`: push `site/` to the `gh-pages` branch.
 - `logs/run.md`: problems from the latest run (dropped, unverified, broken, limitations).
 - `cache/`: fetched pages (gitignored). Only URLs fetched (HTTP 200) here may be cited.
-- `journal/`: `journal.md` (the user's journal + docent spec; private, gitignored), `generated-log.md`
-  (what each gallery used; private, gitignored), `app-history.json` (imported app exports; private, gitignored).
-  `pipeline/journal.py` manages all three.
+- `journal/`: a clone of the **private** repo `sunday-journal` (this public repo ignores all of `journal/`).
+  Holds `journal.md` (the user's journal + docent spec), `generated-log.md` (what each gallery used),
+  `app-history.json` (imported app exports). `pipeline/journal.py` manages all three and pulls/pushes the
+  private repo itself (`journal.py pull|push|status`). Never copy journal content into this repo.
 - `pipeline/merge_modules.py`: merges an authored `v2-modules*.json` (prelude, reflection, listening,
   image short/why, video why) into the drafts without touching narration.
 - `scripts/compat_check.py` (no features newer than Safari 16) and `scripts/test_ios16.js`
@@ -43,6 +44,10 @@ to `logs/run.md` instead of stopping.
    or present it only as the user's own earlier observation ("on your last visit you noted…").
 3. Select highlights (aim for 8; with limited time, fewer works done fully beats more done halfway).
    Prefer objects with curatorial notes and public-domain images. Put slugs in `gallery.json` `order`.
+   **Gallery opening** (`gallery.json` `intro`, 150–250 words, on the gallery page; no audio track for it yet): what
+   holds the room together, and the period eye: daily life for the people who first saw these works,
+   what they believed and feared, where and in what light and sound they met such objects. Sourced
+   history only; typical details framed as imagined. Per-object preludes can then be shorter or skipped.
    Flag 1–3 **Don't miss** works (`gallery.json` `dont_miss`: `{slug: one-line why}`): LACMA's own
    emphasis, rarity, or quality that is easy to walk past. Simplest route: write everything in
    `content/galleries/<n>/authored.json` and run `python3 pipeline/write_drafts.py <n> FILE` (see `docs/schema.md`).
@@ -82,6 +87,13 @@ to `logs/run.md` instead of stopping.
      as analysis), `analysis` (this guide's own, said to be so). Prefer quoting a scholar's real argument
      over synthesizing one. At most one framework; connect to the user's earlier visits where it fits;
      challenge assumptions where warranted; no excessive praise or automatic reverence.
+   - **Lenses**: pick, per object, the lens it rewards most and vary them across the gallery (form;
+     iconography; materials and making; function and ritual; patronage and markets; social history;
+     religion; gender; cross-cultural exchange; reception and the museum's framing; perception;
+     philosophy of art). The journal's threads (art vs. craft, who decides how art exists) stay welcome
+     where an object calls for them but should not be the default ending. No quotas. Lean slightly more
+     on theory at the same length: most objects should test one named scholar's specific argument,
+     sourced from the scholar or solid secondary literature rather than only an encyclopedia.
    - **Listening** (optional): an openly licensed recording (public domain, CC0, CC BY, CC BY-SA) that
      genuinely aids understanding, e.g. period music or place-specific sound. Sources: Wikimedia Commons
      (`sources.py commons`), the Internet Archive (`sources.py archive`; only items whose license field is
@@ -98,13 +110,13 @@ to `logs/run.md` instead of stopping.
 
 ## Command 2: "Update journal"
 The user pastes new visit notes. Save them to a temporary file and run
-`python3 pipeline/journal.py update FILE`. Never rewrite existing history; a full replacement only via
-`journal.py save` when the user provides a whole new journal. Do not commit `journal.md`.
+`python3 pipeline/journal.py update FILE` (it pushes to the private repo). Never rewrite existing history; a full replacement only via
+`journal.py save` when the user provides a whole new journal. Do not commit `journal.md` to this repo.
 
 ## Command 3: "Import history"
 The user pastes the JSON from the app's Export my history. Save it to a temporary file and run
 `python3 pipeline/journal.py import-history FILE`. It merges into `journal/app-history.json` and appends
-notable notes to `journal.md`. Do not commit either file.
+notable notes to `journal.md`, then pushes both to the private repo. Do not commit either file to this repo.
 
 ## Conventions
 - Never invent artworks, sources, images, or locations. Unverifiable → leave out and log it.
