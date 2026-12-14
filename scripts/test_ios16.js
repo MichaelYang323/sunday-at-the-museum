@@ -94,6 +94,32 @@ const ok = (name, cond, extra = '') => { results.push([cond ? 'PASS' : 'FAIL', n
   const exp = JSON.parse(await page.inputValue('#expbox'));
   ok('export has visited, bookmarks, notes', exp.visited.length >= 1 && exp.bookmarks.length >= 1 && exp.notes.length === 1, JSON.stringify({ v: exp.visited.length, b: exp.bookmarks.length, n: exp.notes.length }));
 
+  // Relay sync (fake local relay: checks the passphrase and records what the app sent)
+  const relayHits = [];
+  const relaySrv = require('http').createServer((req, res) => {
+    const cors = { 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Headers': 'Authorization, Content-Type', 'Content-Type': 'application/json' };
+    if (req.method === 'OPTIONS') { res.writeHead(204, cors); return res.end(); }
+    let body = ''; req.on('data', c => { body += c; }); req.on('end', () => {
+      const good = req.headers['authorization'] === 'Bearer pass word';
+      relayHits.push({ good, body });
+      res.writeHead(good ? 200 : 401, cors); res.end(JSON.stringify(good ? { ok: true, changed: true } : { error: 'wrong passphrase' }));
+    });
+  }).listen(8766);
+  await page.goto(BASE + '#/saved'); await page.waitForSelector('#rurl');
+  await page.fill('#rurl', 'http://localhost:8766'); await page.fill('#rkey', 'nope'); await page.click('#rsave');
+  await page.waitForFunction(() => /wrong passphrase/.test(document.querySelector('#rnote').textContent), null, { timeout: 5000 }).catch(() => {});
+  ok('relay: wrong passphrase is refused and not kept', /wrong passphrase/.test(await page.textContent('#rnote')) && await page.$('#rurl') !== null);
+  await page.fill('#rkey', 'pass word'); await page.click('#rsave');
+  await page.waitForSelector('#rnow', { timeout: 5000 }).catch(() => {});
+  const sent = relayHits.filter(h => h.good).map(h => JSON.parse(h.body));
+  ok('relay: setup syncs notes', sent.length === 1 && sent[0].notes.length === 1 && /Last synced/.test(await page.textContent('#view')));
+  await page.goto(BASE + '#/a/cabrera-casta-albina'); await page.waitForSelector('#note');
+  await page.fill('#note', 'Second note synced by relay'); await page.waitForTimeout(5200);
+  const sent2 = relayHits.filter(h => h.good).map(h => JSON.parse(h.body));
+  ok('relay: a new note syncs by itself', sent2.length >= 2 && sent2[sent2.length - 1].notes.length === 2 && /synced/.test(await page.textContent('#notesaved')), await page.textContent('#notesaved'));
+  relaySrv.close();
+  await page.evaluate(() => { localStorage.setItem('relay', 'null'); localStorage.setItem('syncDirty', 'false'); });
+
   // Search
   await page.goto(BASE + '#/search'); await page.fill('#q', 'cabrera'); await page.waitForTimeout(300);
   ok('search by maker', (await page.$$('#res .tile')).length >= 1);

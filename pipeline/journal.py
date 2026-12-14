@@ -8,6 +8,8 @@ Files (all in journal/, i.e. at the root of the private repo):
   journal.md          the user's cumulative museum journal + docent specification (theirs; never rewritten)
   generated-log.md    one entry per generated gallery: works, themes, theorists (continuity across galleries)
   app-history.json    merged exports from the app's "Export my history" button
+  app-sync/latest.json  written by the relay (relay/README.md): the app's notes, visits and bookmarks,
+                      synced automatically from the phone; nothing ever synced is dropped
 
 Commands
   python3 pipeline/journal.py context                 print everything the writer must read before drafting
@@ -39,6 +41,7 @@ JDIR = os.path.join(ROOT, "journal")
 JOURNAL = os.path.join(JDIR, "journal.md")
 GENLOG = os.path.join(JDIR, "generated-log.md")
 HISTORY = os.path.join(JDIR, "app-history.json")
+APPSYNC = os.path.join(JDIR, "app-sync", "latest.json")
 PLACEHOLDER_MARK = "<!-- PLACEHOLDER: journal not yet provided -->"
 IPHONE_LINE = "Works on iPhone X, iOS 16."
 PRIVATE_IGNORE = ".backups/\ninbox/\n"
@@ -274,8 +277,8 @@ def cmd_context():
     print(read(JOURNAL, "(missing)"))
     print("\n# journal/generated-log.md\n")
     print(read(GENLOG, "(none yet)"))
-    h = json.loads(read(HISTORY, "{}") or "{}")
-    print("\n# journal/app-history.json (summary)\n")
+    h = app_history()
+    print("\n# app history: app-history.json + relay sync (summary)\n")
     if h:
         print(f"visited: {', '.join(v.get('title', v['slug']) for v in h.get('visited', []))}")
         print(f"bookmarks: {', '.join(b if isinstance(b, str) else b.get('title', b['slug']) for b in h.get('bookmarks', []))}")
@@ -285,6 +288,22 @@ def cmd_context():
         print("(no history imported yet)")
     used = theorists()
     print("\nTheorists already used (return to one when it builds continuity):", ", ".join(used) or "none")
+
+
+def app_history():
+    """Imported exports merged with what the relay synced; the newer entry per work wins."""
+    out = {}
+    for path in (HISTORY, APPSYNC):
+        h = json.loads(read(path, "{}") or "{}")
+        for key, stamp in (("visited", "at"), ("notes", "updated")):
+            m = {x["slug"]: x for x in out.get(key, [])}
+            for x in h.get(key, []) if isinstance(h.get(key), list) else []:
+                if x["slug"] not in m or x.get(stamp, "") >= m[x["slug"]].get(stamp, ""):
+                    m[x["slug"]] = x
+            out[key] = sorted(m.values(), key=lambda x: x.get(stamp, ""))
+        if h.get("bookmarks"):
+            out["bookmarks"] = h["bookmarks"]
+    return out
 
 
 def synced(fn, message):

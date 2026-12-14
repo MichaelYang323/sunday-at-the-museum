@@ -109,3 +109,4 @@ h2 { font-family: var(--sans); font-size: 13px; letter-spacing: .14em; text-tran
 .dontmiss { border-left: 3px solid var(--accent, #d9a35f); padding: .4em .8em; margin: .8em 0; }
 .tile .star { color: var(--accent, #d9a35f); }
 .noimg { font-style: italic; opacity: .8; }
+#rurl, #rkey { margin-bottom: 10px; }

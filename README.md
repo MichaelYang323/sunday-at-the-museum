@@ -117,6 +117,11 @@ The notes are appended with a dated marker. Existing text is never rewritten (a 
 python3 pipeline/journal.py save /path/to/full-journal.md
 ```
 
+### Notes relay (automatic sync)
+
+Once set up, notes, visits and bookmarks sync from the app to `sunday-journal/app-sync/latest.json`
+through a small Cloudflare Worker, so Export is only a fallback. Setup and design: [relay/README.md](relay/README.md).
+
 ### "Import history" (then paste the JSON from Export my history)
 
 In the app: ☆ → **Export my history** copies your visits, bookmarks, and notes as JSON. Paste it to

@@ -77,6 +77,46 @@
   const KIND = { eye: 'Connoisseur’s eye', fact: 'Documented', interpretation: 'Scholarship', analysis: 'Original analysis' };
   const notes = () => store.get('notes', {});
 
+  // ---- Relay: send notes, visits and bookmarks to the private journal repo (see relay/README.md).
+  // The relay address and passphrase are typed once on the phone and live only in localStorage.
+  const relay = () => store.get('relay', null);
+  let syncTmr = null, syncing = false;
+  function setSyncText(t) { const el = $('#notesaved'); if (el && t) el.textContent = t; }
+  function markDirty(delay) {
+    store.set('syncDirty', true);
+    if (!relay()) return;
+    clearTimeout(syncTmr);
+    syncTmr = setTimeout(syncNow, delay == null ? 4000 : delay);
+  }
+  async function syncNow(opts) {
+    opts = opts || {};
+    const r = relay();
+    if (!r || syncing) return { ok: false, error: r ? 'busy' : 'not set up' };
+    if (!opts.force && !store.get('syncDirty', false)) return { ok: true, changed: false };
+    syncing = true;
+    try {
+      await index();
+      const res = await fetch(r.url.replace(/\/+$/, '') + '/v1/notes', {
+        method: 'POST', keepalive: !!opts.keepalive,
+        headers: { 'Authorization': 'Bearer ' + r.key, 'Content-Type': 'application/json' },
+        body: JSON.stringify(exportData())
+      });
+      const j = await res.json().catch(() => ({}));
+      if (!res.ok) throw new Error(j.error || ('relay ' + res.status));
+      store.set('syncDirty', false); store.set('lastSync', new Date().toISOString());
+      setSyncText('Saved and synced to your journal.');
+      return { ok: true, changed: j.changed };
+    } catch (e) {
+      store.set('syncError', String(e.message || e));
+      setSyncText('Saved on this phone. It will sync to your journal when online.');
+      return { ok: false, error: String(e.message || e) };
+    } finally { syncing = false; }
+  }
+  addEventListener('online', () => syncNow());
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'hidden' && store.get('syncDirty', false)) { clearTimeout(syncTmr); syncNow({ keepalive: true }); }
+  });
+
   // Track list for an artwork: Prelude → Narration → Reflection → Listening (v1 data: narration only)
   function tracksOf(art) {
     const t = (art.tracks && art.tracks.length) ? art.tracks.slice() :
@@ -102,7 +142,7 @@
     const d = await index();
     let art;
     try { art = await getJSON(`data/artworks/${slug}.json`); } catch { return notFound(); }
-    const v = visited(); v[slug] = new Date().toISOString(); store.set('visited', v);
+    const v = visited(); v[slug] = new Date().toISOString(); store.set('visited', v); markDirty(30000);
     const bm = bookmarks().includes(slug);
     const L = art.lacma;
     const gEntry = (d.galleries.find(x => x.number === String(art.gallery)) || { artworks: [] }).artworks.find(x => x.slug === slug);
@@ -142,7 +182,7 @@
         <p class="lic">${esc(art.listening.attribution)}${art.listening.recorded ? ', recorded ' + esc(art.listening.recorded) : ''}. <a href="${esc(art.listening.source_url)}" rel="noopener">${esc(art.listening.license)}</a></p>` : ''}
       <h2>My notes</h2>
       <textarea id="note" class="notebox" rows="4" placeholder="Type or dictate what you notice…">${esc(myNote)}</textarea>
-      <p class="note" id="notesaved">${myNote ? 'Saved on this phone.' : 'Notes stay on this phone. Export them from ☆.'}</p>
+      <p class="note" id="notesaved">${relay() ? (store.get('syncDirty', false) ? 'Saved on this phone. It will sync to your journal.' : 'Notes sync to your journal.') : (myNote ? 'Saved on this phone.' : 'Notes stay on this phone. Export them from ☆, or set up sync there.')}</p>
       ${art.look_for && art.look_for.length ? `<h2>Look closely</h2><ul class="look">${art.look_for.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
       <h2>Object</h2>
       <dl class="facts">
@@ -215,7 +255,7 @@
     $('#bm').onclick = (e) => {
       let b = bookmarks();
       b = b.includes(slug) ? b.filter(x => x !== slug) : b.concat([slug]);
-      store.set('bookmarks', b);
+      store.set('bookmarks', b); markDirty();
       e.target.textContent = b.includes(slug) ? '★ Bookmarked' : '☆ Bookmark';
     };
     let tmr = null;
@@ -226,7 +266,8 @@
         if (text.trim()) n[slug] = { text, updated: new Date().toISOString(), title: art.title, gallery: art.gallery };
         else delete n[slug];
         store.set('notes', n);
-        $('#notesaved').textContent = 'Saved on this phone.';
+        $('#notesaved').textContent = relay() ? 'Saved on this phone. Syncing…' : 'Saved on this phone.';
+        markDirty();
       }, 400);
     });
     if (player.slug === slug) view._onTime();
@@ -341,6 +382,7 @@
     view.innerHTML = `<h1>Bookmarks</h1>${b.length ? `<div class="grid">${b.map(tile).join('')}</div>` : '<p class="note">Nothing bookmarked yet.</p>'}
       <h2>My notes</h2>${ns.length ? `<ul class="also">${ns.map(x => `<li><a href="#/a/${x.a.slug}">${esc(x.a.title)}</a>: ${esc(x.n.text)}</li>`).join('')}</ul>` : '<p class="note">No notes yet. Each artwork page has a notes box.</p>'}
       <h2>History</h2>${v.length ? `<ul class="also">${v.map(x => `<li><a href="#/a/${x.a.slug}">${esc(x.a.title)}</a> <span class="note">${new Date(x.t).toLocaleDateString()}</span></li>`).join('')}</ul>` : '<p class="note">No visits yet.</p>'}
+      <h2>Sync to my journal</h2>${syncPanel()}
       <h2>Export</h2>
       <div class="actions"><button class="btn primary" id="exp">Export my history</button>${v.length ? '<button class="btn" id="clr">Clear history</button>' : ''}</div>
       <p class="note" id="expnote">Copies your visited works, bookmarks, and notes as text. Paste it to Claude with “Import history”.</p>
@@ -354,7 +396,34 @@
       if (!ok) { box.focus(); box.select(); box.setSelectionRange(0, text.length); try { ok = document.execCommand('copy'); } catch (e) {} }
       $('#expnote').textContent = ok ? 'Copied. Paste it to Claude with “Import history”.' : 'Select the text below and copy it, then paste it to Claude with “Import history”.';
     };
+    wireSync();
     const clr = $('#clr'); if (clr) clr.onclick = () => { if (confirm('Clear visit history? Bookmarks and notes stay.')) { store.set('visited', {}); saved(); } };
+  }
+
+  function syncPanel() {
+    const r = relay();
+    if (!r) return `<p class="note">Send notes, visits and bookmarks to your private journal automatically. Type the relay address and passphrase once (from your setup steps); they stay on this phone.</p>
+      <input class="search" id="rurl" type="url" placeholder="https://….workers.dev" autocomplete="off" autocapitalize="off" spellcheck="false">
+      <input class="search" id="rkey" type="password" placeholder="Passphrase" autocomplete="off">
+      <div class="actions"><button class="btn primary" id="rsave">Save and sync</button></div><p class="note" id="rnote"></p>`;
+    const last = store.get('lastSync', null), err = store.get('syncError', null), dirty = store.get('syncDirty', false);
+    return `<p class="note">${last ? 'Last synced ' + esc(new Date(last).toLocaleString()) + '.' : 'Not synced yet.'}${dirty ? ' Changes waiting.' : ''}${dirty && err ? ' Last error: ' + esc(err) + '.' : ''}</p>
+      <div class="actions"><button class="btn primary" id="rnow">Sync now</button><button class="btn" id="rforget">Turn off sync</button></div><p class="note" id="rnote"></p>`;
+  }
+  function wireSync() {
+    const note = t => { const el = $('#rnote'); if (el) el.textContent = t; };
+    const save = $('#rsave');
+    if (save) save.onclick = async () => {
+      const url = $('#rurl').value.trim(), key = $('#rkey').value.trim();
+      if (!/^(https:\/\/|http:\/\/localhost[:\/])/.test(url) || !key) { note('Enter the https address and the passphrase.'); return; }
+      store.set('relay', { url, key }); note('Testing…');
+      const r = await syncNow({ force: true });
+      if (r.ok) saved(); else { store.set('relay', null); note('Didn’t work: ' + r.error + '. Nothing was saved.'); }
+    };
+    const now = $('#rnow');
+    if (now) now.onclick = async () => { note('Syncing…'); const r = await syncNow({ force: true }); if (r.ok) saved(); else note('Didn’t sync: ' + r.error); };
+    const off = $('#rforget');
+    if (off) off.onclick = () => { if (confirm('Turn off sync on this phone? Your notes stay here and in your journal.')) { store.set('relay', null); saved(); } };
   }
 
   function notFound() { view.innerHTML = '<h1>Not found</h1><p><a href="#/">Back to galleries</a></p>'; }
@@ -374,5 +443,6 @@
   }
   addEventListener('hashchange', route);
   route();
+  if (store.get('syncDirty', false)) markDirty(2000);
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
 })();
