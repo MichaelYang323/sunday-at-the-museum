@@ -6,7 +6,7 @@ public repo ignores entirely, so journal content can never be committed here or 
 
 Files (all in journal/, i.e. at the root of the private repo):
   journal.md          the user's cumulative museum journal + docent specification (theirs; never rewritten)
-  generated-log.md    one entry per generated gallery: works, themes, theorists (so later galleries vary)
+  generated-log.md    one entry per generated gallery: works, themes, theorists (continuity across galleries)
   app-history.json    merged exports from the app's "Export my history" button
 
 Commands
@@ -246,12 +246,12 @@ def cmd_log_generated(path):
     lines.append("- Themes: " + "; ".join(e.get("themes", [])))
     lines.append("- Theorists and frameworks: " + "; ".join(e.get("theorists", [])))
     if e.get("moves"):
-        lines.append("- Moves used (avoid repeating soon): " + "; ".join(e["moves"]))
+        lines.append("- Moves used: " + "; ".join(e["moves"]))
     if e.get("notes"):
         lines.append("- Notes: " + e["notes"])
     if not os.path.exists(GENLOG):
         open(GENLOG, "w", encoding="utf-8").write("# Generated galleries\n\nOne entry per generated gallery. "
-                                                  "Read before writing, to avoid repeating theorists and moves.\n")
+                                                  "Read before writing: return to a theorist when it builds continuity; vary habitual moves.\n")
     open(GENLOG, "a", encoding="utf-8").write("\n".join(lines) + "\n")
     print("generated-log.md updated")
 
@@ -284,7 +284,7 @@ def cmd_context():
     else:
         print("(no history imported yet)")
     used = theorists()
-    print("\nTheorists already used (vary them):", ", ".join(used) or "none")
+    print("\nTheorists already used (return to one when it builds continuity):", ", ".join(used) or "none")
 
 
 def synced(fn, message):

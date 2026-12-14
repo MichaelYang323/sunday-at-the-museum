@@ -5,7 +5,7 @@
 Stages, in order (each is re-runnable and idempotent):
   data     fetch LACMA on-view objects for the gallery (and nearby galleries)
   journal  print journal/journal.md, generated-log.md and app-history.json: the writer MUST read
-           this before drafting (editorial principles, voice, earlier visits, theorists already used)
+           this before drafting (editorial principles, voice, earlier visits, theorists already used, for continuity)
   drafts   list which artworks still need an authored draft (the research &
            writing step, done by Claude Code following CLAUDE.md)
   verify   resolve/verify images, videos, citations; fact-check narration

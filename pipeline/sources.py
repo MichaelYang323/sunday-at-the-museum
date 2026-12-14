@@ -4,6 +4,8 @@ Usage:
   python3 pipeline/sources.py fetch URL [URL ...]      # fetch + cache, print status & title
   python3 pipeline/sources.py text URL [--grep WORD]   # print cached text (optionally only around WORD)
   python3 pipeline/sources.py commons "search terms"   # list Commons files with license
+  python3 pipeline/sources.py archive "search terms"   # list Internet Archive audio with an open license
+                                                       # (Musopen uploads included: add "musopen")
   python3 pipeline/sources.py youtube VIDEO_ID         # check a YouTube video exists (oEmbed)
   python3 pipeline/sources.py scholar "search terms"   # open-access scholarship via OpenAlex
                                                        # (includes Unpaywall's legal free copies)
@@ -131,6 +133,23 @@ def youtube_ok(vid):
     return (json.loads(body) if st == 200 else None)
 
 
+def do_archive(terms):
+    """Internet Archive audio items whose licenseurl is CC0, public domain mark, CC BY or CC BY-SA."""
+    q = {"q": f"({terms}) AND mediatype:audio AND licenseurl:*creativecommons.org*",
+         "fl[]": ["identifier", "title", "creator", "date", "licenseurl"], "rows": "20", "output": "json"}
+    st, body = fetch("https://archive.org/advancedsearch.php?" + urllib.parse.urlencode(q, doseq=True),
+                     max_age_hours=72)
+    if st != 200:
+        print("archive.org search failed: HTTP", st)
+        return
+    open_lic = re.compile(r"publicdomain|licenses/by(-sa)?/", re.I)
+    for d in json.loads(body)["response"]["docs"]:
+        lic = d.get("licenseurl", "")
+        print(("OK " if open_lic.search(lic) and not re.search(r"-n[cd]", lic) else "?? ") + d["identifier"],
+              "|", lic, "|", str(d.get("creator", ""))[:50], "|", str(d.get("title", ""))[:100])
+    print("Then list an item's files: https://archive.org/metadata/<identifier> (fetch it first).")
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1]
     if cmd == "fetch":
@@ -140,6 +159,8 @@ if __name__ == "__main__":
         do_text(sys.argv[2], g)
     elif cmd == "commons":
         do_commons(" ".join(sys.argv[2:]))
+    elif cmd == "archive":
+        do_archive(" ".join(sys.argv[2:]))
     elif cmd == "scholar":
         do_scholar(" ".join(sys.argv[2:]))
     elif cmd == "youtube":
