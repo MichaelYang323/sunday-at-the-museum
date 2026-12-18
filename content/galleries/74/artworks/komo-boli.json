@@ -1,0 +1,83 @@
+{
+  "lacma_id": 66098,
+  "title": "Boli (Komo Society Altar)",
+  "confidence": "lightly sourced",
+  "lenses": [
+    "condition and conservation",
+    "function and ritual"
+  ],
+  "narration": [
+    {
+      "image": "main",
+      "text": "Look at the surface before you look at the shape. It is crusted, layered, uneven, nothing like carved or polished wood. That crust is not damage. It is the object. The curators' note has told you what went into it; what matters for your eyes is that a boli was never finished. Every ritual added another layer, so its surface is a record of use, a kind of sediment of offerings and occasions."
+    },
+    {
+      "image": "main",
+      "text": "That makes this one of the strangest things a museum can own. Most objects arrive here as close as possible to the moment their makers stopped working on them. A boli arrives at the moment its users stopped. Whatever it looked like on its last day of use is what you see, and from then on the job is to keep it exactly so. A conservator cannot clean it without erasing part of its history, and cannot add to it without pretending to be a Komo priest."
+    },
+    {
+      "image": "main",
+      "text": "Wikipedia's survey of African art makes a further point worth keeping in mind. European travel writers who met objects like this one treated them as tools of sorcery and filed them under fetish, a category understood to lie outside art altogether. Park's account in this room's opening is an early example of that habit of mind. The boli tests the category from the other side: it has no face, no figure, little that a European eye trained on sculpture would call design, and yet the people who used it judged it by its power. Its shape is often read as an animal's body, but its value lay in what had been built into it."
+    }
+  ],
+  "look_for": [
+    "The crusted, layered surface: built up over years.",
+    "Where the wood core might lie beneath.",
+    "Any cracks where earlier layers show through."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "kind": "lacma",
+      "lacma_id": 66098,
+      "caption": "Boli (Komo Society Altar), Bamana, Mali, 20th century (LACMA)",
+      "paragraph": 0,
+      "short": "the Komo boli",
+      "why": "The whole altar: shape and accumulated surface."
+    }
+  ],
+  "reflection": {
+    "paragraphs": [
+      {
+        "kind": "eye",
+        "text": "There is no connoisseurship of finish here, so try a connoisseurship of accumulation. Where is the surface thickest? Where has it cracked? A boli that was used for a long time looks different from one made quickly for sale, and that difference has mattered to collectors. Notice that you are judging age and use, not skill of hand, and ask whether that is still aesthetic judgment."
+      },
+      {
+        "kind": "interpretation",
+        "cite": "https://en.wikipedia.org/wiki/Alfred_Gell",
+        "text": "The anthropologist Alfred Gell, whose idea you met with the reliquary bust last week, argued in Art and Agency that art acts on its users, achieving a kind of agency, and that we often respond to objects as if they were living beings or persons. The boli is almost a test case. It has no image to admire. Whatever it did, it did as an agent, by holding and focusing power in rituals."
+      },
+      {
+        "kind": "analysis",
+        "text": "But the boli also strains Gell's argument, which ties agency to a kind of technical virtuosity that enchants the viewer. Here there is little virtuosity to see, and most people in the community were not allowed to see it at all. Its power seems to have come from what went into it and from secrecy, not from display. That may be the deeper lesson of this room: some objects work by being shown, and some by being hidden. The museum can only show."
+      }
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/African_art",
+    "https://en.wikipedia.org/wiki/Alfred_Gell",
+    "https://en.wikipedia.org/wiki/Bamana_people"
+  ],
+  "related_in_room": [
+    {
+      "slug": "gwan-mother-child",
+      "title": "Mother and Child Figure for the Gwan Association",
+      "why": "Bamana sculpture made to be seen in public"
+    }
+  ],
+  "theorists": [
+    "Alfred Gell (art as agency), revisited"
+  ],
+  "themes": [
+    "an object that is never finished",
+    "conservation of use",
+    "the fetish as a category",
+    "power through secrecy"
+  ],
+  "journal_links": [
+    "Gell and the reliquary bust (visit 6)",
+    "The museum as an institution"
+  ],
+  "hedged": [],
+  "slug": "komo-boli"
+}

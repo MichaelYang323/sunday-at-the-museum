@@ -1,0 +1,95 @@
+{
+  "lacma_id": 285825,
+  "title": "Male Spirit Mask (Kilume Kalebwe Kifwebe)",
+  "confidence": "well-sourced",
+  "lenses": [
+    "perception",
+    "reception"
+  ],
+  "prelude": {
+    "paragraphs": [
+      {
+        "text": "Imagine a village in the Songye country at the new moon. It is dark, and you have heard the drums for some time. You know the masked men belong to a society whose initiates learned a secret language and passed through a frightening ordeal; you know they keep order between the chief and the villages. Then the dancer comes out of the dark, covered head to foot in black raffia, a goatskin at his waist, and the striped face catches the firelight. If he wears a male mask, his movements are aggressive and unstable; a female mask moves gently and with control. You might be a child, watching from behind your mother, and you are meant to be afraid. Not of a man, but of what he has become for this night. The dance is a lesson in how to behave, and everyone watching knows it."
+      }
+    ]
+  },
+  "narration": [
+    {
+      "image": "main",
+      "text": "Stand back first, then move close. From a distance the mask is a few strong shapes: the swollen eyelids, the square mouth, the crest. Up close it dissolves into grooves, line after parallel line running across the cheeks and forehead. Notice how the grooves make the surface seem to move as you shift your head. That shimmer is designed."
+    },
+    {
+      "image": "main",
+      "text": "Wikipedia's article on the Songye explains what you are not seeing. The mask was worn with a full costume of black raffia, netting and goatskin, and the dancer's movements depended on the mask's gender: aggressive and unstable for a male mask, gentle and controlled for a female. In this gallery there are two other kifwebe: an Eastern Luba mask with an antenna on its crest, and a white female mask nicknamed, as the label notes, La belle Madeleine. Look at all three together. Every one was worn by a man, including the female one, and the society that wore them taught social conformity through the performance."
+    },
+    {
+      "image": "main",
+      "text": "Then there is the life these masks led in Europe. Wikipedia's survey of African art describes how, in the early twentieth century, writers such as Carl Einstein began to treat African sculpture as aesthetic objects and not only as ethnographic specimens, while artists such as Picasso and Matisse drew on them. A mask like this, with its lines and planes, was exactly what modernists admired. They saw it hanging still, in a studio, in daylight. Nobody who first met it saw it that way."
+    }
+  ],
+  "look_for": [
+    "The protruding eyelids over hollow eyes.",
+    "The grooves: follow one across the face.",
+    "The fastening holes along the edge, for the raffia costume."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "kind": "lacma",
+      "lacma_id": 285825,
+      "caption": "Male Spirit Mask (Kilume Kalebwe Kifwebe), Songye, 20th century (LACMA)",
+      "paragraph": 0,
+      "short": "the Kalebwe kifwebe mask",
+      "why": "The grooves and the telescoping eyes, larger than life."
+    }
+  ],
+  "reflection": {
+    "paragraphs": [
+      {
+        "kind": "eye",
+        "text": "The grooves are the test of quality. In a strong kifwebe they are cut evenly and they follow the form, bending over the cheekbones and swelling with the forehead, so that the lines describe the volume. In a weak one they are scratched on like a pattern applied to a surface. Here, watch how they stop at the ungrooved eyelids: the smooth areas are as deliberate as the striped ones."
+      },
+      {
+        "kind": "interpretation",
+        "cite": "https://en.wikipedia.org/wiki/African_art",
+        "text": "Wikipedia's article on African art credits writers such as Carl Einstein with giving African sculpture the status of an aesthetic object, not only an ethnographic one, and links modernist artists such as Picasso to that change. That shift is usually told as a recognition: Europeans finally saw these things as art."
+      },
+      {
+        "kind": "analysis",
+        "text": "Your journal has asked why some old linework reads as strangely modern. The kifwebe offers one answer, and a warning. It reads as modern partly because modernism was built in part from looking at objects like it. The influence ran from masks to Paris, not the other way. But the modernists' version was a mask at rest. The Songye version was a moving body at night, with sound, fear and a social purpose. When you admire the lines, you are seeing what Paris saw. It is real, and it is only half the object."
+      }
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Songye_people",
+    "https://en.wikipedia.org/wiki/Kifwebe",
+    "https://en.wikipedia.org/wiki/African_art",
+    "https://collections.lacma.org/object/282166"
+  ],
+  "related_in_room": [
+    {
+      "title": "Mask (kifwebe), \"La belle Madeleine\"",
+      "why": "a white female kifwebe, also danced by men"
+    },
+    {
+      "title": "Male Mask, Possibly Representing a Sparrow Hawk (Kilume Kabemba Kifwebe)",
+      "why": "an Eastern Luba kifwebe with an antenna to detect harmful spirits"
+    }
+  ],
+  "theorists": [
+    "Carl Einstein (African sculpture as aesthetic object), as a foil"
+  ],
+  "themes": [
+    "masks made to move",
+    "men dancing female masks",
+    "modernism's borrowed eye"
+  ],
+  "journal_links": [
+    "Why ancient line drawing reads as modern (visit 6 notes)"
+  ],
+  "hedged": [
+    "Imagine",
+    "imagine"
+  ],
+  "slug": "kifwebe-kalebwe"
+}

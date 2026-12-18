@@ -1,0 +1,186 @@
+{
+  "slug": "opon-ifa",
+  "gallery": "74",
+  "title": "Opon Ifa (Ifa Divination Tray)",
+  "lacma": {
+    "lacma_id": 66580,
+    "collection_url": "https://collections.lacma.org/object/66580",
+    "artist": "Unknown",
+    "artist_bio": null,
+    "title": "Opon Ifa (Ifa Divination Tray)",
+    "place_made": "Africa, Federal Republic of Nigeria, Keta area",
+    "date": "1920-1930",
+    "medium": "Wood with traces of white and blue pigment",
+    "dimensions": "9/16 x 10 3/4 x 13 3/4 in. (1.4288 x 27.305 x 34.925 cm)",
+    "credit_line": "Gift of Dr. and Mrs. Jeffrey S. Hammer",
+    "accession_number": "AC1993.220.6",
+    "classification": "Furnishings",
+    "on_view_building": "David Geffen Galleries",
+    "on_view_gallery": "The Power of Objects in West and Central Africa",
+    "location_verified": "2026-12-18"
+  },
+  "confidence": "well-sourced",
+  "narration": [
+    {
+      "text": "Find the face first. It is at the top of the border, and it tells you how the tray was oriented. Then follow the border all the way round with your eyes, and notice that it is not one continuous band: it is divided. The flat center, the part you might overlook, is the working surface. That is where the diviner spread a fine powder and marked the signs.",
+      "image": "main"
+    },
+    {
+      "text": "Wikipedia's article on the opon Ifa explains the layout in detail. The top is called the head, the bottom the feet, and the diviner sits facing east with the feet of the tray nearest him. The border can be divided into nine sections, each named after an ancient diviner, and the center is called the meeting place that crowns all. Before a reading, the diviner calls on Ifa and on those nine diviners in turn. So the carving is a map of a ritual space. Its ornament is also an address book.",
+      "image": "main"
+    },
+    {
+      "text": "There is a lovely detail in the name. According to the same article, opon literally means to flatter, and that explains why the trays are so richly carved: they praise the noble work of the diviner. The face of Eshu, the messenger, looks out at the client. The system behind it is vast: 256 signs, each tied to verses the diviner has memorized and chants for the client to apply to their own trouble. The tray is the visible part of a library that lived in people's heads.",
+      "image": "main"
+    }
+  ],
+  "look_for": [
+    "The face at the top: the tray's head.",
+    "The divided border: count the sections.",
+    "The plain center where the signs were drawn in powder."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "src": "media/74/opon-ifa/1.jpg",
+      "thumb": "media/74/opon-ifa/1-thumb.jpg",
+      "caption": "Opon Ifa (Ifa Divination Tray), Yoruba, Nigeria, 1920–1930 (LACMA)",
+      "short": "the Ifa divination tray",
+      "why": "The whole tray: face, border and working center.",
+      "paragraph": 0,
+      "remote_url": "https://collections-images.lacma.org/images/66580/66580-1-desktop.jpg",
+      "source_url": "https://collections.lacma.org/object/66580",
+      "license": "Public domain (LACMA open access)",
+      "license_url": null,
+      "attribution": "Museum Associates/LACMA, www.lacma.org"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Opon_If%C3%A1",
+      "title": "Opon Ifá - Wikipedia",
+      "fetched": "2026-12-18"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/If%C3%A1",
+      "title": "Ifá - Wikipedia",
+      "fetched": "2026-12-18"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Eshu",
+      "title": "Eshu - Wikipedia",
+      "fetched": "2026-12-18"
+    }
+  ],
+  "related_in_room": [
+    {
+      "slug": "owo-elesin",
+      "title": "Horse and Rider (elesin)",
+      "why": "Yoruba too; the note says such figures could belong to divining equipment"
+    }
+  ],
+  "nearby": [],
+  "prelude": null,
+  "reflection": {
+    "paragraphs": [
+      {
+        "text": "A good tray has to work as well as please. The center must stay flat and open, so all the invention goes into the rim, and a carver's skill shows in how the border is paced: whether the repeated patterns turn the corners cleanly, whether the face sits naturally in the frame. Here the alternating motifs, which the note compares to matting, give the border a woven rhythm.",
+        "kind": "eye"
+      },
+      {
+        "text": "Wikipedia describes Ifa as consisting of 256 binary signs: sixteen principal signs, each combined with sixteen others. A divining chain of eight half-nuts can fall in 256 ways, and each result points to a body of verses.",
+        "kind": "fact"
+      },
+      {
+        "text": "That word binary invites a comparison you will enjoy and should distrust a little. Your journal once compared a Kashmiri shawl to a Mandelbrot set, and noted that it was an analogy, not a claim. The same caution applies here. Ifa does generate its signs by doubling, like a binary code, but its meaning lies in the verses and in the diviner's interpretation, not in the arithmetic. The deeper idea is about chance and judgment: a random throw selects a story, and a trained person makes that story fit a life. That is not so far from how a museum visitor meets an object by chance and makes it mean something.",
+        "kind": "analysis"
+      }
+    ],
+    "words": 216
+  },
+  "listening": null,
+  "curator_note": {
+    "paragraphs": [
+      {
+        "text": "The Ifa divination system offers guidance to members of Yoruba societies both in Nigeria and Afro-American religions such as Santería and Candomblé. A diviner known as a babalawo uses a wood tray with powder to mark the patterns of thrown palm nuts or a chain, providing configurations for interpretation. The diviner identifies one of 256 patterns associated with a specific verse, then chants the verse to participants to consider in the context of their personal need for guidance. Round, rectangular, or oval wood trays are often carved with the face of Eshu, the mediator between the human world and the spiritual realm. Considered a divine being (orisha) by the Yoruba, Eshu provides access to other deities and is associated with communication and protection. In addition to the central image of Eshu, the border of this tray bears two alternating patterns, likely imitating forms of woven matting."
+      }
+    ],
+    "author": null,
+    "year": null,
+    "further_reading": [],
+    "source": "LACMA curatorial note",
+    "url": "https://collections.lacma.org/object/66580",
+    "words": 146
+  },
+  "format": 3,
+  "period_text": null,
+  "journal_links": [
+    "Kashmiri shawl and the Mandelbrot analogy (visit 5)"
+  ],
+  "theorists": [],
+  "lenses": [
+    "function and ritual",
+    "philosophy of art"
+  ],
+  "themes": [
+    "a tray as a map of ritual space",
+    "ornament as praise",
+    "chance and interpretation"
+  ],
+  "fact_check_flags": [],
+  "words": 249,
+  "tracks": [
+    {
+      "id": "note",
+      "label": "Curators’ note",
+      "src": "audio/74/opon-ifa-note.mp3",
+      "duration": 69.1,
+      "paragraph_starts": [
+        5.3
+      ],
+      "cues": [],
+      "hash": "6ecfb518e95b",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "narration",
+      "label": "Beyond the note",
+      "src": "audio/74/opon-ifa.mp3",
+      "duration": 90.4,
+      "paragraph_starts": [
+        1.89,
+        24.41,
+        57.37
+      ],
+      "cues": [],
+      "hash": "1b1898ddff2c",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/74/opon-ifa-reflection.mp3",
+      "duration": 83.0,
+      "paragraph_starts": [
+        0.0,
+        23.52,
+        41.75
+      ],
+      "cues": [],
+      "hash": "1821d0d02a9e",
+      "voice": "kokoro:af_heart"
+    }
+  ],
+  "audio": {
+    "src": "audio/74/opon-ifa.mp3",
+    "duration": 90.4,
+    "paragraph_starts": [
+      1.89,
+      24.41,
+      57.37
+    ],
+    "hash": "1b1898ddff2c",
+    "voice": "kokoro:af_heart"
+  }
+}

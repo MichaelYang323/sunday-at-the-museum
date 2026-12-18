@@ -1,0 +1,250 @@
+{
+  "slug": "opening-of-mouth",
+  "gallery": "43",
+  "title": "Ostracon Inscribed with the Opening of the Mouth Ritual",
+  "lacma": {
+    "lacma_id": 42334,
+    "collection_url": "https://collections.lacma.org/object/42334",
+    "artist": null,
+    "artist_bio": null,
+    "title": "Ostracon Inscribed with the Opening of the Mouth Ritual",
+    "place_made": "Egypt",
+    "date": "New Kingdom, 19th-20th dynasty (1292-1077 BCE)",
+    "medium": "Limestone and pigments",
+    "dimensions": "7 1/2 × 7 1/2 × 1/4 in. (19.05 × 19.05 × 0.64 cm)",
+    "credit_line": "Gift of Carl W. Thomas",
+    "accession_number": "M.80.203.188",
+    "classification": "Tools and Equipment",
+    "on_view_building": "David Geffen Galleries",
+    "on_view_gallery": "Life and Afterlife: Imagery of Early Egypt",
+    "location_verified": "2026-12-18"
+  },
+  "confidence": "well-sourced",
+  "narration": [
+    {
+      "text": "Look first at the writing itself: eleven lines of black ink, with small red dots scattered through them. Those red dots are verse points, marking the units of the text for whoever recited it. This is not a monument. It is a working copy on a flake of limestone, the ancient equivalent of scrap paper, used for everything from receipts to poems.",
+      "image": "main"
+    },
+    {
+      "text": "Nearby in this gallery is a flint knife with a forked tip, a fish-tail knife from before the pharaohs. Wikipedia's article on the ceremony explains that this kind of blade was originally used to cut a newborn's umbilical cord, and that later it was one of the tools a priest touched to the mummy's face. So the ritual of the dead borrowed the tools of birth. The same article notes that offerings such as milk were given to the dead as to infants, and that the ritual was performed on statues as well as on mummies.",
+      "image": "knife",
+      "look": {
+        "image": "knife",
+        "label": "the flint fish-tail knife"
+      }
+    },
+    {
+      "text": "That last point matters. The Opening of the Mouth was a procedure for making an image alive, and it was used for statues before it was used for the dead. The Egyptians had a formal, priestly technique for turning a made thing into a presence that could breathe and receive offerings. Hold that thought as you look at the faces and figures around you.",
+      "image": "main",
+      "look": {
+        "image": "main",
+        "label": "the inscribed limestone ostracon"
+      }
+    }
+  ],
+  "look_for": [
+    "The red verse points among the black lines.",
+    "The fish-tail knife nearby: the forked tip.",
+    "Hieratic script: a fast, cursive form of hieroglyphs."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "src": "media/43/opening-of-mouth/1.jpg",
+      "thumb": "media/43/opening-of-mouth/1-thumb.jpg",
+      "caption": "Ostracon Inscribed with the Opening of the Mouth Ritual, New Kingdom (LACMA)",
+      "short": "the inscribed limestone ostracon",
+      "why": "The black text and red verse points at full size.",
+      "paragraph": 0,
+      "remote_url": "https://collections-images.lacma.org/images/42334/42334-1-desktop.jpg",
+      "source_url": "https://collections.lacma.org/object/42334",
+      "license": "Public domain (LACMA open access)",
+      "license_url": null,
+      "attribution": "Museum Associates/LACMA, www.lacma.org"
+    },
+    {
+      "id": "knife",
+      "src": "media/43/opening-of-mouth/2.jpg",
+      "thumb": "media/43/opening-of-mouth/2-thumb.jpg",
+      "caption": "Fish-Tail Knife (pesesh-kef), Predynastic–Early Dynastic Period (LACMA)",
+      "short": "the flint fish-tail knife",
+      "why": "The forked blade, a birth tool turned ritual tool.",
+      "paragraph": 1,
+      "remote_url": "https://collections-images.lacma.org/images/82997/82997-1-desktop.jpg",
+      "source_url": "https://collections.lacma.org/object/82997",
+      "license": "Public domain (LACMA open access)",
+      "license_url": null,
+      "attribution": "Museum Associates/LACMA, www.lacma.org"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Opening_of_the_mouth_ceremony",
+      "title": "Opening of the mouth ceremony - Wikipedia",
+      "fetched": "2026-12-18"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Alfred_Gell",
+      "title": "Alfred Gell - Wikipedia",
+      "fetched": "2026-12-18"
+    }
+  ],
+  "related_in_room": [
+    {
+      "title": "Fish-Tail Knife (pesesh-kef)",
+      "why": "the birth tool used in this ritual"
+    }
+  ],
+  "nearby": [],
+  "prelude": {
+    "paragraphs": [
+      {
+        "text": "Imagine you stand at the entrance of a tomb at the edge of the desert, in the hard light of the afternoon. The mummy, wrapped and masked, has been set upright before the door. A priest in a leopard skin steps forward with a short adze, another with a forked flint blade. They touch the mouth, then the eyes, then the ears, chanting the words written on scraps like the stone in front of you. You might smell the incense and hear the women of the family wailing. You know what this is for: without it, the dead cannot breathe, see, eat or speak, and a body that cannot speak cannot answer at the judgment. You are watching a body turned back into a person. For the family, it is the most practical thing in the world."
+      }
+    ],
+    "words": 137
+  },
+  "reflection": {
+    "paragraphs": [
+      {
+        "text": "Look at the fish-tail knife's surface. The parallel ripple flaking across the blade is extraordinarily regular, and as with last week's eccentric flint, every flake is a single irreversible decision. Egypt's knappers before the pharaohs were among the finest who ever worked. The ostracon, by contrast, is fast writing on a cheap surface. Side by side they show two kinds of skill: one slow and permanent, one quick and disposable.",
+        "kind": "eye"
+      },
+      {
+        "text": "Alfred Gell, whom you met in the previous gallery beside the clay altar in the previous gallery, argued that people respond to artworks as if they were living beings or persons, a living-presence response. Most theories treat that response as something viewers bring to an object.",
+        "kind": "interpretation",
+        "cite": "https://en.wikipedia.org/wiki/Alfred_Gell"
+      },
+      {
+        "text": "The Opening of the Mouth turns Gell's description into a procedure. The Egyptians did not leave a statue's life to the viewer's feelings; they had priests, tools, texts and a sequence of steps to make it happen. That has an odd consequence for the museum. Every statue and mummy mask in this room was, in its makers' terms, activated, and nothing in a museum can deactivate it. Whether you find that idea moving or absurd, it is a reminder that for these makers, an image was not finished when it was carved.",
+        "kind": "analysis"
+      }
+    ],
+    "words": 208
+  },
+  "listening": null,
+  "curator_note": {
+    "paragraphs": [
+      {
+        "text": "Large limestone flakes (ostraca) were used in ancient Egypt for a variety of written documents—sales receipts, letters, architectural plans, poetry, and religious texts. This medium-large ostracon is inscribed on one side in hieratic Late Egyptian script with text from the sixth chapter of the Opening of the Mouth ritual. This mortuary ceremony was used by priests to animate a statue or a mummy—allowing it to receive offerings and to breathe—and to restore its vision. Officiating priests used implements such as a pesesh-kef blade (AC1998.94.1), touching it to various body parts of the mummy or statue. The inscription is composed of eleven lines in black ink separated throughout by red verse points. The text refers to the deceased’s health, his ear, his heart, and his reproductive organs, indicating that the ritual takes place within a “hall of gold.”"
+      },
+      {
+        "text": "Provenance: Collection of Georges Anastase Michaelidis (Cairo 1900-1973). Carl W. Thomas, gifted 1980 to; LACMA."
+      },
+      {
+        "text": "Publication"
+      },
+      {
+        "text": "Goedicke, Hans, and Edward F. Wente. Ostraka Michaelides. Wiesbaden: Otto Harrassowitz, 1962, #67, pl. XXVI."
+      }
+    ],
+    "author": null,
+    "year": null,
+    "further_reading": [],
+    "source": "LACMA curatorial note",
+    "url": "https://collections.lacma.org/object/42334",
+    "words": 168
+  },
+  "format": 3,
+  "period_text": null,
+  "journal_links": [
+    "Gell and the boli in Gallery 74",
+    "The eccentric flint (visit 6)"
+  ],
+  "theorists": [
+    "Alfred Gell (living-presence response), tested against an Egyptian ritual"
+  ],
+  "lenses": [
+    "function and ritual",
+    "philosophy of art"
+  ],
+  "themes": [
+    "a procedure for making images alive",
+    "tools of birth used for the dead",
+    "scrap-paper scripture"
+  ],
+  "fact_check_flags": [],
+  "words": 222,
+  "tracks": [
+    {
+      "id": "prelude",
+      "label": "Step back in time",
+      "src": "audio/43/opening-of-mouth-prelude.mp3",
+      "duration": 44.0,
+      "paragraph_starts": [
+        0.0
+      ],
+      "cues": [],
+      "hash": "0793e3a0b2ac",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "note",
+      "label": "Curators’ note",
+      "src": "audio/43/opening-of-mouth-note.mp3",
+      "duration": 95.4,
+      "paragraph_starts": [
+        6.56,
+        68.75,
+        81.41,
+        83.23
+      ],
+      "cues": [],
+      "hash": "2f5b693c32c5",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "narration",
+      "label": "Beyond the note",
+      "src": "audio/43/opening-of-mouth.mp3",
+      "duration": 89.8,
+      "paragraph_starts": [
+        1.89,
+        24.94,
+        62.75
+      ],
+      "cues": [
+        {
+          "t": 24.94,
+          "para": 1,
+          "image": "knife",
+          "label": "the flint fish-tail knife"
+        },
+        {
+          "t": 62.75,
+          "para": 2,
+          "image": "main",
+          "label": "the inscribed limestone ostracon"
+        }
+      ],
+      "hash": "64e3c10e2b5c",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/43/opening-of-mouth-reflection.mp3",
+      "duration": 79.3,
+      "paragraph_starts": [
+        0.0,
+        27.08,
+        45.59
+      ],
+      "cues": [],
+      "hash": "8fef9353da52",
+      "voice": "kokoro:af_heart"
+    }
+  ],
+  "audio": {
+    "src": "audio/43/opening-of-mouth.mp3",
+    "duration": 89.8,
+    "paragraph_starts": [
+      1.89,
+      24.94,
+      62.75
+    ],
+    "hash": "64e3c10e2b5c",
+    "voice": "kokoro:af_heart"
+  }
+}

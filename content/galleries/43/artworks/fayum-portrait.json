@@ -1,0 +1,84 @@
+{
+  "lacma_id": 28991,
+  "title": "Funerary Portrait",
+  "confidence": "well-sourced",
+  "lenses": [
+    "perception",
+    "provenance"
+  ],
+  "narration": [
+    {
+      "image": "main",
+      "text": "Stand where he can look at you. That is the first thing this painting does: the young man looks straight out, his eyes large and dark, his body turned slightly away. Stay with the eyes for a moment before reading anything. Then notice the curls, painted with quick, separate strokes, and the pink stripe on his tunic."
+    },
+    {
+      "image": "main",
+      "text": "Wikipedia's article counts about 900 known mummy portraits, painted on wooden boards attached to the mummies of well-off people in Roman Egypt, and notes that they derive more from Greek and Roman painting than from Egyptian tradition. Two techniques were used, wax and tempera. The article also says that for a long time scholars believed they were painted during the sitters' lives and hung at home, but newer research suggests they may have been painted by other means, perhaps even after death. Flinders Petrie, who excavated many, reported that only one or two percent of the mummies he found had portraits."
+    },
+    {
+      "image": "main",
+      "text": "And then there is the dealer. The note says this panel carries the inventory stamp of Theodor Graf, the Viennese dealer who found hundreds at er-Rubayat in 1887. Wikipedia adds that Graf tried to sell them as profitably as possible, enlisted the Egyptologist Georg Ebers to publish them, and produced presentation folders to advertise them across Europe. These faces were among the first ancient Egyptian objects marketed as art for collectors."
+    }
+  ],
+  "look_for": [
+    "The eyes: large, dark, looking straight out.",
+    "The quick strokes of the curls.",
+    "The upper panel: where a black layer was cleaned away."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "kind": "lacma",
+      "lacma_id": 28991,
+      "caption": "Funerary Portrait, Roman Period, probably Fayum, er-Rubayat, late 2nd–early 3rd century CE (LACMA)",
+      "paragraph": 0,
+      "short": "the funerary portrait of a young man",
+      "why": "The face and brushwork at full size."
+    }
+  ],
+  "reflection": {
+    "paragraphs": [
+      {
+        "kind": "eye",
+        "text": "Look at the condition. The note says an early photograph shows a black, possibly resinous layer covering the top of the panel down to the mouth, which has since been cleaned off. That layer probably came from the burial itself. What you see now is, in a sense, more original than what the excavators saw, and less like what the mourners last saw. Every cleaning is a choice between the object's first state and its history."
+      },
+      {
+        "kind": "interpretation",
+        "cite": "https://en.wikipedia.org/wiki/Fayum_mummy_portraits",
+        "text": "Wikipedia quotes Pliny the Elder, writing in the first century, that realistic portraiture had for many generations been the highest ambition of art. The mummy portraits are among the very few panel paintings to survive from that world, which is why they are treated as rare survivors of the great painting the ancient writers praised."
+      },
+      {
+        "kind": "analysis",
+        "text": "Last week, in front of Gursky's ocean, you met Kendall Walton's claim that a photograph lets us see through it to its subject, while a painting does not. This portrait tests the claim from the other side. It feels transparent; it feels like looking at a man. Yet it may have been painted after he died, by a painter who perhaps never saw him alive. The sense of presence is made by conventions: the frontal gaze, the large eyes, the highlights. That is a strong argument that presence is a painterly achievement, not a property of the medium. Whether that makes the portrait more or less moving is for you to decide."
+      }
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Fayum_mummy_portraits"
+  ],
+  "related_in_room": [
+    {
+      "title": "Mummy Mask of a Woman",
+      "why": "an idealized, mold-made face from the same Roman period"
+    }
+  ],
+  "theorists": [
+    "Kendall Walton (photographic transparency), revisited",
+    "Pliny the Elder (portraiture as art's ambition)"
+  ],
+  "themes": [
+    "presence without a living model",
+    "cleaning as choice",
+    "a dealer's art market"
+  ],
+  "journal_links": [
+    "Walton and Gursky's Oceans (visit 6)"
+  ],
+  "hedged": [
+    "Gursky",
+    "Gursky's",
+    "Kendall",
+    "Walton"
+  ],
+  "slug": "fayum-portrait"
+}

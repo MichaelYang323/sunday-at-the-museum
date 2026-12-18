@@ -1,0 +1,85 @@
+{
+  "lacma_id": 68465,
+  "title": "Scepter",
+  "confidence": "well-sourced",
+  "lenses": [
+    "religion",
+    "gender and identity"
+  ],
+  "narration": [
+    {
+      "image": "main",
+      "text": "Start at the top and move down. First the plain, undecorated tip, then the seated chief, then, lower down, the mother and child. Notice how the whole composition leans with the curve of the tusk; the carver did not fight the shape of the ivory but used it."
+    },
+    {
+      "image": "main",
+      "text": "The note calls the scepter an nkisi, and that word deserves a moment. Wikipedia's article on nkisi explains that it means both a spirit and an object that a spirit inhabits, and that minkisi are above all containers: horns, shells, bundles, gourds, anything that can hold spiritually charged substances. That is why the empty top matters. It was made to receive the medicine bundle, and without it the scepter is, in Kongo terms, missing its most important part. You are looking at a container whose contents are gone."
+    },
+    {
+      "image": "kongo-trumpet",
+      "text": "One more fact from the same article is startling. When the Kingdom of Kongo adopted Christianity, the word for a substance with the qualities of nkisi was used to translate holy in a Kikongo catechism printed in 1624. The missionaries reached for the local word for power in an object, because it was the closest thing they could find. The chief here carries an elephant trumpet, a horn much like this one from a Berlin collection, and wears a tall cap: the regalia of rule, carved into the regalia of rule."
+    }
+  ],
+  "look_for": [
+    "The plain tip: where the medicine bundle sat.",
+    "The chief chewing a root, and his tall cap.",
+    "The mother and child where a bound captive often appears."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "kind": "lacma",
+      "lacma_id": 68465,
+      "caption": "Scepter, Kongo (Yombe), Democratic Republic of the Congo, 19th–20th century (LACMA)",
+      "paragraph": 0,
+      "short": "the ivory scepter",
+      "why": "The full composition, from bare tip to mother and child."
+    },
+    {
+      "id": "kongo-trumpet",
+      "kind": "commons",
+      "file": "File:Trompete Kongo EthnM IIIC996.jpg",
+      "caption": "Ivory trumpet, Congo, 19th century, Ethnologisches Museum, Berlin",
+      "paragraph": 2,
+      "short": "an ivory trumpet from the Congo, in Berlin",
+      "why": "The kind of elephant trumpet the chief carries, shown at full size."
+    }
+  ],
+  "reflection": {
+    "paragraphs": [
+      {
+        "kind": "eye",
+        "text": "Watch how the carver reconciles three demands: the curve of the tusk, a readable figure, and a grip for the hand. The figures are compact and turned slightly to follow the curve, and the transitions between them are smooth enough to hold. The patina tells you about use; the design tells you that the carver planned the whole length before cutting."
+      },
+      {
+        "kind": "interpretation",
+        "cite": "https://en.wikipedia.org/wiki/Nkisi",
+        "text": "Wikipedia's article on nkisi records that minkisi have even been described as portable graves, since many include earth or relics from the grave of a powerful person, so that the powers of the dead infuse the object. On that reading, the scepter is not only a sign of the chief's authority; it carries the dead who authorize him."
+      },
+      {
+        "kind": "analysis",
+        "text": "Now the lower figure. The note says such scepters usually show a bound male captive, and that here it is a mother and child instead. That swap is worth a moment of thought. A captive shows power over others; a mother shows power that continues a lineage. The same slot in the design holds two different theories of what makes a ruler legitimate. Which one a patron chose may have said something about him, and about whom he wanted to be seen protecting."
+      }
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Nkisi",
+    "https://en.wikipedia.org/wiki/Kingdom_of_Kongo",
+    "https://en.wikipedia.org/wiki/Yombe_people"
+  ],
+  "related_in_room": [
+    {
+      "slug": "luba-kibango",
+      "title": "Ceremonial Staff with Seated Female Finial (Kibango)",
+      "why": "another staff of office, Luba rather than Kongo"
+    }
+  ],
+  "theorists": [],
+  "themes": [
+    "the container whose contents are gone",
+    "the word for holy",
+    "captive or mother"
+  ],
+  "hedged": [],
+  "slug": "kongo-scepter"
+}

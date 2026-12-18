@@ -1,0 +1,89 @@
+{
+  "lacma_id": 290059,
+  "title": "Lauren Halsey, Untitled",
+  "confidence": "well-sourced",
+  "lenses": [
+    "reception",
+    "curation and display"
+  ],
+  "narration": [
+    {
+      "image": "main",
+      "text": "Take in the whole wall first, from as far back as you can. Then walk along it slowly and find the faces, the lettering and the signs: the shapes that look like ancient carving and the ones that look like a South Central storefront. Notice where you cannot tell which is which."
+    },
+    {
+      "image": "main",
+      "text": "Wikipedia's article on Halsey describes a practice that keeps returning to ancient Egypt. For the Metropolitan Museum's roof garden she built an open-air pavilion inspired by Egyptian architecture, surrounded by four sphinxes and etched with names, drawings, logos and references to Black culture, which the critic Holland Cotter called a kind of space station or sanctuary. In 2024 she made an installation for the Venice Biennale. She describes her work as an attempt to summon a world suffused with an ethos of funk."
+    },
+    {
+      "image": "main",
+      "text": "That word funk is a clue. Wikipedia's article on Afrofuturism traces a tradition in Black music and art that imagines the future through the African past; the Mothership in this relief comes from that tradition's music. So the Egypt on this wall is not the Egypt of the objects around you. It is the Egypt of modern Black American imagination, a story of origins and greatness, carved into the same kind of surface that ancient Egyptians used to make their own world permanent."
+    }
+  ],
+  "look_for": [
+    "Faces of community members where gods would be.",
+    "Hand-lettered signs carved like hieroglyphs.",
+    "The sphinxes and the beam of light."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "kind": "lacma",
+      "lacma_id": 290059,
+      "caption": "Lauren Halsey, Untitled, 2026, stain on polymer modified gypsum (LACMA)",
+      "paragraph": 0,
+      "short": "Lauren Halsey's relief",
+      "why": "The whole north wall."
+    }
+  ],
+  "reflection": {
+    "paragraphs": [
+      {
+        "kind": "eye",
+        "text": "Relief carving asks for decisions about depth: how far to cut back, how sharply to edge a form, how the light will catch it. Ancient Egyptian sunk relief cut figures into the surface so that strong sun drew them in shadow. Look at how deep Halsey's cuts are and how the gallery lighting plays across them. The scale changes the experience too: you read it by walking, as you would a temple wall."
+      },
+      {
+        "kind": "interpretation",
+        "cite": "https://en.wikipedia.org/wiki/Lauren_Halsey",
+        "text": "Wikipedia records Halsey's own aim, to represent her community of South Central Los Angeles and her family, and the Times critic's sense of her Met pavilion as both space station and sanctuary. Her Egypt is a resource for a living community rather than an object of archaeology."
+      },
+      {
+        "kind": "analysis",
+        "text": "The museum's choice is the real subject here. LACMA commissioned a living artist to fill an entire wall of its Egyptian gallery, which means every object in the room is now seen beside her answer. That is a bold act of curation, and it resembles El Anatsui's work in the previous room: a contemporary artist set among old things. But where Anatsui uses the materials of the present, Halsey uses the forms of the past. Ask what each choice says about who owns ancient Egypt now: the scholars who study it, the country it came from, or the communities who have made it a story of their own."
+      }
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Lauren_Halsey",
+    "https://en.wikipedia.org/wiki/Afrofuturism"
+  ],
+  "related_in_room": [
+    {
+      "slug": "yellow-coffin",
+      "title": "Coffin",
+      "why": "an ancient surface crowded with images and text"
+    }
+  ],
+  "nearby": [
+    {
+      "gallery": "74",
+      "title": "El Anatsui, Fading Scroll",
+      "url": "https://collections.lacma.org/object/140524",
+      "why": "another contemporary answer set among old things"
+    }
+  ],
+  "theorists": [],
+  "themes": [
+    "who owns ancient Egypt",
+    "Afrofuturism",
+    "a living artist in an ancient gallery"
+  ],
+  "journal_links": [
+    "The museum as an institution"
+  ],
+  "hedged": [
+    "Anatsui",
+    "Anatsui's"
+  ],
+  "slug": "halsey-untitled"
+}

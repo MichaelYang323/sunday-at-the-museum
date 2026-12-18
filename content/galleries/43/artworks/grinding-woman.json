@@ -1,0 +1,78 @@
+{
+  "lacma_id": 14358,
+  "title": "Model of a Woman Grinding Grain",
+  "confidence": "well-sourced",
+  "lenses": [
+    "social history",
+    "gender and identity"
+  ],
+  "narration": [
+    {
+      "image": "main",
+      "text": "Crouch down to her level and look at her posture: kneeling, leaning forward over the stone, her weight thrown onto her arms. You can almost feel the motion, a push and pull repeated for hours. Now look at her arms, painted a different color from the rest of her body. The curators' note suggests sunburn. Whatever it means, someone took the trouble to notice."
+    },
+    {
+      "image": "main",
+      "text": "The tool she uses is one of the oldest in the world. Wikipedia's article on querns explains that the saddle quern, a lower stone with a smaller stone rubbed back and forth across it, is among the earliest grinding tools, long before rotary mills. Bread was the staple of the Egyptian diet, so this was not an occasional task but daily labor, and much of it was women's. You saw a grinding stone last Sunday, the one carved with a bird's head and raised into something closer to a throne. Here is the same act at the opposite end of the social scale: not a seat of power but the work itself."
+    },
+    {
+      "image": "main",
+      "text": "The model was made to keep that work going for ever. Placed in a tomb, it would sustain its owner magically. So the person this figure serves is the tomb's owner, not herself. She is labor, made eternal so that someone else need never be hungry. Look at her face, then, and ask whether the carver gave her any individuality at all, or only the posture of her task."
+    }
+  ],
+  "look_for": [
+    "The forward lean and straight arms.",
+    "The reddish-brown arms against the yellow body.",
+    "The two stones: the large quern and the handstone."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "kind": "lacma",
+      "lacma_id": 14358,
+      "caption": "Model of a Woman Grinding Grain, Middle Kingdom, 11th or 12th Dynasty (LACMA)",
+      "paragraph": 0,
+      "short": "the model of a woman grinding grain",
+      "why": "Her posture and the two grinding stones."
+    }
+  ],
+  "reflection": {
+    "paragraphs": [
+      {
+        "kind": "eye",
+        "text": "These wood models were made quickly and in quantity, and you should not expect the finish of a temple statue. Judge them instead by observation. Does the posture convince? Do the proportions of the stones make sense for the motion? Here the answer is yes: the carver understood how the body works at a quern, and caught the weight shifting forward. That is a different achievement from polish, and a more interesting one."
+      },
+      {
+        "kind": "fact",
+        "text": "Wikipedia's article on querns notes that the Mesoamerican metate is a saddle-type quern too, the same tool as this one, and that producing flour by rubbing wheat by hand took several hours."
+      },
+      {
+        "kind": "analysis",
+        "text": "Your journal has a phrase for this: inequality distributes the quality of the sensory world unequally. This model extends it past death. The tomb owner expected an afterlife with bread, and the bread required someone to grind it, so a worker was placed in the tomb as equipment. Notice that the afterlife here is not imagined as a world without labor, only as a world where the labor is done by someone else. Compare the shabti figures later in this room, which take the same idea to its industrial conclusion. And notice the one personal touch the painter allowed her, the sunburnt arms: a trace of the real body that did this work under the real sun."
+      }
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Saddle_quern",
+    "https://en.wikipedia.org/wiki/Ancient_Egyptian_funerary_practices"
+  ],
+  "related_in_room": [
+    {
+      "slug": "hekaemsaef-shabti",
+      "title": "Shawabti of Hekaemsaef",
+      "why": "afterlife labor, mass-produced"
+    }
+  ],
+  "theorists": [],
+  "themes": [
+    "labor made eternal",
+    "the afterlife still needs workers",
+    "observation over polish"
+  ],
+  "journal_links": [
+    "The political economy of beauty",
+    "The bird-headed metate (visit 6)"
+  ],
+  "hedged": [],
+  "slug": "grinding-woman"
+}

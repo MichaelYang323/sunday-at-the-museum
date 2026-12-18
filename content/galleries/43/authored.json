@@ -1,0 +1,725 @@
+{
+ "gallery": {
+  "display_name": "Life and Afterlife: Imagery of Early Egypt",
+  "intro": "Almost everything in this room came out of a grave. That is the first thing to know about it, and the first thing to question. Egypt's dead were buried in the dry desert at the edge of the valley, with their equipment for eternity, and the dry sand kept it. So our picture of ancient Egypt is largely a picture of how Egyptians prepared for death, and we should not mistake it for a picture of how they lived.\n\nStill, the living are everywhere here if you look. Picture a farming people strung along the Nile, whose year turned on the river's flood, who ate bread ground by hand every day and drew their gods from what they saw around them: circling hawks, gentle cows, ibis standing in the irrigated fields. Imagine a funeral: priests chanting, incense, the coffin carried to the tomb, a statue or a mummy touched with tools so that it could breathe and eat again. The objects here span nearly four thousand years, from a flint knife made before the pharaohs to masks of the Roman period, so the latest of them is closer to us than to the first.\n\nOne work here is new. Lauren Halsey's relief on the north wall was made for this gallery, and it asks what ancient Egypt means to a neighborhood in South Central Los Angeles today. Keep it in the corner of your eye as you go.",
+  "dont_miss": {
+   "yellow-coffin": "A complete 21st Dynasty set, painted in minute detail, with a judgment scene you can read like a comic strip.",
+   "fayum-portrait": "A real person's face, painted for his mummy in Roman Egypt, looking straight back at you."
+  },
+  "period_text": {
+   "title": "The Song of the Harper (from the tomb of King Antuf)",
+   "author": "Unknown Egyptian poet; attributed to the tomb of King Antuf",
+   "date": "Middle Kingdom poem, copied in the New Kingdom",
+   "attribution": "attributed",
+   "translator": "E. A. Wallis Budge",
+   "published": 1914,
+   "license": "Public domain",
+   "source_url": "https://www.gutenberg.org/cache/epub/15932/pg15932.txt",
+   "source_title": "E. A. Wallis Budge, The Literature of the Ancient Egyptians (1914), Project Gutenberg",
+   "context_sources": [
+    "https://en.wikipedia.org/wiki/Harper%27s_Songs"
+   ],
+   "why": "Not every Egyptian was sure: a song that doubts everything this room was built to secure.",
+   "intro": "Not every Egyptian was certain. This song survives in a papyrus called Harris 500, which says it was written in the tomb of a King Antuf, in front of a harper; several kings of that name ruled in the eleventh and seventeenth dynasties. Scholars accept it as a copy of a genuine Middle Kingdom poem, but the link to a particular king is an attribution, not a record. The translation is by E. A. Wallis Budge, published in 1914. Listen for how it treats the tombs and the rituals you will see in this room.",
+   "paragraphs": [
+    "O good prince, it is a decree, And what hath been ordained thereby is well, That the bodies of men shall pass away and disappear, Whilst others remain. … Consider what hath become of their tombs! Their walls have been thrown down; Their places are no more; They are just as if they had never existed.",
+    "Not one [of them] cometh from where they are. Who can describe to us their form (or, condition), Who can describe to us their surroundings, Who can give comfort to our hearts, And can act as our guide To the place whereunto they have departed?",
+    "Give comfort to thy heart, And let thy heart forget these things; What is best for thee to do is To follow thy heart's desire as long as thou livest. Anoint thy head with scented unguents. … Behold, a man is not permitted To carry his possessions away with him. Behold, there never was any one who, having departed, Was able to come back again."
+   ]
+  }
+ },
+ "artworks": {
+  "grinding-woman": {
+   "lacma_id": 14358,
+   "title": "Model of a Woman Grinding Grain",
+   "confidence": "well-sourced",
+   "lenses": [
+    "social history",
+    "gender and identity"
+   ],
+   "narration": [
+    {
+     "image": "main",
+     "text": "Crouch down to her level and look at her posture: kneeling, leaning forward over the stone, her weight thrown onto her arms. You can almost feel the motion, a push and pull repeated for hours. Now look at her arms, painted a different color from the rest of her body. The curators' note suggests sunburn. Whatever it means, someone took the trouble to notice."
+    },
+    {
+     "image": "main",
+     "text": "The tool she uses is one of the oldest in the world. Wikipedia's article on querns explains that the saddle quern, a lower stone with a smaller stone rubbed back and forth across it, is among the earliest grinding tools, long before rotary mills. Bread was the staple of the Egyptian diet, so this was not an occasional task but daily labor, and much of it was women's. You saw a grinding stone last Sunday, the one carved with a bird's head and raised into something closer to a throne. Here is the same act at the opposite end of the social scale: not a seat of power but the work itself."
+    },
+    {
+     "image": "main",
+     "text": "The model was made to keep that work going for ever. Placed in a tomb, it would sustain its owner magically. So the person this figure serves is the tomb's owner, not herself. She is labor, made eternal so that someone else need never be hungry. Look at her face, then, and ask whether the carver gave her any individuality at all, or only the posture of her task."
+    }
+   ],
+   "look_for": [
+    "The forward lean and straight arms.",
+    "The reddish-brown arms against the yellow body.",
+    "The two stones: the large quern and the handstone."
+   ],
+   "images": [
+    {
+     "id": "main",
+     "kind": "lacma",
+     "lacma_id": 14358,
+     "caption": "Model of a Woman Grinding Grain, Middle Kingdom, 11th or 12th Dynasty (LACMA)",
+     "paragraph": 0,
+     "short": "the model of a woman grinding grain",
+     "why": "Her posture and the two grinding stones."
+    }
+   ],
+   "reflection": {
+    "paragraphs": [
+     {
+      "kind": "eye",
+      "text": "These wood models were made quickly and in quantity, and you should not expect the finish of a temple statue. Judge them instead by observation. Does the posture convince? Do the proportions of the stones make sense for the motion? Here the answer is yes: the carver understood how the body works at a quern, and caught the weight shifting forward. That is a different achievement from polish, and a more interesting one."
+     },
+     {
+      "kind": "fact",
+      "text": "Wikipedia's article on querns notes that the Mesoamerican metate is a saddle-type quern too, the same tool as this one, and that producing flour by rubbing wheat by hand took several hours."
+     },
+     {
+      "kind": "analysis",
+      "text": "Your journal has a phrase for this: inequality distributes the quality of the sensory world unequally. This model extends it past death. The tomb owner expected an afterlife with bread, and the bread required someone to grind it, so a worker was placed in the tomb as equipment. Notice that the afterlife here is not imagined as a world without labor, only as a world where the labor is done by someone else. Compare the shabti figures later in this room, which take the same idea to its industrial conclusion. And notice the one personal touch the painter allowed her, the sunburnt arms: a trace of the real body that did this work under the real sun."
+     }
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Saddle_quern",
+    "https://en.wikipedia.org/wiki/Ancient_Egyptian_funerary_practices"
+   ],
+   "related_in_room": [
+    {
+     "slug": "hekaemsaef-shabti",
+     "title": "Shawabti of Hekaemsaef",
+     "why": "afterlife labor, mass-produced"
+    }
+   ],
+   "theorists": [],
+   "themes": [
+    "labor made eternal",
+    "the afterlife still needs workers",
+    "observation over polish"
+   ],
+   "journal_links": [
+    "The political economy of beauty",
+    "The bird-headed metate (visit 6)"
+   ],
+   "hedged": []
+  },
+  "bes-figurine": {
+   "lacma_id": 821,
+   "title": "Figurine of the God Bes",
+   "confidence": "well-sourced",
+   "lenses": [
+    "religion",
+    "materials and making"
+   ],
+   "narration": [
+    {
+     "image": "main",
+     "text": "He is just over two inches tall, so get close and find the gold. It is in the spotted panther cloak, the paws hanging down, and in the lines of his beard. Then look at his face and stance: bandy legs, a lion's mane, a broad grin or grimace. He is not beautiful, and he is not meant to be. He is meant to frighten whatever threatens a household."
+    },
+    {
+     "image": "main",
+     "text": "Wikipedia describes Bes as a protector of households and, above all, of mothers, children and childbirth, and notes that he may have come from Nubian or C-Group culture to the south. That is worth pausing on: one of the most domestic gods of Egypt may have been an immigrant. The curators' note describes his partnership with the hippopotamus goddess Taweret, and a medical recipe that set a clay dwarf beside a woman struggling in childbirth."
+    },
+    {
+     "image": "main",
+     "text": "Most of what this room shows is the religion of temples and tombs, of priests and kings. Bes belongs to a different religion, the one practiced in bedrooms and kitchens: by women in labor, by families with sick children. He appears on headrests, mirror handles and bedroom walls. This one, made with gold inlay in a royal workshop, shows that even the palace wanted the household god close. Fear of childbirth did not respect rank."
+    }
+   ],
+   "look_for": [
+    "The gold inlay in the panther cloak and beard.",
+    "The squared beard: a sign of a royal workshop.",
+    "His bandy legs and wide stance."
+   ],
+   "images": [
+    {
+     "id": "main",
+     "kind": "lacma",
+     "lacma_id": 821,
+     "caption": "Figurine of the God Bes, Third Intermediate Period, bronze with gold inlays (LACMA)",
+     "paragraph": 0,
+     "short": "the bronze Bes figurine",
+     "why": "The gold inlays at full size."
+    }
+   ],
+   "reflection": {
+    "paragraphs": [
+     {
+      "kind": "eye",
+      "text": "To inlay gold into bronze at this scale means cutting tiny channels in the metal and hammering the softer gold into them, so that the two metals lie flush. The note says this technique was used only briefly, in the 21st and 22nd Dynasties, and few examples survive. Look at how cleanly the gold lines follow the cloak's spots and the beard's strands. A slip shows instantly in gold against dark bronze."
+     },
+     {
+      "kind": "fact",
+      "text": "Wikipedia adds that Bes later came to be regarded as the defender of everything good and the enemy of all that is bad: a promotion from household guard to general protector."
+     },
+     {
+      "kind": "analysis",
+      "text": "Bes complicates a habit of thought this guide has had: treating Egyptian religion as one official system of gods and judgments. Here is a god who seems to have done his work without theology, by being ugly, loud and present at the most dangerous moment in many women's lives. His grotesque face is not a failure to idealize but a function. You could say the same of some masks in the previous gallery: ugliness as protection, a face built to scare off what you cannot see. The gold says someone rich wanted him; the face says what they wanted him for."
+     }
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bes",
+    "https://en.wikipedia.org/wiki/Taweret"
+   ],
+   "related_in_room": [
+    {
+     "slug": "grinding-woman",
+     "title": "Model of a Woman Grinding Grain",
+     "why": "domestic life, seen from the tomb"
+    }
+   ],
+   "theorists": [],
+   "themes": [
+    "household religion",
+    "an immigrant god",
+    "ugliness as protection",
+    "gold in bronze"
+   ],
+   "hedged": []
+  },
+  "opening-of-mouth": {
+   "lacma_id": 42334,
+   "title": "Ostracon Inscribed with the Opening of the Mouth Ritual",
+   "confidence": "well-sourced",
+   "lenses": [
+    "function and ritual",
+    "philosophy of art"
+   ],
+   "prelude": {
+    "paragraphs": [
+     {
+      "text": "Imagine you stand at the entrance of a tomb at the edge of the desert, in the hard light of the afternoon. The mummy, wrapped and masked, has been set upright before the door. A priest in a leopard skin steps forward with a short adze, another with a forked flint blade. They touch the mouth, then the eyes, then the ears, chanting the words written on scraps like the stone in front of you. You might smell the incense and hear the women of the family wailing. You know what this is for: without it, the dead cannot breathe, see, eat or speak, and a body that cannot speak cannot answer at the judgment. You are watching a body turned back into a person. For the family, it is the most practical thing in the world."
+     }
+    ]
+   },
+   "narration": [
+    {
+     "image": "main",
+     "text": "Look first at the writing itself: eleven lines of black ink, with small red dots scattered through them. Those red dots are verse points, marking the units of the text for whoever recited it. This is not a monument. It is a working copy on a flake of limestone, the ancient equivalent of scrap paper, used for everything from receipts to poems."
+    },
+    {
+     "image": "knife",
+     "text": "Nearby in this gallery is a flint knife with a forked tip, a fish-tail knife from before the pharaohs. Wikipedia's article on the ceremony explains that this kind of blade was originally used to cut a newborn's umbilical cord, and that later it was one of the tools a priest touched to the mummy's face. So the ritual of the dead borrowed the tools of birth. The same article notes that offerings such as milk were given to the dead as to infants, and that the ritual was performed on statues as well as on mummies."
+    },
+    {
+     "image": "main",
+     "text": "That last point matters. The Opening of the Mouth was a procedure for making an image alive, and it was used for statues before it was used for the dead. The Egyptians had a formal, priestly technique for turning a made thing into a presence that could breathe and receive offerings. Hold that thought as you look at the faces and figures around you."
+    }
+   ],
+   "look_for": [
+    "The red verse points among the black lines.",
+    "The fish-tail knife nearby: the forked tip.",
+    "Hieratic script: a fast, cursive form of hieroglyphs."
+   ],
+   "images": [
+    {
+     "id": "main",
+     "kind": "lacma",
+     "lacma_id": 42334,
+     "caption": "Ostracon Inscribed with the Opening of the Mouth Ritual, New Kingdom (LACMA)",
+     "paragraph": 0,
+     "short": "the inscribed limestone ostracon",
+     "why": "The black text and red verse points at full size."
+    },
+    {
+     "id": "knife",
+     "kind": "lacma",
+     "lacma_id": 82997,
+     "caption": "Fish-Tail Knife (pesesh-kef), Predynastic–Early Dynastic Period (LACMA)",
+     "paragraph": 1,
+     "short": "the flint fish-tail knife",
+     "why": "The forked blade, a birth tool turned ritual tool."
+    }
+   ],
+   "reflection": {
+    "paragraphs": [
+     {
+      "kind": "eye",
+      "text": "Look at the fish-tail knife's surface. The parallel ripple flaking across the blade is extraordinarily regular, and as with last week's eccentric flint, every flake is a single irreversible decision. Egypt's knappers before the pharaohs were among the finest who ever worked. The ostracon, by contrast, is fast writing on a cheap surface. Side by side they show two kinds of skill: one slow and permanent, one quick and disposable."
+     },
+     {
+      "kind": "interpretation",
+      "cite": "https://en.wikipedia.org/wiki/Alfred_Gell",
+      "text": "Alfred Gell, whom you met in the previous gallery beside the clay altar in the previous gallery, argued that people respond to artworks as if they were living beings or persons, a living-presence response. Most theories treat that response as something viewers bring to an object."
+     },
+     {
+      "kind": "analysis",
+      "text": "The Opening of the Mouth turns Gell's description into a procedure. The Egyptians did not leave a statue's life to the viewer's feelings; they had priests, tools, texts and a sequence of steps to make it happen. That has an odd consequence for the museum. Every statue and mummy mask in this room was, in its makers' terms, activated, and nothing in a museum can deactivate it. Whether you find that idea moving or absurd, it is a reminder that for these makers, an image was not finished when it was carved."
+     }
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Opening_of_the_mouth_ceremony",
+    "https://en.wikipedia.org/wiki/Alfred_Gell"
+   ],
+   "related_in_room": [
+    {
+     "title": "Fish-Tail Knife (pesesh-kef)",
+     "why": "the birth tool used in this ritual"
+    }
+   ],
+   "theorists": [
+    "Alfred Gell (living-presence response), tested against an Egyptian ritual"
+   ],
+   "themes": [
+    "a procedure for making images alive",
+    "tools of birth used for the dead",
+    "scrap-paper scripture"
+   ],
+   "journal_links": [
+    "Gell and the boli in Gallery 74",
+    "The eccentric flint (visit 6)"
+   ],
+   "hedged": [
+    "Imagine",
+    "imagine"
+   ]
+  },
+  "yellow-coffin": {
+   "lacma_id": 13170,
+   "title": "Coffin",
+   "confidence": "well-sourced",
+   "lenses": [
+    "patronage and markets",
+    "iconography"
+   ],
+   "narration": [
+    {
+     "image": "main",
+     "text": "Start with the yellow, then find the empty space. The surface is crowded with figures, gods, scarabs and columns of text, and almost nowhere is left bare. But the curators' note points out a blank area near the foot of each lid, inside the texts, where a name should be. Find it if you can. That small gap is the most surprising thing about this coffin."
+    },
+    {
+     "image": "main",
+     "text": "A blank name means the coffin was made before anyone had bought it. It came from a workshop that produced funerary goods for stock, to be finished for whoever paid. This was a period when, as the note says, the grand decorated tombs of the New Kingdom gave way to simple burials, and the coffin itself became the tomb's painted walls. Wikipedia's article on Egyptian coffins adds that this style, with yellow grounds and decoration that leaves little unfilled space, belongs to a time when the reuse of coffins was particularly common."
+    },
+    {
+     "image": "main",
+     "text": "So look at the crowded surface again with that in mind. Here is the Weighing of the Heart on the base: the heart on one pan, the figure of truth on the other, the ibis-headed scribe ready to write, the devourer waiting. It is the most solemn moral scene in Egyptian religion, and it was painted, here, for a customer not yet known."
+    }
+   ],
+   "look_for": [
+    "The blank space near the foot of each lid, where a name should be.",
+    "The Weighing of the Heart on the base.",
+    "The sculpted hands on the lid."
+   ],
+   "images": [
+    {
+     "id": "main",
+     "kind": "lacma",
+     "lacma_id": 13170,
+     "caption": "Coffin, 21st Dynasty, likely Thebes, sycamore wood with gesso, paint and yellow varnish (LACMA)",
+     "paragraph": 0,
+     "short": "the yellow-varnished coffin",
+     "why": "The whole lid and its painted registers."
+    }
+   ],
+   "period_text": {
+    "title": "Book of the Dead, Chapter 125 (the declaration of innocence)",
+    "author": "Egyptian funerary text, as in the Papyrus of Ani",
+    "date": "New Kingdom",
+    "attribution": "documented",
+    "translator": "E. A. Wallis Budge",
+    "published": 1920,
+    "license": "Public domain",
+    "source_url": "https://www.gutenberg.org/cache/epub/7145/pg7145.txt",
+    "source_title": "E. A. Wallis Budge, The Book of the Dead (British Museum, 1920), Project Gutenberg",
+    "why": "What the dead were expected to say at the scene painted on this coffin's base.",
+    "intro": "This is what the dead were expected to say when they entered the hall of judgment painted on this coffin: a list of wrongs they had not done. It comes from Chapter 125 of the Book of the Dead, in the version of the Papyrus of Ani, translated by E. A. Wallis Budge in 1920. Notice how much of it is about everyday dealings: fields, weights, food and water.",
+    "paragraphs": [
+     "Behold, I have come to thee, and I have brought maat (i.e., truth, integrity) to thee. I have destroyed sin for thee. I have not sinned against men. … I have not defrauded the oppressed one of his goods. I have not done the things that the gods abominate. I have not vilified a servant to his master. I have not caused pain. I have not let any man hunger. I have made no one to weep.",
+     "I have not diminished from the bushel. I did not take from or add to the acre-measure. … I have not added to the weights of the scales. I have not misread the pointer of the scales. I have not taken milk from the mouths of children."
+    ]
+   },
+   "reflection": {
+    "paragraphs": [
+     {
+      "kind": "eye",
+      "text": "The note praises the draftsman and scribe, and the praise is earned. Look at the red outlines: they were laid down after the yellow ground and before the greens, so each figure was drawn freehand in a single confident line. The greens have shifted toward blue over time, a reminder that the colors you see are not the colors that were painted. Then the yellow varnish went over everything, which is why the whole surface glows."
+     },
+     {
+      "kind": "interpretation",
+      "cite": "https://en.wikipedia.org/wiki/Ancient_Egyptian_coffins",
+      "text": "The Egyptologist Kara Cooney, quoted on Wikipedia, argues that it is no surprise that yellow coffin decoration, developed at the height of coffin reuse, was so full of complicated text and imagery: it hid reuse well, since changes to names and titles were hard to spot within the busy, shiny surfaces."
+     },
+     {
+      "kind": "analysis",
+      "text": "This coffin gives Cooney's argument an interesting twist. Hers is about reuse: busy surfaces hide alterations. Here the name was never written at all. Either way, the person matters less to the object than you might expect. Its splendor was a product sold to a market for eternity, made in advance and personalized late, if ever. That does not make it less beautiful. It makes it a piece of economic history as well as religious art, and a rebuke to the idea that sacred objects stand outside the market."
+     }
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ancient_Egyptian_coffins",
+    "https://en.wikipedia.org/wiki/Weighing_of_the_heart",
+    "https://www.gutenberg.org/cache/epub/7145/pg7145.txt"
+   ],
+   "related_in_room": [
+    {
+     "slug": "heart-scarab",
+     "title": "Heart Scarab",
+     "why": "the amulet meant to help at the judgment shown on the base"
+    }
+   ],
+   "theorists": [
+    "Kara Cooney (coffin reuse and yellow coffin decoration)"
+   ],
+   "themes": [
+    "a coffin made for stock",
+    "horror vacui and reuse",
+    "the market for eternity",
+    "colors that have changed"
+   ],
+   "hedged": []
+  },
+  "heart-scarab": {
+   "lacma_id": 98288,
+   "title": "Heart Scarab",
+   "confidence": "well-sourced",
+   "lenses": [
+    "religion",
+    "philosophy of art"
+   ],
+   "narration": [
+    {
+     "image": "main",
+     "text": "It fits in your palm. Look at the domed back carved as a beetle, and then imagine the flat underside you cannot see, where the spell was inscribed. Dark stone, a simple form, a few words: this small thing was meant to stand between its owner and damnation."
+    },
+    {
+     "image": "main",
+     "text": "Wikipedia's article explains its job in plain terms: to bind the heart to silence while it was weighed in the underworld, so that it did not bear false witness against its owner, or to act in its place if necessary. The scarab beetle stood for Khepri, the morning form of the sun god, so the amulet also carried the promise of rebirth each dawn. You have just seen the scale on the coffin's base. This is the object meant for the moment that scene depicts."
+    },
+    {
+     "image": "main",
+     "text": "Listen to the spell itself, the chapter numbered 30B in modern editions. Notice who is being addressed. It is not a god. It is the speaker's own heart, called upon as a separate witness who might, at the crucial moment, speak against him."
+    }
+   ],
+   "look_for": [
+    "The beetle's carved back and legs.",
+    "The dark green or black stone the note describes.",
+    "Its size: an amulet, not a sculpture."
+   ],
+   "images": [
+    {
+     "id": "main",
+     "kind": "lacma",
+     "lacma_id": 98288,
+     "caption": "Heart Scarab, New Kingdom–Late Period, serpentine (LACMA)",
+     "paragraph": 0,
+     "short": "the heart scarab",
+     "why": "The carved beetle at full size."
+    }
+   ],
+   "period_text": {
+    "title": "Book of the Dead, Chapter 30B (the spell for the heart)",
+    "author": "Egyptian funerary text, as in the Papyrus of Ani",
+    "date": "New Kingdom",
+    "attribution": "documented",
+    "translator": "E. A. Wallis Budge",
+    "published": 1920,
+    "license": "Public domain",
+    "source_url": "https://www.gutenberg.org/cache/epub/7145/pg7145.txt",
+    "source_title": "E. A. Wallis Budge, The Book of the Dead (British Museum, 1920), Project Gutenberg",
+    "why": "The words inscribed on heart scarabs like this one.",
+    "intro": "These are the words spoken by the scribe Ani as his heart lay in the balance, in the translation E. A. Wallis Budge published in 1920. Heart scarabs carried this chapter, 30B, on their flat undersides.",
+    "paragraphs": [
+     "My heart of my mother! My heart of my mother! My heart of my being! Make no stand against me when testifying, thrust me not back before the Tchatchaut (i.e., the overseers of Osiris), and make no failure in respect of me before the Master of the Balance. Thou art my Ka, the dweller in my body, uniting (?) and strengthening my members. Thou shalt come forth to the happiness to which we advance. Make not my name to stink with the officers [of Osiris] who made men, utter no lie against me before the Great God, the Lord of Amentt."
+    ]
+   },
+   "reflection": {
+    "paragraphs": [
+     {
+      "kind": "eye",
+      "text": "Heart scarabs vary a great deal in quality. In a fine one, the beetle's head, wing cases and legs are crisply separated and the stone is polished to a deep sheen; in a routine one, the forms are summary. Judge this one by its legs and by the line between the wing cases. It is a small sculpture, and the carver either took it seriously or did not."
+     },
+     {
+      "kind": "interpretation",
+      "cite": "https://www.gutenberg.org/cache/epub/7145/pg7145.txt",
+      "text": "E. A. Wallis Budge, whose 1920 translation you just heard, described the heart as the symbol of all the emotions, desires and passions, good and evil, out of which proceeded the issues of life, and as intimately connected with the ka, the double or personality. On that reading the heart is not an organ but the self."
+     },
+     {
+      "kind": "analysis",
+      "text": "Then the spell is philosophically remarkable. It assumes that a person can be divided: that your own self might testify against you, and that you might need to plead with it. That is close to what we would call conscience, imagined as an independent witness. The scarab looks like a loophole, a way to cheat the judgment. But it may be better read as an expression of anxiety, the knowledge that no one passes their own scrutiny unaided. Is a moral system you can soften with an amulet still a moral system? The Egyptians seem to have thought so, and so, in practice, do most people who have ever prayed for mercy."
+     }
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Heart_scarab",
+    "https://en.wikipedia.org/wiki/Weighing_of_the_heart",
+    "https://www.gutenberg.org/cache/epub/7145/pg7145.txt"
+   ],
+   "related_in_room": [
+    {
+     "slug": "yellow-coffin",
+     "title": "Coffin",
+     "why": "the judgment scene this amulet was made for"
+    }
+   ],
+   "theorists": [
+    "E. A. Wallis Budge (the heart as the self)"
+   ],
+   "themes": [
+    "the self as a witness",
+    "conscience and the loophole",
+    "the beetle and the sunrise"
+   ],
+   "hedged": [
+    "imagine"
+   ]
+  },
+  "hekaemsaef-shabti": {
+   "lacma_id": 10576,
+   "title": "Shawabti of Hekaemsaef, Captain of the Royal Fleet",
+   "confidence": "well-sourced",
+   "lenses": [
+    "social history",
+    "provenance"
+   ],
+   "narration": [
+    {
+     "image": "main",
+     "text": "Look at the glaze first, the blue-green of faience, and then at the hands and the tools they hold, and the columns of text down the front. Now try to imagine four hundred of them. The curators' note says that the intact tomb of Hekaemsaef contained 401 shawabti. That number is not an accident."
+    },
+    {
+     "image": "main",
+     "text": "Emily Teeter's essay for the Art Institute of Chicago explains it: elite tombs were ideally supplied with 401 figures, one for each of the 365 days of the year, plus 36 overseers, one for each of the ten-day weeks of the Egyptian calendar. The name itself, ushabti, is derived from the word for answer, because they were believed to respond when the dead were called to work. Wikipedia adds that some overseer figures carried whips."
+    },
+    {
+     "image": "main",
+     "text": "Hekaemsaef's tomb was opened intact at Saqqara in 1903, in an excavation led by Alexandre Barsanti for Egypt's antiquities authorities, and this figure came to LACMA as a gift in 1945. Notice what that path means: one of four hundred, separated from the rest of its workforce. The others stand in their own cases, in other museums, a workforce dispersed by the market."
+    }
+   ],
+   "look_for": [
+    "The faience glaze.",
+    "The tools in the hands and the bag on the back.",
+    "The text down the front: the spell calling the figure to work."
+   ],
+   "images": [
+    {
+     "id": "main",
+     "kind": "lacma",
+     "lacma_id": 10576,
+     "caption": "Shawabti of Hekaemsaef, Captain of the Royal Fleet, 26th Dynasty, faience (LACMA)",
+     "paragraph": 0,
+     "short": "the shawabti of Hekaemsaef",
+     "why": "The glaze, tools and inscription at full size."
+    }
+   ],
+   "reflection": {
+    "paragraphs": [
+     {
+      "kind": "eye",
+      "text": "Faience shawabti were molded, so judge them as you would any series: by the crispness of the mold, the evenness of the glaze, and the clarity of the inscription. Late Period figures like this one can be very fine, with sharply defined faces and a back pillar. A good mold, freshly cut, produces a good figure; a worn one blurs. Quality here is a matter of production, not of the individual hand."
+     },
+     {
+      "kind": "interpretation",
+      "cite": "https://www.artic.edu/pdf/static/download-collection.publications.digital-publications-articles.show-124.pdf",
+      "text": "Emily Teeter argues that shabtis are rooted in the principle of substitution fundamental to Egyptian art: an image of a thing or person could serve as whatever it showed. She notes that their identity changed over time, from representations of the dead person, to servants, to substitute laborers."
+     },
+     {
+      "kind": "analysis",
+      "text": "That shift is a social history in miniature. The earliest figures stood for the owner; later ones stood for workers who would do the owner's share of labor. Your journal's question, who does the work that makes beauty and leisure possible, is answered here with unusual frankness. A captain of the royal fleet expected to be called to farm in the afterlife, and he planned to send a substitute, 365 of them, with 36 supervisors. The afterlife copied the bureaucracy of the living, down to the ratio of managers to staff."
+     }
+    ]
+   },
+   "sources": [
+    "https://www.artic.edu/pdf/static/download-collection.publications.digital-publications-articles.show-124.pdf",
+    "https://en.wikipedia.org/wiki/Ushabti"
+   ],
+   "related_in_room": [
+    {
+     "slug": "grinding-woman",
+     "title": "Model of a Woman Grinding Grain",
+     "why": "an earlier, single answer to the same problem"
+    }
+   ],
+   "theorists": [
+    "Emily Teeter (shabtis and the principle of substitution)"
+   ],
+   "themes": [
+    "401 workers",
+    "substitution",
+    "the afterlife's bureaucracy",
+    "one of many, scattered"
+   ],
+   "journal_links": [
+    "Who does the work (political economy of beauty)"
+   ],
+   "hedged": [
+    "imagine"
+   ]
+  },
+  "fayum-portrait": {
+   "lacma_id": 28991,
+   "title": "Funerary Portrait",
+   "confidence": "well-sourced",
+   "lenses": [
+    "perception",
+    "provenance"
+   ],
+   "narration": [
+    {
+     "image": "main",
+     "text": "Stand where he can look at you. That is the first thing this painting does: the young man looks straight out, his eyes large and dark, his body turned slightly away. Stay with the eyes for a moment before reading anything. Then notice the curls, painted with quick, separate strokes, and the pink stripe on his tunic."
+    },
+    {
+     "image": "main",
+     "text": "Wikipedia's article counts about 900 known mummy portraits, painted on wooden boards attached to the mummies of well-off people in Roman Egypt, and notes that they derive more from Greek and Roman painting than from Egyptian tradition. Two techniques were used, wax and tempera. The article also says that for a long time scholars believed they were painted during the sitters' lives and hung at home, but newer research suggests they may have been painted by other means, perhaps even after death. Flinders Petrie, who excavated many, reported that only one or two percent of the mummies he found had portraits."
+    },
+    {
+     "image": "main",
+     "text": "And then there is the dealer. The note says this panel carries the inventory stamp of Theodor Graf, the Viennese dealer who found hundreds at er-Rubayat in 1887. Wikipedia adds that Graf tried to sell them as profitably as possible, enlisted the Egyptologist Georg Ebers to publish them, and produced presentation folders to advertise them across Europe. These faces were among the first ancient Egyptian objects marketed as art for collectors."
+    }
+   ],
+   "look_for": [
+    "The eyes: large, dark, looking straight out.",
+    "The quick strokes of the curls.",
+    "The upper panel: where a black layer was cleaned away."
+   ],
+   "images": [
+    {
+     "id": "main",
+     "kind": "lacma",
+     "lacma_id": 28991,
+     "caption": "Funerary Portrait, Roman Period, probably Fayum, er-Rubayat, late 2nd–early 3rd century CE (LACMA)",
+     "paragraph": 0,
+     "short": "the funerary portrait of a young man",
+     "why": "The face and brushwork at full size."
+    }
+   ],
+   "reflection": {
+    "paragraphs": [
+     {
+      "kind": "eye",
+      "text": "Look at the condition. The note says an early photograph shows a black, possibly resinous layer covering the top of the panel down to the mouth, which has since been cleaned off. That layer probably came from the burial itself. What you see now is, in a sense, more original than what the excavators saw, and less like what the mourners last saw. Every cleaning is a choice between the object's first state and its history."
+     },
+     {
+      "kind": "interpretation",
+      "cite": "https://en.wikipedia.org/wiki/Fayum_mummy_portraits",
+      "text": "Wikipedia quotes Pliny the Elder, writing in the first century, that realistic portraiture had for many generations been the highest ambition of art. The mummy portraits are among the very few panel paintings to survive from that world, which is why they are treated as rare survivors of the great painting the ancient writers praised."
+     },
+     {
+      "kind": "analysis",
+      "text": "Last week, in front of Gursky's ocean, you met Kendall Walton's claim that a photograph lets us see through it to its subject, while a painting does not. This portrait tests the claim from the other side. It feels transparent; it feels like looking at a man. Yet it may have been painted after he died, by a painter who perhaps never saw him alive. The sense of presence is made by conventions: the frontal gaze, the large eyes, the highlights. That is a strong argument that presence is a painterly achievement, not a property of the medium. Whether that makes the portrait more or less moving is for you to decide."
+     }
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fayum_mummy_portraits"
+   ],
+   "related_in_room": [
+    {
+     "title": "Mummy Mask of a Woman",
+     "why": "an idealized, mold-made face from the same Roman period"
+    }
+   ],
+   "theorists": [
+    "Kendall Walton (photographic transparency), revisited",
+    "Pliny the Elder (portraiture as art's ambition)"
+   ],
+   "themes": [
+    "presence without a living model",
+    "cleaning as choice",
+    "a dealer's art market"
+   ],
+   "journal_links": [
+    "Walton and Gursky's Oceans (visit 6)"
+   ],
+   "hedged": [
+    "Gursky",
+    "Gursky's",
+    "Kendall",
+    "Walton"
+   ]
+  },
+  "halsey-untitled": {
+   "lacma_id": 290059,
+   "title": "Lauren Halsey, Untitled",
+   "confidence": "well-sourced",
+   "lenses": [
+    "reception",
+    "curation and display"
+   ],
+   "narration": [
+    {
+     "image": "main",
+     "text": "Take in the whole wall first, from as far back as you can. Then walk along it slowly and find the faces, the lettering and the signs: the shapes that look like ancient carving and the ones that look like a South Central storefront. Notice where you cannot tell which is which."
+    },
+    {
+     "image": "main",
+     "text": "Wikipedia's article on Halsey describes a practice that keeps returning to ancient Egypt. For the Metropolitan Museum's roof garden she built an open-air pavilion inspired by Egyptian architecture, surrounded by four sphinxes and etched with names, drawings, logos and references to Black culture, which the critic Holland Cotter called a kind of space station or sanctuary. In 2024 she made an installation for the Venice Biennale. She describes her work as an attempt to summon a world suffused with an ethos of funk."
+    },
+    {
+     "image": "main",
+     "text": "That word funk is a clue. Wikipedia's article on Afrofuturism traces a tradition in Black music and art that imagines the future through the African past; the Mothership in this relief comes from that tradition's music. So the Egypt on this wall is not the Egypt of the objects around you. It is the Egypt of modern Black American imagination, a story of origins and greatness, carved into the same kind of surface that ancient Egyptians used to make their own world permanent."
+    }
+   ],
+   "look_for": [
+    "Faces of community members where gods would be.",
+    "Hand-lettered signs carved like hieroglyphs.",
+    "The sphinxes and the beam of light."
+   ],
+   "images": [
+    {
+     "id": "main",
+     "kind": "lacma",
+     "lacma_id": 290059,
+     "caption": "Lauren Halsey, Untitled, 2026, stain on polymer modified gypsum (LACMA)",
+     "paragraph": 0,
+     "short": "Lauren Halsey's relief",
+     "why": "The whole north wall."
+    }
+   ],
+   "reflection": {
+    "paragraphs": [
+     {
+      "kind": "eye",
+      "text": "Relief carving asks for decisions about depth: how far to cut back, how sharply to edge a form, how the light will catch it. Ancient Egyptian sunk relief cut figures into the surface so that strong sun drew them in shadow. Look at how deep Halsey's cuts are and how the gallery lighting plays across them. The scale changes the experience too: you read it by walking, as you would a temple wall."
+     },
+     {
+      "kind": "interpretation",
+      "cite": "https://en.wikipedia.org/wiki/Lauren_Halsey",
+      "text": "Wikipedia records Halsey's own aim, to represent her community of South Central Los Angeles and her family, and the Times critic's sense of her Met pavilion as both space station and sanctuary. Her Egypt is a resource for a living community rather than an object of archaeology."
+     },
+     {
+      "kind": "analysis",
+      "text": "The museum's choice is the real subject here. LACMA commissioned a living artist to fill an entire wall of its Egyptian gallery, which means every object in the room is now seen beside her answer. That is a bold act of curation, and it resembles El Anatsui's work in the previous room: a contemporary artist set among old things. But where Anatsui uses the materials of the present, Halsey uses the forms of the past. Ask what each choice says about who owns ancient Egypt now: the scholars who study it, the country it came from, or the communities who have made it a story of their own."
+     }
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lauren_Halsey",
+    "https://en.wikipedia.org/wiki/Afrofuturism"
+   ],
+   "related_in_room": [
+    {
+     "slug": "yellow-coffin",
+     "title": "Coffin",
+     "why": "an ancient surface crowded with images and text"
+    }
+   ],
+   "nearby": [
+    {
+     "gallery": "74",
+     "title": "El Anatsui, Fading Scroll",
+     "url": "https://collections.lacma.org/object/140524",
+     "why": "another contemporary answer set among old things"
+    }
+   ],
+   "theorists": [],
+   "themes": [
+    "who owns ancient Egypt",
+    "Afrofuturism",
+    "a living artist in an ancient gallery"
+   ],
+   "journal_links": [
+    "The museum as an institution"
+   ],
+   "hedged": [
+    "Anatsui",
+    "Anatsui's"
+   ]
+  }
+ }
+}

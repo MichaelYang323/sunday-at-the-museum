@@ -1,5 +1,51 @@
 # Run log
 
+## Galleries 74 and 43 (2026-12-18), first run with gallery openings and period texts
+
+Generated: 74 "The Power of Objects in West and Central Africa" (8 works, 19 on view) and 43 "Life and Afterlife:
+Imagery of Early Egypt" (8 works, 29 on view). Both have a spoken gallery opening and an "In their own words" text.
+Voice: Kokoro af_heart 0.92; period texts in bm_george. Fact-check: 0 unresolved flags in all 16 works; no Beyond the
+note repeats a 7-word run from its note (reflection "fact" paragraphs that echoed notes were rewritten too).
+Don't miss: 74 Gwan mother and child (c. 1279–1395), Kongo ivory scepter; 43 yellow coffin, Fayum portrait.
+
+**Period texts (all public domain)**
+- 74 opening: Mungo Park, Travels in the Interior Districts of Africa (1799), the "Mumbo Jumbo" masquerade at Kolor,
+  from the 1893 Cassell edition on Project Gutenberg. The intro names it as an outsider's, biased account.
+- 43 opening: the Harper's Song "from the tomb of King Antuf" (attributed; Budge, 1914): a song that doubts the afterlife.
+- 43 coffin: Book of the Dead ch. 125, declaration of innocence (Budge, 1920). 43 heart scarab: ch. 30B (Budge, 1920).
+- No open text found for the shabti spell (ch. 6), Ifa verses, or a Luba or Kongo voice; skipped.
+
+**Data**
+- `pipeline/lacma.py` crashed printing an object with no accession number (Halsey's 2026 relief); fixed.
+- Gallery 74 includes El Anatsui's Fading Scroll (2007), on view in this room.
+
+**No open image (shown with a LACMA link instead)**
+- 74: Fading Scroll, the Kalebwe kifwebe, the Owo horse and rider (and the Luba staff's LACMA photo; a Brooklyn
+  Museum staff from Commons is shown instead). 43: Lauren Halsey, Untitled (2026).
+
+**Sources skipped (not on the network allowlist); candidates to approve later**
+- direct.mit.edu (African Arts: Hersak on kifwebe; Mary Nooter Roberts, "The King is a Woman").
+- escholarship.org (Cooney and Arbuckle MacLeod on 21st Dynasty coffin reuse); repository.upenn.edu (review of
+  McNaughton, Secret Sculptures of Komo); journals.openedition.org (Colleyn on Bamana art); ir.library.louisville.edu
+  (Reintjes on installing Anatsui); dx.doi.org / mdpi.com (Mainieri on yellow coffins).
+  Cooney's coffin argument and Roberts's memory argument are therefore cited through quotations on Wikipedia.
+- Allowed and used: Wikipedia, Project Gutenberg, the Art Institute of Chicago (Emily Teeter on shabtis, PDF).
+
+**Unverified or thin**
+- Gwan mother and child and the Komo boli: marked "lightly sourced" (Wikipedia only; no Komo or boli article).
+- Ifa as "binary": stated only as Wikipedia's wording, framed as an analogy, not a claim about mathematics.
+
+**Listening**
+- None this run. No openly licensed recording on Commons or the Internet Archive that clearly fits a Luba, Songye,
+  Kongo or Yoruba object; nothing authentic exists for ancient Egypt. Commons has "Ise ifa.webm" (CC BY-SA, Yoruba
+  Wikimedians), a video on Ifa divination, not yet reviewed.
+
+**Audio and iOS 16 (iPhone X)**
+- `scripts/compat_check.py`: no JS/CSS newer than Safari 16.0.
+- `scripts/test_ios16.js` could not run here: Playwright's WebKit is not installed in this container. Ran the same
+  script in Chromium with the iPhone X profile and iOS 16 user agent: 30/30 pass. Every page of galleries 74 and 43
+  opened with no JavaScript errors; both openings show In their own words. Re-run in WebKit on a Mac when convenient.
+
 ## Galleries 38, 57, 58, 78 (2026-12-09), first format-3 run
 
 Generated: 38 "Oceans" (shown as "Andreas Gursky: Oceans", 2 works), 57 "Drawn to Devotion: Piety in Practice"

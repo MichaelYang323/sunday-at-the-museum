@@ -1,0 +1,56 @@
+{
+  "gallery": "74",
+  "intro": "Almost nothing in this room was made to be looked at quietly under a lamp. A mother and child carved in Mali some seven hundred years ago, an altar built up from clay and offerings, a Yoruba diviner's tray, the staffs and scepters of Congo chiefs, masks that once danced at night: each was made to do something, to hold a spirit, to settle a dispute, to prove a ruler's right to rule. Even El Anatsui's shimmering wall of bottle caps, the newest thing here, is made from things that were used.\n\nPicture the people who first met these objects. Most lived in farming villages; they hunted, traded, smelted iron and worked copper brought from far to the south. Authority sat with chiefs, but also with initiation societies whose knowledge was secret, and a mask or an altar was often the visible edge of that secret. If you were not initiated, or not a man, you might only ever hear such an object: drums and screams from the woods at dusk, a shape moving by firelight. In the nineteenth century, ivory and slave raiding and then Belgian colonial rule broke many of the Congo's chiefdoms apart, and many objects like these left for Europe in those decades. Notice, as we go, how often the label tells you who owned a thing in Brussels or Antwerp, and how rarely it can tell you who carved it.",
+  "period_text": {
+    "title": "Travels in the Interior Districts of Africa (the masquerade at Kolor)",
+    "author": "Mungo Park",
+    "date": "1795 (published 1799)",
+    "attribution": "documented",
+    "published": 1893,
+    "license": "Public domain",
+    "source_url": "https://www.gutenberg.org/cache/epub/5266/pg5266.txt",
+    "source_title": "Mungo Park, Travels in the Interior of Africa, vol. 1 (Cassell, 1893), Project Gutenberg",
+    "intro": "Our voice here is an outsider's. Mungo Park was a Scottish surgeon who travelled inland from the Gambia River for the African Society, and his book, Travels in the Interior Districts of Africa, appeared in 1799. Near a Mandinka town called Kolor he saw a costume of bark hanging in a tree. The masked figure was called Maamajomboo, and Park's spelling, Mumbo Jumbo, became the English phrase for meaningless ritual. Listen to what he sees, and to what he never asks: he calls it a bugbear for keeping women in subjection, and does not wonder what it meant to the people who danced it. Hold his account against the masks and the altar in this room.",
+    "why": "How Europe first heard about African masks: a vivid outsider's account, and a lesson in what an outsider misses.",
+    "paragraphs": [
+      {
+        "text": "On the 8th about noon I arrived at Kolor, a considerable town, near the entrance into which I observed, hanging upon a tree, a sort of masquerade habit, made of the bark of trees, which I was told, on inquiry, belonged to [Mumbo Jumbo]. This is a strange bugbear, common to all the Mandingo towns, and much employed by the pagan natives in keeping their women in subjection; …"
+      },
+      {
+        "text": "… family quarrels sometimes rise to such a height, that the authority of the husband can no longer preserve peace in his household. In such cases, the interposition of Mumbo Jumbo is called in, and is always decisive."
+      },
+      {
+        "text": "This strange minister of justice (who is supposed to be either the husband himself, or some person instructed by him), disguised in the dress that has been mentioned, and armed with the rod of public authority, announces his coming (whenever his services are required) by loud and dismal screams in the woods near the town. He begins the pantomime at the approach of night; and as soon as it is dark he enters the town, and proceeds to the bentang, at which all the inhabitants immediately assemble."
+      }
+    ],
+    "words": 194
+  },
+  "tracks": [
+    {
+      "id": "intro",
+      "label": "Gallery opening",
+      "src": "audio/74/_gallery-intro.mp3",
+      "duration": 83.4,
+      "paragraph_starts": [
+        0.0
+      ],
+      "cues": [],
+      "hash": "c675426c0234",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "text",
+      "label": "In their own words",
+      "src": "audio/74/_gallery-text.mp3",
+      "duration": 115.9,
+      "paragraph_starts": [
+        44.51,
+        70.1,
+        86.17
+      ],
+      "cues": [],
+      "hash": "6782747336f3",
+      "voice": "kokoro:af_heart"
+    }
+  ]
+}

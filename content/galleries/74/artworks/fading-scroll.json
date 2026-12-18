@@ -1,0 +1,84 @@
+{
+  "lacma_id": 140524,
+  "title": "Fading Scroll",
+  "confidence": "well-sourced",
+  "lenses": [
+    "materials and making",
+    "curation and display"
+  ],
+  "narration": [
+    {
+      "image": "main",
+      "text": "Walk up to it slowly. From across the room it is a cloth, a huge hanging of gold, red and silver, about eleven feet high and nearly forty feet long. Ten feet away it becomes a mosaic. At arm's length it becomes trash: thousands of flattened aluminum caps from liquor bottles, cut, folded and joined with copper wire. Keep moving between those three distances. The work happens in the movement."
+    },
+    {
+      "image": "main",
+      "text": "El Anatsui was born in 1944 in Anyako, in the Volta Region of Ghana, and taught for decades at the University of Nigeria, Nsukka. Wikipedia's article describes how he gathers the caps from alcohol recycling stations and sews them together into metallic sheets that look stiff but are actually flexible, so that each installation can hang differently. He has said that what matters to him is transformation: the caps, each one identifying a brand of drink, will never go back to their old job, but they bring their histories and identities with them into a new one."
+    },
+    {
+      "image": "main",
+      "text": "Those histories are not neutral. Anatsui has explained that he values the glimpse the caps give into political and social history through the names and colors of the brands printed on them. Liquor imported from abroad was part of trade on the West African coast for centuries, and the caps come from what people drink now. The obvious visual source is strip-woven cloth such as kente, and Wikipedia lists West African textiles among his themes, along with the breaking and remaking of materials as a metaphor for what colonialism and independence did to Africa."
+    },
+    {
+      "image": "main",
+      "text": "Now consider where LACMA has placed it: beside a room of ivories, staffs, masks and altars, objects that did work and were used up by use. Anatsui has said that when something has been used, there is a certain charge or energy from the people who touched it. That is close to what the room's older objects claim, by other means. Wikipedia notes that the Met displays one of his bottle-cap works opposite an ivory saltcellar made in Sierra Leone for Portuguese buyers. Museums like to put him beside the old things, as a bridge. Ask whether he is a bridge, or a commentary on the very idea of a room called The Power of Objects. LACMA owns this work jointly with the Fowler Museum at UCLA, which showed Anatsui's work in 2007, the year it was made: two museums sharing one object, the way a community once shared a mask."
+    }
+  ],
+  "look_for": [
+    "The copper wire twists that join the caps.",
+    "Any brand names still legible on the metal.",
+    "How the sheet folds and sags: no two hangings are the same."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "kind": "lacma",
+      "lacma_id": 140524,
+      "caption": "El Anatsui, Fading Scroll, 2007, aluminum liquor bottle caps and copper wire (LACMA)",
+      "paragraph": 0,
+      "short": "El Anatsui's Fading Scroll",
+      "why": "The whole hanging and its folds."
+    }
+  ],
+  "reflection": {
+    "paragraphs": [
+      {
+        "kind": "eye",
+        "text": "How do you judge a work like this? Not by the difficulty of any one join, which is simple, but by the decisions across the whole: where the colors pool and thin, how the fading of the title happens across the sheet, how the hanging was folded on this wall. Anatsui's sheets are installed differently each time, so part of what you see is a decision made for this room."
+      },
+      {
+        "kind": "interpretation",
+        "cite": "https://en.wikipedia.org/wiki/El_Anatsui",
+        "text": "The art historian Chika Okeke-Agulu, quoted on Wikipedia, writes that Anatsui's experimental rigor and inspired vision turn unassuming materials like liquor-bottle caps into magnificent constructions. That is the standard account: humble material, transformed."
+      },
+      {
+        "kind": "analysis",
+        "text": "This guide would add a turn that connects to your journal's interest in ornament and labor. The caps are humble, but the labor is not. Thousands of pieces are cut, flattened and wired by hand, and the shimmer you admire is made of that labor and of mass consumption at once. Unlike the ivories nearby, which only a chief could own, the material here is what anyone drinks. The luxury effect is real, and it is made of the cheapest things in the room. That reversal may be the work's sharpest idea. It also answers the room's question about power from a new angle: the power here belongs to the many hands that drank, discarded, collected and sewed."
+      }
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/El_Anatsui",
+    "https://en.wikipedia.org/wiki/African_art"
+  ],
+  "related_in_room": [
+    {
+      "slug": "kongo-scepter",
+      "title": "Scepter",
+      "why": "ivory regalia: the luxury material this work answers"
+    }
+  ],
+  "theorists": [
+    "Chika Okeke-Agulu (on Anatsui's transformations)"
+  ],
+  "themes": [
+    "used materials carry a charge",
+    "luxury from the cheapest things",
+    "contemporary art as bridge or commentary"
+  ],
+  "journal_links": [
+    "Art versus craft, from the side of labor"
+  ],
+  "hedged": [],
+  "slug": "fading-scroll"
+}
