@@ -1,4 +1,4 @@
-"""Merge authored v2 module files (prelude, reflection, listening, image short/why, video why)
+"""Merge authored v2 module files (prelude, period_text, reflection, listening, image short/why, video why)
 into the artwork drafts. Usage: python3 pipeline/merge_modules.py <gallery> FILE.json [FILE.json ...]
 Re-runnable: existing narration is never touched."""
 import json
@@ -16,7 +16,7 @@ for f in sys.argv[2:]:
         for u in m.get("sources_add", []):
             if u not in d["sources"]:
                 d["sources"].append(u)
-        for k in ("prelude", "reflection", "listening", "theorists", "themes", "journal_links"):
+        for k in ("prelude", "period_text", "reflection", "listening", "theorists", "themes", "journal_links"):
             if k in m:
                 d[k] = m[k]
         d["hedged"] = sorted(set(d.get("hedged", []) + m.get("hedged", [])))

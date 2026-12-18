@@ -46,10 +46,18 @@ to `logs/run.md` instead of stopping.
    or present it only as the user's own earlier observation ("on your last visit you noted…").
 3. Select highlights (aim for 8; with limited time, fewer works done fully beats more done halfway).
    Prefer objects with curatorial notes and public-domain images. Put slugs in `gallery.json` `order`.
-   **Gallery opening** (`gallery.json` `intro`, 150–250 words, on the gallery page; no audio track for it yet): what
+   **Gallery opening** (`gallery.json` `intro`, 150–250 words, on the gallery page, voiced by `voice.py` as the gallery's opening track): what
    holds the room together, and the period eye: daily life for the people who first saw these works,
    what they believed and feared, where and in what light and sound they met such objects. Sourced
    history only; typical details framed as imagined. Per-object preludes can then be shorter or skipped.
+   **In their own words** (`gallery.json` `period_text`, every new gallery): a short primary text from the
+   period, read aloud in a second voice after the opening (a papal bull, a letter, a poem, a temple hymn,
+   a traveller's account). Excerpt 30–320 words, **verbatim** from a fetched page, in the original if English
+   or a translation that is public domain (published 1930 or earlier) or CC0/CC BY/CC BY-SA. Mark
+   `attribution` honestly (`documented`, `attributed`, `legendary`) and say it in the spoken `intro`
+   (schema: `docs/schema.md`). Good free hosts: Wikisource, Project Gutenberg, Fordham's Internet
+   Medieval/Ancient/Modern History Sourcebooks, the Internet Archive; skip any that is not on the network
+   allowlist and log it. No suitable open text → skip it and log it, never paraphrase as a quotation.
    Flag 1–3 **Don't miss** works (`gallery.json` `dont_miss`: `{slug: one-line why}`): LACMA's own
    emphasis, rarity, or quality that is easy to walk past. Simplest route: write everything in
    `content/galleries/<n>/authored.json` and run `python3 pipeline/write_drafts.py <n> FILE` (see `docs/schema.md`).
@@ -67,7 +75,8 @@ to `logs/run.md` instead of stopping.
    This applies to every department of the museum, not only Spanish American art.
 5. Write `content/galleries/<n>/artworks/<slug>.json` (schema in `docs/schema.md`) and a
    `content/galleries/<n>/v2-modules.json`, then run `pipeline/merge_modules.py`. Page and audio order:
-   Step back in time → **Curators' note** (LACMA, verbatim; added automatically) → **Beyond the note** →
+   Step back in time → In their own words (optional `period_text`: the maker's or the subject's own
+   writing, or a contemporary's account, same rules as the gallery's) → **Curators' note** (LACMA, verbatim; added automatically) → **Beyond the note** →
    Reflection → See more → Listening.
    - **Beyond the note** (when LACMA has a note), 150–300 words: assumes the listener has just heard
      the note; never restates it (verify flags any 7-word run shared with the note). Spend the words on
@@ -129,7 +138,8 @@ notable notes to `journal.md`, then pushes both to the private repo. Do not comm
 - Gallery format: new galleries are format 3 (curators' note + Beyond the note). Gallery 15 is pinned
   to format 2 (`"format": 2` in its gallery.json) and keeps its v2 structure; do not convert it.
 - Audio: new galleries use Kokoro, voice `af_heart` at speed 0.92 (the user's choice, Dec 2026); model files
-  in `tools/voices/` (download per README). Gallery 15 is pinned to Piper (`"tts"` in its gallery.json):
+  in `tools/voices/` (download per README). Period texts are read in a second voice (`bm_george`, en-gb, unless
+  the gallery's `tts.reader` or the text's `voice` says otherwise). Gallery 15 is pinned to Piper (`"tts"` in its gallery.json):
   do not re-voice it. If Kokoro is missing, install it per README before the voice stage rather than
   accepting the Piper fallback.
 - The app must keep working offline: anything new under `site/` that the app needs should be

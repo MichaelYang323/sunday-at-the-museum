@@ -58,7 +58,13 @@ def build():
             o = load(os.path.join(gdir, str(m["number"]), "objects.json"))
             if o:
                 nearby.append({"number": str(m["number"]), "name": o["name"], "objects": [brief(x) for x in o["objects"]]})
-        galleries.append({"number": n, "name": cfg.get("display_name") or cfg["name"], "building": cfg.get("building", ""), "intro": cfg.get("intro"),
+        op = load(os.path.join(gdir, n, "opening.json"), {}) or {}
+        for t in op.get("tracks", []):
+            os.makedirs(os.path.dirname(os.path.join(SITE, t["src"])), exist_ok=True)
+            shutil.copy(os.path.join(ROOT, "content", t["src"]), os.path.join(SITE, t["src"]))
+        opening = {"period_text": op.get("period_text"), "tracks": op.get("tracks", [])} \
+            if (op.get("period_text") or op.get("tracks")) else None
+        galleries.append({"number": n, "name": cfg.get("display_name") or cfg["name"], "building": cfg.get("building", ""), "intro": cfg.get("intro"), "opening": opening,
                           "artworks": arts, "also": [brief(o) for o in objs if o["lacma_id"] not in guided],
                           "nearby": nearby})
     idx = {"generated": today(), "galleries": galleries}

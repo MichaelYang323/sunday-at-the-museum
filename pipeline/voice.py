@@ -25,6 +25,9 @@ from common import CONTENT, ROOT, load, log, save  # noqa: E402
 VOICE = os.environ.get("PIPER_VOICE", os.path.join(ROOT, "tools", "voices", "en_US-lessac-high.onnx"))
 KOKORO_DIR = os.environ.get("KOKORO_DIR", os.path.join(ROOT, "tools", "voices"))
 TTS = {"engine": os.environ.get("TTS_ENGINE", "kokoro"), "voice": "af_heart", "speed": 0.92, "lang": "en-us"}
+# Period texts ("In their own words") are read in a second voice so a quotation never sounds like the docent.
+# Override per gallery ("tts": {"reader": {...}}) or per text ("voice", "lang" in the period text).
+READER = {"voice": "bm_george", "lang": "en-gb"}
 _kokoro = None
 GAP = 0.8  # seconds of silence between paragraphs
 LENGTH_SCALE = os.environ.get("PIPER_LENGTH_SCALE", "1.1")  # >1 = slower, calmer docent pace
@@ -47,14 +50,16 @@ def kokoro_ready():
     return all(os.path.exists(os.path.join(KOKORO_DIR, f)) for f in ("kokoro-v1.0.onnx", "voices-v1.0.bin"))
 
 
-def synth(text, out_wav):
+def synth(text, out_wav, reader=None):
     global _kokoro
     if TTS["engine"] == "kokoro":
         import soundfile as sf
         if _kokoro is None:
             from kokoro_onnx import Kokoro
             _kokoro = Kokoro(os.path.join(KOKORO_DIR, "kokoro-v1.0.onnx"), os.path.join(KOKORO_DIR, "voices-v1.0.bin"))
-        samples, sr = _kokoro.create(text, voice=TTS["voice"], speed=float(TTS["speed"]), lang=TTS.get("lang", "en-us"))
+        v = reader or {}
+        samples, sr = _kokoro.create(text, voice=v.get("voice", TTS["voice"]), speed=float(TTS["speed"]),
+                                     lang=v.get("lang", TTS.get("lang", "en-us")))
         sf.write(out_wav, samples, sr, subtype="PCM_16")
         return
     if shutil.which("piper") and os.path.exists(VOICE):
@@ -96,7 +101,8 @@ def look_line(label):
 
 
 def render(segments, mp3):
-    """segments: list of (kind, value) where kind is 'text' (paragraph start), 'say', 'chime'.
+    """segments: list of (kind, value) where kind is 'text' (paragraph start), 'say', 'chime',
+    or 'quote' (read in the reader voice; value is (text, reader)).
     Returns (duration, paragraph_starts, cue_times)."""
     with tempfile.TemporaryDirectory() as td:
         frames, starts, cues, rate, params, t = [], [], [], None, None, 0.0
@@ -110,6 +116,9 @@ def render(segments, mp3):
                 continue
             if kind == "chime":
                 w = ensure_chime(rate or engine_rate())
+            elif kind == "quote":
+                w = os.path.join(td, f"{n}.wav")
+                synth(speakable(val[0]), w, val[1])
             else:
                 w = os.path.join(td, f"{n}.wav")
                 synth(speakable(val), w)
@@ -119,7 +128,7 @@ def render(segments, mp3):
                 data = f.readframes(f.getnframes())
             frames.append(data)
             t += len(data) / (2 * rate)
-            gap = GAP if kind == "text" else (0.25 if kind == "chime" else 0.35)
+            gap = GAP if kind in ("text", "quote") else (0.25 if kind == "chime" else 0.35)
             frames.append(b"\x00\x00" * int(rate * gap))
             t += gap
         allw = os.path.join(td, "all.wav")
@@ -137,17 +146,40 @@ def voice_name():
     return os.path.basename(VOICE) if TTS["engine"] == "piper" else f"kokoro:{TTS['voice']}"
 
 
-LABELS = {"prelude": "Step back in time", "note": "Curators’ note", "narration": "Narration",
-          "reflection": "Reflection"}
-KEY = {"note": "curator_note"}  # module id -> field in the verified record
+LABELS = {"prelude": "Step back in time", "text": "In their own words", "note": "Curators’ note",
+          "narration": "Narration", "reflection": "Reflection", "intro": "Gallery opening"}
+KEY = {"note": "curator_note", "text": "period_text"}  # module id -> field in the verified record
+MODULES = ("prelude", "text", "note", "narration", "reflection")  # page and Play-all order
 
 
 def label(mod, art):
     return "Beyond the note" if mod == "narration" and art.get("curator_note") else LABELS[mod]
 
 
+def reader_for(pt):
+    r = dict(READER)
+    if pt.get("voice"):
+        r["voice"] = pt["voice"]
+        r["lang"] = pt.get("lang") or ("en-gb" if pt["voice"][:1] == "b" else "en-us")
+    return r
+
+
+def text_segments(pt):
+    """Docent voice: 'In their own words.' + the authored intro (which names the source and says how sure the
+    attribution is); then the excerpt in the reader voice; then the translator credit."""
+    segs = [("text", "In their own words." + (" " + pt["intro"] if pt.get("intro") else ""))]
+    r = reader_for(pt)
+    for p in pt["paragraphs"]:
+        segs += [("para", None), ("quote", (p["text"], r))]
+    if pt.get("translator"):
+        segs.append(("say", f"Translated by {pt['translator']}."))
+    return segs
+
+
 def track_segments(mod, art):
     segs = []
+    if mod == "text":
+        return text_segments(art["period_text"])
     if mod == "note":
         by = art["curator_note"].get("author")
         segs.append(("text", f"{art['title']}. The curators’ note, from LACMA" + (f", by {by}." if by else ".")))
@@ -165,6 +197,45 @@ def track_segments(mod, art):
     return segs
 
 
+def seg_hash(segs):
+    voice_key = (VOICE + LENGTH_SCALE) if TTS["engine"] == "piper" else f"kokoro:{TTS['voice']}:{TTS['speed']}"
+    return hashlib.sha1((json.dumps(segs) + voice_key + "chime1").encode()).hexdigest()[:12]
+
+
+def voice_opening(gallery):
+    """Gallery page audio: the opening passage, then its period text (content/galleries/<n>/opening.json)."""
+    op_path = os.path.join(CONTENT, "galleries", str(gallery), "opening.json")
+    op = load(op_path)
+    if not op:
+        return
+    old = {t["id"]: t for t in op.get("tracks", [])}
+    tracks = []
+    for mod in ("intro", "text"):
+        if mod == "intro" and not op.get("intro"):
+            continue
+        if mod == "text" and not op.get("period_text"):
+            continue
+        if mod == "intro":
+            segs = [("para", None), ("text", op["intro"])]
+            paras = [{"text": op["intro"]}]
+        else:
+            segs = text_segments(op["period_text"])
+            paras = op["period_text"]["paragraphs"]
+        h = seg_hash(segs)
+        rel = f"audio/{gallery}/_gallery-{mod}.mp3"
+        mp3 = os.path.join(ROOT, "content", rel)
+        if old.get(mod, {}).get("hash") == h and os.path.exists(mp3):
+            tracks.append(old[mod])
+            print(f"gallery {gallery} {mod}: up to date")
+            continue
+        dur, starts, _ = render(segs, mp3)
+        tracks.append({"id": mod, "label": LABELS[mod], "src": rel, "duration": dur, "paragraph_starts": starts,
+                       "cues": [], "hash": h, "voice": voice_name()})
+        print(f"gallery {gallery} {mod}: {rel} {dur / 60:.1f} min ({len(paras)} paragraphs)")
+    op["tracks"] = tracks
+    save(op_path, op)
+
+
 def run(gallery, slug):
     vp = os.path.join(CONTENT, "galleries", str(gallery), "verified", slug + ".json")
     art = load(vp)
@@ -172,13 +243,11 @@ def run(gallery, slug):
         return
     old = {t["id"]: t for t in art.get("tracks", [])}
     tracks = []
-    for mod in ("prelude", "note", "narration", "reflection"):
+    for mod in MODULES:
         if mod != "narration" and not art.get(KEY.get(mod, mod)):
             continue
         segs = track_segments(mod, art)
-        voice_key = (VOICE + LENGTH_SCALE) if TTS["engine"] == "piper" else \
-            f"kokoro:{TTS['voice']}:{TTS['speed']}"
-        h = hashlib.sha1((json.dumps(segs) + voice_key + "chime1").encode()).hexdigest()[:12]
+        h = seg_hash(segs)
         rel = f"audio/{gallery}/{slug}.mp3" if mod == "narration" else f"audio/{gallery}/{slug}-{mod}.mp3"
         mp3 = os.path.join(ROOT, "content", rel)
         if old.get(mod, {}).get("hash") == h and os.path.exists(mp3):
@@ -205,7 +274,8 @@ if __name__ == "__main__":
     g = sys.argv[1]
     gj = load(os.path.join(CONTENT, "galleries", g, "gallery.json")) or {}
     if "TTS_ENGINE" not in os.environ:
-        TTS.update(gj.get("tts", {}))
+        TTS.update({k: v for k, v in gj.get("tts", {}).items() if k != "reader"})
+    READER.update(gj.get("tts", {}).get("reader", {}))
     if TTS["engine"] == "kokoro" and not kokoro_ready():
         log("Audio", f"Gallery {g}: Kokoro not installed (see README); fell back to Piper for this run")
         print("Kokoro not installed; falling back to Piper")
@@ -213,6 +283,12 @@ if __name__ == "__main__":
     print(f"Voice: {voice_name()}")
     vdir = os.path.join(CONTENT, "galleries", g, "verified")
     slugs = sys.argv[2:] or [f[:-5] for f in sorted(os.listdir(vdir)) if f.endswith(".json")]
+    if not sys.argv[2:]:
+        try:
+            voice_opening(g)
+        except Exception as e:
+            log("Audio failures", f"Gallery {g} opening: {e}")
+            print(f"gallery {g} opening: audio FAILED {e}")
     for s in slugs:
         try:
             run(g, s)

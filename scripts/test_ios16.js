@@ -129,6 +129,37 @@ const ok = (name, cond, extra = '') => { results.push([cond ? 'PASS' : 'FAIL', n
   await page.click('#listen'); await page.waitForTimeout(800);
   ok('artwork without prelude starts with narration', (await page.textContent('#p-title')).startsWith('Narration'));
 
+  // Period texts ("In their own words"): gallery opening and artwork, when any are built
+  const pt = await page.evaluate(async () => {
+    const idx = await (await fetch('data/index.json')).json();
+    const g = idx.galleries.find(x => x.opening && x.opening.period_text);
+    for (const x of idx.galleries) for (const a of x.artworks) {
+      const art = await (await fetch('data/artworks/' + a.slug + '.json')).json();
+      if (art.period_text) return { g: g && g.number, slug: a.slug };
+    }
+    return { g: g && g.number, slug: null };
+  });
+  if (pt.g) {
+    await page.goto(BASE + '#/g/' + pt.g); await page.waitForSelector('.tile');
+    ok('gallery opening shows In their own words', /In their own words/.test(await page.textContent('#view')));
+    const chip = await page.$('[data-gplay="text"]');
+    if (chip) {
+      await chip.click(); await page.waitForTimeout(1200);
+      ok('gallery period text plays', (await page.textContent('#p-title')).startsWith('In their own words') &&
+        await page.evaluate(() => !document.getElementById('audio').paused));
+      await page.evaluate(() => document.getElementById('audio').pause());
+    }
+  } else ok('no gallery period texts built yet (check skipped)', true);
+  if (pt.slug) {
+    await page.goto(BASE + '#/a/' + pt.slug); await page.waitForSelector('#listen');
+    const hs = await page.$$eval('main h2', hs => hs.map(h => (h.querySelector('span') || h).textContent.trim()));
+    const i = hs.indexOf('In their own words'), j = hs.findIndex(h => /^(Curators|Beyond|Narration)/.test(h));
+    ok('artwork period text comes before the note', i >= 0 && i < j, hs.slice(0, 5).join(' | '));
+    await page.click('[data-play="text"]'); await page.waitForTimeout(1000);
+    ok('artwork period text plays', (await page.textContent('#p-title')).startsWith('In their own words'));
+    await page.evaluate(() => document.getElementById('audio').pause());
+  } else ok('no artwork period texts built yet (check skipped)', true);
+
   // Offline: service worker + saved gallery
   await page.goto(BASE + '#/g/15'); await page.waitForSelector('#dl');
   const sw = await page.evaluate(async () => { const r = await navigator.serviceWorker.ready; return !!r.active; });

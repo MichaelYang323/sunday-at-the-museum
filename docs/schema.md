@@ -29,7 +29,32 @@ content/
 | display_name | string | optional; shown instead of `name` (e.g. "Andreas Gursky: Oceans" for LACMA's "Oceans") |
 | dont_miss | `{slug: why}` | optional; 1–3 works flagged ★ Don't miss on the gallery page and artwork page, with a one-line reason |
 | format | int | optional; 3 (default) or 2 (Gallery 15) |
-| tts | `{engine}` | optional; pin a gallery to a voice engine (Gallery 15: piper) |
+| tts | `{engine}` | optional; pin a gallery to a voice engine (Gallery 15: piper); `reader: {voice, lang}` sets the second voice for period texts (default Kokoro `bm_george`, `en-gb`) |
+| period_text | PeriodText | the gallery opening's "In their own words" (see below); every new gallery should have one |
+
+### PeriodText ("In their own words")
+
+A short primary text from the period, read aloud in a second voice after a spoken docent intro.
+Used by `gallery.json` (gallery opening) and by an artwork draft (optional). Checked by `pipeline/period_texts.py`
+(also run inside `verify.py`); anything that fails is dropped and logged under "Period texts dropped".
+
+| field | notes |
+|---|---|
+| title, author, date | the text and who wrote it when, e.g. `"Letter to Josephine"`, `"Napoleon Bonaparte"`, `"1796"` |
+| attribution | `documented` \| `attributed` \| `legendary`; anything but documented must be said in `intro` (e.g. "attributed to", "the legend as told by") and shows a badge |
+| paragraphs | string[]; the excerpt, **verbatim** from `source_url` (30–320 words). `…` and `[editorial brackets]` split passages; each passage must appear in the fetched source |
+| intro | spoken by the docent before the reading (after "In their own words."): what this is, who wrote it, how sure the attribution is, why it belongs here. Its names and years must be in the source or `context_sources` |
+| why | optional one line shown under the heading |
+| translator, published | translator (if any) and the year this wording was published (needed for public domain: 96+ years ago, i.e. 1930 or earlier in 2026) |
+| license, license_url | `Public domain`, or `CC0` / `CC BY` / `CC BY-SA` with a URL. NC/ND or unknown → dropped |
+| source_url, source_title | the fetched page that carries this wording (cache/pages) |
+| context_sources | optional URLs (fetched) that support the intro, gallery opening only; an artwork uses its own `sources` |
+| voice, lang | optional reader voice for this text (Kokoro voice id, e.g. `bf_emma`) |
+| hedged | optional tokens the intro deliberately hedges |
+
+Verified copies: artworks keep it as `period_text` (with `words`) and get a track `text`;
+the gallery opening is written to `content/galleries/<n>/opening.json` (`{intro, period_text, tracks}`; tracks
+`intro` and `text`, audio `audio/<n>/_gallery-intro.mp3` and `_gallery-text.mp3`).
 
 ## objects.json (from LACMA, one per gallery)
 
@@ -58,6 +83,7 @@ content/
 | look_for | string[] | things to look for up close |
 | images | Image[] | 3–6 supporting images (see below) |
 | videos | `{title, url, provider, duration?, why}`[] | 0–3 links (YouTube/Vimeo/other); checked, never downloaded; `why` = one-sentence relevance (See more) |
+| period_text | PeriodText | optional "In their own words": a primary text by the maker or subject, or a contemporary's account |
 | prelude | `{text, image?}`[] | optional "Step back in time", 130–240 words, second person; imagined details framed as such |
 | reflection | `{kind, text, image?}`[] | 280–600 words; `kind` ∈ `eye` (Connoisseur's eye), `fact`, `interpretation`, `analysis` |
 | listening | `{file, archive?, title, why, start?, max_seconds?, channels?, bitrate?}` | optional; openly licensed audio, transcoded to MP3 (iOS 16 has no Ogg). Commons: `file` = `File:...`. Internet Archive: `archive` = item identifier, `file` = file name in the item; license read from the item's `licenseurl` (PD, CC0, CC BY, CC BY-SA only). Musopen recordings via their Commons or Archive copies |
@@ -82,7 +108,7 @@ spoken as "If you look at your screen, you'll see <short>" and shown as **Look: 
 caption up to the first comma) and `why` (one sentence for See more).
 
 Authored module files `content/galleries/<n>/v2-modules*.json` are merged with
-`pipeline/merge_modules.py`: `{slug: {sources_add[], prelude[], reflection[], listening{}, theorists[],
+`pipeline/merge_modules.py`: `{slug: {sources_add[], prelude[], period_text{}, reflection[], listening{}, theorists[],
 themes[], journal_links[], hedged[], images: {id: [short, why]}, videos: {url: why}}}`.
 
 ## verified/<slug>.json (what the app reads)
@@ -104,7 +130,7 @@ Draft fields, plus:
 | curator_note | format 3 only: `{paragraphs: [{text}], author, year, further_reading, words, source: "LACMA curatorial note", url}`, LACMA's note verbatim (author line, year and Further reading split off and shown separately); null if LACMA has none |
 | format | 2 (Gallery 15: narration only) or 3 (curators' note + Beyond the note); from `gallery.json` `format`, default 3 |
 | reflection.paragraphs[i].cite | format 3: URL of the fetched source behind an `interpretation` paragraph |
-| tracks | `[{id: prelude\|note\|narration\|reflection, label, src, duration, paragraph_starts[], cues: [{t, para, image, label}], hash, voice}]` (voice.py); the app appends listening as a last track |
+| tracks | `[{id: prelude\|text\|note\|narration\|reflection, label, src, duration, paragraph_starts[], cues: [{t, para, image, label}], hash, voice}]` (voice.py); the app appends listening as a last track |
 
 ## Journal files (`journal/`)
 
@@ -118,11 +144,11 @@ Draft fields, plus:
 
 ## site/data/index.json (built)
 
-`{generated, galleries: [{number, name, building, intro, artworks: [{slug, title, maker, date, thumb, confidence, lacma_id}], also: [{title, maker, date, accession, url}], nearby: [{number, name, objects: [...]}]}]}`
+`{generated, galleries: [{number, name, building, intro, opening: {period_text, tracks}|null, artworks: [{slug, title, maker, date, thumb, confidence, lacma_id}], also: [{title, maker, date, accession, url}], nearby: [{number, name, objects: [...]}]}]}`
 
 ## authored.json (optional shortcut)
 
-`content/galleries/<n>/authored.json`: `{gallery: {display_name?, intro?, dont_miss?}, artworks: {slug: draft}}`.
+`content/galleries/<n>/authored.json`: `{gallery: {display_name?, intro?, dont_miss?, period_text?}, artworks: {slug: draft}}`.
 `python3 pipeline/write_drafts.py <n> content/galleries/<n>/authored.json` writes each `artworks/<slug>.json`
 and sets `gallery.json` `order` (in file order), `published`, `display_name`, `intro` and `dont_miss`.
 In a draft, `prelude` is `{paragraphs: [{text, image?}]}`.

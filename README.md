@@ -42,6 +42,10 @@ mkdir -p tools/voices && cd tools/voices && for f in en_US-lessac-high.onnx en_U
 `ffmpeg` must be installed. If Kokoro is missing, `voice.py` falls back to Piper and logs it; on a Mac
 without Piper it falls back to `say`. To change the voice for one gallery, add e.g.
 `"tts": {"engine": "kokoro", "voice": "af_heart", "speed": 0.92}` to its `gallery.json`.
+Period texts ("In their own words") use a second Kokoro voice, `bm_george` (British English; needs no extra
+download). Change it per gallery with `"tts": {"reader": {"voice": "bf_emma", "lang": "en-gb"}}` or per text
+with `"voice"`. To add or fix period texts without re-verifying a whole gallery:
+`python3 pipeline/period_texts.py <n> && python3 pipeline/voice.py <n> && python3 pipeline/build.py`.
 
 ## The journal (long-term memory) and the two-repo setup
 

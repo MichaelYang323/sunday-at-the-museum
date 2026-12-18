@@ -110,3 +110,6 @@ h2 { font-family: var(--sans); font-size: 13px; letter-spacing: .14em; text-tran
 .tile .star { color: var(--accent, #d9a35f); }
 .noimg { font-style: italic; opacity: .8; }
 #rurl, #rkey { margin-bottom: 10px; }
+.ptsrc { font-family: var(--sans); font-size: 15px; margin: 0 0 6px; }
+.transcript[data-track="text"] p { font-style: italic; }
+.transcript[data-track="text"] p.on { font-style: italic; }
