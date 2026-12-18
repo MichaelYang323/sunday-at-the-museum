@@ -99,9 +99,12 @@ to `logs/run.md` instead of stopping.
      over synthesizing one. At most one framework; connect to the user's earlier visits where it fits;
      challenge assumptions where warranted; no excessive praise or automatic reverence.
    - **Lenses**: pick, per object, the lens it rewards most and vary them across the gallery (form;
-     iconography; materials and making; function and ritual; patronage and markets; social history;
-     religion; gender; cross-cultural exchange; reception and the museum's framing; perception;
-     philosophy of art). The journal's threads (art vs. craft, who decides how art exists) stay welcome
+     iconography; materials and making; condition and conservation; provenance; curation and display;
+     function and ritual; patronage and markets; social history; religion; gender; cross-cultural
+     exchange; reception; perception; philosophy of art). Record them in the draft's `lenses` (1–2 per
+     object). `journal.py context` lists lenses unused in the last three galleries: favour those where an
+     object rewards them, so the guide does not narrow into its own habits (journal section 2, "A seminar,
+     not a feedback loop"). The journal's threads (art vs. craft, who decides how art exists) stay welcome
      where an object calls for them but should not be the default ending. No quotas. Lean slightly more
      on theory at the same length: most objects should test one named scholar's specific argument,
      sourced from the scholar or solid secondary literature rather than only an encyclopedia.

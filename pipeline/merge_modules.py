@@ -16,7 +16,7 @@ for f in sys.argv[2:]:
         for u in m.get("sources_add", []):
             if u not in d["sources"]:
                 d["sources"].append(u)
-        for k in ("prelude", "period_text", "reflection", "listening", "theorists", "themes", "journal_links"):
+        for k in ("prelude", "period_text", "reflection", "listening", "theorists", "themes", "lenses", "journal_links"):
             if k in m:
                 d[k] = m[k]
         d["hedged"] = sorted(set(d.get("hedged", []) + m.get("hedged", [])))

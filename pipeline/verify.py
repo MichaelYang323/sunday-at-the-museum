@@ -505,7 +505,7 @@ def verify(gallery, slug):
         "reflection": module("reflection", *((200, 330) if fmt >= 3 else (280, 600))), "listening": listening,
         "curator_note": note, "format": fmt,
         "period_text": period_texts.check(draft.get("period_text"), slug, draft["sources"]),
-        "journal_links": draft.get("journal_links", []), "theorists": draft.get("theorists", []),
+        "journal_links": draft.get("journal_links", []), "theorists": draft.get("theorists", []), "lenses": draft.get("lenses", []),
         "themes": draft.get("themes", []),
         "fact_check_flags": [f"{lab}:{t}" for lab, t in miss], "words": words,
     }

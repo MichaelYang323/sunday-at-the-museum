@@ -248,6 +248,8 @@ def cmd_log_generated(path):
     lines.append("- Works: " + "; ".join(e["works"]))
     lines.append("- Themes: " + "; ".join(e.get("themes", [])))
     lines.append("- Theorists and frameworks: " + "; ".join(e.get("theorists", [])))
+    if e.get("lenses"):
+        lines.append("- Lenses: " + "; ".join(f"{w}: {', '.join(ls)}" for w, ls in e["lenses"].items()))
     if e.get("moves"):
         lines.append("- Moves used: " + "; ".join(e["moves"]))
     if e.get("notes"):
@@ -257,6 +259,25 @@ def cmd_log_generated(path):
                                                   "Read before writing: return to a theorist when it builds continuity; vary habitual moves.\n")
     open(GENLOG, "a", encoding="utf-8").write("\n".join(lines) + "\n")
     print("generated-log.md updated")
+
+
+LENSES = ["form", "iconography", "materials and making", "condition and conservation", "provenance",
+          "curation and display", "function and ritual", "patronage and markets", "social history", "religion",
+          "gender and identity", "cross-cultural exchange", "reception", "perception", "philosophy of art"]
+
+
+def lens_tally(last=3):
+    """How often each standard lens was used in the last few generated galleries (anti-narrowing check)."""
+    entries = re.split(r"\n## Generated: ", read(GENLOG))[1:][-last:]
+    count = {l: 0 for l in LENSES}
+    for e in entries:
+        m = re.search(r"- Lenses: (.*)", e)
+        for part in (m.group(1).split(";") if m else []):
+            for l in part.split(":", 1)[-1].split(","):
+                l = l.strip().lower()
+                if l:
+                    count[l] = count.get(l, 0) + 1
+    return count, len(entries)
 
 
 def theorists():
@@ -288,6 +309,11 @@ def cmd_context():
         print("(no history imported yet)")
     used = theorists()
     print("\nTheorists already used (return to one when it builds continuity):", ", ".join(used) or "none")
+    count, n = lens_tally()
+    if n:
+        print(f"\nLenses used in the last {n} generated galleries:",
+              ", ".join(f"{k} {v}" for k, v in sorted(count.items(), key=lambda x: -x[1]) if v) or "none logged")
+        print("Unused lately, favour where an object rewards them:", ", ".join(k for k in LENSES if not count.get(k)))
 
 
 def app_history():
