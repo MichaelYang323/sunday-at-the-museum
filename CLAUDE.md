@@ -103,8 +103,8 @@ to `logs/run.md` instead of stopping.
      function and ritual; patronage and markets; social history; religion; gender; cross-cultural
      exchange; reception; perception; philosophy of art). Record them in the draft's `lenses` (1–2 per
      object). `journal.py context` lists lenses unused in the last three galleries: favour those where an
-     object rewards them, so the guide does not narrow into its own habits (journal section 2, "A seminar,
-     not a feedback loop"). The journal's threads (art vs. craft, who decides how art exists) stay welcome
+     object rewards them, so the guide does not narrow into its own habits (journal section 2, "The patient
+     uncle" and "Backstage"). The journal's threads (art vs. craft, who decides how art exists) stay welcome
      where an object calls for them but should not be the default ending. No quotas. Lean slightly more
      on theory at the same length: most objects should test one named scholar's specific argument,
      sourced from the scholar or solid secondary literature rather than only an encyclopedia.
