@@ -65,7 +65,7 @@ def stage_log(n, name):
     import json
     import tempfile
     cfg = load(os.path.join(CONTENT, "galleries", n, "gallery.json"))
-    works, themes, theorists = [], [], []
+    works, themes, theorists, lenses = [], [], [], {}
     for slug in cfg.get("order", []):
         v = load(os.path.join(CONTENT, "galleries", n, "verified", slug + ".json"))
         if not v:
@@ -73,7 +73,9 @@ def stage_log(n, name):
         works.append(v["title"])
         themes += [t for t in v.get("themes", []) if t not in themes]
         theorists += [t for t in v.get("theorists", []) if t not in theorists]
-    e = {"gallery": n, "name": name, "works": works, "themes": themes, "theorists": theorists}
+        if v.get("lenses"):
+            lenses[v["title"]] = v["lenses"]
+    e = {"gallery": n, "name": name, "works": works, "themes": themes, "theorists": theorists, "lenses": lenses}
     with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as f:
         json.dump(e, f)
     run([sys.executable, "pipeline/journal.py", "log-generated", f.name])

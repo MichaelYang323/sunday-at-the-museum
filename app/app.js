@@ -44,7 +44,7 @@
     const g = d.galleries.find(x => x.number === n);
     if (!g) return notFound();
     view.innerHTML = `<p class="kicker">Gallery ${esc(g.number)} · ${esc(g.building)}</p><h1>${esc(g.name)}</h1>
-      ${g.intro ? `<p>${esc(g.intro)}</p>` : ''}
+      ${openingHtml(g)}
       <div class="actions"><button class="btn" id="dl">Save gallery for offline</button></div><p class="note" id="dlnote"></p>
       <div class="grid">${g.artworks.map(tile).join('')}</div>
       ${g.also.length ? `<h2>Also on view in this gallery</h2><ul class="also">${g.also.map(o =>
@@ -52,12 +52,54 @@
       ${g.nearby?.length ? `<h2>Nearby galleries</h2><ul class="also">${g.nearby.map(x =>
         `<li><strong>Gallery ${esc(x.number)}, ${esc(x.name)}</strong> (${x.objects.length} objects on view): ${x.objects.slice(0, 6).map(o => `<a href="${esc(o.url)}" rel="noopener">${esc(o.title)}</a>`).join('; ')}${x.objects.length > 6 ? '…' : ''}</li>`).join('')}</ul>` : ''}`;
     $('#dl').onclick = () => saveOffline(g);
+    wireOpening(g);
+  }
+
+  // ---- Gallery opening: the framing passage and a period text ("In their own words"), each playable ----
+  const galleryArt = g => ({ title: g.name, gallery: g.number, images: [], lacma: { artist: '' },
+    tracks: (g.opening && g.opening.tracks) || [], period_text: g.opening && g.opening.period_text, intro: g.intro });
+  const ATTR = { attributed: 'Attributed', legendary: 'Legend, not a historical record' };
+  function ptHead(pt) {
+    return `<p class="ptsrc"><strong>${esc(pt.title)}</strong>${pt.author ? ', ' + esc(pt.author) : ''}${pt.date ? ', ' + esc(pt.date) : ''}${ATTR[pt.attribution] ? ` <span class="badge">${esc(ATTR[pt.attribution])}</span>` : ''}</p>
+      ${pt.why ? `<p class="note">${esc(pt.why)}</p>` : ''}`;
+  }
+  function ptFoot(pt) {
+    return `<p class="lic">${pt.translator ? 'Translated by ' + esc(pt.translator) + (pt.published ? ' (' + esc(pt.published) + ')' : '') + '. ' : (pt.published ? 'Published ' + esc(pt.published) + '. ' : '')}<a href="${esc(pt.source_url)}" rel="noopener">${esc(pt.source_title || 'Source')}</a> · ${pt.license_url ? `<a href="${esc(pt.license_url)}" rel="noopener">${esc(pt.license)}</a>` : esc(pt.license)}</p>`;
+  }
+  function openingHtml(g) {
+    const art = galleryArt(g), tr = id => art.tracks.find(t => t.id === id);
+    const chip = (id, label) => tr(id) ? `<button class="chip" data-gplay="${id}" aria-label="Play ${label}">▶ ${fmt(tr(id).duration)}</button>` : '';
+    const pt = art.period_text;
+    return `${g.intro ? `${tr('intro') ? `<h2 class="modhead"><span>Gallery opening</span>${chip('intro', 'gallery opening')}</h2>` : ''}<div class="transcript" data-track="intro"><p class="para" data-i="0">${esc(g.intro)}</p></div>` : ''}
+      ${pt ? `<h2 class="modhead"><span>In their own words</span>${chip('text', 'In their own words')}</h2>${ptHead(pt)}${transcript(art, 'text')}${ptFoot(pt)}` : ''}`;
+  }
+  function wireOpening(g) {
+    const art = galleryArt(g), slug = 'gallery-' + g.number;
+    if (!art.tracks.length) return;
+    const play = (id, at) => { const k = art.tracks.findIndex(t => t.id === id); if (k >= 0) playTrack(art, slug, k, at || 0, false); };
+    view.querySelectorAll('[data-gplay]').forEach(b => b.onclick = () => play(b.dataset.gplay));
+    view.querySelectorAll('.transcript').forEach(box => box.querySelectorAll('[data-i]').forEach(p => p.onclick = () => {
+      const t = art.tracks.find(x => x.id === box.dataset.track);
+      if (t) play(t.id, ((t.paragraph_starts || [])[+p.dataset.i] || 0) + 0.01);
+    }));
+    let last = '';
+    view._onTime = () => {
+      if (player.slug !== slug) return;
+      const tr = player.tracks[player.idx];
+      if (!tr || !(tr.paragraph_starts || []).length) return;
+      let i = 0; tr.paragraph_starts.forEach((s, j) => { if (audio.currentTime >= s) i = j; });
+      if (last === tr.id + ':' + i) return; last = tr.id + ':' + i;
+      view.querySelectorAll('.transcript .para').forEach(p => p.classList.remove('on'));
+      const el = view.querySelector(`.transcript[data-track="${tr.id}"] [data-i="${i}"]`);
+      if (el) el.classList.add('on');
+    };
+    if (player.slug === slug) view._onTime();
   }
 
   async function saveOffline(g) {
     const note = $('#dlnote');
     if (!('caches' in window)) { note.textContent = 'Offline saving is not available in this browser view.'; return; }
-    const urls = [];
+    const urls = ((g.opening && g.opening.tracks) || []).map(t => t.src);
     for (const a of g.artworks) {
       const art = await getJSON(`data/artworks/${a.slug}.json`);
       urls.push(`data/artworks/${a.slug}.json`, ...tracksOf(art).map(t => t.src), ...art.images.map(i => i.src), ...art.images.map(i => i.thumb));
@@ -117,15 +159,16 @@
     if (document.visibilityState === 'hidden' && store.get('syncDirty', false)) { clearTimeout(syncTmr); syncNow({ keepalive: true }); }
   });
 
-  // Track list for an artwork: Prelude → Narration → Reflection → Listening (v1 data: narration only)
+  // Track list for an artwork: Prelude → In their own words → Curators' note → Narration → Reflection → Listening
+  // (v1 data: narration only)
   function tracksOf(art) {
     const t = (art.tracks && art.tracks.length) ? art.tracks.slice() :
       (art.audio ? [Object.assign({ id: 'narration', label: 'Narration', cues: [] }, art.audio)] : []);
     if (art.listening) t.push({ id: 'listening', label: 'Listening', src: art.listening.src, duration: art.listening.duration, paragraph_starts: [], cues: [] });
     return t;
   }
-  const FIELD = { note: 'curator_note' };
-  const parasOf = (art, id) => id === 'narration' ? art.narration : ((art[FIELD[id] || id] && art[FIELD[id] || id].paragraphs) || []);
+  const FIELD = { note: 'curator_note', text: 'period_text', intro: 'intro' };
+  const parasOf = (art, id) => id === 'narration' ? art.narration : id === 'intro' ? [{ text: art.intro || '' }] : ((art[FIELD[id] || id] && art[FIELD[id] || id].paragraphs) || []);
 
   function transcript(art, id) {
     return `<div class="transcript" data-track="${id}">${parasOf(art, id).map((p, i) =>
@@ -170,6 +213,7 @@
       </div>
       ${tracks.length > 1 ? `<nav class="modnav">${tracks.map(t => `<a href="#m-${t.id}" data-jump="${t.id}">${esc(t.label)}</a>`).join(' · ')}${art.images.length ? ' · <a href="#m-more" data-jump="more">See more</a>' : ''}</nav>` : ''}
       ${art.prelude ? head('prelude', 'Step back in time', 'An imaginative reconstruction of the object’s original world, built from the sources below. The details are typical of the time, not a record of any one person.') + transcript(art, 'prelude') : ''}
+      ${art.period_text ? head('text', 'In their own words', 'A text from the period, read in a second voice.') + ptHead(art.period_text) + transcript(art, 'text') + ptFoot(art.period_text) : ''}
       ${art.curator_note ? head('note', 'Curators’ note', `Written by LACMA’s curators, unchanged. <a href="${esc(art.curator_note.url || L.collection_url || '')}" rel="noopener">View on LACMA</a>`) + transcript(art, 'note') + noteMeta(art.curator_note) : ''}
       ${art.curator_note ? head('narration', 'Beyond the note', 'What other sources add, and where to look.') : head('narration', 'Narration')}${transcript(art, 'narration')}
       ${art.reflection ? head('reflection', 'Reflection', 'Labels mark what is documented, what scholars argue, and what is this guide’s own analysis.') + transcript(art, 'reflection') : ''}

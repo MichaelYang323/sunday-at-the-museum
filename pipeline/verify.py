@@ -13,6 +13,8 @@ Checks:
    AIC is_public_domain); unclear or non-open license -> dropped
  * every video is checked (YouTube oEmbed / Vimeo oEmbed); failures dropped
  * every cited source must have been fetched (status 200) in this run's cache
+ * period text ("In their own words"): see period_texts.py (verbatim in a fetched source, open licence,
+   honest attribution)
  * fact check: every year, and every capitalised name, in the narration must
    appear in the text of at least one cited source (or the LACMA record).
    Unsupported items are listed in the report and fail the build unless the
@@ -29,6 +31,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from common import CONTENT, ROOT, cached_text, fetch, load, log, save, today, was_fetched  # noqa: E402
 from sources import commons_info, license_ok  # noqa: E402
 import lacma  # noqa: E402
+import period_texts  # noqa: E402
 
 MEDIA_DIR = os.path.join(ROOT, "content", "media")
 LACMA_OBJ = "https://collections.lacma.org/object/{}"
@@ -501,7 +504,8 @@ def verify(gallery, slug):
         "prelude": module("prelude", 130, 240),
         "reflection": module("reflection", *((200, 330) if fmt >= 3 else (280, 600))), "listening": listening,
         "curator_note": note, "format": fmt,
-        "journal_links": draft.get("journal_links", []), "theorists": draft.get("theorists", []),
+        "period_text": period_texts.check(draft.get("period_text"), slug, draft["sources"]),
+        "journal_links": draft.get("journal_links", []), "theorists": draft.get("theorists", []), "lenses": draft.get("lenses", []),
         "themes": draft.get("themes", []),
         "fact_check_flags": [f"{lab}:{t}" for lab, t in miss], "words": words,
     }
@@ -509,7 +513,9 @@ def verify(gallery, slug):
         log("Artworks with fewer than 3 supporting images", f"{slug}: {len(images)} images survived verification")
     prev = load(os.path.join(gdir, "verified", slug + ".json"), {})
     if prev.get("audio"):
-        out["audio"] = prev["audio"]  # voice.py re-checks its text hash and regenerates if needed
+        out["audio"] = prev["audio"]
+    if prev.get("tracks"):
+        out["tracks"] = prev["tracks"]  # voice.py reuses a track only if its text hash still matches  # voice.py re-checks its text hash and regenerates if needed
     save(os.path.join(gdir, "verified", slug + ".json"), out)
     os.makedirs(os.path.join(gdir, "reports"), exist_ok=True)
     open(os.path.join(gdir, "reports", slug + ".md"), "w").write("\n".join(report) + "\n")
@@ -531,3 +537,5 @@ if __name__ == "__main__":
                              if f.endswith(".json")]
     for s in slugs:
         verify(g, s)
+    if len(sys.argv) == 2:
+        period_texts.gallery_opening(g)

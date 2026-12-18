@@ -2,7 +2,7 @@
 
 Usage: python3 pipeline/write_drafts.py <gallery> FILE.json
 
-FILE.json: {"gallery": {"display_name"?, "intro"?, "dont_miss"?: {slug: why}},
+FILE.json: {"gallery": {"display_name"?, "intro"?, "dont_miss"?: {slug: why}, "period_text"?: {...}},
             "artworks": {slug: draft}}   (draft fields as in docs/schema.md)
 Order follows the file. Existing drafts for the same slugs are replaced.
 """
@@ -22,6 +22,8 @@ if meta.get("display_name"):
     cfg["display_name"] = meta["display_name"]
 if meta.get("intro"):
     cfg["intro"] = meta["intro"]
+if meta.get("period_text"):
+    cfg["period_text"] = meta["period_text"]
 if "dont_miss" in meta:
     cfg["dont_miss"] = meta["dont_miss"]
 cfg["order"] = list(data["artworks"])
