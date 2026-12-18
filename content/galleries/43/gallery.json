@@ -1,0 +1,44 @@
+{
+  "number": "43",
+  "name": "Life and Afterlife: Imagery of Early Egypt",
+  "building": "David Geffen Galleries",
+  "published": true,
+  "intro": "Almost everything in this room came out of a grave. That is the first thing to know about it, and the first thing to question. Egypt's dead were buried in the dry desert at the edge of the valley, with their equipment for eternity, and the dry sand kept it. So our picture of ancient Egypt is largely a picture of how Egyptians prepared for death, and we should not mistake it for a picture of how they lived.\n\nStill, the living are everywhere here if you look. Picture a farming people strung along the Nile, whose year turned on the river's flood, who ate bread ground by hand every day and drew their gods from what they saw around them: circling hawks, gentle cows, ibis standing in the irrigated fields. Imagine a funeral: priests chanting, incense, the coffin carried to the tomb, a statue or a mummy touched with tools so that it could breathe and eat again. The objects here span nearly four thousand years, from a flint knife made before the pharaohs to masks of the Roman period, so the latest of them is closer to us than to the first.\n\nOne work here is new. Lauren Halsey's relief on the north wall was made for this gallery, and it asks what ancient Egypt means to a neighborhood in South Central Los Angeles today. Keep it in the corner of your eye as you go.",
+  "order": [
+    "grinding-woman",
+    "bes-figurine",
+    "opening-of-mouth",
+    "yellow-coffin",
+    "heart-scarab",
+    "hekaemsaef-shabti",
+    "fayum-portrait",
+    "halsey-untitled"
+  ],
+  "nearby": [],
+  "display_name": "Life and Afterlife: Imagery of Early Egypt",
+  "period_text": {
+    "title": "The Song of the Harper (from the tomb of King Antuf)",
+    "author": "Unknown Egyptian poet; attributed to the tomb of King Antuf",
+    "date": "Middle Kingdom poem, copied in the New Kingdom",
+    "attribution": "attributed",
+    "translator": "E. A. Wallis Budge",
+    "published": 1914,
+    "license": "Public domain",
+    "source_url": "https://www.gutenberg.org/cache/epub/15932/pg15932.txt",
+    "source_title": "E. A. Wallis Budge, The Literature of the Ancient Egyptians (1914), Project Gutenberg",
+    "context_sources": [
+      "https://en.wikipedia.org/wiki/Harper%27s_Songs"
+    ],
+    "why": "Not every Egyptian was sure: a song that doubts everything this room was built to secure.",
+    "intro": "Not every Egyptian was certain. This song survives in a papyrus called Harris 500, which says it was written in the tomb of a King Antuf, in front of a harper; several kings of that name ruled in the eleventh and seventeenth dynasties. Scholars accept it as a copy of a genuine Middle Kingdom poem, but the link to a particular king is an attribution, not a record. The translation is by E. A. Wallis Budge, published in 1914. Listen for how it treats the tombs and the rituals you will see in this room.",
+    "paragraphs": [
+      "O good prince, it is a decree, And what hath been ordained thereby is well, That the bodies of men shall pass away and disappear, Whilst others remain. … Consider what hath become of their tombs! Their walls have been thrown down; Their places are no more; They are just as if they had never existed.",
+      "Not one [of them] cometh from where they are. Who can describe to us their form (or, condition), Who can describe to us their surroundings, Who can give comfort to our hearts, And can act as our guide To the place whereunto they have departed?",
+      "Give comfort to thy heart, And let thy heart forget these things; What is best for thee to do is To follow thy heart's desire as long as thou livest. Anoint thy head with scented unguents. … Behold, a man is not permitted To carry his possessions away with him. Behold, there never was any one who, having departed, Was able to come back again."
+    ]
+  },
+  "dont_miss": {
+    "yellow-coffin": "A complete 21st Dynasty set, painted in minute detail, with a judgment scene you can read like a comic strip.",
+    "fayum-portrait": "A real person's face, painted for his mummy in Roman Egypt, looking straight back at you."
+  }
+}

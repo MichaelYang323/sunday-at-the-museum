@@ -1,0 +1,161 @@
+{
+  "slug": "gwan-mother-child",
+  "gallery": "74",
+  "title": "Mother and Child Figure for the Gwan Association",
+  "lacma": {
+    "lacma_id": 183360,
+    "collection_url": "https://collections.lacma.org/object/183360",
+    "artist": "Unknown",
+    "artist_bio": null,
+    "title": "Mother and Child Figure for the Gwan Association",
+    "place_made": "Republic of Mali, Bougouni or Dioila Region",
+    "date": "circa 1279-1395",
+    "medium": "Wood",
+    "dimensions": "38 × 11 1/2 × 12 in. (96.52 × 29.21 × 30.48 cm)\r\nMount: 39 × 12 × 12 in. (99.06 × 30.48 × 30.48 cm)",
+    "credit_line": "Gift of the 2013 Collectors Committee, with additional funds provided by Kelvin Davis and Bobby Kotick",
+    "accession_number": "M.2014.19",
+    "classification": "Sculpture",
+    "on_view_building": "David Geffen Galleries",
+    "on_view_gallery": "The Power of Objects in West and Central Africa",
+    "location_verified": "2026-12-18"
+  },
+  "confidence": "lightly sourced",
+  "narration": [
+    {
+      "text": "Before anything else, walk all the way around her. Notice how she sits: upright, frontal, the child held against her body, her head carried high on a long neck. Then look at the surface of the wood. It is worn, split and softened in places, and that is the first thing worth knowing about this figure. LACMA dates it to about 1279 to 1395. Wood rarely survives that long anywhere in the tropics, so a carving of this age is a rarity in itself; most of the African wood sculpture in museums is from the nineteenth and twentieth centuries.",
+      "image": "main"
+    },
+    {
+      "text": "She comes from southern Mali, from the Bougouni or Dioila region, and she was made for the Gwan association of the Bamana people. Wikipedia's article on the Bamana describes how such figures were meant to be seen: not alone, as you see her now, but in a group, arranged for an annual public ceremony. At the center of the group sat two focal sculptures, usually a seated man holding a lance and a medicine horn, and a seated mother with a child. Around them stood smaller supporting figures: women carrying vessels on their heads, men on horseback, pregnant women, men with whistles or gongs. Their relative sizes, postures and gestures showed the relationships between people in Bamana society, a kind of social diagram in wood.",
+      "image": "main"
+    },
+    {
+      "text": "So the first thing a museum does to her is subtract her companions. On a plinth by herself, she reads as a single icon of motherhood, and Western eyes trained on images of the Virgin will reach for that comparison at once. Resist it for a moment. In the group she was one role among several, set beside a man with a weapon and the tools of medicine, and surrounded by the people of a community in miniature. Her meaning came partly from where she sat in that arrangement.",
+      "image": "main"
+    },
+    {
+      "text": "Now look again at the form, because this is where her power is. The body is built from a few strong, simplified volumes: the cylinder of the neck, the breasts, the long forearms, the child as a compact block. Nothing is fussy. The carver has chosen which parts to make large, and the choices are about importance, not anatomy. This is what the room's title means by the power of objects: she was made to hold a place, to be seen once a year by a whole community, and to say something about who mattered and why.",
+      "image": "main"
+    }
+  ],
+  "look_for": [
+    "The worn, split surface: seven centuries of age.",
+    "The long neck and upright head.",
+    "How the child is held: a block against her body, not a cradled baby."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "src": "media/74/gwan-mother-child/1.jpg",
+      "thumb": "media/74/gwan-mother-child/1-thumb.jpg",
+      "caption": "Mother and Child Figure for the Gwan Association, Bamana, Mali, c. 1279–1395 (LACMA)",
+      "short": "the Gwan mother and child",
+      "why": "The whole figure, to study the simplified volumes and the weathered wood.",
+      "paragraph": 0,
+      "remote_url": "https://collections-images.lacma.org/images/183360/183360-1-desktop.jpg",
+      "source_url": "https://collections.lacma.org/object/183360",
+      "license": "Public domain (LACMA open access)",
+      "license_url": null,
+      "attribution": "Museum Associates/LACMA, www.lacma.org"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bamana_people",
+      "title": "Bambara people - Wikipedia",
+      "fetched": "2026-12-18"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/African_art",
+      "title": "African art - Wikipedia",
+      "fetched": "2026-12-18"
+    }
+  ],
+  "related_in_room": [
+    {
+      "slug": "komo-boli",
+      "title": "Boli (Komo Society Altar)",
+      "why": "another Bamana object, from a society closed to most eyes"
+    }
+  ],
+  "nearby": [],
+  "prelude": null,
+  "reflection": {
+    "paragraphs": [
+      {
+        "text": "How do you judge a carving this old? Not by finish. Its surface has been changed by centuries of handling, weather and insects, so you are partly looking at time rather than at the carver's hand. Look instead at proportion and decision: the length of the neck against the body, the angle of the head, the way the arms frame the torso. Those are the choices that survive, and they are firm. A weaker carver hedges; this one commits.",
+        "kind": "eye"
+      },
+      {
+        "text": "Wikipedia notes that Bamana figures of this kind were shown in groups at an annual ceremony, with a seated man with a lance and medicine horn and a seated mother with a child as the focal pair, and that the group's proportions and gestures expressed social relationships.",
+        "kind": "fact"
+      },
+      {
+        "text": "This guide wants to push on the idea of the mother as a universal image. Your journal has often asked who gets to see beauty. Here a different question comes first: who is shown, and in what company? In the group, motherhood stood beside armed and medical power as one of the community's pillars, not as a private sentiment. Set apart in a museum, she becomes easier to love and harder to understand. Hold both thoughts as you move on; this room will keep asking what an object does, not only what it shows.",
+        "kind": "analysis"
+      }
+    ],
+    "words": 220
+  },
+  "listening": null,
+  "curator_note": null,
+  "format": 3,
+  "period_text": null,
+  "journal_links": [],
+  "theorists": [],
+  "lenses": [
+    "form",
+    "gender and identity"
+  ],
+  "themes": [
+    "sculpture in groups",
+    "what isolation does to an object",
+    "age and survival"
+  ],
+  "fact_check_flags": [],
+  "words": 410,
+  "tracks": [
+    {
+      "id": "narration",
+      "label": "Narration",
+      "src": "audio/74/gwan-mother-child.mp3",
+      "duration": 153.1,
+      "paragraph_starts": [
+        4.04,
+        43.54,
+        91.39,
+        119.95
+      ],
+      "cues": [],
+      "hash": "6729e8c955ef",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/74/gwan-mother-child-reflection.mp3",
+      "duration": 77.2,
+      "paragraph_starts": [
+        0.0,
+        26.61,
+        44.31
+      ],
+      "cues": [],
+      "hash": "b146d355e0a0",
+      "voice": "kokoro:af_heart"
+    }
+  ],
+  "audio": {
+    "src": "audio/74/gwan-mother-child.mp3",
+    "duration": 153.1,
+    "paragraph_starts": [
+      4.04,
+      43.54,
+      91.39,
+      119.95
+    ],
+    "hash": "6729e8c955ef",
+    "voice": "kokoro:af_heart"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "lacma_id": 98288,
+  "title": "Heart Scarab",
+  "confidence": "well-sourced",
+  "lenses": [
+    "religion",
+    "philosophy of art"
+  ],
+  "narration": [
+    {
+      "image": "main",
+      "text": "It fits in your palm. Look at the domed back carved as a beetle, and then imagine the flat underside you cannot see, where the spell was inscribed. Dark stone, a simple form, a few words: this small thing was meant to stand between its owner and damnation."
+    },
+    {
+      "image": "main",
+      "text": "Wikipedia's article explains its job in plain terms: to bind the heart to silence while it was weighed in the underworld, so that it did not bear false witness against its owner, or to act in its place if necessary. The scarab beetle stood for Khepri, the morning form of the sun god, so the amulet also carried the promise of rebirth each dawn. You have just seen the scale on the coffin's base. This is the object meant for the moment that scene depicts."
+    },
+    {
+      "image": "main",
+      "text": "Listen to the spell itself, the chapter numbered 30B in modern editions. Notice who is being addressed. It is not a god. It is the speaker's own heart, called upon as a separate witness who might, at the crucial moment, speak against him."
+    }
+  ],
+  "look_for": [
+    "The beetle's carved back and legs.",
+    "The dark green or black stone the note describes.",
+    "Its size: an amulet, not a sculpture."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "kind": "lacma",
+      "lacma_id": 98288,
+      "caption": "Heart Scarab, New Kingdom–Late Period, serpentine (LACMA)",
+      "paragraph": 0,
+      "short": "the heart scarab",
+      "why": "The carved beetle at full size."
+    }
+  ],
+  "period_text": {
+    "title": "Book of the Dead, Chapter 30B (the spell for the heart)",
+    "author": "Egyptian funerary text, as in the Papyrus of Ani",
+    "date": "New Kingdom",
+    "attribution": "documented",
+    "translator": "E. A. Wallis Budge",
+    "published": 1920,
+    "license": "Public domain",
+    "source_url": "https://www.gutenberg.org/cache/epub/7145/pg7145.txt",
+    "source_title": "E. A. Wallis Budge, The Book of the Dead (British Museum, 1920), Project Gutenberg",
+    "why": "The words inscribed on heart scarabs like this one.",
+    "intro": "These are the words spoken by the scribe Ani as his heart lay in the balance, in the translation E. A. Wallis Budge published in 1920. Heart scarabs carried this chapter, 30B, on their flat undersides.",
+    "paragraphs": [
+      "My heart of my mother! My heart of my mother! My heart of my being! Make no stand against me when testifying, thrust me not back before the Tchatchaut (i.e., the overseers of Osiris), and make no failure in respect of me before the Master of the Balance. Thou art my Ka, the dweller in my body, uniting (?) and strengthening my members. Thou shalt come forth to the happiness to which we advance. Make not my name to stink with the officers [of Osiris] who made men, utter no lie against me before the Great God, the Lord of Amentt."
+    ]
+  },
+  "reflection": {
+    "paragraphs": [
+      {
+        "kind": "eye",
+        "text": "Heart scarabs vary a great deal in quality. In a fine one, the beetle's head, wing cases and legs are crisply separated and the stone is polished to a deep sheen; in a routine one, the forms are summary. Judge this one by its legs and by the line between the wing cases. It is a small sculpture, and the carver either took it seriously or did not."
+      },
+      {
+        "kind": "interpretation",
+        "cite": "https://www.gutenberg.org/cache/epub/7145/pg7145.txt",
+        "text": "E. A. Wallis Budge, whose 1920 translation you just heard, described the heart as the symbol of all the emotions, desires and passions, good and evil, out of which proceeded the issues of life, and as intimately connected with the ka, the double or personality. On that reading the heart is not an organ but the self."
+      },
+      {
+        "kind": "analysis",
+        "text": "Then the spell is philosophically remarkable. It assumes that a person can be divided: that your own self might testify against you, and that you might need to plead with it. That is close to what we would call conscience, imagined as an independent witness. The scarab looks like a loophole, a way to cheat the judgment. But it may be better read as an expression of anxiety, the knowledge that no one passes their own scrutiny unaided. Is a moral system you can soften with an amulet still a moral system? The Egyptians seem to have thought so, and so, in practice, do most people who have ever prayed for mercy."
+      }
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Heart_scarab",
+    "https://en.wikipedia.org/wiki/Weighing_of_the_heart",
+    "https://www.gutenberg.org/cache/epub/7145/pg7145.txt"
+  ],
+  "related_in_room": [
+    {
+      "slug": "yellow-coffin",
+      "title": "Coffin",
+      "why": "the judgment scene this amulet was made for"
+    }
+  ],
+  "theorists": [
+    "E. A. Wallis Budge (the heart as the self)"
+  ],
+  "themes": [
+    "the self as a witness",
+    "conscience and the loophole",
+    "the beetle and the sunrise"
+  ],
+  "hedged": [
+    "imagine"
+  ],
+  "slug": "heart-scarab"
+}

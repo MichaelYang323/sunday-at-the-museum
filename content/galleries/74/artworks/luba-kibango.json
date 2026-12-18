@@ -1,0 +1,87 @@
+{
+  "lacma_id": 276579,
+  "title": "Ceremonial Staff with Seated Female Finial (Kibango)",
+  "confidence": "well-sourced",
+  "lenses": [
+    "social history",
+    "provenance"
+  ],
+  "narration": [
+    {
+      "image": "main",
+      "text": "Read the staff from the bottom up, as if it were a map. The iron point that went into the ground, the long shaft wrapped in copper, the pierced lozenge, the triangle, and at the top the seated woman. The curators' note has told you what each part may stand for. Here is the idea behind it."
+    },
+    {
+      "image": "luba-brooklyn",
+      "text": "The Luba made objects to remember with. Wikipedia's article on the Luba quotes the art historian Mary Nooter Roberts: the Luba developed one of the most complex and brilliant mnemonic systems in Africa for recording royal history, king lists, migrations, initiation knowledge and genealogies. The best known is the lukasa, a hand-held board covered with beads and shells, which court historians touched as they recited. Staffs, stools and figures worked alongside it. A staff like this one, a Brooklyn Museum staff with a female figure, was not a document you read; it was a prompt for a person who already knew the story."
+    },
+    {
+      "image": "main",
+      "text": "Look at the provenance on the label, too. The staff passed through a collection in The Hague and Amsterdam, was sold at auction in Paris in 2009, and was given to LACMA in 2022. Along that route it lost the person who could read it. A memory device without its rememberer is a strange thing to own: the shape survives, the story it held mostly does not."
+    }
+  ],
+  "look_for": [
+    "The iron point at the base.",
+    "The copper coil on the shaft.",
+    "The seated woman's crossed arms and scarification."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "kind": "lacma",
+      "lacma_id": 276579,
+      "caption": "Ceremonial Staff with Seated Female Finial (Kibango), Luba (LACMA)",
+      "paragraph": 0,
+      "short": "the Luba staff of office",
+      "why": "The full staff, to read its sections from bottom to top."
+    },
+    {
+      "id": "luba-brooklyn",
+      "kind": "commons",
+      "file": "File:WLA brooklynmuseum Luba Staff with Female Figure.jpg",
+      "caption": "Luba staff with female figure, 19th century, Brooklyn Museum",
+      "paragraph": 1,
+      "short": "a Luba staff with a female figure, in Brooklyn",
+      "why": "A comparable staff, showing how consistent the type is."
+    }
+  ],
+  "reflection": {
+    "paragraphs": [
+      {
+        "kind": "eye",
+        "text": "The finest passage is the incised pattern on the triangle and lozenge. Look at how evenly it is spaced and how it changes direction at the edges. A staff of office was seen from a distance at public ceremonies, but its owner held it close, and the fine incision rewards that closeness."
+      },
+      {
+        "kind": "interpretation",
+        "cite": "https://en.wikipedia.org/wiki/Luba_people",
+        "text": "Mary Nooter Roberts, as quoted on Wikipedia, calls the Luba system of memory objects one of the most complex and brilliant in Africa. Her argument, with Allen Roberts, is that such objects do not simply store history; they help make it, each time a historian performs it."
+      },
+      {
+        "kind": "analysis",
+        "text": "That idea cuts against a museum's instincts. A museum values the object as the fixed, authentic record. Luba practice, on the Roberts reading, treats the object as a prompt for a performance that could change with each telling, because history served the present. The note's point about women as the keepers of Luba power matters here, and the woman at the top, arms crossed over secret knowledge, may be the most honest image here: she keeps what she knows to herself. The staff remembers on her behalf, but only for someone who already knows how to ask it, and that person did not travel with it to Los Angeles."
+      }
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Luba_people",
+    "https://en.wikipedia.org/wiki/Lukasa",
+    "https://en.wikipedia.org/wiki/Luba_Empire"
+  ],
+  "related_in_room": [
+    {
+      "slug": "kifwebe-kalebwe",
+      "title": "Male Spirit Mask (Kilume Kalebwe Kifwebe)",
+      "why": "the Songye and Luba masks share a history"
+    }
+  ],
+  "theorists": [
+    "Mary Nooter Roberts and Allen F. Roberts (memory and the making of history)"
+  ],
+  "themes": [
+    "objects for remembering",
+    "history as performance",
+    "the lost rememberer"
+  ],
+  "hedged": [],
+  "slug": "luba-kibango"
+}

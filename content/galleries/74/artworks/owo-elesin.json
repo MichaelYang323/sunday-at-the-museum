@@ -1,0 +1,75 @@
+{
+  "lacma_id": 276733,
+  "title": "Horse and Rider (elesin)",
+  "confidence": "well-sourced",
+  "lenses": [
+    "cross-cultural exchange",
+    "iconography"
+  ],
+  "narration": [
+    {
+      "image": "main",
+      "text": "It is only five inches tall, so bend close. Look at the proportions first: the rider is enormous and the horse is small, almost a stand for him. That is not a mistake of scale. It is a statement of rank. The man is what matters; the horse is what makes him a man who matters."
+    },
+    {
+      "image": "main",
+      "text": "Why should a horse mean so much? Because horses were expensive and difficult to keep in much of West Africa. Wikipedia's account of the Oyo Empire, the great Yoruba state to the north, explains that Oyo built a cavalry because most of its territory lay in the northern savannah, and that it could buy horses from the north and keep them because metropolitan Oyo was partly free of the tsetse fly, which kills horses. Further south, in the forest, cavalry could not be maintained at all, and when Oyo tried to conquer Benin, the mountains of Ekiti stopped its horsemen. So a horse was a piece of northern technology, imported and fragile, and owning one was a sign of wealth and reach."
+    },
+    {
+      "image": "main",
+      "text": "The note connects such figures to Shango, the thunder god who was also remembered as a king and a horseman. Wikipedia describes Shango as the deity of thunder and lightning and as the third Alaafin, or king, of Oyo. Here is a god who was once a ruler, and a ruler who rode. Owo itself, where this was likely carved, was a kingdom between the Yoruba heartland and Benin; Wikipedia notes that the skill of Owo's ivory carvers was prized at the court of Benin. And there is a quiet link to the next gallery you will visit: the note says horses reached Africa through Egypt, in the second millennium BCE."
+    }
+  ],
+  "look_for": [
+    "The giant rider on a small horse.",
+    "The notched eyelids: probably eyelashes.",
+    "The flywhisk on his shoulder and the tailed cap."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "kind": "lacma",
+      "lacma_id": 276733,
+      "caption": "Horse and Rider (elesin), Owo region, Nigeria, 18th or early 19th century (LACMA)",
+      "paragraph": 0,
+      "short": "the ivory horse and rider",
+      "why": "The rider's face, cap and flywhisk at full size."
+    }
+  ],
+  "reflection": {
+    "paragraphs": [
+      {
+        "kind": "eye",
+        "text": "Ivory is dense, fine-grained and unforgiving, and at this scale every cut shows. Look at how the carver handles the hardest places: the thin legs of the horse, the gap between rider and mount, the flywhisk against the shoulder. Thin projections in ivory crack easily, so carvers keep forms compact. The rounded, swelling volumes the note calls a Yoruba convention are also good sense in this material."
+      },
+      {
+        "kind": "fact",
+        "text": "Wikipedia reports that Oyo's late sixteenth and seventeenth century expeditions were composed entirely of cavalry, and that Oyo could raid southward but could not maintain its horses in the south."
+      },
+      {
+        "kind": "analysis",
+        "text": "This guide's suggestion: read the figure as an image of an imported technology, the way a later sculptor might show a ruler beside a car. The horse is not a symbol of nature here; it is a symbol of trade routes, money and military reach, all things the forest kingdoms had to buy from the north. That is cross-cultural exchange without any foreign style at all. The carving is thoroughly Yoruba; the thing it celebrates came from elsewhere. And it is small enough to hold, which suggests a private use, on a shrine or among a diviner's tools, rather than public display: a cavalry charge reduced to something you could keep in your hand."
+      }
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Oyo_Empire",
+    "https://en.wikipedia.org/wiki/Shango",
+    "https://en.wikipedia.org/wiki/Owo"
+  ],
+  "related_in_room": [
+    {
+      "slug": "opon-ifa",
+      "title": "Opon Ifa (Ifa Divination Tray)",
+      "why": "another Yoruba object, for a very different kind of power"
+    }
+  ],
+  "theorists": [],
+  "themes": [
+    "scale as rank",
+    "the horse as imported technology",
+    "a god who was a king"
+  ],
+  "hedged": [],
+  "slug": "owo-elesin"
+}

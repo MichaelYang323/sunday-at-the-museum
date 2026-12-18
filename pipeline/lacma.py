@@ -122,7 +122,7 @@ def run(number, name):
             "caption": _clean(imgs[0].get("webCaption")) if imgs else None,
         } if img else None
         objs.append(rec)
-        print(f"  {rec['accession_number']:<18} {rec['title'][:60]}")
+        print(f"  {rec['accession_number'] or '':<18} {(rec['title'] or '')[:60]}")
     out = {"number": str(number), "name": name, "building": "David Geffen Galleries",
            "fetched": today(), "objects": objs}
     save(os.path.join(CONTENT, "galleries", str(number), "objects.json"), out)

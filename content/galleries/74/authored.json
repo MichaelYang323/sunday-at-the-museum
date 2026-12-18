@@ -1,0 +1,693 @@
+{
+ "gallery": {
+  "display_name": "The Power of Objects in West and Central Africa",
+  "intro": "Almost nothing in this room was made to be looked at quietly under a lamp. A mother and child carved in Mali some seven hundred years ago, an altar built up from clay and offerings, a Yoruba diviner's tray, the staffs and scepters of Congo chiefs, masks that once danced at night: each was made to do something, to hold a spirit, to settle a dispute, to prove a ruler's right to rule. Even El Anatsui's shimmering wall of bottle caps, the newest thing here, is made from things that were used.\n\nPicture the people who first met these objects. Most lived in farming villages; they hunted, traded, smelted iron and worked copper brought from far to the south. Authority sat with chiefs, but also with initiation societies whose knowledge was secret, and a mask or an altar was often the visible edge of that secret. If you were not initiated, or not a man, you might only ever hear such an object: drums and screams from the woods at dusk, a shape moving by firelight. In the nineteenth century, ivory and slave raiding and then Belgian colonial rule broke many of the Congo's chiefdoms apart, and many objects like these left for Europe in those decades. Notice, as we go, how often the label tells you who owned a thing in Brussels or Antwerp, and how rarely it can tell you who carved it.",
+  "dont_miss": {
+   "gwan-mother-child": "Carved in Mali around 1279–1395: wood this old almost never survives, and the pose still commands the room.",
+   "kongo-scepter": "A whole court in eleven inches of ivory, with the curve of the tusk built into the design."
+  },
+  "period_text": {
+   "title": "Travels in the Interior Districts of Africa (the masquerade at Kolor)",
+   "author": "Mungo Park",
+   "date": "1795 (published 1799)",
+   "attribution": "documented",
+   "published": 1893,
+   "license": "Public domain",
+   "source_url": "https://www.gutenberg.org/cache/epub/5266/pg5266.txt",
+   "source_title": "Mungo Park, Travels in the Interior of Africa, vol. 1 (Cassell, 1893), Project Gutenberg",
+   "context_sources": [
+    "https://en.wikipedia.org/wiki/Mungo_Park_(explorer)",
+    "https://en.wikipedia.org/wiki/Mumbo_jumbo_(phrase)"
+   ],
+   "why": "How Europe first heard about African masks: a vivid outsider's account, and a lesson in what an outsider misses.",
+   "intro": "Our voice here is an outsider's. Mungo Park was a Scottish surgeon who travelled inland from the Gambia River for the African Society, and his book, Travels in the Interior Districts of Africa, appeared in 1799. Near a Mandinka town called Kolor he saw a costume of bark hanging in a tree. The masked figure was called Maamajomboo, and Park's spelling, Mumbo Jumbo, became the English phrase for meaningless ritual. Listen to what he sees, and to what he never asks: he calls it a bugbear for keeping women in subjection, and does not wonder what it meant to the people who danced it. Hold his account against the masks and the altar in this room.",
+   "paragraphs": [
+    "On the 8th about noon I arrived at Kolor, a considerable town, near the entrance into which I observed, hanging upon a tree, a sort of masquerade habit, made of the bark of trees, which I was told, on inquiry, belonged to [Mumbo Jumbo]. This is a strange bugbear, common to all the Mandingo towns, and much employed by the pagan natives in keeping their women in subjection; …",
+    "… family quarrels sometimes rise to such a height, that the authority of the husband can no longer preserve peace in his household. In such cases, the interposition of Mumbo Jumbo is called in, and is always decisive.",
+    "This strange minister of justice (who is supposed to be either the husband himself, or some person instructed by him), disguised in the dress that has been mentioned, and armed with the rod of public authority, announces his coming (whenever his services are required) by loud and dismal screams in the woods near the town. He begins the pantomime at the approach of night; and as soon as it is dark he enters the town, and proceeds to the bentang, at which all the inhabitants immediately assemble."
+   ]
+  }
+ },
+ "artworks": {
+  "gwan-mother-child": {
+   "lacma_id": 183360,
+   "title": "Mother and Child Figure for the Gwan Association",
+   "confidence": "lightly sourced",
+   "lenses": [
+    "form",
+    "gender and identity"
+   ],
+   "narration": [
+    {
+     "image": "main",
+     "text": "Before anything else, walk all the way around her. Notice how she sits: upright, frontal, the child held against her body, her head carried high on a long neck. Then look at the surface of the wood. It is worn, split and softened in places, and that is the first thing worth knowing about this figure. LACMA dates it to about 1279 to 1395. Wood rarely survives that long anywhere in the tropics, so a carving of this age is a rarity in itself; most of the African wood sculpture in museums is from the nineteenth and twentieth centuries."
+    },
+    {
+     "image": "main",
+     "text": "She comes from southern Mali, from the Bougouni or Dioila region, and she was made for the Gwan association of the Bamana people. Wikipedia's article on the Bamana describes how such figures were meant to be seen: not alone, as you see her now, but in a group, arranged for an annual public ceremony. At the center of the group sat two focal sculptures, usually a seated man holding a lance and a medicine horn, and a seated mother with a child. Around them stood smaller supporting figures: women carrying vessels on their heads, men on horseback, pregnant women, men with whistles or gongs. Their relative sizes, postures and gestures showed the relationships between people in Bamana society, a kind of social diagram in wood."
+    },
+    {
+     "image": "main",
+     "text": "So the first thing a museum does to her is subtract her companions. On a plinth by herself, she reads as a single icon of motherhood, and Western eyes trained on images of the Virgin will reach for that comparison at once. Resist it for a moment. In the group she was one role among several, set beside a man with a weapon and the tools of medicine, and surrounded by the people of a community in miniature. Her meaning came partly from where she sat in that arrangement."
+    },
+    {
+     "image": "main",
+     "text": "Now look again at the form, because this is where her power is. The body is built from a few strong, simplified volumes: the cylinder of the neck, the breasts, the long forearms, the child as a compact block. Nothing is fussy. The carver has chosen which parts to make large, and the choices are about importance, not anatomy. This is what the room's title means by the power of objects: she was made to hold a place, to be seen once a year by a whole community, and to say something about who mattered and why."
+    }
+   ],
+   "look_for": [
+    "The worn, split surface: seven centuries of age.",
+    "The long neck and upright head.",
+    "How the child is held: a block against her body, not a cradled baby."
+   ],
+   "images": [
+    {
+     "id": "main",
+     "kind": "lacma",
+     "lacma_id": 183360,
+     "caption": "Mother and Child Figure for the Gwan Association, Bamana, Mali, c. 1279–1395 (LACMA)",
+     "paragraph": 0,
+     "short": "the Gwan mother and child",
+     "why": "The whole figure, to study the simplified volumes and the weathered wood."
+    }
+   ],
+   "reflection": {
+    "paragraphs": [
+     {
+      "kind": "eye",
+      "text": "How do you judge a carving this old? Not by finish. Its surface has been changed by centuries of handling, weather and insects, so you are partly looking at time rather than at the carver's hand. Look instead at proportion and decision: the length of the neck against the body, the angle of the head, the way the arms frame the torso. Those are the choices that survive, and they are firm. A weaker carver hedges; this one commits."
+     },
+     {
+      "kind": "fact",
+      "text": "Wikipedia notes that Bamana figures of this kind were shown in groups at an annual ceremony, with a seated man with a lance and medicine horn and a seated mother with a child as the focal pair, and that the group's proportions and gestures expressed social relationships."
+     },
+     {
+      "kind": "analysis",
+      "text": "This guide wants to push on the idea of the mother as a universal image. Your journal has often asked who gets to see beauty. Here a different question comes first: who is shown, and in what company? In the group, motherhood stood beside armed and medical power as one of the community's pillars, not as a private sentiment. Set apart in a museum, she becomes easier to love and harder to understand. Hold both thoughts as you move on; this room will keep asking what an object does, not only what it shows."
+     }
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bamana_people",
+    "https://en.wikipedia.org/wiki/African_art"
+   ],
+   "related_in_room": [
+    {
+     "slug": "komo-boli",
+     "title": "Boli (Komo Society Altar)",
+     "why": "another Bamana object, from a society closed to most eyes"
+    }
+   ],
+   "theorists": [],
+   "themes": [
+    "sculpture in groups",
+    "what isolation does to an object",
+    "age and survival"
+   ],
+   "hedged": []
+  },
+  "komo-boli": {
+   "lacma_id": 66098,
+   "title": "Boli (Komo Society Altar)",
+   "confidence": "lightly sourced",
+   "lenses": [
+    "condition and conservation",
+    "function and ritual"
+   ],
+   "narration": [
+    {
+     "image": "main",
+     "text": "Look at the surface before you look at the shape. It is crusted, layered, uneven, nothing like carved or polished wood. That crust is not damage. It is the object. The curators' note has told you what went into it; what matters for your eyes is that a boli was never finished. Every ritual added another layer, so its surface is a record of use, a kind of sediment of offerings and occasions."
+    },
+    {
+     "image": "main",
+     "text": "That makes this one of the strangest things a museum can own. Most objects arrive here as close as possible to the moment their makers stopped working on them. A boli arrives at the moment its users stopped. Whatever it looked like on its last day of use is what you see, and from then on the job is to keep it exactly so. A conservator cannot clean it without erasing part of its history, and cannot add to it without pretending to be a Komo priest."
+    },
+    {
+     "image": "main",
+     "text": "Wikipedia's survey of African art makes a further point worth keeping in mind. European travel writers who met objects like this one treated them as tools of sorcery and filed them under fetish, a category understood to lie outside art altogether. Park's account in this room's opening is an early example of that habit of mind. The boli tests the category from the other side: it has no face, no figure, little that a European eye trained on sculpture would call design, and yet the people who used it judged it by its power. Its shape is often read as an animal's body, but its value lay in what had been built into it."
+    }
+   ],
+   "look_for": [
+    "The crusted, layered surface: built up over years.",
+    "Where the wood core might lie beneath.",
+    "Any cracks where earlier layers show through."
+   ],
+   "images": [
+    {
+     "id": "main",
+     "kind": "lacma",
+     "lacma_id": 66098,
+     "caption": "Boli (Komo Society Altar), Bamana, Mali, 20th century (LACMA)",
+     "paragraph": 0,
+     "short": "the Komo boli",
+     "why": "The whole altar: shape and accumulated surface."
+    }
+   ],
+   "reflection": {
+    "paragraphs": [
+     {
+      "kind": "eye",
+      "text": "There is no connoisseurship of finish here, so try a connoisseurship of accumulation. Where is the surface thickest? Where has it cracked? A boli that was used for a long time looks different from one made quickly for sale, and that difference has mattered to collectors. Notice that you are judging age and use, not skill of hand, and ask whether that is still aesthetic judgment."
+     },
+     {
+      "kind": "interpretation",
+      "cite": "https://en.wikipedia.org/wiki/Alfred_Gell",
+      "text": "The anthropologist Alfred Gell, whose idea you met with the reliquary bust last week, argued in Art and Agency that art acts on its users, achieving a kind of agency, and that we often respond to objects as if they were living beings or persons. The boli is almost a test case. It has no image to admire. Whatever it did, it did as an agent, by holding and focusing power in rituals."
+     },
+     {
+      "kind": "analysis",
+      "text": "But the boli also strains Gell's argument, which ties agency to a kind of technical virtuosity that enchants the viewer. Here there is little virtuosity to see, and most people in the community were not allowed to see it at all. Its power seems to have come from what went into it and from secrecy, not from display. That may be the deeper lesson of this room: some objects work by being shown, and some by being hidden. The museum can only show."
+     }
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/African_art",
+    "https://en.wikipedia.org/wiki/Alfred_Gell",
+    "https://en.wikipedia.org/wiki/Bamana_people"
+   ],
+   "related_in_room": [
+    {
+     "slug": "gwan-mother-child",
+     "title": "Mother and Child Figure for the Gwan Association",
+     "why": "Bamana sculpture made to be seen in public"
+    }
+   ],
+   "theorists": [
+    "Alfred Gell (art as agency), revisited"
+   ],
+   "themes": [
+    "an object that is never finished",
+    "conservation of use",
+    "the fetish as a category",
+    "power through secrecy"
+   ],
+   "journal_links": [
+    "Gell and the reliquary bust (visit 6)",
+    "The museum as an institution"
+   ],
+   "hedged": []
+  },
+  "owo-elesin": {
+   "lacma_id": 276733,
+   "title": "Horse and Rider (elesin)",
+   "confidence": "well-sourced",
+   "lenses": [
+    "cross-cultural exchange",
+    "iconography"
+   ],
+   "narration": [
+    {
+     "image": "main",
+     "text": "It is only five inches tall, so bend close. Look at the proportions first: the rider is enormous and the horse is small, almost a stand for him. That is not a mistake of scale. It is a statement of rank. The man is what matters; the horse is what makes him a man who matters."
+    },
+    {
+     "image": "main",
+     "text": "Why should a horse mean so much? Because horses were expensive and difficult to keep in much of West Africa. Wikipedia's account of the Oyo Empire, the great Yoruba state to the north, explains that Oyo built a cavalry because most of its territory lay in the northern savannah, and that it could buy horses from the north and keep them because metropolitan Oyo was partly free of the tsetse fly, which kills horses. Further south, in the forest, cavalry could not be maintained at all, and when Oyo tried to conquer Benin, the mountains of Ekiti stopped its horsemen. So a horse was a piece of northern technology, imported and fragile, and owning one was a sign of wealth and reach."
+    },
+    {
+     "image": "main",
+     "text": "The note connects such figures to Shango, the thunder god who was also remembered as a king and a horseman. Wikipedia describes Shango as the deity of thunder and lightning and as the third Alaafin, or king, of Oyo. Here is a god who was once a ruler, and a ruler who rode. Owo itself, where this was likely carved, was a kingdom between the Yoruba heartland and Benin; Wikipedia notes that the skill of Owo's ivory carvers was prized at the court of Benin. And there is a quiet link to the next gallery you will visit: the note says horses reached Africa through Egypt, in the second millennium BCE."
+    }
+   ],
+   "look_for": [
+    "The giant rider on a small horse.",
+    "The notched eyelids: probably eyelashes.",
+    "The flywhisk on his shoulder and the tailed cap."
+   ],
+   "images": [
+    {
+     "id": "main",
+     "kind": "lacma",
+     "lacma_id": 276733,
+     "caption": "Horse and Rider (elesin), Owo region, Nigeria, 18th or early 19th century (LACMA)",
+     "paragraph": 0,
+     "short": "the ivory horse and rider",
+     "why": "The rider's face, cap and flywhisk at full size."
+    }
+   ],
+   "reflection": {
+    "paragraphs": [
+     {
+      "kind": "eye",
+      "text": "Ivory is dense, fine-grained and unforgiving, and at this scale every cut shows. Look at how the carver handles the hardest places: the thin legs of the horse, the gap between rider and mount, the flywhisk against the shoulder. Thin projections in ivory crack easily, so carvers keep forms compact. The rounded, swelling volumes the note calls a Yoruba convention are also good sense in this material."
+     },
+     {
+      "kind": "fact",
+      "text": "Wikipedia reports that Oyo's late sixteenth and seventeenth century expeditions were composed entirely of cavalry, and that Oyo could raid southward but could not maintain its horses in the south."
+     },
+     {
+      "kind": "analysis",
+      "text": "This guide's suggestion: read the figure as an image of an imported technology, the way a later sculptor might show a ruler beside a car. The horse is not a symbol of nature here; it is a symbol of trade routes, money and military reach, all things the forest kingdoms had to buy from the north. That is cross-cultural exchange without any foreign style at all. The carving is thoroughly Yoruba; the thing it celebrates came from elsewhere. And it is small enough to hold, which suggests a private use, on a shrine or among a diviner's tools, rather than public display: a cavalry charge reduced to something you could keep in your hand."
+     }
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oyo_Empire",
+    "https://en.wikipedia.org/wiki/Shango",
+    "https://en.wikipedia.org/wiki/Owo"
+   ],
+   "related_in_room": [
+    {
+     "slug": "opon-ifa",
+     "title": "Opon Ifa (Ifa Divination Tray)",
+     "why": "another Yoruba object, for a very different kind of power"
+    }
+   ],
+   "theorists": [],
+   "themes": [
+    "scale as rank",
+    "the horse as imported technology",
+    "a god who was a king"
+   ],
+   "hedged": []
+  },
+  "opon-ifa": {
+   "lacma_id": 66580,
+   "title": "Opon Ifa (Ifa Divination Tray)",
+   "confidence": "well-sourced",
+   "lenses": [
+    "function and ritual",
+    "philosophy of art"
+   ],
+   "narration": [
+    {
+     "image": "main",
+     "text": "Find the face first. It is at the top of the border, and it tells you how the tray was oriented. Then follow the border all the way round with your eyes, and notice that it is not one continuous band: it is divided. The flat center, the part you might overlook, is the working surface. That is where the diviner spread a fine powder and marked the signs."
+    },
+    {
+     "image": "main",
+     "text": "Wikipedia's article on the opon Ifa explains the layout in detail. The top is called the head, the bottom the feet, and the diviner sits facing east with the feet of the tray nearest him. The border can be divided into nine sections, each named after an ancient diviner, and the center is called the meeting place that crowns all. Before a reading, the diviner calls on Ifa and on those nine diviners in turn. So the carving is a map of a ritual space. Its ornament is also an address book."
+    },
+    {
+     "image": "main",
+     "text": "There is a lovely detail in the name. According to the same article, opon literally means to flatter, and that explains why the trays are so richly carved: they praise the noble work of the diviner. The face of Eshu, the messenger, looks out at the client. The system behind it is vast: 256 signs, each tied to verses the diviner has memorized and chants for the client to apply to their own trouble. The tray is the visible part of a library that lived in people's heads."
+    }
+   ],
+   "look_for": [
+    "The face at the top: the tray's head.",
+    "The divided border: count the sections.",
+    "The plain center where the signs were drawn in powder."
+   ],
+   "images": [
+    {
+     "id": "main",
+     "kind": "lacma",
+     "lacma_id": 66580,
+     "caption": "Opon Ifa (Ifa Divination Tray), Yoruba, Nigeria, 1920–1930 (LACMA)",
+     "paragraph": 0,
+     "short": "the Ifa divination tray",
+     "why": "The whole tray: face, border and working center."
+    }
+   ],
+   "reflection": {
+    "paragraphs": [
+     {
+      "kind": "eye",
+      "text": "A good tray has to work as well as please. The center must stay flat and open, so all the invention goes into the rim, and a carver's skill shows in how the border is paced: whether the repeated patterns turn the corners cleanly, whether the face sits naturally in the frame. Here the alternating motifs, which the note compares to matting, give the border a woven rhythm."
+     },
+     {
+      "kind": "fact",
+      "text": "Wikipedia describes Ifa as consisting of 256 binary signs: sixteen principal signs, each combined with sixteen others. A divining chain of eight half-nuts can fall in 256 ways, and each result points to a body of verses."
+     },
+     {
+      "kind": "analysis",
+      "text": "That word binary invites a comparison you will enjoy and should distrust a little. Your journal once compared a Kashmiri shawl to a Mandelbrot set, and noted that it was an analogy, not a claim. The same caution applies here. Ifa does generate its signs by doubling, like a binary code, but its meaning lies in the verses and in the diviner's interpretation, not in the arithmetic. The deeper idea is about chance and judgment: a random throw selects a story, and a trained person makes that story fit a life. That is not so far from how a museum visitor meets an object by chance and makes it mean something."
+     }
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Opon_If%C3%A1",
+    "https://en.wikipedia.org/wiki/If%C3%A1",
+    "https://en.wikipedia.org/wiki/Eshu"
+   ],
+   "related_in_room": [
+    {
+     "slug": "owo-elesin",
+     "title": "Horse and Rider (elesin)",
+     "why": "Yoruba too; the note says such figures could belong to divining equipment"
+    }
+   ],
+   "theorists": [],
+   "themes": [
+    "a tray as a map of ritual space",
+    "ornament as praise",
+    "chance and interpretation"
+   ],
+   "journal_links": [
+    "Kashmiri shawl and the Mandelbrot analogy (visit 5)"
+   ],
+   "hedged": [
+    "Kashmiri",
+    "Mandelbrot"
+   ]
+  },
+  "kongo-scepter": {
+   "lacma_id": 68465,
+   "title": "Scepter",
+   "confidence": "well-sourced",
+   "lenses": [
+    "religion",
+    "gender and identity"
+   ],
+   "narration": [
+    {
+     "image": "main",
+     "text": "Start at the top and move down. First the plain, undecorated tip, then the seated chief, then, lower down, the mother and child. Notice how the whole composition leans with the curve of the tusk; the carver did not fight the shape of the ivory but used it."
+    },
+    {
+     "image": "main",
+     "text": "The note calls the scepter an nkisi, and that word deserves a moment. Wikipedia's article on nkisi explains that it means both a spirit and an object that a spirit inhabits, and that minkisi are above all containers: horns, shells, bundles, gourds, anything that can hold spiritually charged substances. That is why the empty top matters. It was made to receive the medicine bundle, and without it the scepter is, in Kongo terms, missing its most important part. You are looking at a container whose contents are gone."
+    },
+    {
+     "image": "kongo-trumpet",
+     "text": "One more fact from the same article is startling. When the Kingdom of Kongo adopted Christianity, the word for a substance with the qualities of nkisi was used to translate holy in a Kikongo catechism printed in 1624. The missionaries reached for the local word for power in an object, because it was the closest thing they could find. The chief here carries an elephant trumpet, a horn much like this one from a Berlin collection, and wears a tall cap: the regalia of rule, carved into the regalia of rule."
+    }
+   ],
+   "look_for": [
+    "The plain tip: where the medicine bundle sat.",
+    "The chief chewing a root, and his tall cap.",
+    "The mother and child where a bound captive often appears."
+   ],
+   "images": [
+    {
+     "id": "main",
+     "kind": "lacma",
+     "lacma_id": 68465,
+     "caption": "Scepter, Kongo (Yombe), Democratic Republic of the Congo, 19th–20th century (LACMA)",
+     "paragraph": 0,
+     "short": "the ivory scepter",
+     "why": "The full composition, from bare tip to mother and child."
+    },
+    {
+     "id": "kongo-trumpet",
+     "kind": "commons",
+     "file": "File:Trompete Kongo EthnM IIIC996.jpg",
+     "caption": "Ivory trumpet, Congo, 19th century, Ethnologisches Museum, Berlin",
+     "paragraph": 2,
+     "short": "an ivory trumpet from the Congo, in Berlin",
+     "why": "The kind of elephant trumpet the chief carries, shown at full size."
+    }
+   ],
+   "reflection": {
+    "paragraphs": [
+     {
+      "kind": "eye",
+      "text": "Watch how the carver reconciles three demands: the curve of the tusk, a readable figure, and a grip for the hand. The figures are compact and turned slightly to follow the curve, and the transitions between them are smooth enough to hold. The patina tells you about use; the design tells you that the carver planned the whole length before cutting."
+     },
+     {
+      "kind": "interpretation",
+      "cite": "https://en.wikipedia.org/wiki/Nkisi",
+      "text": "Wikipedia's article on nkisi records that minkisi have even been described as portable graves, since many include earth or relics from the grave of a powerful person, so that the powers of the dead infuse the object. On that reading, the scepter is not only a sign of the chief's authority; it carries the dead who authorize him."
+     },
+     {
+      "kind": "analysis",
+      "text": "Now the lower figure. The note says such scepters usually show a bound male captive, and that here it is a mother and child instead. That swap is worth a moment of thought. A captive shows power over others; a mother shows power that continues a lineage. The same slot in the design holds two different theories of what makes a ruler legitimate. Which one a patron chose may have said something about him, and about whom he wanted to be seen protecting."
+     }
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nkisi",
+    "https://en.wikipedia.org/wiki/Kingdom_of_Kongo",
+    "https://en.wikipedia.org/wiki/Yombe_people"
+   ],
+   "related_in_room": [
+    {
+     "slug": "luba-kibango",
+     "title": "Ceremonial Staff with Seated Female Finial (Kibango)",
+     "why": "another staff of office, Luba rather than Kongo"
+    }
+   ],
+   "theorists": [],
+   "themes": [
+    "the container whose contents are gone",
+    "the word for holy",
+    "captive or mother"
+   ],
+   "hedged": []
+  },
+  "luba-kibango": {
+   "lacma_id": 276579,
+   "title": "Ceremonial Staff with Seated Female Finial (Kibango)",
+   "confidence": "well-sourced",
+   "lenses": [
+    "social history",
+    "provenance"
+   ],
+   "narration": [
+    {
+     "image": "main",
+     "text": "Read the staff from the bottom up, as if it were a map. The iron point that went into the ground, the long shaft wrapped in copper, the pierced lozenge, the triangle, and at the top the seated woman. The curators' note has told you what each part may stand for. Here is the idea behind it."
+    },
+    {
+     "image": "luba-brooklyn",
+     "text": "The Luba made objects to remember with. Wikipedia's article on the Luba quotes the art historian Mary Nooter Roberts: the Luba developed one of the most complex and brilliant mnemonic systems in Africa for recording royal history, king lists, migrations, initiation knowledge and genealogies. The best known is the lukasa, a hand-held board covered with beads and shells, which court historians touched as they recited. Staffs, stools and figures worked alongside it. A staff like this one, a Brooklyn Museum staff with a female figure, was not a document you read; it was a prompt for a person who already knew the story."
+    },
+    {
+     "image": "main",
+     "text": "Look at the provenance on the label, too. The staff passed through a collection in The Hague and Amsterdam, was sold at auction in Paris in 2009, and was given to LACMA in 2022. Along that route it lost the person who could read it. A memory device without its rememberer is a strange thing to own: the shape survives, the story it held mostly does not."
+    }
+   ],
+   "look_for": [
+    "The iron point at the base.",
+    "The copper coil on the shaft.",
+    "The seated woman's crossed arms and scarification."
+   ],
+   "images": [
+    {
+     "id": "main",
+     "kind": "lacma",
+     "lacma_id": 276579,
+     "caption": "Ceremonial Staff with Seated Female Finial (Kibango), Luba (LACMA)",
+     "paragraph": 0,
+     "short": "the Luba staff of office",
+     "why": "The full staff, to read its sections from bottom to top."
+    },
+    {
+     "id": "luba-brooklyn",
+     "kind": "commons",
+     "file": "File:WLA brooklynmuseum Luba Staff with Female Figure.jpg",
+     "caption": "Luba staff with female figure, 19th century, Brooklyn Museum",
+     "paragraph": 1,
+     "short": "a Luba staff with a female figure, in Brooklyn",
+     "why": "A comparable staff, showing how consistent the type is."
+    }
+   ],
+   "reflection": {
+    "paragraphs": [
+     {
+      "kind": "eye",
+      "text": "The finest passage is the incised pattern on the triangle and lozenge. Look at how evenly it is spaced and how it changes direction at the edges. A staff of office was seen from a distance at public ceremonies, but its owner held it close, and the fine incision rewards that closeness."
+     },
+     {
+      "kind": "interpretation",
+      "cite": "https://en.wikipedia.org/wiki/Luba_people",
+      "text": "Mary Nooter Roberts, as quoted on Wikipedia, calls the Luba system of memory objects one of the most complex and brilliant in Africa. Her argument, with Allen Roberts, is that such objects do not simply store history; they help make it, each time a historian performs it."
+     },
+     {
+      "kind": "analysis",
+      "text": "That idea cuts against a museum's instincts. A museum values the object as the fixed, authentic record. Luba practice, on the Roberts reading, treats the object as a prompt for a performance that could change with each telling, because history served the present. The note's point about women as the keepers of Luba power matters here, and the woman at the top, arms crossed over secret knowledge, may be the most honest image here: she keeps what she knows to herself. The staff remembers on her behalf, but only for someone who already knows how to ask it, and that person did not travel with it to Los Angeles."
+     }
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Luba_people",
+    "https://en.wikipedia.org/wiki/Lukasa",
+    "https://en.wikipedia.org/wiki/Luba_Empire"
+   ],
+   "related_in_room": [
+    {
+     "slug": "kifwebe-kalebwe",
+     "title": "Male Spirit Mask (Kilume Kalebwe Kifwebe)",
+     "why": "the Songye and Luba masks share a history"
+    }
+   ],
+   "theorists": [
+    "Mary Nooter Roberts and Allen F. Roberts (memory and the making of history)"
+   ],
+   "themes": [
+    "objects for remembering",
+    "history as performance",
+    "the lost rememberer"
+   ],
+   "hedged": []
+  },
+  "kifwebe-kalebwe": {
+   "lacma_id": 285825,
+   "title": "Male Spirit Mask (Kilume Kalebwe Kifwebe)",
+   "confidence": "well-sourced",
+   "lenses": [
+    "perception",
+    "reception"
+   ],
+   "prelude": {
+    "paragraphs": [
+     {
+      "text": "Imagine a village in the Songye country at the new moon. It is dark, and you have heard the drums for some time. You know the masked men belong to a society whose initiates learned a secret language and passed through a frightening ordeal; you know they keep order between the chief and the villages. Then the dancer comes out of the dark, covered head to foot in black raffia, a goatskin at his waist, and the striped face catches the firelight. If he wears a male mask, his movements are aggressive and unstable; a female mask moves gently and with control. You might be a child, watching from behind your mother, and you are meant to be afraid. Not of a man, but of what he has become for this night. The dance is a lesson in how to behave, and everyone watching knows it."
+     }
+    ]
+   },
+   "narration": [
+    {
+     "image": "main",
+     "text": "Stand back first, then move close. From a distance the mask is a few strong shapes: the swollen eyelids, the square mouth, the crest. Up close it dissolves into grooves, line after parallel line running across the cheeks and forehead. Notice how the grooves make the surface seem to move as you shift your head. That shimmer is designed."
+    },
+    {
+     "image": "main",
+     "text": "Wikipedia's article on the Songye explains what you are not seeing. The mask was worn with a full costume of black raffia, netting and goatskin, and the dancer's movements depended on the mask's gender: aggressive and unstable for a male mask, gentle and controlled for a female. In this gallery there are two other kifwebe: an Eastern Luba mask with an antenna on its crest, and a white female mask nicknamed, as the label notes, La belle Madeleine. Look at all three together. Every one was worn by a man, including the female one, and the society that wore them taught social conformity through the performance."
+    },
+    {
+     "image": "main",
+     "text": "Then there is the life these masks led in Europe. Wikipedia's survey of African art describes how, in the early twentieth century, writers such as Carl Einstein began to treat African sculpture as aesthetic objects and not only as ethnographic specimens, while artists such as Picasso and Matisse drew on them. A mask like this, with its lines and planes, was exactly what modernists admired. They saw it hanging still, in a studio, in daylight. Nobody who first met it saw it that way."
+    }
+   ],
+   "look_for": [
+    "The protruding eyelids over hollow eyes.",
+    "The grooves: follow one across the face.",
+    "The fastening holes along the edge, for the raffia costume."
+   ],
+   "images": [
+    {
+     "id": "main",
+     "kind": "lacma",
+     "lacma_id": 285825,
+     "caption": "Male Spirit Mask (Kilume Kalebwe Kifwebe), Songye, 20th century (LACMA)",
+     "paragraph": 0,
+     "short": "the Kalebwe kifwebe mask",
+     "why": "The grooves and the telescoping eyes, larger than life."
+    }
+   ],
+   "reflection": {
+    "paragraphs": [
+     {
+      "kind": "eye",
+      "text": "The grooves are the test of quality. In a strong kifwebe they are cut evenly and they follow the form, bending over the cheekbones and swelling with the forehead, so that the lines describe the volume. In a weak one they are scratched on like a pattern applied to a surface. Here, watch how they stop at the ungrooved eyelids: the smooth areas are as deliberate as the striped ones."
+     },
+     {
+      "kind": "interpretation",
+      "cite": "https://en.wikipedia.org/wiki/African_art",
+      "text": "Wikipedia's article on African art credits writers such as Carl Einstein with giving African sculpture the status of an aesthetic object, not only an ethnographic one, and links modernist artists such as Picasso to that change. That shift is usually told as a recognition: Europeans finally saw these things as art."
+     },
+     {
+      "kind": "analysis",
+      "text": "Your journal has asked why some old linework reads as strangely modern. The kifwebe offers one answer, and a warning. It reads as modern partly because modernism was built in part from looking at objects like it. The influence ran from masks to Paris, not the other way. But the modernists' version was a mask at rest. The Songye version was a moving body at night, with sound, fear and a social purpose. When you admire the lines, you are seeing what Paris saw. It is real, and it is only half the object."
+     }
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Songye_people",
+    "https://en.wikipedia.org/wiki/Kifwebe",
+    "https://en.wikipedia.org/wiki/African_art",
+    "https://collections.lacma.org/object/282166"
+   ],
+   "related_in_room": [
+    {
+     "title": "Mask (kifwebe), \"La belle Madeleine\"",
+     "why": "a white female kifwebe, also danced by men"
+    },
+    {
+     "title": "Male Mask, Possibly Representing a Sparrow Hawk (Kilume Kabemba Kifwebe)",
+     "why": "an Eastern Luba kifwebe with an antenna to detect harmful spirits"
+    }
+   ],
+   "theorists": [
+    "Carl Einstein (African sculpture as aesthetic object), as a foil"
+   ],
+   "themes": [
+    "masks made to move",
+    "men dancing female masks",
+    "modernism's borrowed eye"
+   ],
+   "journal_links": [
+    "Why ancient line drawing reads as modern (visit 6 notes)"
+   ],
+   "hedged": [
+    "Imagine",
+    "imagine"
+   ]
+  },
+  "fading-scroll": {
+   "lacma_id": 140524,
+   "title": "Fading Scroll",
+   "confidence": "well-sourced",
+   "lenses": [
+    "materials and making",
+    "curation and display"
+   ],
+   "narration": [
+    {
+     "image": "main",
+     "text": "Walk up to it slowly. From across the room it is a cloth, a huge hanging of gold, red and silver, about eleven feet high and nearly forty feet long. Ten feet away it becomes a mosaic. At arm's length it becomes trash: thousands of flattened aluminum caps from liquor bottles, cut, folded and joined with copper wire. Keep moving between those three distances. The work happens in the movement."
+    },
+    {
+     "image": "main",
+     "text": "El Anatsui was born in 1944 in Anyako, in the Volta Region of Ghana, and taught for decades at the University of Nigeria, Nsukka. Wikipedia's article describes how he gathers the caps from alcohol recycling stations and sews them together into metallic sheets that look stiff but are actually flexible, so that each installation can hang differently. He has said that what matters to him is transformation: the caps, each one identifying a brand of drink, will never go back to their old job, but they bring their histories and identities with them into a new one."
+    },
+    {
+     "image": "main",
+     "text": "Those histories are not neutral. Anatsui has explained that he values the glimpse the caps give into political and social history through the names and colors of the brands printed on them. Liquor imported from abroad was part of trade on the West African coast for centuries, and the caps come from what people drink now. The obvious visual source is strip-woven cloth such as kente, and Wikipedia lists West African textiles among his themes, along with the breaking and remaking of materials as a metaphor for what colonialism and independence did to Africa."
+    },
+    {
+     "image": "main",
+     "text": "Now consider where LACMA has placed it: beside a room of ivories, staffs, masks and altars, objects that did work and were used up by use. Anatsui has said that when something has been used, there is a certain charge or energy from the people who touched it. That is close to what the room's older objects claim, by other means. Wikipedia notes that the Met displays one of his bottle-cap works opposite an ivory saltcellar made in Sierra Leone for Portuguese buyers. Museums like to put him beside the old things, as a bridge. Ask whether he is a bridge, or a commentary on the very idea of a room called The Power of Objects. LACMA owns this work jointly with the Fowler Museum at UCLA, which showed Anatsui's work in 2007, the year it was made: two museums sharing one object, the way a community once shared a mask."
+    }
+   ],
+   "look_for": [
+    "The copper wire twists that join the caps.",
+    "Any brand names still legible on the metal.",
+    "How the sheet folds and sags: no two hangings are the same."
+   ],
+   "images": [
+    {
+     "id": "main",
+     "kind": "lacma",
+     "lacma_id": 140524,
+     "caption": "El Anatsui, Fading Scroll, 2007, aluminum liquor bottle caps and copper wire (LACMA)",
+     "paragraph": 0,
+     "short": "El Anatsui's Fading Scroll",
+     "why": "The whole hanging and its folds."
+    }
+   ],
+   "reflection": {
+    "paragraphs": [
+     {
+      "kind": "eye",
+      "text": "How do you judge a work like this? Not by the difficulty of any one join, which is simple, but by the decisions across the whole: where the colors pool and thin, how the fading of the title happens across the sheet, how the hanging was folded on this wall. Anatsui's sheets are installed differently each time, so part of what you see is a decision made for this room."
+     },
+     {
+      "kind": "interpretation",
+      "cite": "https://en.wikipedia.org/wiki/El_Anatsui",
+      "text": "The art historian Chika Okeke-Agulu, quoted on Wikipedia, writes that Anatsui's experimental rigor and inspired vision turn unassuming materials like liquor-bottle caps into magnificent constructions. That is the standard account: humble material, transformed."
+     },
+     {
+      "kind": "analysis",
+      "text": "This guide would add a turn that connects to your journal's interest in ornament and labor. The caps are humble, but the labor is not. Thousands of pieces are cut, flattened and wired by hand, and the shimmer you admire is made of that labor and of mass consumption at once. Unlike the ivories nearby, which only a chief could own, the material here is what anyone drinks. The luxury effect is real, and it is made of the cheapest things in the room. That reversal may be the work's sharpest idea. It also answers the room's question about power from a new angle: the power here belongs to the many hands that drank, discarded, collected and sewed."
+     }
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/El_Anatsui",
+    "https://en.wikipedia.org/wiki/African_art"
+   ],
+   "related_in_room": [
+    {
+     "slug": "kongo-scepter",
+     "title": "Scepter",
+     "why": "ivory regalia: the luxury material this work answers"
+    }
+   ],
+   "theorists": [
+    "Chika Okeke-Agulu (on Anatsui's transformations)"
+   ],
+   "themes": [
+    "used materials carry a charge",
+    "luxury from the cheapest things",
+    "contemporary art as bridge or commentary"
+   ],
+   "journal_links": [
+    "Art versus craft, from the side of labor"
+   ],
+   "hedged": []
+  }
+ }
+}

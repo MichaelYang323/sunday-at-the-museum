@@ -1,0 +1,230 @@
+{
+  "slug": "yellow-coffin",
+  "gallery": "43",
+  "title": "Coffin",
+  "lacma": {
+    "lacma_id": 13170,
+    "collection_url": "https://collections.lacma.org/object/13170",
+    "artist": null,
+    "artist_bio": null,
+    "title": "Coffin",
+    "place_made": "Egypt, likely Thebes",
+    "date": "mid-21st Dynasty (about 1000 - 968 BCE)",
+    "medium": "Wood, gesso, polychrome and yellow varnish",
+    "dimensions": "Base:  73 3/4 x 21 1/2 x 13 in. (187.33 x 54.61 x 33.02 cm); Outer Lid:  74 1/4 x 21 3/4 x 14 in. (188.59 x 55.24 x 35.56 cm); Inner Lid:  69 1/8 x 16 5/8 x 4 1/4 in. (175.58 x 42.23 x 10.79 cm)",
+    "credit_line": "Purchased with funds provided by Mr. and Mrs. John Jewett Garland",
+    "accession_number": "M.47.3a-c",
+    "classification": "Furnishings",
+    "on_view_building": "David Geffen Galleries",
+    "on_view_gallery": "Life and Afterlife: Imagery of Early Egypt",
+    "location_verified": "2026-12-18"
+  },
+  "confidence": "well-sourced",
+  "narration": [
+    {
+      "text": "Start with the yellow, then find the empty space. The surface is crowded with figures, gods, scarabs and columns of text, and almost nowhere is left bare. But the curators' note points out a blank area near the foot of each lid, inside the texts, where a name should be. Find it if you can. That small gap is the most surprising thing about this coffin.",
+      "image": "main"
+    },
+    {
+      "text": "A blank name means the coffin was made before anyone had bought it. It came from a workshop that produced funerary goods for stock, to be finished for whoever paid. This was a period when, as the note says, the grand decorated tombs of the New Kingdom gave way to simple burials, and the coffin itself became the tomb's painted walls. Wikipedia's article on Egyptian coffins adds that this style, with yellow grounds and decoration that leaves little unfilled space, belongs to a time when the reuse of coffins was particularly common.",
+      "image": "main"
+    },
+    {
+      "text": "So look at the crowded surface again with that in mind. Here is the Weighing of the Heart on the base: the heart on one pan, the figure of truth on the other, the ibis-headed scribe ready to write, the devourer waiting. It is the most solemn moral scene in Egyptian religion, and it was painted, here, for a customer not yet known.",
+      "image": "main"
+    }
+  ],
+  "look_for": [
+    "The blank space near the foot of each lid, where a name should be.",
+    "The Weighing of the Heart on the base.",
+    "The sculpted hands on the lid."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "src": "media/43/yellow-coffin/1.jpg",
+      "thumb": "media/43/yellow-coffin/1-thumb.jpg",
+      "caption": "Coffin, 21st Dynasty, likely Thebes, sycamore wood with gesso, paint and yellow varnish (LACMA)",
+      "short": "the yellow-varnished coffin",
+      "why": "The whole lid and its painted registers.",
+      "paragraph": 0,
+      "remote_url": "https://collections-images.lacma.org/images/13170/13170-1-desktop.jpg",
+      "source_url": "https://collections.lacma.org/object/13170",
+      "license": "Public domain (LACMA open access)",
+      "license_url": null,
+      "attribution": "Museum Associates/LACMA, www.lacma.org"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ancient_Egyptian_coffins",
+      "title": "Ancient Egyptian coffins - Wikipedia",
+      "fetched": "2026-12-18"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Weighing_of_the_heart",
+      "title": "Ancient Egyptian afterlife beliefs - Wikipedia",
+      "fetched": "2026-12-18"
+    },
+    {
+      "url": "https://www.gutenberg.org/cache/epub/7145/pg7145.txt",
+      "title": "https://www.gutenberg.org/cache/epub/7145/pg7145.txt",
+      "fetched": "2026-12-18"
+    }
+  ],
+  "related_in_room": [
+    {
+      "slug": "heart-scarab",
+      "title": "Heart Scarab",
+      "why": "the amulet meant to help at the judgment shown on the base"
+    }
+  ],
+  "nearby": [],
+  "prelude": null,
+  "reflection": {
+    "paragraphs": [
+      {
+        "text": "The note praises the draftsman and scribe, and the praise is earned. Look at the red outlines: they were laid down after the yellow ground and before the greens, so each figure was drawn freehand in a single confident line. The greens have shifted toward blue over time, a reminder that the colors you see are not the colors that were painted. Then the yellow varnish went over everything, which is why the whole surface glows.",
+        "kind": "eye"
+      },
+      {
+        "text": "The Egyptologist Kara Cooney, quoted on Wikipedia, argues that it is no surprise that yellow coffin decoration, developed at the height of coffin reuse, was so full of complicated text and imagery: it hid reuse well, since changes to names and titles were hard to spot within the busy, shiny surfaces.",
+        "kind": "interpretation",
+        "cite": "https://en.wikipedia.org/wiki/Ancient_Egyptian_coffins"
+      },
+      {
+        "text": "This coffin gives Cooney's argument an interesting twist. Hers is about reuse: busy surfaces hide alterations. Here the name was never written at all. Either way, the person matters less to the object than you might expect. Its splendor was a product sold to a market for eternity, made in advance and personalized late, if ever. That does not make it less beautiful. It makes it a piece of economic history as well as religious art, and a rebuke to the idea that sacred objects stand outside the market.",
+        "kind": "analysis"
+      }
+    ],
+    "words": 216
+  },
+  "listening": null,
+  "curator_note": {
+    "paragraphs": [
+      {
+        "text": "Major changes to funerary customs occurred during the 21st Dynasty, when the priests of Amun assumed rule over Egypt. Common burials in a simple rock-cut crevice or undecorated chamber supplanted the large decorated tombs of the New Kingdom, and the coffin’s surfaces replaced tomb chamber walls as the site of ornate scenes and compact text arrangements. This yellow-varnished anthropoid coffin, constructed of sycamore wood, is both an encyclopedic reference to Egyptian funerary traditions and an exquisite example of the high level of artistry achieved by the draftsman and scribe. The base is accompanied by an inner coffin lid and an outer lid that fits directly on the ensemble. The exterior surfaces of all components are painted in fine, minute detail. The yellow ground was applied first, followed by the red-outlined figures, hieroglyphs, and other details, then the light and dark green (now appearing as light blue). The yellow varnish is characteristic of 21st Dynasty coffins, as is the sculpted rendering of the hands. Like other examples from this period, the coffin base lacks a name inscription, and the two lids each display a blank area within the texts near the footboard. Such anonymous coffins point to the existence of workshops that produced standardized funerary goods."
+      },
+      {
+        "text": "The figure on the outer lid wears a dense tripartite wig with a floral headband. The plaited beard, while also a reference to the funerary god Osiris, likely identifies the coffin as that of a male. Below the hands are seven horizontal registers of decoration representing the gods of the Osirian myth and the cult of Re. The dominant images of Osiris, Isis, Nephthys, Ptah-Sokar-Osiris, Anubis, and Nut are surrounded by solar imagery in the form of scarabs, ram-headed scarabs, falcons, and sun disks. The deceased, dressed in linen, makes offerings to Osiris and Ptah-Sokar-Osiris. The prayer inscriptions to the various deities request offerings for the deceased. The inner lid, or mummy board, is similarly decorated with scenes and substantial jewelry but lacks the braided beard."
+      },
+      {
+        "text": "The seventeen vignettes arranged around the base exterior provide much detail about the Egyptian pantheon of gods and concepts of the afterlife. Included are several episodes from the Book of the Dead. On the left, a falcon head identifies Re’s solar boat, which will transport the deceased across the heavens and into the underworld. The Weighing of the Heart scene depicts a sequence of events designed to test the worthiness of the deceased to enter the realm of Osiris. At the far left, the deceased, wearing a transparent pleated garment, is led by a cat-headed goddess holding a crook. Next, the god of writing, the ibis-headed Thoth, stands poised to record the verdict. The deceased’s heart (with two eyes above) is balanced on the scale against a small figure of Ma’at, goddess of truth, while the scale is adjusted by the jackal-headed god Anubis, guardian of the cemetery. If the deceased passes this test, he will meet Osiris; if not, he will be consumed by the “devourer,” the composite beast poised at the step to the right. The interior of the coffin base depicts the goddess Nut standing on a gold necklace with a text describing her role in the delivery of future food offerings."
+      }
+    ],
+    "author": null,
+    "year": null,
+    "further_reading": [],
+    "source": "LACMA curatorial note",
+    "url": "https://collections.lacma.org/object/13170",
+    "words": 536
+  },
+  "format": 3,
+  "period_text": {
+    "title": "Book of the Dead, Chapter 125 (the declaration of innocence)",
+    "author": "Egyptian funerary text, as in the Papyrus of Ani",
+    "date": "New Kingdom",
+    "attribution": "documented",
+    "translator": "E. A. Wallis Budge",
+    "published": 1920,
+    "license": "Public domain",
+    "source_url": "https://www.gutenberg.org/cache/epub/7145/pg7145.txt",
+    "source_title": "E. A. Wallis Budge, The Book of the Dead (British Museum, 1920), Project Gutenberg",
+    "intro": "This is what the dead were expected to say when they entered the hall of judgment painted on this coffin: a list of wrongs they had not done. It comes from Chapter 125 of the Book of the Dead, in the version of the Papyrus of Ani, translated by E. A. Wallis Budge in 1920. Notice how much of it is about everyday dealings: fields, weights, food and water.",
+    "why": "What the dead were expected to say at the scene painted on this coffin's base.",
+    "paragraphs": [
+      {
+        "text": "Behold, I have come to thee, and I have brought maat (i.e., truth, integrity) to thee. I have destroyed sin for thee. I have not sinned against men. … I have not defrauded the oppressed one of his goods. I have not done the things that the gods abominate. I have not vilified a servant to his master. I have not caused pain. I have not let any man hunger. I have made no one to weep."
+      },
+      {
+        "text": "I have not diminished from the bushel. I did not take from or add to the acre-measure. … I have not added to the weights of the scales. I have not misread the pointer of the scales. I have not taken milk from the mouths of children."
+      }
+    ],
+    "words": 124
+  },
+  "journal_links": [],
+  "theorists": [
+    "Kara Cooney (coffin reuse and yellow coffin decoration)"
+  ],
+  "lenses": [
+    "patronage and markets",
+    "iconography"
+  ],
+  "themes": [
+    "a coffin made for stock",
+    "horror vacui and reuse",
+    "the market for eternity",
+    "colors that have changed"
+  ],
+  "fact_check_flags": [],
+  "words": 221,
+  "tracks": [
+    {
+      "id": "text",
+      "label": "In their own words",
+      "src": "audio/43/yellow-coffin-text.mp3",
+      "duration": 67.4,
+      "paragraph_starts": [
+        25.89,
+        49.51
+      ],
+      "cues": [],
+      "hash": "c429fe69a2c5",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "note",
+      "label": "Curators’ note",
+      "src": "audio/43/yellow-coffin-note.mp3",
+      "duration": 217.2,
+      "paragraph_starts": [
+        3.27,
+        89.94,
+        142.15
+      ],
+      "cues": [],
+      "hash": "876fabcc00bf",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "narration",
+      "label": "Beyond the note",
+      "src": "audio/43/yellow-coffin.mp3",
+      "duration": 80.9,
+      "paragraph_starts": [
+        1.89,
+        24.49,
+        59.7
+      ],
+      "cues": [],
+      "hash": "a67cc2d8accd",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/43/yellow-coffin-reflection.mp3",
+      "duration": 81.3,
+      "paragraph_starts": [
+        0.0,
+        25.91,
+        47.38
+      ],
+      "cues": [],
+      "hash": "423c2f37fc4f",
+      "voice": "kokoro:af_heart"
+    }
+  ],
+  "audio": {
+    "src": "audio/43/yellow-coffin.mp3",
+    "duration": 80.9,
+    "paragraph_starts": [
+      1.89,
+      24.49,
+      59.7
+    ],
+    "hash": "a67cc2d8accd",
+    "voice": "kokoro:af_heart"
+  }
+}
