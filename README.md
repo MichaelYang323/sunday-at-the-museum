@@ -126,6 +126,12 @@ python3 pipeline/journal.py save /path/to/full-journal.md
 Once set up, notes, visits and bookmarks sync from the app to `sunday-journal/app-sync/latest.json`
 through a small Cloudflare Worker, so Export is only a fallback. Setup and design: [relay/README.md](relay/README.md).
 
+### Ask (in-museum chat, V3)
+
+The **Ask** button on every page sends a question, the guide page being viewed and your notes through
+the same Worker to Claude and shows a short answer (with 🔊 Read aloud). It needs a Claude API key as a
+Worker secret: step 4 of [relay/README.md](relay/README.md). Conversations sync with the notes.
+
 ### "Import history" (then paste the JSON from Export my history)
 
 In the app: ☆ → **Export my history** copies your visits, bookmarks, and notes as JSON. Paste it to

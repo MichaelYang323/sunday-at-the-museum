@@ -101,7 +101,13 @@ const ok = (name, cond, extra = '') => { results.push([cond ? 'PASS' : 'FAIL', n
     if (req.method === 'OPTIONS') { res.writeHead(204, cors); return res.end(); }
     let body = ''; req.on('data', c => { body += c; }); req.on('end', () => {
       const good = req.headers['authorization'] === 'Bearer pass word';
-      relayHits.push({ good, body });
+      relayHits.push({ good, body, path: req.url });
+      if (good && req.url === '/v1/chat') {
+        const q = JSON.parse(body), last = q.messages[q.messages.length - 1].content;
+        if (/fail/.test(last)) { res.writeHead(502, cors); return res.end(JSON.stringify({ error: 'model unavailable' })); }
+        res.writeHead(200, cors);
+        return res.end(JSON.stringify({ ok: true, answer: 'Answer ' + q.messages.length + ' about ' + (q.context.split('\n')[0]) + '.\n\nSecond paragraph.', sources: [{ url: 'https://example.org/x', title: 'Example' }] }));
+      }
       res.writeHead(good ? 200 : 401, cors); res.end(JSON.stringify(good ? { ok: true, changed: true } : { error: 'wrong passphrase' }));
     });
   }).listen(8766);
@@ -111,12 +117,39 @@ const ok = (name, cond, extra = '') => { results.push([cond ? 'PASS' : 'FAIL', n
   ok('relay: wrong passphrase is refused and not kept', /wrong passphrase/.test(await page.textContent('#rnote')) && await page.$('#rurl') !== null);
   await page.fill('#rkey', 'pass word'); await page.click('#rsave');
   await page.waitForSelector('#rnow', { timeout: 5000 }).catch(() => {});
-  const sent = relayHits.filter(h => h.good).map(h => JSON.parse(h.body));
+  const sent = relayHits.filter(h => h.good && h.path === '/v1/notes').map(h => JSON.parse(h.body));
   ok('relay: setup syncs notes', sent.length === 1 && sent[0].notes.length === 1 && /Last synced/.test(await page.textContent('#view')));
   await page.goto(BASE + '#/a/cabrera-casta-albina'); await page.waitForSelector('#note');
   await page.fill('#note', 'Second note synced by relay'); await page.waitForTimeout(5200);
-  const sent2 = relayHits.filter(h => h.good).map(h => JSON.parse(h.body));
+  const sent2 = relayHits.filter(h => h.good && h.path === '/v1/notes').map(h => JSON.parse(h.body));
   ok('relay: a new note syncs by itself', sent2.length >= 2 && sent2[sent2.length - 1].notes.length === 2 && /synced/.test(await page.textContent('#notesaved')), await page.textContent('#notesaved'));
+
+  // V3 Ask: header link follows the page, the chat sends the page as context, keeps the thread, survives errors
+  ok('Ask link in header points at this work', (await page.getAttribute('#asklink', 'href')) === '#/ask/a/cabrera-casta-albina');
+  await page.click('a[href="#/ask/a/cabrera-casta-albina"].linkbtn');
+  await page.waitForSelector('#askq');
+  await page.fill('#askq', 'What does albina mean?'); await page.click('#askgo');
+  await page.waitForSelector('.chatlog .a:not(.pending)', { timeout: 5000 }).catch(() => {});
+  const chatHits = () => relayHits.filter(h => h.good && h.path === '/v1/chat').map(h => JSON.parse(h.body));
+  let ch = chatHits();
+  ok('ask: question sent with the work and room as context', ch.length === 1 && /THE WORK BEING LOOKED AT NOW/.test(ch[0].context) && /Curators’ note|Narration/.test(ch[0].context) && /THE ROOM/.test(ch[0].context) && /Second note synced/.test(ch[0].context));
+  ok('ask: answer shown with paragraphs and web source', (await page.$$('.chatlog .a p')).length >= 2 && /Example/.test(await page.textContent('.chatlog')));
+  await page.fill('#askq', 'And who painted it?'); await page.press('#askq', 'Enter');
+  await page.waitForFunction(() => document.querySelectorAll('.chatlog .a:not(.pending)').length === 2, null, { timeout: 5000 }).catch(() => {});
+  ch = chatHits();
+  ok('ask: follow-up carries the conversation', ch.length === 2 && ch[1].messages.length === 3 && ch[1].messages[1].role === 'assistant');
+  await page.fill('#askq', 'please fail'); await page.click('#askgo');
+  await page.waitForFunction(() => /Didn’t get an answer/.test(document.querySelector('#asknote').textContent), null, { timeout: 5000 }).catch(() => {});
+  ok('ask: an error keeps the question and the earlier answers', (await page.inputValue('#askq')) === 'please fail' && (await page.$$('.chatlog .a')).length === 2 && !(await page.$('.chatlog .pending')));
+  await page.reload(); await page.waitForSelector('#askq');
+  ok('ask: conversation is still there after reload', (await page.$$('.chatlog .q')).length === 2);
+  const expc = await page.evaluate(() => JSON.parse(localStorage.getItem('chats')));
+  ok('ask: chat stored for sync', Object.keys(expc).length === 1);
+  await page.click('#asknew'); await page.waitForSelector('#askq');
+  ok('ask: New conversation starts empty', (await page.$$('.chatlog .q')).length === 0);
+  await page.goto(BASE + '#/g/' + (await page.evaluate(() => fetch('data/index.json').then(r => r.json()).then(d => d.galleries[0].number))));
+  await page.waitForSelector('.tile');
+  ok('Ask link on a gallery page points at the room', /^#\/ask\/g\//.test(await page.getAttribute('#asklink', 'href')));
   relaySrv.close();
   await page.evaluate(() => { localStorage.setItem('relay', 'null'); localStorage.setItem('syncDirty', 'false'); });
 
