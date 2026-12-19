@@ -1,0 +1,221 @@
+{
+  "slug": "heart-scarab",
+  "gallery": "43",
+  "title": "Heart Scarab",
+  "lacma": {
+    "lacma_id": 98288,
+    "collection_url": "https://collections.lacma.org/object/98288",
+    "artist": null,
+    "artist_bio": null,
+    "title": "Heart Scarab",
+    "place_made": "Egypt",
+    "date": "New Kingdom-Late Period, 1569-333 BCE",
+    "medium": "Serpentine",
+    "dimensions": "1 1/2 × 3/4 × 2 in. (3.81 × 1.91 × 5.08 cm)",
+    "credit_line": "Anonymous gift",
+    "accession_number": "AC1999.116.1",
+    "classification": "Jewelry and Adornments",
+    "on_view_building": "David Geffen Galleries",
+    "on_view_gallery": "Life and Afterlife: Imagery of Early Egypt",
+    "location_verified": "2026-12-18"
+  },
+  "confidence": "well-sourced",
+  "narration": [
+    {
+      "text": "It fits in your palm. Look at the domed back carved as a beetle, and then imagine the flat underside you cannot see, where the spell was inscribed. Dark stone, a simple form, a few words: this small thing was meant to stand between its owner and damnation.",
+      "image": "main"
+    },
+    {
+      "text": "Wikipedia's article explains its job in plain terms: to bind the heart to silence while it was weighed in the underworld, so that it did not bear false witness against its owner, or to act in its place if necessary. The scarab beetle stood for Khepri, the morning form of the sun god, so the amulet also carried the promise of rebirth each dawn. You have just seen the scale on the coffin's base. This is the object meant for the moment that scene depicts.",
+      "image": "main"
+    },
+    {
+      "text": "Listen to the spell itself, the chapter numbered 30B in modern editions. Notice who is being addressed. It is not a god. It is the speaker's own heart, called upon as a separate witness who might, at the crucial moment, speak against him.",
+      "image": "main"
+    }
+  ],
+  "look_for": [
+    "The beetle's carved back and legs.",
+    "The dark green or black stone the note describes.",
+    "Its size: an amulet, not a sculpture."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "src": "media/43/heart-scarab/1.jpg",
+      "thumb": "media/43/heart-scarab/1-thumb.jpg",
+      "caption": "Heart Scarab, New Kingdom–Late Period, serpentine (LACMA)",
+      "short": "the heart scarab",
+      "why": "The carved beetle at full size.",
+      "paragraph": 0,
+      "remote_url": "https://collections-images.lacma.org/images/98288/98288-1-desktop.jpg",
+      "source_url": "https://collections.lacma.org/object/98288",
+      "license": "Public domain (LACMA open access)",
+      "license_url": null,
+      "attribution": "Museum Associates/LACMA, www.lacma.org"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Heart_scarab",
+      "title": "Heart scarab - Wikipedia",
+      "fetched": "2026-12-18"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Weighing_of_the_heart",
+      "title": "Ancient Egyptian afterlife beliefs - Wikipedia",
+      "fetched": "2026-12-18"
+    },
+    {
+      "url": "https://www.gutenberg.org/cache/epub/7145/pg7145.txt",
+      "title": "https://www.gutenberg.org/cache/epub/7145/pg7145.txt",
+      "fetched": "2026-12-18"
+    }
+  ],
+  "related_in_room": [
+    {
+      "slug": "yellow-coffin",
+      "title": "Coffin",
+      "why": "the judgment scene this amulet was made for"
+    }
+  ],
+  "nearby": [],
+  "prelude": null,
+  "reflection": {
+    "paragraphs": [
+      {
+        "text": "Heart scarabs vary a great deal in quality. In a fine one, the beetle's head, wing cases and legs are crisply separated and the stone is polished to a deep sheen; in a routine one, the forms are summary. Judge this one by its legs and by the line between the wing cases. It is a small sculpture, and the carver either took it seriously or did not.",
+        "kind": "eye"
+      },
+      {
+        "text": "E. A. Wallis Budge, whose 1920 translation you just heard, described the heart as the symbol of all the emotions, desires and passions, good and evil, out of which proceeded the issues of life, and as intimately connected with the ka, the double or personality. On that reading the heart is not an organ but the self.",
+        "kind": "interpretation",
+        "cite": "https://www.gutenberg.org/cache/epub/7145/pg7145.txt"
+      },
+      {
+        "text": "Then the spell is philosophically remarkable. It assumes that a person can be divided: that your own self might testify against you, and that you might need to plead with it. That is close to what we would call conscience, imagined as an independent witness. The scarab looks like a loophole, a way to cheat the judgment. But it may be better read as an expression of anxiety, the knowledge that no one passes their own scrutiny unaided. Is a moral system you can soften with an amulet still a moral system? The Egyptians seem to have thought so, and so, in practice, do most people who have ever prayed for mercy.",
+        "kind": "analysis"
+      }
+    ],
+    "words": 237
+  },
+  "listening": null,
+  "curator_note": {
+    "paragraphs": [
+      {
+        "text": "In ancient Egypt, amulets in the form of a scarab beetle symbolized rebirth or regeneration, based on the observation of actual beetles pushing balls of dung to their nests, paralleling the daily rolling of the sun across the sky by the god Khepri. Large heart scarabs were often placed at the neck or within mummy wrappings and inscribed with a text with a specific purpose—to protect the deceased from a false proclamation by the heart. Ancient Egyptians believed that the heart held the memories, thoughts, and moral values of the deceased and had the ability to speak ill of the dead at the time of judgment. Only those who had led a righteous life would be able to live comfortably in the afterlife. Heart scarabs first appear in the Second Intermediate Period (1759−c. 1539 BCE). They were generally made of a black or dark green stone and inscribed on the flat bottom surface with a spell from chapter 30B of the Book of the Dead. This text was intended to prevent the heart from speaking in opposition to the deceased at the time of final judgment before the god Osiris."
+      },
+      {
+        "text": "Provenance: Sotheby’s London, 1982, sold to Peter Lacovara; Gift of Peter Lacovara to LACMA, 1999."
+      }
+    ],
+    "author": null,
+    "year": null,
+    "further_reading": [],
+    "source": "LACMA curatorial note",
+    "url": "https://collections.lacma.org/object/98288",
+    "words": 205
+  },
+  "format": 3,
+  "period_text": {
+    "title": "Book of the Dead, Chapter 30B (the spell for the heart)",
+    "author": "Egyptian funerary text, as in the Papyrus of Ani",
+    "date": "New Kingdom",
+    "attribution": "documented",
+    "translator": "E. A. Wallis Budge",
+    "published": 1920,
+    "license": "Public domain",
+    "source_url": "https://www.gutenberg.org/cache/epub/7145/pg7145.txt",
+    "source_title": "E. A. Wallis Budge, The Book of the Dead (British Museum, 1920), Project Gutenberg",
+    "intro": "These are the words spoken by the scribe Ani as his heart lay in the balance, in the translation E. A. Wallis Budge published in 1920. Heart scarabs carried this chapter, 30B, on their flat undersides.",
+    "why": "The words inscribed on heart scarabs like this one.",
+    "paragraphs": [
+      {
+        "text": "My heart of my mother! My heart of my mother! My heart of my being! Make no stand against me when testifying, thrust me not back before the Tchatchaut (i.e., the overseers of Osiris), and make no failure in respect of me before the Master of the Balance. Thou art my Ka, the dweller in my body, uniting (?) and strengthening my members. Thou shalt come forth to the happiness to which we advance. Make not my name to stink with the officers [of Osiris] who made men, utter no lie against me before the Great God, the Lord of Amentt."
+      }
+    ],
+    "words": 101
+  },
+  "journal_links": [],
+  "theorists": [
+    "E. A. Wallis Budge (the heart as the self)"
+  ],
+  "lenses": [
+    "religion",
+    "philosophy of art"
+  ],
+  "themes": [
+    "the self as a witness",
+    "conscience and the loophole",
+    "the beetle and the sunrise"
+  ],
+  "fact_check_flags": [],
+  "words": 176,
+  "tracks": [
+    {
+      "id": "text",
+      "label": "In their own words",
+      "src": "audio/43/heart-scarab-text.mp3",
+      "duration": 55.7,
+      "paragraph_starts": [
+        16.31
+      ],
+      "cues": [],
+      "hash": "38c17d6b2a5d",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "note",
+      "label": "Curators’ note",
+      "src": "audio/43/heart-scarab-note.mp3",
+      "duration": 87.4,
+      "paragraph_starts": [
+        3.68,
+        76.92
+      ],
+      "cues": [],
+      "hash": "127b7f8bd8df",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "narration",
+      "label": "Beyond the note",
+      "src": "audio/43/heart-scarab.mp3",
+      "duration": 62.8,
+      "paragraph_starts": [
+        1.89,
+        19.11,
+        46.88
+      ],
+      "cues": [],
+      "hash": "fd9615ea2d10",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/43/heart-scarab-reflection.mp3",
+      "duration": 85.1,
+      "paragraph_starts": [
+        0.0,
+        23.31,
+        45.74
+      ],
+      "cues": [],
+      "hash": "78b390befb38",
+      "voice": "kokoro:af_heart"
+    }
+  ],
+  "audio": {
+    "src": "audio/43/heart-scarab.mp3",
+    "duration": 62.8,
+    "paragraph_starts": [
+      1.89,
+      19.11,
+      46.88
+    ],
+    "hash": "fd9615ea2d10",
+    "voice": "kokoro:af_heart"
+  }
+}

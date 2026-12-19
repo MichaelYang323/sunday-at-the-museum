@@ -1,0 +1,195 @@
+{
+  "slug": "komo-boli",
+  "gallery": "74",
+  "title": "Boli (Komo Society Altar)",
+  "lacma": {
+    "lacma_id": 66098,
+    "collection_url": "https://collections.lacma.org/object/66098",
+    "artist": "Unknown",
+    "artist_bio": null,
+    "title": "Boli (Komo Society Altar)",
+    "place_made": "Africa, Republic of Mali",
+    "date": "20th century",
+    "medium": "Wood, bark, clay, blood conglomerate",
+    "dimensions": "Height: 26 in. (66 cm)",
+    "credit_line": "Gift of the Gerard Junior Foundation",
+    "accession_number": "M.90.7",
+    "classification": "Sculpture",
+    "on_view_building": "David Geffen Galleries",
+    "on_view_gallery": "The Power of Objects in West and Central Africa",
+    "location_verified": "2026-12-18"
+  },
+  "confidence": "lightly sourced",
+  "narration": [
+    {
+      "text": "Look at the surface before you look at the shape. It is crusted, layered, uneven, nothing like carved or polished wood. That crust is not damage. It is the object. The curators' note has told you what went into it; what matters for your eyes is that a boli was never finished. Every ritual added another layer, so its surface is a record of use, a kind of sediment of offerings and occasions.",
+      "image": "main"
+    },
+    {
+      "text": "That makes this one of the strangest things a museum can own. Most objects arrive here as close as possible to the moment their makers stopped working on them. A boli arrives at the moment its users stopped. Whatever it looked like on its last day of use is what you see, and from then on the job is to keep it exactly so. A conservator cannot clean it without erasing part of its history, and cannot add to it without pretending to be a Komo priest.",
+      "image": "main"
+    },
+    {
+      "text": "Wikipedia's survey of African art makes a further point worth keeping in mind. European travel writers who met objects like this one treated them as tools of sorcery and filed them under fetish, a category understood to lie outside art altogether. Park's account in this room's opening is an early example of that habit of mind. The boli tests the category from the other side: it has no face, no figure, little that a European eye trained on sculpture would call design, and yet the people who used it judged it by its power. Its shape is often read as an animal's body, but its value lay in what had been built into it.",
+      "image": "main"
+    }
+  ],
+  "look_for": [
+    "The crusted, layered surface: built up over years.",
+    "Where the wood core might lie beneath.",
+    "Any cracks where earlier layers show through."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "src": "media/74/komo-boli/1.jpg",
+      "thumb": "media/74/komo-boli/1-thumb.jpg",
+      "caption": "Boli (Komo Society Altar), Bamana, Mali, 20th century (LACMA)",
+      "short": "the Komo boli",
+      "why": "The whole altar: shape and accumulated surface.",
+      "paragraph": 0,
+      "remote_url": "https://collections-images.lacma.org/images/66098/66098-1-desktop.jpg",
+      "source_url": "https://collections.lacma.org/object/66098",
+      "license": "Public domain (LACMA open access)",
+      "license_url": null,
+      "attribution": "Museum Associates/LACMA, www.lacma.org"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/African_art",
+      "title": "African art - Wikipedia",
+      "fetched": "2026-12-18"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Alfred_Gell",
+      "title": "Alfred Gell - Wikipedia",
+      "fetched": "2026-12-18"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bamana_people",
+      "title": "Bambara people - Wikipedia",
+      "fetched": "2026-12-18"
+    }
+  ],
+  "related_in_room": [
+    {
+      "slug": "gwan-mother-child",
+      "title": "Mother and Child Figure for the Gwan Association",
+      "why": "Bamana sculpture made to be seen in public"
+    }
+  ],
+  "nearby": [],
+  "prelude": null,
+  "reflection": {
+    "paragraphs": [
+      {
+        "text": "There is no connoisseurship of finish here, so try a connoisseurship of accumulation. Where is the surface thickest? Where has it cracked? A boli that was used for a long time looks different from one made quickly for sale, and that difference has mattered to collectors. Notice that you are judging age and use, not skill of hand, and ask whether that is still aesthetic judgment.",
+        "kind": "eye"
+      },
+      {
+        "text": "The anthropologist Alfred Gell, whose idea you met with the reliquary bust last week, argued in Art and Agency that art acts on its users, achieving a kind of agency, and that we often respond to objects as if they were living beings or persons. The boli is almost a test case. It has no image to admire. Whatever it did, it did as an agent, by holding and focusing power in rituals.",
+        "kind": "interpretation",
+        "cite": "https://en.wikipedia.org/wiki/Alfred_Gell"
+      },
+      {
+        "text": "But the boli also strains Gell's argument, which ties agency to a kind of technical virtuosity that enchants the viewer. Here there is little virtuosity to see, and most people in the community were not allowed to see it at all. Its power seems to have come from what went into it and from secrecy, not from display. That may be the deeper lesson of this room: some objects work by being shown, and some by being hidden. The museum can only show.",
+        "kind": "analysis"
+      }
+    ],
+    "words": 222
+  },
+  "listening": null,
+  "curator_note": {
+    "paragraphs": [
+      {
+        "text": "Portable altars (boli) such as this one are used by members of the Komo (or Kono) Society during rituals and ceremonies as a vehicle to contain the spiritual power needed to communicate with ancestors, spirits, and other supernatural forces. Members of the Komo Society are primarily high-ranking male priests, elders, and blacksmiths. Such rituals are performed to preserve traditional knowledge and social order and to encourage plentiful crops and future protection of the community. Additive materials such as mud or clay, blood and urine, alcohol, eggs, honey, or feathers are built up in layers forming the shrine over a wood core. The influence of the Komo Society in Mali has diminished due to the conversion of most Bamana communities to Islam."
+      },
+      {
+        "text": "Provenance: De Monbrison, Paris 1983; Merton D. Simpson (1928−2013), New York City, 1984; Gerard Junior Foundation; gift to LACMA, 1990."
+      }
+    ],
+    "author": null,
+    "year": null,
+    "further_reading": [],
+    "source": "LACMA curatorial note",
+    "url": "https://collections.lacma.org/object/66098",
+    "words": 141
+  },
+  "format": 3,
+  "period_text": null,
+  "journal_links": [
+    "Gell and the reliquary bust (visit 6)",
+    "The museum as an institution"
+  ],
+  "theorists": [
+    "Alfred Gell (art as agency), revisited"
+  ],
+  "lenses": [
+    "condition and conservation",
+    "function and ritual"
+  ],
+  "themes": [
+    "an object that is never finished",
+    "conservation of use",
+    "the fetish as a category",
+    "power through secrecy"
+  ],
+  "fact_check_flags": [],
+  "words": 274,
+  "tracks": [
+    {
+      "id": "note",
+      "label": "Curators’ note",
+      "src": "audio/74/komo-boli-note.mp3",
+      "duration": 71.5,
+      "paragraph_starts": [
+        4.83,
+        55.01
+      ],
+      "cues": [],
+      "hash": "e0b54c361fec",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "narration",
+      "label": "Beyond the note",
+      "src": "audio/74/komo-boli.mp3",
+      "duration": 95.7,
+      "paragraph_starts": [
+        1.89,
+        26.84,
+        54.15
+      ],
+      "cues": [],
+      "hash": "21d89e543ed5",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/74/komo-boli-reflection.mp3",
+      "duration": 76.9,
+      "paragraph_starts": [
+        0.0,
+        23.41,
+        49.58
+      ],
+      "cues": [],
+      "hash": "37cdcd32e549",
+      "voice": "kokoro:af_heart"
+    }
+  ],
+  "audio": {
+    "src": "audio/74/komo-boli.mp3",
+    "duration": 95.7,
+    "paragraph_starts": [
+      1.89,
+      26.84,
+      54.15
+    ],
+    "hash": "21d89e543ed5",
+    "voice": "kokoro:af_heart"
+  }
+}
