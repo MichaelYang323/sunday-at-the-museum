@@ -21,8 +21,9 @@ they clearly improve quality (Dec 2026). Hosting stays on GitHub Pages.
   private repo itself (`journal.py pull|push|status`). Never copy journal content into this repo.
 - `pipeline/merge_modules.py`: merges an authored `v2-modules*.json` (prelude, reflection, listening,
   image short/why, video why) into the drafts without touching narration.
-- `relay/`: Cloudflare Worker that syncs app notes to the private repo (`app-sync/latest.json`);
-  `journal.py context` reads it. Secrets live only in Cloudflare and on the phone; see `relay/README.md`.
+- `relay/`: Cloudflare Worker that syncs app notes and Ask chats to the private repo (`app-sync/latest.json`;
+  `journal.py context` reads it) and answers the app's in-museum Ask chat (`/v1/chat`, Claude API key as a
+  Worker secret). Secrets live only in Cloudflare and on the phone; see `relay/README.md`.
 - `scripts/compat_check.py` (no features newer than Safari 16) and `scripts/test_ios16.js`
   (Playwright WebKit, iPhone X, iOS 16 user agent).
 

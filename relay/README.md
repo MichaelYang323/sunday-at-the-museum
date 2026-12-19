@@ -14,8 +14,8 @@ iPhone app ──(passphrase)──> Cloudflare Worker ──(GitHub token)─�
 - It refuses to write if `sunday-journal` is ever not private.
 - The relay address and passphrase are typed once on the phone (☆ page) and live only there.
   Nothing secret is in this public repo.
-- Routes are versioned (`/v1/notes`, `/v1/health`) so the V3 chat can be added as `/v1/chat`, with
-  its model key stored as one more Worker secret.
+- Routes are versioned: `/v1/health`, `/v1/notes`, and `/v1/chat` for the in-museum **Ask** chat (V3),
+  whose Claude API key is one more Worker secret (setup step 4 below).
 
 ## One-time setup (about 15 minutes)
 
@@ -57,14 +57,39 @@ occasionally, but the steps stay the same.
 Open the app → ☆ → **Sync to my journal** → paste the Worker address and type the passphrase →
 **Save and sync**. "Last synced …" means it worked; a wrong passphrase is refused and not saved.
 
+### 4. Ask (the in-museum chat)
+
+The **Ask** button (top bar, and on every work and gallery page) sends your question, the guide page
+you're on and your notes to the Worker, which asks Claude and returns a short answer. The key lives
+only in Cloudflare. Conversations stay on the phone and sync to the journal repo with your notes.
+
+1. Make a Claude API account at <https://platform.claude.com> (separate from your claude.ai login; it
+   can use the same email). Under **Billing**, buy a small amount of prepaid credit, and under
+   **Limits** set a monthly spend limit (e.g. $10) so nothing can run away.
+2. **API keys** → **Create key**, name it `sunday-relay`, copy it (starts with `sk-ant-`). It is shown once.
+3. Cloudflare → your `sunday-relay` Worker → **Edit code**: replace everything with the new
+   [`worker.js`](worker.js) → **Deploy**. (Notes sync keeps working the same way.)
+4. **Settings** → **Variables and Secrets** → **Add**: Type **Secret**, Name `ANTHROPIC_API_KEY`,
+   Value the `sk-ant-…` key → **Deploy**.
+5. Open `https://<your worker>/v1/health`: it should now say `"chat":true`.
+
+Optional Worker text variables: `CHAT_MODEL` (default `claude-opus-5-5`; `claude-haiku-5-5` costs
+roughly a fortieth as much and is a little less careful) and `CHAT_WEB` = `off` to stop it searching
+the web. Rough cost with the default: a few cents for the first question on a page, about a cent
+for follow-ups (the page is cached), plus about a cent per web search; a visit of 20–30 questions is
+around a dollar.
+
 ## Where the notes land
 
-`sunday-journal/app-sync/latest.json`, one commit per sync that changed something. `journal.py
+`sunday-journal/app-sync/latest.json` (notes, visits, bookmarks and Ask conversations), one commit
+per sync that changed something. `journal.py
 context` reads it together with `app-history.json`, so new galleries see your latest notes, and the
 end-of-visit journal update can read it instead of an export.
 
 ## If something goes wrong
 
+- Ask says "chat not configured": the `ANTHROPIC_API_KEY` secret is missing; "out of credit": add
+  credit in the Claude Console; "wrong or revoked": make a new key and replace the secret.
 - ☆ shows the last error. "wrong passphrase": retype it. "relay not configured": a secret is missing.
 - "cannot read journal repo (401/403/404)": the token expired or lacks access to `sunday-journal`;
   make a new one (step 1) and replace `GITHUB_TOKEN`.

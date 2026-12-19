@@ -1,5 +1,5 @@
 /* Sunday at the Museum: a small, dependency-free single-page app.
-   Routes: #/  #/g/<n>  #/a/<slug>  #/search  #/saved */
+   Routes: #/  #/g/<n>  #/a/<slug>  #/search  #/saved  #/ask[/a/<slug>|/g/<n>] */
 (() => {
   'use strict';
   const $ = (s, el = document) => el.querySelector(s);
@@ -45,7 +45,7 @@
     if (!g) return notFound();
     view.innerHTML = `<p class="kicker">Gallery ${esc(g.number)} · ${esc(g.building)}</p><h1>${esc(g.name)}</h1>
       ${openingHtml(g)}
-      <div class="actions"><button class="btn" id="dl">Save gallery for offline</button></div><p class="note" id="dlnote"></p>
+      <div class="actions"><button class="btn" id="dl">Save gallery for offline</button><a class="btn linkbtn" href="#/ask/g/${esc(g.number)}">Ask about this room</a></div><p class="note" id="dlnote"></p>
       <div class="grid">${g.artworks.map(tile).join('')}</div>
       ${g.also.length ? `<h2>Also on view in this gallery</h2><ul class="also">${g.also.map(o =>
         `<li>${esc(o.title)}${o.maker ? ', ' + esc(o.maker) : ''}${o.date ? ', ' + esc(o.date) : ''} · <a href="${esc(o.url)}" rel="noopener">LACMA</a></li>`).join('')}</ul>` : ''}
@@ -210,6 +210,7 @@
       <div class="actions">
         <button class="btn primary" id="listen">▶ Play all${total ? ' · ' + fmt(total) : ''}</button>
         <button class="btn" id="bm">${bm ? '★ Bookmarked' : '☆ Bookmark'}</button>
+        <a class="btn linkbtn" href="#/ask/a/${esc(slug)}">Ask about this</a>
       </div>
       ${tracks.length > 1 ? `<nav class="modnav">${tracks.map(t => `<a href="#m-${t.id}" data-jump="${t.id}">${esc(t.label)}</a>`).join(' · ')}${art.images.length ? ' · <a href="#m-more" data-jump="more">See more</a>' : ''}</nav>` : ''}
       ${art.prelude ? head('prelude', 'Step back in time', 'An imaginative reconstruction of the object’s original world, built from the sources below. The details are typical of the time, not a record of any one person.') + transcript(art, 'prelude') : ''}
@@ -413,7 +414,8 @@
       app: 'sunday-at-the-museum', version: 2, exported: new Date().toISOString(),
       visited: Object.entries(visited()).map(([slug, at]) => Object.assign({ slug }, info(slug), { at })),
       bookmarks: bookmarks().map(slug => Object.assign({ slug }, info(slug))),
-      notes: Object.entries(notes()).map(([slug, n]) => Object.assign({ slug }, info(slug), n))
+      notes: Object.entries(notes()).map(([slug, n]) => Object.assign({ slug }, info(slug), n)),
+      chats: Object.keys(chats()).map(k => chats()[k]).filter(c => c.turns && c.turns.length)
     };
   }
 
@@ -470,17 +472,157 @@
     if (off) off.onclick = () => { if (confirm('Turn off sync on this phone? Your notes stay here and in your journal.')) { store.set('relay', null); saved(); } };
   }
 
+  // ---- V3: Ask. A short in-museum chat through the relay (/v1/chat), grounded in the page being viewed.
+  // Conversations stay on the phone and sync to the private journal with the notes.
+  const chats = () => store.get('chats', {});
+  const plain = ps => (ps || []).map(p => p.text).filter(Boolean).join('\n\n');
+  async function askContext(kind, id) {
+    const d = await index();
+    const galleryText = g => {
+      const op = g.opening && g.opening.period_text;
+      return [`Gallery ${g.number}: ${g.name}${g.building ? ' (' + g.building + ')' : ''}.`,
+        g.intro ? 'Gallery opening (from the guide):\n' + g.intro : '',
+        op ? `Period text read at the gallery opening: ${op.title}${op.author ? ', ' + op.author : ''}${op.date ? ', ' + op.date : ''}.\n` + plain(op.paragraphs) : '',
+        'Guided works in this gallery: ' + g.artworks.map(a => a.title + (a.maker ? ' (' + a.maker + (a.date ? ', ' + a.date : '') + ')' : '') + (a.dont_miss ? ' [Don’t miss: ' + a.dont_miss + ']' : '')).join('; ') + '.',
+        g.also.length ? 'Also on view in this gallery (not in the guide): ' + g.also.slice(0, 80).map(o => o.title + (o.maker ? ' (' + o.maker + ')' : '')).join('; ') + '.' : ''
+      ].filter(Boolean).join('\n\n');
+    };
+    const myNotes = n => Object.entries(notes()).filter(([, x]) => String(x.gallery) === String(n)).map(([, x]) => `On ${x.title}: ${x.text}`);
+    if (kind === 'a') {
+      const art = await getJSON(`data/artworks/${id}.json`);
+      const g = d.galleries.find(x => x.number === String(art.gallery));
+      const L = art.lacma || {};
+      const pt = art.period_text;
+      const mine = (notes()[id] || {}).text;
+      const other = g ? myNotes(g.number).filter(t => !t.startsWith('On ' + art.title + ':')) : [];
+      return { key: 'a/' + id, title: art.title, gallery: String(art.gallery), slug: id, back: '#/a/' + id, text: [
+        `THE WORK BEING LOOKED AT NOW: ${art.title}`,
+        [['Maker', L.artist], ['Date', L.date], ['Place', L.place_made], ['Medium', L.medium], ['Size', L.dimensions],
+         ['Accession', L.accession_number], ['Credit', L.credit_line], ['Location', L.on_view_gallery]].filter(r => r[1]).map(r => r[0] + ': ' + r[1]).join('\n'),
+        art.prelude ? 'Step back in time (an imagined reconstruction, not a record):\n' + plain(art.prelude.paragraphs) : '',
+        pt ? `In their own words: ${pt.title}${pt.author ? ', ' + pt.author : ''}${pt.date ? ', ' + pt.date : ''}.\n` + plain(pt.paragraphs) : '',
+        art.curator_note ? 'Curators’ note (LACMA, verbatim):\n' + plain(art.curator_note.paragraphs) : '',
+        (art.curator_note ? 'Beyond the note (the guide):\n' : 'Narration (the guide):\n') + plain(art.narration),
+        art.reflection ? 'Reflection (the guide):\n' + plain(art.reflection.paragraphs) : '',
+        (art.look_for || []).length ? 'Look closely: ' + art.look_for.join('; ') : '',
+        art.images.length ? 'Images in the guide: ' + art.images.map(i => i.short || i.caption).join('; ') : '',
+        (art.sources || []).length ? 'Guide sources: ' + art.sources.map(s => s.title).join('; ') : '',
+        mine ? 'The visitor’s own note on this work: ' + mine : '',
+        other.length ? 'The visitor’s notes on other works in this gallery:\n' + other.join('\n') : '',
+        g ? '---\nTHE ROOM\n\n' + galleryText(g) : ''
+      ].filter(Boolean).join('\n\n') };
+    }
+    if (kind === 'g') {
+      const g = d.galleries.find(x => x.number === id);
+      if (!g) return null;
+      const mine = myNotes(g.number);
+      return { key: 'g/' + id, title: 'Gallery ' + g.number + ', ' + g.name, gallery: g.number, back: '#/g/' + id,
+        text: galleryText(g) + (mine.length ? '\n\nThe visitor’s notes in this gallery:\n' + mine.join('\n') : '') };
+    }
+    return { key: 'general', title: 'LACMA', back: '#/', text: 'The visitor is not on a work’s page. Galleries in the guide: ' +
+      d.galleries.map(g => g.number + ' ' + g.name + ' (' + g.artworks.map(a => a.title).join('; ') + ')').join(' | ') };
+  }
+  const STALE = 3 * 3600 * 1000;          // a conversation older than 3 hours starts fresh
+  function currentChat(ctx) {
+    const all = chats();
+    const c = Object.keys(all).map(k => all[k]).filter(x => x.key === ctx.key).sort((a, b) => b.updated.localeCompare(a.updated))[0];
+    return c && !c.closed && Date.now() - new Date(c.updated).getTime() < STALE ? c : null;
+  }
+  function saveChat(c) { const all = chats(); all[c.id] = c; store.set('chats', all); markDirty(); }
+  function answerHtml(t) {
+    return t.content.replace(/\*\*/g, '').split(/\n{2,}/).map(p => `<p>${esc(p).replace(/\n/g, '<br>')}</p>`).join('') +
+      ((t.sources || []).length ? `<p class="lic">Web: ${t.sources.map(s => `<a href="${esc(s.url)}" rel="noopener">${esc(s.title)}</a>`).join(' · ')}</p>` : '');
+  }
+  function turnHtml(t, i) {
+    return t.role === 'user' ? `<div class="q">${esc(t.content)}</div>` :
+      `<div class="a" data-i="${i}">${answerHtml(t)}${'speechSynthesis' in window ? `<button class="chip" data-say="${i}">🔊 Read aloud</button>` : ''}</div>`;
+  }
+  async function ask(kind, id) {
+    const ctx = await askContext(kind, id);
+    if (!ctx) return notFound();
+    let c = currentChat(ctx);
+    const r = relay();
+    view.innerHTML = `<p class="kicker">Ask · <a href="${ctx.back}">${esc(ctx.title)}</a></p><h1>Ask a question</h1>
+      ${r ? '' : '<p class="note">The chat goes through your journal relay. Set up “Sync to my journal” on the <a href="#/saved">☆ page</a> first.</p>'}
+      <div id="chatlog" class="chatlog">${c ? c.turns.map(turnHtml).join('') : `<p class="note">Ask anything about ${kind === 'a' ? 'this work' : kind === 'g' ? 'this room' : 'the museum'}: a word, a date, who someone was, what to look at. Answers are short and use this page of the guide plus your notes. Tap the keyboard’s mic to dictate.</p>`}</div>
+      <textarea id="askq" class="notebox" rows="3" placeholder="Your question…"${r ? '' : ' disabled'}></textarea>
+      <div class="actions"><button class="btn primary" id="askgo"${r ? '' : ' disabled'}>Ask</button>${c ? '<button class="btn" id="asknew">New conversation</button>' : ''}<a class="btn linkbtn" href="${ctx.back}">Back</a></div>
+      <p class="note" id="asknote"></p>`;
+    const log = $('#chatlog'), box = $('#askq'), go = $('#askgo'), note = $('#asknote');
+    const wireSay = () => log.querySelectorAll('[data-say]').forEach(b => b.onclick = () => {
+      const t = c && c.turns[+b.dataset.say];
+      if (!t) return;
+      if (speechSynthesis.speaking) { speechSynthesis.cancel(); return; }
+      if (!audio.paused) audio.pause();
+      const u = new SpeechSynthesisUtterance(t.content.replace(/\*\*/g, ''));
+      u.lang = 'en-US'; u.rate = 1;
+      speechSynthesis.speak(u);
+    });
+    wireSay();
+    const nw = $('#asknew');
+    if (nw) nw.onclick = () => { if (c) { c.closed = true; saveChat(c); } ask(kind, id); };
+    const send = async () => {
+      const qtext = box.value.trim();
+      if (!qtext || go.disabled) return;
+      if (navigator.onLine === false) { note.textContent = 'No connection here. Your question is still in the box; ask again when you have signal.'; return; }
+      const now = new Date().toISOString();
+      const draft = c ? c.turns.slice() : [];
+      draft.push({ role: 'user', content: qtext, at: now });
+      if (!c) log.innerHTML = '';
+      log.insertAdjacentHTML('beforeend', turnHtml(draft[draft.length - 1]) + '<div class="a pending">Thinking…</div>');
+      log.lastElementChild.scrollIntoView({ behavior: 'smooth', block: 'end' });
+      go.disabled = true; note.textContent = '';
+      const ctl = typeof AbortController !== 'undefined' ? new AbortController() : null;
+      const tmr = setTimeout(() => ctl && ctl.abort(), 90000);
+      try {
+        const res = await fetch(r.url.replace(/\/+$/, '') + '/v1/chat', {
+          method: 'POST', signal: ctl ? ctl.signal : undefined,
+          headers: { 'Authorization': 'Bearer ' + r.key, 'Content-Type': 'application/json' },
+          body: JSON.stringify({ context: ctx.text, today: new Date().toDateString(),
+            messages: draft.map(t => ({ role: t.role, content: t.content })) })
+        });
+        const j = await res.json().catch(() => ({}));
+        if (!res.ok) throw new Error(j.error || ('relay ' + res.status));
+        draft.push({ role: 'assistant', content: j.answer, at: new Date().toISOString(), sources: j.sources || [] });
+        if (!c) c = { id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6), key: ctx.key, title: ctx.title,
+          gallery: ctx.gallery || null, slug: ctx.slug || null, started: now };
+        c.turns = draft; c.updated = new Date().toISOString();
+        saveChat(c);
+        box.value = '';
+        const p = log.querySelector('.pending'); if (p) p.remove();
+        log.insertAdjacentHTML('beforeend', turnHtml(draft[draft.length - 1], draft.length - 1));
+        wireSay();
+        log.lastElementChild.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        if (!$('#asknew')) {
+          go.insertAdjacentHTML('afterend', '<button class="btn" id="asknew">New conversation</button>');
+          $('#asknew').onclick = () => { c.closed = true; saveChat(c); ask(kind, id); };
+        }
+      } catch (e) {
+        const p = log.querySelector('.pending'); if (p) p.remove();
+        const q = log.lastElementChild; if (q && q.classList.contains('q')) q.remove();
+        if (!log.children.length) log.innerHTML = '<p class="note">No answer yet.</p>';
+        note.textContent = 'Didn’t get an answer: ' + (e.name === 'AbortError' ? 'it took too long' : String(e.message || e)) + '. Your question is still in the box.';
+      } finally { clearTimeout(tmr); go.disabled = false; }
+    };
+    go.onclick = send;
+    box.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); send(); } });
+    if (r && !c) box.focus();
+  }
+
   function notFound() { view.innerHTML = '<h1>Not found</h1><p><a href="#/">Back to galleries</a></p>'; }
 
   async function route() {
     view._onTime = null;
     const h = location.hash.replace(/^#\/?/, '').split('/');
+    const al = $('#asklink');
+    if (al) al.href = h[0] === 'a' || h[0] === 'g' ? '#/ask/' + h[0] + '/' + h[1] : h[0] === 'ask' ? location.hash : '#/ask';
     try {
       if (!h[0]) await home();
       else if (h[0] === 'g') await gallery(decodeURIComponent(h[1]));
       else if (h[0] === 'a') await artwork(decodeURIComponent(h[1]));
       else if (h[0] === 'search') await search();
       else if (h[0] === 'saved') await saved();
+      else if (h[0] === 'ask') await ask(h[1] || '', decodeURIComponent(h[2] || ''));
       else notFound();
     } catch (e) { view.innerHTML = `<h1>Couldn’t load</h1><p class="note">${esc(e.message)}. If you’re offline, open this page once while online.</p>`; }
     window.scrollTo(0, 0);

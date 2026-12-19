@@ -8,7 +8,7 @@ Files (all in journal/, i.e. at the root of the private repo):
   journal.md          the user's cumulative museum journal + docent specification (theirs; never rewritten)
   generated-log.md    one entry per generated gallery: works, themes, theorists (continuity across galleries)
   app-history.json    merged exports from the app's "Export my history" button
-  app-sync/latest.json  written by the relay (relay/README.md): the app's notes, visits and bookmarks,
+  app-sync/latest.json  written by the relay (relay/README.md): the app's notes, visits, bookmarks and Ask chats,
                       synced automatically from the phone; nothing ever synced is dropped
 
 Commands
@@ -305,6 +305,10 @@ def cmd_context():
         print(f"bookmarks: {', '.join(b if isinstance(b, str) else b.get('title', b['slug']) for b in h.get('bookmarks', []))}")
         for n in h.get("notes", []):
             print(f"note on {n.get('title', n['slug'])}: {n.get('text', '')}")
+        for c in h.get("chats", []):
+            qs = [t.get("content", "") for t in c.get("turns", []) if t.get("role") == "user"]
+            if qs:
+                print(f"asked in the app chat at {c.get('title', c.get('key', ''))}: " + " | ".join(qs))
     else:
         print("(no history imported yet)")
     used = theorists()
@@ -327,6 +331,11 @@ def app_history():
                 if x["slug"] not in m or x.get(stamp, "") >= m[x["slug"]].get(stamp, ""):
                     m[x["slug"]] = x
             out[key] = sorted(m.values(), key=lambda x: x.get(stamp, ""))
+        m = {c["id"]: c for c in out.get("chats", [])}
+        for c in h.get("chats", []) if isinstance(h.get("chats"), list) else []:
+            if c.get("id") and (c["id"] not in m or c.get("updated", "") >= m[c["id"]].get("updated", "")):
+                m[c["id"]] = c
+        out["chats"] = sorted(m.values(), key=lambda c: c.get("updated", ""))
         if h.get("bookmarks"):
             out["bookmarks"] = h["bookmarks"]
     return out
