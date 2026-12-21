@@ -97,24 +97,6 @@
       },
       {
         "text": "A young, curly-haired, bearded youth is shown frontally, his body turned slightly to the left. He wears a white tunic with decorative vertical pink stripes (clavi) and a white mantle over his left shoulder. As seen in other portraits, a dotted line indicates the tunic’s seam on his right shoulder. The gray background is also similar to many of the portraits believed to have originated in the Faiyum area. The portrait has been substantially cleaned, as an early photograph reveals a thin layer of a black substance, possibly a resinous burial material, covering the upper portion of the panel down to the sitter’s mouth."
-      },
-      {
-        "text": "Provenance: Excavated by Theodor Graf (1840-1903), b. Engerda (present-day Germany), 1887, exported by Bruno Kertzmar Gallery, Vienna, c 1930, acquired by Phil Berg (b.New York, 1902-1983), prior to 1959, gift to LACMA by Phil Berg to LACMA, 1971."
-      },
-      {
-        "text": "Publications"
-      },
-      {
-        "text": "Catalogue of the Theodor Graf Collection of Unique Ancient Greek Portraits. Chicago: World’s Columbian Exposition, 1893."
-      },
-      {
-        "text": "Man Came This Way: Objects from the Phil Berg Collection. Los Angeles: LACMA, 1971, cat. 59."
-      },
-      {
-        "text": "Parlasca, Klaus. Ritratti di Mummie, Serie B, Volume IV. Repertorio d’arte dell’Egitto Greco-Romano 5. Rome: L’Erma di Bretschneider, 2003, no. 915."
-      },
-      {
-        "text": "The Phil Berg Collection. Los Angeles: Los Angeles County Art Institute Galleries, 1959, no. 32A."
       }
     ],
     "author": null,
@@ -149,19 +131,13 @@
       "id": "note",
       "label": "Curators’ note",
       "src": "audio/43/fayum-portrait-note.mp3",
-      "duration": 159.3,
+      "duration": 86.7,
       "paragraph_starts": [
         4.11,
-        46.91,
-        86.68,
-        112.84,
-        114.67,
-        125.75,
-        135.02,
-        149.36
+        46.91
       ],
       "cues": [],
-      "hash": "ec7c5fcb1757",
+      "hash": "849a217b9ee4",
       "voice": "kokoro:af_heart"
     },
     {
