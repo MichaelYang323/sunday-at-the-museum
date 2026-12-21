@@ -336,6 +336,12 @@ def split_note(text):
     text = (text or "").replace("\r", "")
     paras = [re.sub(r"\s+", " ", p).strip() for p in re.split(r"\n\s*\n|\s\|\s", text) if p.strip()]
     further, author, year = [], None, None
+    # LACMA appends reference lists (provenance chain, publications, exhibitions) to some notes. They are
+    # reference data, not commentary: never shown or voiced. Provenance enters the guide only as a story.
+    for i, p in enumerate(paras):
+        if re.match(r"^(provenance|publications?|bibliography|exhibitions?|exhibition history)\b", p, re.I):
+            paras = paras[:i]
+            break
     for i, p in enumerate(paras):
         if re.match(r"^(further|suggested) reading", p, re.I):
             further, paras = paras[i + 1:], paras[:i]
@@ -358,10 +364,14 @@ def _shingles(text, n=7):
     return {" ".join(w[i:i + n]) for i in range(len(w) - n + 1)}
 
 
-def repeats_note(paragraphs, note_text, n=7):
-    """Indexes of paragraphs that share a run of n or more words with the curators' note."""
-    note = _shingles(note_text, n)
-    return [i for i, p in enumerate(paragraphs) if _shingles(p["text"], n) & note]
+def repeats_note(paragraphs, note_text, n=7, long_run=12):
+    """Indexes of paragraphs that restate the curators' note. A light echo is allowed: one paragraph may share
+    a short phrase (n to long_run - 1 words) with the note, as a pivot to something new. Flagged: any run of
+    long_run or more words, or short echoes in more than one paragraph."""
+    note_n, note_long = _shingles(note_text, n), _shingles(note_text, long_run)
+    short = [i for i, p in enumerate(paragraphs) if _shingles(p["text"], n) & note_n]
+    long_ = [i for i, p in enumerate(paragraphs) if _shingles(p["text"], long_run) & note_long]
+    return sorted(set(long_ + (short if len(short) > 1 else [])))
 
 
 def gallery_format(gallery):

@@ -100,9 +100,6 @@
     "paragraphs": [
       {
         "text": "The intact tomb of Hekaemsaef was discovered in the necropolis of Saqqara near the pyramid of Unas by the Egyptian Antiquities Service under Alexandre Barsanti in 1903. The undisturbed tomb contained a wealth of funerary items, including 401 shawabti. These small figurines, also called ushabti or shabti, were produced in great numbers in ancient Egypt. Tombs of the wealthy contained multiple shawabti and “overseer” figures to serve as servants for the deceased, magically performing agricultural duties such as planting, hoeing, or clearing fields from windblown sand."
-      },
-      {
-        "text": "Provenance: Excavated by Alexandre Barsanti, 1903; Gift of Mrs. William Leon Graves to LACMA, 1945."
       }
     ],
     "author": null,
@@ -137,13 +134,12 @@
       "id": "note",
       "label": "Curators’ note",
       "src": "audio/43/hekaemsaef-shabti-note.mp3",
-      "duration": 58.7,
+      "duration": 47.7,
       "paragraph_starts": [
-        6.11,
-        47.7
+        6.11
       ],
       "cues": [],
-      "hash": "2433b4ec32ac",
+      "hash": "d6bae697a1d1",
       "voice": "kokoro:af_heart"
     },
     {

@@ -128,15 +128,6 @@
     "paragraphs": [
       {
         "text": "Large limestone flakes (ostraca) were used in ancient Egypt for a variety of written documents—sales receipts, letters, architectural plans, poetry, and religious texts. This medium-large ostracon is inscribed on one side in hieratic Late Egyptian script with text from the sixth chapter of the Opening of the Mouth ritual. This mortuary ceremony was used by priests to animate a statue or a mummy—allowing it to receive offerings and to breathe—and to restore its vision. Officiating priests used implements such as a pesesh-kef blade (AC1998.94.1), touching it to various body parts of the mummy or statue. The inscription is composed of eleven lines in black ink separated throughout by red verse points. The text refers to the deceased’s health, his ear, his heart, and his reproductive organs, indicating that the ritual takes place within a “hall of gold.”"
-      },
-      {
-        "text": "Provenance: Collection of Georges Anastase Michaelidis (Cairo 1900-1973). Carl W. Thomas, gifted 1980 to; LACMA."
-      },
-      {
-        "text": "Publication"
-      },
-      {
-        "text": "Goedicke, Hans, and Edward F. Wente. Ostraka Michaelides. Wiesbaden: Otto Harrassowitz, 1962, #67, pl. XXVI."
       }
     ],
     "author": null,
@@ -183,15 +174,12 @@
       "id": "note",
       "label": "Curators’ note",
       "src": "audio/43/opening-of-mouth-note.mp3",
-      "duration": 95.4,
+      "duration": 68.7,
       "paragraph_starts": [
-        6.56,
-        68.75,
-        81.41,
-        83.23
+        6.56
       ],
       "cues": [],
-      "hash": "2f5b693c32c5",
+      "hash": "dd82bd281a1c",
       "voice": "kokoro:af_heart"
     },
     {

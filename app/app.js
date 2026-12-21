@@ -61,7 +61,7 @@
   const ATTR = { attributed: 'Attributed', legendary: 'Legend, not a historical record' };
   function ptHead(pt) {
     return `<p class="ptsrc"><strong>${esc(pt.title)}</strong>${pt.author ? ', ' + esc(pt.author) : ''}${pt.date ? ', ' + esc(pt.date) : ''}${ATTR[pt.attribution] ? ` <span class="badge">${esc(ATTR[pt.attribution])}</span>` : ''}</p>
-      ${pt.why ? `<p class="note">${esc(pt.why)}</p>` : ''}`;
+      ${pt.intro ? `<p class="ptintro">${esc(pt.intro)}</p>` : (pt.why ? `<p class="note">${esc(pt.why)}</p>` : '')}`;
   }
   function ptFoot(pt) {
     return `<p class="lic">${pt.translator ? 'Translated by ' + esc(pt.translator) + (pt.published ? ' (' + esc(pt.published) + ')' : '') + '. ' : (pt.published ? 'Published ' + esc(pt.published) + '. ' : '')}<a href="${esc(pt.source_url)}" rel="noopener">${esc(pt.source_title || 'Source')}</a> · ${pt.license_url ? `<a href="${esc(pt.license_url)}" rel="noopener">${esc(pt.license)}</a>` : esc(pt.license)}</p>`;
@@ -99,10 +99,10 @@
   async function saveOffline(g) {
     const note = $('#dlnote');
     if (!('caches' in window)) { note.textContent = 'Offline saving is not available in this browser view.'; return; }
-    const urls = ((g.opening && g.opening.tracks) || []).map(t => t.src);
+    const urls = ((g.opening && g.opening.tracks) || []).map(trackUrl);
     for (const a of g.artworks) {
       const art = await getJSON(`data/artworks/${a.slug}.json`);
-      urls.push(`data/artworks/${a.slug}.json`, ...tracksOf(art).map(t => t.src), ...art.images.map(i => i.src), ...art.images.map(i => i.thumb));
+      urls.push(`data/artworks/${a.slug}.json`, ...tracksOf(art).map(trackUrl), ...art.images.map(i => i.src), ...art.images.map(i => i.thumb));
     }
     const list = urls.filter(Boolean);
     let done = 0;
@@ -321,12 +321,14 @@
   // ---- Player: one <audio>, a playlist of module tracks per artwork ----
   const player = { art: null, slug: null, tracks: [], idx: 0, all: false, cue: -1 };
 
+  // Audio URLs carry the track's content hash, so a re-voiced track replaces the copy saved for offline.
+  const trackUrl = t => t.src + (t.hash ? '?v=' + t.hash : '');
   function playTrack(art, slug, k, at, all) {
     const tr = tracksOf(art)[k];
     if (!tr) return;
-    const same = player.slug === slug && player.idx === k && audio.getAttribute('src') === tr.src;
+    const same = player.slug === slug && player.idx === k && audio.getAttribute('src') === trackUrl(tr);
     Object.assign(player, { art, slug, tracks: tracksOf(art), idx: k, all, cue: -1 });
-    if (!same) { audio.src = tr.src; }
+    if (!same) { audio.src = trackUrl(tr); }
     audio.playbackRate = store.get('rate', 1);
     $('#player').hidden = false;
     $('#p-title').textContent = `${tr.label} · ${art.title}`;
@@ -533,8 +535,28 @@
     return t.content.replace(/\*\*/g, '').split(/\n{2,}/).map(p => `<p>${esc(p).replace(/\n/g, '<br>')}</p>`).join('') +
       ((t.sources || []).length ? `<p class="lic">Web: ${t.sources.map(s => `<a href="${esc(s.url)}" rel="noopener">${esc(s.title)}</a>`).join(' · ')}</p>` : '');
   }
+  // Photos asked about in this page's conversation, by turn index. Kept in memory only (too big for storage);
+  // the saved chat just marks the turn with photo: true.
+  let askPhotos = {};
+  function shrinkPhoto(file) {
+    return new Promise((resolve, reject) => {
+      const u = URL.createObjectURL(file), img = new Image();
+      img.onload = () => {
+        const k = Math.min(1, 1280 / Math.max(img.naturalWidth, img.naturalHeight));
+        const cv = document.createElement('canvas');
+        cv.width = Math.round(img.naturalWidth * k); cv.height = Math.round(img.naturalHeight * k);
+        cv.getContext('2d').drawImage(img, 0, 0, cv.width, cv.height);
+        URL.revokeObjectURL(u);
+        const url = cv.toDataURL('image/jpeg', 0.82);
+        resolve({ url, data: url.slice(url.indexOf(',') + 1), media_type: 'image/jpeg' });
+      };
+      img.onerror = () => { URL.revokeObjectURL(u); reject(new Error('could not read that photo')); };
+      img.src = u;
+    });
+  }
   function turnHtml(t, i) {
-    return t.role === 'user' ? `<div class="q">${esc(t.content)}</div>` :
+    const ph = t.photo ? (askPhotos[i] ? `<img class="qphoto" src="${askPhotos[i].url}" alt="Your photo">` : '<br><span class="qtag">📷 photo attached</span>') : '';
+    return t.role === 'user' ? `<div class="q">${esc(t.content)}${ph}</div>` :
       `<div class="a" data-i="${i}">${answerHtml(t)}${'speechSynthesis' in window ? `<button class="chip" data-say="${i}">🔊 Read aloud</button>` : ''}</div>`;
   }
   async function ask(kind, id) {
@@ -542,13 +564,28 @@
     if (!ctx) return notFound();
     let c = currentChat(ctx);
     const r = relay();
+    askPhotos = {};
+    let photo = null;
     view.innerHTML = `<p class="kicker">Ask · <a href="${ctx.back}">${esc(ctx.title)}</a></p><h1>Ask a question</h1>
       ${r ? '' : '<p class="note">The chat goes through your journal relay. Set up “Sync to my journal” on the <a href="#/saved">☆ page</a> first.</p>'}
       <div id="chatlog" class="chatlog">${c ? c.turns.map(turnHtml).join('') : `<p class="note">Ask anything about ${kind === 'a' ? 'this work' : kind === 'g' ? 'this room' : 'the museum'}: a word, a date, who someone was, what to look at. Answers are short and use this page of the guide plus your notes. Tap the keyboard’s mic to dictate.</p>`}</div>
       <textarea id="askq" class="notebox" rows="3" placeholder="Your question…"${r ? '' : ' disabled'}></textarea>
-      <div class="actions"><button class="btn primary" id="askgo"${r ? '' : ' disabled'}>Ask</button>${c ? '<button class="btn" id="asknew">New conversation</button>' : ''}<a class="btn linkbtn" href="${ctx.back}">Back</a></div>
-      <p class="note" id="asknote"></p>`;
-    const log = $('#chatlog'), box = $('#askq'), go = $('#askgo'), note = $('#asknote');
+      <div class="photoprev" id="photoprev" hidden></div>
+      <div class="actions"><button class="btn primary" id="askgo"${r ? '' : ' disabled'}>Ask</button>${r ? '<label class="btn photobtn">📷 Photo<input type="file" accept="image/*" id="askphoto" aria-label="Attach a photo"></label>' : ''}${c ? '<button class="btn" id="asknew">New conversation</button>' : ''}<a class="btn linkbtn" href="${ctx.back}">Back</a></div>
+      <p class="note" id="asknote">${r ? 'The chat can’t see the work unless you add a photo.' : ''}</p>`;
+    const log = $('#chatlog'), box = $('#askq'), go = $('#askgo'), note = $('#asknote'), prev = $('#photoprev'), pin = $('#askphoto');
+    const showPhoto = () => {
+      prev.hidden = !photo;
+      prev.innerHTML = photo ? `<img src="${photo.url}" alt="Photo to ask about"><button class="btn" id="photox">Remove photo</button>` : '';
+      if (photo) $('#photox').onclick = () => { photo = null; showPhoto(); };
+    };
+    if (pin) pin.onchange = async () => {
+      const f = pin.files && pin.files[0];
+      pin.value = '';
+      if (!f) return;
+      try { photo = await shrinkPhoto(f); showPhoto(); if (!box.value.trim()) box.placeholder = 'What do you want to know about it?'; }
+      catch (e) { note.textContent = String(e.message || e); }
+    };
     const wireSay = () => log.querySelectorAll('[data-say]').forEach(b => b.onclick = () => {
       const t = c && c.turns[+b.dataset.say];
       if (!t) return;
@@ -562,14 +599,16 @@
     const nw = $('#asknew');
     if (nw) nw.onclick = () => { if (c) { c.closed = true; saveChat(c); } ask(kind, id); };
     const send = async () => {
-      const qtext = box.value.trim();
+      const qtext = box.value.trim() || (photo ? 'What am I looking at here?' : '');
       if (!qtext || go.disabled) return;
       if (navigator.onLine === false) { note.textContent = 'No connection here. Your question is still in the box; ask again when you have signal.'; return; }
       const now = new Date().toISOString();
       const draft = c ? c.turns.slice() : [];
-      draft.push({ role: 'user', content: qtext, at: now });
+      draft.push(photo ? { role: 'user', content: qtext, at: now, photo: true } : { role: 'user', content: qtext, at: now });
+      const qi = draft.length - 1;
+      if (photo) askPhotos[qi] = photo;
       if (!c) log.innerHTML = '';
-      log.insertAdjacentHTML('beforeend', turnHtml(draft[draft.length - 1]) + '<div class="a pending">Thinking…</div>');
+      log.insertAdjacentHTML('beforeend', turnHtml(draft[qi], qi) + '<div class="a pending">Thinking…</div>');
       log.lastElementChild.scrollIntoView({ behavior: 'smooth', block: 'end' });
       go.disabled = true; note.textContent = '';
       const ctl = typeof AbortController !== 'undefined' ? new AbortController() : null;
@@ -579,7 +618,13 @@
           method: 'POST', signal: ctl ? ctl.signal : undefined,
           headers: { 'Authorization': 'Bearer ' + r.key, 'Content-Type': 'application/json' },
           body: JSON.stringify({ context: ctx.text, today: new Date().toDateString(),
-            messages: draft.map(t => ({ role: t.role, content: t.content })) })
+            messages: draft.map((t, i) => {
+              const m = { role: t.role, content: t.content };
+              // send only the two most recent photos still in memory
+              const recent = Object.keys(askPhotos).map(Number).sort((a, b) => b - a).slice(0, 2);
+              if (askPhotos[i] && recent.indexOf(i) >= 0) m.image = { media_type: askPhotos[i].media_type, data: askPhotos[i].data };
+              return m;
+            }) })
         });
         const j = await res.json().catch(() => ({}));
         if (!res.ok) throw new Error(j.error || ('relay ' + res.status));
@@ -588,7 +633,8 @@
           gallery: ctx.gallery || null, slug: ctx.slug || null, started: now };
         c.turns = draft; c.updated = new Date().toISOString();
         saveChat(c);
-        box.value = '';
+        box.value = ''; box.placeholder = 'Your question…';
+        photo = null; showPhoto();
         const p = log.querySelector('.pending'); if (p) p.remove();
         log.insertAdjacentHTML('beforeend', turnHtml(draft[draft.length - 1], draft.length - 1));
         wireSay();
@@ -600,6 +646,7 @@
       } catch (e) {
         const p = log.querySelector('.pending'); if (p) p.remove();
         const q = log.lastElementChild; if (q && q.classList.contains('q')) q.remove();
+        delete askPhotos[qi];
         if (!log.children.length) log.innerHTML = '<p class="note">No answer yet.</p>';
         note.textContent = 'Didn’t get an answer: ' + (e.name === 'AbortError' ? 'it took too long' : String(e.message || e)) + '. Your question is still in the box.';
       } finally { clearTimeout(tmr); go.disabled = false; }

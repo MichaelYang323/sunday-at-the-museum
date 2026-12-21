@@ -20,7 +20,7 @@
 
 const PATH = 'app-sync/latest.json';
 const MAX_BODY = 1024 * 1024;
-const MAX_CHAT_BODY = 160 * 1024;
+const MAX_CHAT_BODY = 4 * 1024 * 1024;   // room for two phone photos (resized to 1280 px on the phone)
 
 export default {
   async fetch(request, env) {
@@ -78,14 +78,26 @@ How to answer:
 - If asked what to look at, point to something visible on the object.
 - Questions may come from dictation and contain misheard words; read them charitably.
 - Do not flatter the visitor or the object, and do not end with a question unless one is truly needed.
-- Their notes are their own observations; you may refer to them ("you noted...") but do not treat them as facts.`;
+- Their notes are their own observations; you may refer to them ("you noted...") but do not treat them as facts.
+- You cannot see the work. Unless the visitor attached a photo, all you know about how it looks is what the guide says. If they ask about something visible that the guide does not describe (a section, a word, a color, a material, a mark), say plainly that you can't see it and that the guide doesn't cover it, then ask them to describe it or tap Photo. Do not guess what it is or explain it away; the visitor is looking at it and you are not.
+- When a photo is attached, first say briefly what you actually see in it, then answer. If the photo and the guide disagree, trust the photo and say so. If the photo is too small or blurry to tell, say that.`;
 
 const MAX_TURNS = 16;
 
 async function chat(env, q) {
   const msgs = Array.isArray(q && q.messages) ? q.messages.slice(-MAX_TURNS) : [];
-  const clean = msgs.map(m => ({ role: m && m.role === 'assistant' ? 'assistant' : 'user', content: String((m && m.content) || '').slice(0, 4000) }))
-    .filter(m => m.content.trim());
+  const IMG_TYPES = ['image/jpeg', 'image/png', 'image/webp'];
+  let photos = 0;
+  const clean = msgs.map(m => ({ role: m && m.role === 'assistant' ? 'assistant' : 'user', text: String((m && m.content) || '').slice(0, 4000), image: m && m.image }))
+    .filter(m => m.text.trim())
+    .map(m => {
+      const im = m.image;
+      if (m.role === 'user' && im && IMG_TYPES.indexOf(im.media_type) >= 0 && typeof im.data === 'string' && im.data.length < 2500000 && photos < 2) {
+        photos++;
+        return { role: 'user', content: [{ type: 'image', source: { type: 'base64', media_type: im.media_type, data: im.data } }, { type: 'text', text: m.text }] };
+      }
+      return { role: m.role, content: m.text };
+    });
   while (clean.length && clean[0].role !== 'user') clean.shift();
   if (!clean.length || clean[clean.length - 1].role !== 'user') { const e = new Error('no question'); e.status = 400; throw e; }
 

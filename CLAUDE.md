@@ -65,7 +65,8 @@ to `logs/run.md` instead of stopping.
 4. For each artwork, **research lean: a happy medium, not a treatise.** The user is not an art
    historian. LACMA's curatorial note (in `objects.json`) is the backbone and is read verbatim by the
    pipeline. Add **one to three** outside sources, in this order of preference:
-   Unframed (LACMA's curator-written blog) if it covers the object; the Met's Heilbrunn Timeline essay
+   Unframed (LACMA's curator-written blog) if it covers the object (always search it first, e.g.
+   `site:unframed.lacma.org "<title>"`); the Met's Heilbrunn Timeline essay
    for the culture or type (`site:metmuseum.org/toah`); an open-access article from
    `python3 pipeline/sources.py scholar "terms"` (OpenAlex with Unpaywall's legal free copies;
    Knowledge Commons, JSTOR open content, Getty and HathiTrust full-view also qualify); Wikipedia for
@@ -80,8 +81,11 @@ to `logs/run.md` instead of stopping.
    writing, or a contemporary's account, same rules as the gallery's) → **Curators' note** (LACMA, verbatim; added automatically) → **Beyond the note** →
    Reflection → See more → Listening.
    - **Beyond the note** (when LACMA has a note), 150–300 words: assumes the listener has just heard
-     the note; never restates it (verify flags any 7-word run shared with the note). Spend the words on
-     where to look and what the outside sources add. Say whose claim it is ("the Met's essay
+     the note. A light echo is fine: one short phrase from the note as the pivot to something new; otherwise
+     never restate it (verify flags any 12-word run shared with the note, or short echoes in more than one
+     paragraph). Spend the words on where to look and what the outside sources add. **Look first**: say
+     what is visibly there, including any passage the note and sources skip (a central panel, an inscription,
+     another material); if no source explains it, say so and invite the user to look. Say whose claim it is ("the Met's essay
      notes…"). **No note** → a full **Narration**, 400–650 words, as before.
    - Narration style either way: warm, erudite docent voice. Images tied to paragraphs; when the image
      changes, the pipeline adds the chime, the "Look:" line, and the spoken "If you look at your screen,
@@ -115,6 +119,10 @@ to `logs/run.md` instead of stopping.
      open, never NC/ND or unstated), and Musopen recordings via their Commons or Internet Archive copies.
      Never mixed under narration. Skip if none; log it.
    - Every name, date, and attribution in any module must come from a fetched source.
+   - **Provenance and publications**: LACMA's notes sometimes end in a provenance chain or publication list;
+     `verify.py` drops those from the note (never shown or voiced). Use provenance only as a story where it
+     changes how the object is seen (a dealer, a looting, a cleaning); when several works in a room share
+     one, tell it once (gallery opening or one object's provenance lens), not piece by piece.
 6. `python3 pipeline/generate.py <n> "<name>" --stage verify`, then read the flags.
    Fix every flagged token (rewrite, cite, or add to `hedged` only if the text hedges it). Re-run.
 7. Run `voice` and `build`, then `python3 scripts/compat_check.py` and

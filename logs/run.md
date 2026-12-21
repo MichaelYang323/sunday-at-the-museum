@@ -253,3 +253,7 @@ reports: `content/galleries/15/reports/`.
 ## Fact-check flags (review before trusting)
 - la-tour-magdalen: reflection3:Explaining
 - la-tour-magdalen: reflection3:Knowing
+
+## 2026-12-21: fixes after the Dec 20 visit
+- Curators' notes: LACMA's appended Provenance/Publications lists are now dropped by `verify.split_note` (not shown or voiced). Re-voiced 7 note tracks in galleries 43 and 74 (fayum-portrait, heart-scarab, hekaemsaef-shabti, opening-of-mouth, komo-boli, luba-kibango, owo-elesin). Verified JSON patched directly (cache/ is empty in this container, so a full verify re-run was not done).
+- Fading Scroll (74): the guide missed two Unframed posts (unframed.lacma.org/node/102, /node/3843); the 2008 one says the work uses bottle tops "and other discarded material". Not yet worked into the narration: do it at the next rebuild of gallery 74. antiquesandthearts.com is blocked by the network policy.

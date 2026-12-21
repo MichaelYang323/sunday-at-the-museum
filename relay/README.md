@@ -79,6 +79,12 @@ the web. Rough cost with the default: a few cents for the first question on a pa
 for follow-ups (the page is cached), plus about a cent per web search; a visit of 20–30 questions is
 around a dollar.
 
+**Photos (Dec 2026).** The Ask page has a 📷 Photo button: the phone shrinks the picture to 1280 px and
+sends it with the question, so the chat can look at a detail the guide doesn't describe (about a cent more
+per photo). Without a photo the chat says it can't see the work instead of guessing. This needs the
+updated `worker.js`: Cloudflare → `sunday-relay` → **Edit code** → paste all of it → **Deploy**. Your
+secrets stay as they are. Photos are not stored: the saved chat only marks the question "photo attached".
+
 ## Where the notes land
 
 `sunday-journal/app-sync/latest.json` (notes, visits, bookmarks and Ask conversations), one commit

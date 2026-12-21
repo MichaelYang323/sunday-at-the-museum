@@ -40,7 +40,7 @@ self.addEventListener('fetch', e => {
   if (isMedia) {
     e.respondWith((async () => {
       const c = await caches.open(MEDIA);
-      const key = url.origin + url.pathname;
+      const key = url.origin + url.pathname + (/\/audio\//.test(path) ? url.search : '');  // audio ?v=<hash>
       let hit = await caches.match(key);
       if (!hit) {
         try {

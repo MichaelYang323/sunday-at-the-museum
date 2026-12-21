@@ -147,6 +147,19 @@ const ok = (name, cond, extra = '') => { results.push([cond ? 'PASS' : 'FAIL', n
   ok('ask: chat stored for sync', Object.keys(expc).length === 1);
   await page.click('#asknew'); await page.waitForSelector('#askq');
   ok('ask: New conversation starts empty', (await page.$$('.chatlog .q')).length === 0);
+  // Photo attach: resized on the phone, sent with the question, shown in the thread, only marked in storage
+  const png = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==', 'base64');
+  await page.setInputFiles('#askphoto', { name: 'p.png', mimeType: 'image/png', buffer: png });
+  await page.waitForSelector('#photoprev img', { timeout: 5000 }).catch(() => {});
+  ok('ask: photo preview shown', !!(await page.$('#photoprev img')));
+  await page.fill('#askq', 'What is in the middle?'); await page.click('#askgo');
+  await page.waitForSelector('.chatlog .a:not(.pending)', { timeout: 5000 }).catch(() => {});
+  ch = chatHits();
+  const lastQ = ch[ch.length - 1].messages.slice(-1)[0];
+  ok('ask: photo sent with the question', !!(lastQ.image && lastQ.image.media_type === 'image/jpeg' && lastQ.image.data.length > 20) && lastQ.content === 'What is in the middle?');
+  ok('ask: photo shown in the thread, preview cleared', !!(await page.$('.chatlog .q img')) && !(await page.$('#photoprev img')));
+  const stored = await page.evaluate(() => JSON.stringify(JSON.parse(localStorage.getItem('chats'))));
+  ok('ask: stored chat marks the photo but holds no image data', /"photo":true/.test(stored) && !/base64|data:image/.test(stored));
   await page.goto(BASE + '#/g/' + (await page.evaluate(() => fetch('data/index.json').then(r => r.json()).then(d => d.galleries[0].number))));
   await page.waitForSelector('.tile');
   ok('Ask link on a gallery page points at the room', /^#\/ask\/g\//.test(await page.getAttribute('#asklink', 'href')));
@@ -175,6 +188,8 @@ const ok = (name, cond, extra = '') => { results.push([cond ? 'PASS' : 'FAIL', n
   if (pt.g) {
     await page.goto(BASE + '#/g/' + pt.g); await page.waitForSelector('.tile');
     ok('gallery opening shows In their own words', /In their own words/.test(await page.textContent('#view')));
+    const gi = await page.evaluate(async n => { const idx = await (await fetch('data/index.json')).json(); return idx.galleries.find(x => x.number === n).opening.period_text.intro || ''; }, pt.g);
+    if (gi) ok('period text introduction shown on screen', ((await page.textContent('.ptintro')) || '').trim() === gi.trim());
     const chip = await page.$('[data-gplay="text"]');
     if (chip) {
       await chip.click(); await page.waitForTimeout(1200);
@@ -203,7 +218,7 @@ const ok = (name, cond, extra = '') => { results.push([cond ? 'PASS' : 'FAIL', n
   server.kill(); await new Promise(r => setTimeout(r, 500));
   await page.goto(BASE); await page.goto(BASE + '#/a/nautilus-cup'); await page.waitForSelector('#listen', { timeout: 15000 });
   ok('artwork loads offline', (await page.textContent('h1')).includes('Nautilus'));
-  const offAudio = await page.evaluate(async () => { const r = await fetch('audio/15/nautilus-cup-reflection.mp3', { headers: { Range: 'bytes=0-99' } }); return r.status; });
+  const offAudio = await page.evaluate(async () => { const art = await (await fetch('data/artworks/nautilus-cup.json')).json(); const t = art.tracks.find(x => x.id === 'reflection'); const r = await fetch(t.src + (t.hash ? '?v=' + t.hash : ''), { headers: { Range: 'bytes=0-99' } }); return r.status; });
   ok('reflection audio served offline with byte range', offAudio === 206, String(offAudio));
   } else ok('offline step skipped for a remote URL (run locally)', true);
 
