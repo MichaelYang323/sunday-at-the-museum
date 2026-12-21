@@ -1,0 +1,182 @@
+{
+  "slug": "halsey-untitled",
+  "gallery": "43",
+  "title": "Lauren Halsey, Untitled",
+  "lacma": {
+    "lacma_id": 290059,
+    "collection_url": "https://collections.lacma.org/object/290059",
+    "artist": "Lauren Halsey",
+    "artist_bio": "United States, Los Angeles, born 1987",
+    "title": "Untitled",
+    "place_made": null,
+    "date": "2026",
+    "medium": "Stain on polymer modified gypsum",
+    "dimensions": "179 × 231 × 7/8 in. (454.66 × 586.74 × 2.22 cm)",
+    "credit_line": "Gift of Allison and Larry Berg",
+    "accession_number": null,
+    "classification": "Sculpture",
+    "on_view_building": "David Geffen Galleries",
+    "on_view_gallery": "Life and Afterlife: Imagery of Early Egypt",
+    "location_verified": "2026-12-18"
+  },
+  "confidence": "well-sourced",
+  "narration": [
+    {
+      "text": "Take in the whole wall first, from as far back as you can. Then walk along it slowly and find the faces, the lettering and the signs: the shapes that look like ancient carving and the ones that look like a South Central storefront. Notice where you cannot tell which is which.",
+      "image": null
+    },
+    {
+      "text": "Wikipedia's article on Halsey describes a practice that keeps returning to ancient Egypt. For the Metropolitan Museum's roof garden she built an open-air pavilion inspired by Egyptian architecture, surrounded by four sphinxes and etched with names, drawings, logos and references to Black culture, which the critic Holland Cotter called a kind of space station or sanctuary. In 2024 she made an installation for the Venice Biennale. She describes her work as an attempt to summon a world suffused with an ethos of funk.",
+      "image": null
+    },
+    {
+      "text": "That word funk is a clue. Wikipedia's article on Afrofuturism traces a tradition in Black music and art that imagines the future through the African past; the Mothership in this relief comes from that tradition's music. So the Egypt on this wall is not the Egypt of the objects around you. It is the Egypt of modern Black American imagination, a story of origins and greatness, carved into the same kind of surface that ancient Egyptians used to make their own world permanent.",
+      "image": null
+    }
+  ],
+  "look_for": [
+    "Faces of community members where gods would be.",
+    "Hand-lettered signs carved like hieroglyphs.",
+    "The sphinxes and the beam of light."
+  ],
+  "images": [],
+  "videos": [],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Lauren_Halsey",
+      "title": "Lauren Halsey - Wikipedia",
+      "fetched": "2026-12-18"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Afrofuturism",
+      "title": "Afrofuturism - Wikipedia",
+      "fetched": "2026-12-18"
+    }
+  ],
+  "related_in_room": [
+    {
+      "slug": "yellow-coffin",
+      "title": "Coffin",
+      "why": "an ancient surface crowded with images and text"
+    }
+  ],
+  "nearby": [
+    {
+      "gallery": "74",
+      "title": "El Anatsui, Fading Scroll",
+      "url": "https://collections.lacma.org/object/140524",
+      "why": "another contemporary answer set among old things"
+    }
+  ],
+  "prelude": null,
+  "reflection": {
+    "paragraphs": [
+      {
+        "text": "Relief carving asks for decisions about depth: how far to cut back, how sharply to edge a form, how the light will catch it. Ancient Egyptian sunk relief cut figures into the surface so that strong sun drew them in shadow. Look at how deep Halsey's cuts are and how the gallery lighting plays across them. The scale changes the experience too: you read it by walking, as you would a temple wall.",
+        "kind": "eye"
+      },
+      {
+        "text": "Wikipedia records Halsey's own aim, to represent her community of South Central Los Angeles and her family, and the Times critic's sense of her Met pavilion as both space station and sanctuary. Her Egypt is a resource for a living community rather than an object of archaeology.",
+        "kind": "interpretation",
+        "cite": "https://en.wikipedia.org/wiki/Lauren_Halsey"
+      },
+      {
+        "text": "The museum's choice is the real subject here. LACMA commissioned a living artist to fill an entire wall of its Egyptian gallery, which means every object in the room is now seen beside her answer. That is a bold act of curation, and it resembles El Anatsui's work in the previous room: a contemporary artist set among old things. But where Anatsui uses the materials of the present, Halsey uses the forms of the past. Ask what each choice says about who owns ancient Egypt now: the scholars who study it, the country it came from, or the communities who have made it a story of their own.",
+        "kind": "analysis"
+      }
+    ],
+    "words": 228
+  },
+  "listening": null,
+  "curator_note": {
+    "paragraphs": [
+      {
+        "text": "Artist Lauren Halsey was commissioned to create a bold relief sculpture for the inauguration of the David Geffen Galleries. Installed in a space currently titled Life and Afterlife: Imagery of Early Egypt, the work fills the entire north wall of the room."
+      },
+      {
+        "text": "The gallery is devoted to early Egyptian creation stories, a complex hierarchy of deities, and funerary traditions. The Egyptians drew upon their immediate surroundings for the imagery populating their myths and personifying their deities—including circling hawks, gentle domestic cows, and long-necked ibis standing in irrigated fields. Much of what we know about ancient Egyptians is derived from their burial practices and equipment, which were considered essential for the maintenance of a successful afterlife."
+      },
+      {
+        "text": "Halsey captures her immediate environment in much the same way: through careful observation of her surroundings, including the hand-lettered business signs, storefront murals, graffiti, and symbols of her neighborhood, a practice that lies at the heart of her work. On her carved reliefs, faces of South Central community members, including her mother, brother, mentors, and neighborhood organizers, replace the faces of ancient deities. Afrofuturistic iconography—such as references to the “Mothership” transporting individuals to a spaceship with a beam of light, altered sphinxes, and Egyptianized figures—frames her vision rather than a strict archaeological revival. |"
+      }
+    ],
+    "author": null,
+    "year": null,
+    "further_reading": [],
+    "source": "LACMA curatorial note",
+    "url": "https://collections.lacma.org/object/290059",
+    "words": 209
+  },
+  "format": 3,
+  "period_text": null,
+  "journal_links": [
+    "The museum as an institution"
+  ],
+  "theorists": [],
+  "lenses": [
+    "reception",
+    "curation and display"
+  ],
+  "themes": [
+    "who owns ancient Egypt",
+    "Afrofuturism",
+    "a living artist in an ancient gallery"
+  ],
+  "fact_check_flags": [],
+  "words": 218,
+  "tracks": [
+    {
+      "id": "note",
+      "label": "Curators’ note",
+      "src": "audio/43/halsey-untitled-note.mp3",
+      "duration": 99.8,
+      "paragraph_starts": [
+        4.66,
+        22.81,
+        56.96
+      ],
+      "cues": [],
+      "hash": "07acb1e81f16",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "narration",
+      "label": "Beyond the note",
+      "src": "audio/43/halsey-untitled.mp3",
+      "duration": 88.8,
+      "paragraph_starts": [
+        1.89,
+        19.61,
+        55.34
+      ],
+      "cues": [],
+      "hash": "518af051fe20",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/43/halsey-untitled-reflection.mp3",
+      "duration": 83.9,
+      "paragraph_starts": [
+        0.0,
+        25.27,
+        44.76
+      ],
+      "cues": [],
+      "hash": "fcb32670c893",
+      "voice": "kokoro:af_heart"
+    }
+  ],
+  "audio": {
+    "src": "audio/43/halsey-untitled.mp3",
+    "duration": 88.8,
+    "paragraph_starts": [
+      1.89,
+      19.61,
+      55.34
+    ],
+    "hash": "518af051fe20",
+    "voice": "kokoro:af_heart"
+  }
+}
