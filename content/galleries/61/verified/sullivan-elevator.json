@@ -1,0 +1,223 @@
+{
+  "slug": "sullivan-elevator",
+  "gallery": "61",
+  "title": "Elevator Surround from the Chicago Stock Exchange Building",
+  "lacma": {
+    "lacma_id": 165103,
+    "collection_url": "https://collections.lacma.org/object/165103",
+    "artist": "Adler & Sullivan",
+    "artist_bio": "United States, active 1883-1895",
+    "title": "Elevator Surround from the Chicago Stock Exchange Building",
+    "place_made": "United States",
+    "date": "1892-1894",
+    "medium": "Electroplated copper finish over cast iron, wrought iron",
+    "dimensions": "Overall:  118 x 74 x 5 1/2 in. (299.72 x 187.96 x 13.97 cm)",
+    "credit_line": "Gift of the 2012 Collectors Committee",
+    "accession_number": "M.2012.32a-i",
+    "classification": "Sculpture",
+    "on_view_building": "David Geffen Galleries",
+    "on_view_gallery": "Responses to Industrialization",
+    "location_verified": "2026-12-31"
+  },
+  "confidence": "well-sourced",
+  "narration": [
+    {
+      "text": "Start at the bottom and go up, as the elevator did. First plain panels, framed with a narrow chain. Then the great open screen: ovals of thin iron, each with four small balls on stalks inside it, like seeds in a pod. Then a dense band of coppery relief, where circles overlap and stars open. And above that, a row of stems, each ending in more seeds. The thing grows. It is root, stem, flower and seed head, and it is all metal.",
+      "image": "main"
+    },
+    {
+      "text": "Now count something. Every pod is the same as its neighbour, because they were made to be repeated, on floor after floor. This is where Sullivan parts company with Ruskin, whose words open this gallery. He did not ask the ironworker to invent. He designed one good cell and let industry multiply it. The label's materials line tells you more: wrought iron, and cast iron with a finish of copper laid on by electricity. It looks like bronze, and the curators' note calls it that, but it is something more modern.",
+      "image": "main"
+    },
+    {
+      "text": "The building is gone. On your screen is how it looked. Wikipedia's article says that it had become dilapidated and unprofitable by the late 1960s, and that efforts to save it failed. A photographer and preservationist, Richard Nickel, kept going in to rescue pieces, and he was killed during the demolition. Unframed says this screen was put together from parts of the elevators on the third to the thirteenth floors. So you are looking at one doorway made from many, and standing where its passengers stood.",
+      "image": "building",
+      "look": {
+        "image": "building",
+        "label": "the Chicago Stock Exchange before it was torn down"
+      }
+    }
+  ],
+  "look_for": [
+    "Four seeds in every iron oval.",
+    "The overlapping circles and small stars in the copper band.",
+    "Tiny differences between repeated parts.",
+    "The row of seed heads along the top."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "src": "media/61/sullivan-elevator/1.jpg",
+      "thumb": "media/61/sullivan-elevator/1-thumb.jpg",
+      "caption": "Adler & Sullivan, Elevator Surround from the Chicago Stock Exchange Building, 1892–1894 (LACMA)",
+      "short": "the whole elevator screen",
+      "why": "Panel, screen, frieze and cresting, like a plant from root to seed.",
+      "paragraph": 0,
+      "remote_url": "https://collections-images.lacma.org/images/165103/165103-1-desktop.jpg",
+      "source_url": "https://collections.lacma.org/object/165103",
+      "license": "Public domain (LACMA open access)",
+      "license_url": null,
+      "attribution": "Museum Associates/LACMA, www.lacma.org"
+    },
+    {
+      "id": "building",
+      "src": "media/61/sullivan-elevator/2.jpg",
+      "thumb": "media/61/sullivan-elevator/2-thumb.jpg",
+      "caption": "The Chicago Stock Exchange Building, Chicago",
+      "short": "the Chicago Stock Exchange before it was torn down",
+      "why": "The thirteen-story tower the screen came from.",
+      "paragraph": 2,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Oldchicagostockexchange.jpg/1280px-Oldchicagostockexchange.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Oldchicagostockexchange.jpg",
+      "license": "Public domain",
+      "license_url": "",
+      "attribution": "Adler & Sullivan (1881-1895) via Wikimedia Commons"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    {
+      "url": "https://unframed.lacma.org/2012/04/24/new-acquisition-elevator-surround-from-the-chicago-stock-exchange-building",
+      "title": "New Acquisition: Elevator Surround from the Chicago Stock Exchange Building | Unframed",
+      "fetched": "2026-12-31"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chicago_Stock_Exchange_Building",
+      "title": "Chicago Stock Exchange Building - Wikipedia",
+      "fetched": "2026-12-31"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Louis_Sullivan",
+      "title": "Louis Sullivan - Wikipedia",
+      "fetched": "2026-12-31"
+    }
+  ],
+  "related_in_room": [
+    {
+      "slug": "loos-clock",
+      "title": "Clock, Adolf Loos",
+      "why": "a visitor to Chicago who drew the opposite conclusion"
+    }
+  ],
+  "nearby": [],
+  "prelude": null,
+  "reflection": {
+    "paragraphs": [
+      {
+        "text": "Compare the two metals as crafts. The iron screen is drawing: thin line, open air, everything depending on spacing. The copper band is modelling: high and low, light and shade. Good cast ornament keeps its edges crisp, so look into the deepest parts of the band and see whether the detail stays sharp or goes soft, like a coin that has been handled.",
+        "kind": "eye"
+      },
+      {
+        "text": "In Ornament in Architecture, an essay of 1892, Sullivan asked architects to think of ornament as a garment of poetic imagery, worn over strong, athletic and simple forms. Kaplan, writing on Unframed, argues that for him ornament was not mere decoration, since it expressed the building's structure and its soul.",
+        "kind": "interpretation",
+        "cite": "https://unframed.lacma.org/2012/04/24/new-acquisition-elevator-surround-from-the-chicago-stock-exchange-building"
+      },
+      {
+        "text": "This is the man who gave the modern world its favorite slogan, form ever follows function, and look what he did with it. The people who later quoted him to justify bare glass boxes must have looked away from this screen. In our view there is no contradiction. For Sullivan, function was a matter for living things, and what living things do is grow, repeat and flower. Set this beside the idea of the fractal, which you have carried since the Kashmiri shawl. There, small forms nested in larger ones. Here a single unit repeats at one size, and only the frame above changes scale. That is closer to a field of wheat than to a fern. Then think of Nickel. He could not save a building, only pieces. A museum full of rescued pieces is a wonderful thing, and each one is also evidence that something larger was let go.",
+        "kind": "analysis"
+      }
+    ],
+    "words": 264
+  },
+  "listening": null,
+  "curator_note": {
+    "paragraphs": [
+      {
+        "text": "Beginning in the 1880s, Louis Sullivan advocated the creation of a new American architecture through the simplification of mass and ornamentation based on the growth of plants, as illustrated in this cast-bronze elevator grille from the Chicago Stock Exchange Building. Its masterful combination of geometric and organic forms—simple circle outlines with intricately detailed interior patterns—exemplify why Sullivan is considered the father of modern American architecture. Through his voluminous writings and innovative buildings, Sullivan became the philosophical leader of Prairie School architects and their search for a regional style that “echoed the spirit of the prairies of the great Middle West, which to them embodies the essence of democracy” (Pond 1918). Many of the most important American architects of the mid-twentieth century launched their careers in the Chicago office of Sullivan and his partner Dankmar Adler, including George Grant Elmslie, William Gray Purcell, George Washington Maher, Irving Gill, and most famously, Frank Lloyd Wright."
+      },
+      {
+        "text": "The thirteen-story, richly ornamented Stock Exchange (1892−94) was the largest office complex designed by Adler & Sullivan. It consolidates Sullivan’s experimentation with steel-framed skyscrapers, a type of structure then in its infancy. The three-part composition—a prominent entrance, a simplified and uniform midsection, and an ornate cornice—denotes the different uses of the building’s floors. In 1896, Sullivan codified these ideas in his landmark essay “The Tall Building Artistically Considered,” where he declared that “form ever follows function”—arguing that a building’s exterior should reflect the activities within. These words became the clarion call of all pioneers of modernism in the revolutionary decades that followed."
+      },
+      {
+        "text": "Wendy Kaplan, Department Head and Curator, Decorative Arts and Design"
+      }
+    ],
+    "author": "Adapted from the 2012 text",
+    "year": null,
+    "further_reading": [],
+    "source": "LACMA curatorial note",
+    "url": "https://collections.lacma.org/object/165103",
+    "words": 265
+  },
+  "format": 3,
+  "period_text": null,
+  "journal_links": [
+    "Kashmiri shawl and nested pattern (visit 5)"
+  ],
+  "theorists": [
+    "Louis Sullivan"
+  ],
+  "lenses": [
+    "materials and making",
+    "provenance"
+  ],
+  "themes": [
+    "growth in metal",
+    "repetition without shame",
+    "rescue by fragments"
+  ],
+  "fact_check_flags": [],
+  "words": 260,
+  "audio": {
+    "src": "audio/61/sullivan-elevator.mp3",
+    "duration": 103.5,
+    "paragraph_starts": [
+      1.89,
+      29.55,
+      63.3
+    ],
+    "hash": "703b7b551bc7",
+    "voice": "kokoro:af_heart"
+  },
+  "tracks": [
+    {
+      "id": "note",
+      "label": "Curators’ note",
+      "src": "audio/61/sullivan-elevator-note.mp3",
+      "duration": 140.3,
+      "paragraph_starts": [
+        9.63,
+        82.26,
+        134.92
+      ],
+      "cues": [],
+      "hash": "a68c3da1cf6b",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "narration",
+      "label": "Beyond the note",
+      "src": "audio/61/sullivan-elevator.mp3",
+      "duration": 103.5,
+      "paragraph_starts": [
+        1.89,
+        29.55,
+        63.3
+      ],
+      "cues": [
+        {
+          "t": 63.3,
+          "para": 2,
+          "image": "building",
+          "label": "the Chicago Stock Exchange before it was torn down"
+        }
+      ],
+      "hash": "703b7b551bc7",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/61/sullivan-elevator-reflection.mp3",
+      "duration": 97.5,
+      "paragraph_starts": [
+        0.0,
+        23.48,
+        46.46
+      ],
+      "cues": [],
+      "hash": "7df81938222b",
+      "voice": "kokoro:af_heart"
+    }
+  ]
+}

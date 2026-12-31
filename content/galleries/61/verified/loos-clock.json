@@ -1,0 +1,216 @@
+{
+  "slug": "loos-clock",
+  "gallery": "61",
+  "title": "Clock, Adolf Loos",
+  "lacma": {
+    "lacma_id": 135884,
+    "collection_url": "https://collections.lacma.org/object/135884",
+    "artist": "Adolf Loos",
+    "artist_bio": null,
+    "title": "Clock",
+    "place_made": "Austria",
+    "date": "1906-1907",
+    "medium": "Brass, bronze and glass",
+    "dimensions": "a) Clock:  18 3/4 x 17 1/4 x 10 1/4 in. (47.63 x 43.82 x 26.04 cm); b) Pendulum length:  10 1/8 in. (25.72 cm); b) Pendulum diameter:  4 1/4 in. (10.8 cm)",
+    "credit_line": "Purchased with funds provided by Mark and Debbie Attanasio, and Max Palevsky and Jodie Evans",
+    "accession_number": "M.2007.97a-b",
+    "classification": "Furnishings",
+    "on_view_building": "David Geffen Galleries",
+    "on_view_gallery": "Responses to Industrialization",
+    "location_verified": "2026-12-31"
+  },
+  "confidence": "well-sourced",
+  "narration": [
+    {
+      "text": "Wait for the pendulum to catch your eye, moving or not, and then look past it. You can see all the way through this clock. Most clocks for the home are a small building with a secret inside: a temple, a cottage, a cathedral front. Loos has kept the building and removed the secret. What is left is a box of light, held by metal edges, with the works standing in the middle like something in a museum case. The clock was already a display before it came to one.",
+      "image": "desk"
+    },
+    {
+      "text": "On your screen is a desk by Loos for a client with the same surname, Friedmann, photographed in an exhibition, with an English chair beside it. Plain, solid, slightly dull, until you notice the brass and the grain. That was his trick. Wikipedia's article on him points out that his interiors were often finished in rich and expensive materials, stone, marble and wood, laid in flat planes so that their natural patterns showed. He had nothing against pleasure. He wanted it to come from the stuff itself, and not from something stuck on top.",
+      "image": "desk"
+    },
+    {
+      "text": "He could also start a fight. Next on the screen is the building he put up opposite the palace in Vienna, with a bare upper front that enraged the city. He was made to add window boxes. As a young man he had gone to Chicago and admired Louis Sullivan, whose elevator screen is in this room. So the same teacher stands behind the most flowering metalwork here and the barest. Go and look at the two in turn. Then come back and check one thing. The brass on this clock has edges, corners and proportions that somebody chose with great care. Is that not a kind of ornament?",
+      "image": "looshaus",
+      "look": {
+        "image": "looshaus",
+        "label": "the building by Loos that scandalized Vienna"
+      }
+    }
+  ],
+  "look_for": [
+    "What you can see through the clock.",
+    "The proportions of the metal frame.",
+    "Places where the glass meets the metal.",
+    "Anything at all that is not needed."
+  ],
+  "images": [
+    {
+      "id": "desk",
+      "src": "media/61/loos-clock/1.jpg",
+      "thumb": "media/61/loos-clock/1-thumb.jpg",
+      "caption": "For comparison: Adolf Loos, desk for the Friedmann house, with an English chair",
+      "short": "a desk by Loos for a client named Friedmann",
+      "why": "Plain form, good wood, brass where the hand goes.",
+      "paragraph": 1,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Adolf_Loos_Schreibtisch_Haus_Friedmann_und_englischer_Stuhl_F.O.Schmidt.jpg/500px-Adolf_Loos_Schreibtisch_Haus_Friedmann_und_englischer_Stuhl_F.O.Schmidt.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Adolf_Loos_Schreibtisch_Haus_Friedmann_und_englischer_Stuhl_F.O.Schmidt.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "RRS4345 via Wikimedia Commons"
+    },
+    {
+      "id": "looshaus",
+      "src": "media/61/loos-clock/2.jpg",
+      "thumb": "media/61/loos-clock/2-thumb.jpg",
+      "caption": "The Looshaus, Michaelerplatz, Vienna",
+      "short": "the building by Loos that scandalized Vienna",
+      "why": "Rich stone below, bare wall above.",
+      "paragraph": 2,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Looshaus_Michaelerplatz.JPG/1280px-Looshaus_Michaelerplatz.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Looshaus_Michaelerplatz.JPG",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Thomas Ledl via Wikimedia Commons"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Adolf_Loos",
+      "title": "Adolf Loos - Wikipedia",
+      "fetched": "2026-12-31"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ornament_and_Crime",
+      "title": "Ornament and Crime - Wikipedia",
+      "fetched": "2026-12-31"
+    }
+  ],
+  "related_in_room": [
+    {
+      "slug": "sullivan-elevator",
+      "title": "Elevator Surround",
+      "why": "the American teacher he admired"
+    },
+    {
+      "slug": "hoffmann-tea-set",
+      "title": "Four-piece Tea Set",
+      "why": "the rival camp in the same city"
+    }
+  ],
+  "nearby": [],
+  "prelude": null,
+  "reflection": {
+    "paragraphs": [
+      {
+        "text": "With no ornament there is nowhere to hide. Every edge has to be straight, every corner has to close, and the glass must be clean. So inspect it as you would a laboratory instrument. Simplicity of this kind is a luxury finish. A leaf or a scroll can cover a bad joint, and Loos has turned down the cover.",
+        "kind": "eye"
+      },
+      {
+        "text": "Loos's lecture Ornament and Crime, first given in 1910 and usually misdated to 1908, is remembered as an attack on taste. Wikipedia's article brings out the economic argument. Ornament goes out of style, so the labor spent on it is thrown away while the object is still perfectly good, and that waste is the crime. It adds that he never argued for removing all ornament.",
+        "kind": "interpretation",
+        "cite": "https://en.wikipedia.org/wiki/Ornament_and_Crime"
+      },
+      {
+        "text": "That is a serious argument, and it sounds very modern: he is describing planned obsolescence, and the wardrobe full of clothes that still fit. But the same text ranks whole peoples by how far they have given up decorating themselves, and puts tattooed Papuans near the bottom. You cannot simply cut that part out, because the idea of progress holds the essay up. You have spent several Sundays with African, Andean and Egyptian makers for whom pattern was thought, law and prayer. Beside them his ladder looks foolish. So keep the clock and argue with the man. As a thing it is lovely: honest, calm, and generous about how it works. As a law for everyone, it would have cost us most of the museum. Which would you rather have on your own shelf, though? You may answer differently for the shelf and for the world.",
+        "kind": "analysis"
+      }
+    ],
+    "words": 270
+  },
+  "listening": null,
+  "curator_note": {
+    "paragraphs": [
+      {
+        "text": "With its lack of ornamentation, and clear glass revealing its mechanism, this recently acquired Clock epitomizes the design philosophy of the Viennese architect Adolf Loos. Loos rejected innovation for its own sake. He believed in either using traditional vernacular forms for furnishings, or, having produced a \"pure\" form determined by function, in altering it only slightly over time. Although Loos was active at the same time as the Wiener Werkstätte, the design collaborative that elevated decorative arts to the status of fine arts, his aesthetic was based on abolishing all embellishment in the name of purity, truth, and functionality. Clock, made for the Vienna apartment of factory owner Arthur Friedmann between 1906 and 1907, is the first object to enter LACMA's collection that represents this contrasting approach to modernism."
+      }
+    ],
+    "author": null,
+    "year": null,
+    "further_reading": [],
+    "source": "LACMA curatorial note",
+    "url": "https://collections.lacma.org/object/135884",
+    "words": 129
+  },
+  "format": 3,
+  "period_text": null,
+  "journal_links": [
+    "Loos in gallery 15",
+    "Ornament as thought"
+  ],
+  "theorists": [
+    "Adolf Loos"
+  ],
+  "lenses": [
+    "philosophy of art",
+    "function and ritual"
+  ],
+  "themes": [
+    "transparency as display",
+    "waste and fashion",
+    "a good object, a bad law"
+  ],
+  "fact_check_flags": [],
+  "words": 293,
+  "audio": {
+    "src": "audio/61/loos-clock.mp3",
+    "duration": 107.8,
+    "paragraph_starts": [
+      1.89,
+      29.67,
+      64.88
+    ],
+    "hash": "4548ceedc9e1",
+    "voice": "kokoro:af_heart"
+  },
+  "tracks": [
+    {
+      "id": "note",
+      "label": "Curators’ note",
+      "src": "audio/61/loos-clock-note.mp3",
+      "duration": 59.7,
+      "paragraph_starts": [
+        4.13
+      ],
+      "cues": [],
+      "hash": "a67139e94015",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "narration",
+      "label": "Beyond the note",
+      "src": "audio/61/loos-clock.mp3",
+      "duration": 107.8,
+      "paragraph_starts": [
+        1.89,
+        29.67,
+        64.88
+      ],
+      "cues": [
+        {
+          "t": 64.88,
+          "para": 2,
+          "image": "looshaus",
+          "label": "the building by Loos that scandalized Vienna"
+        }
+      ],
+      "hash": "4548ceedc9e1",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/61/loos-clock-reflection.mp3",
+      "duration": 95.6,
+      "paragraph_starts": [
+        0.0,
+        20.68,
+        46.78
+      ],
+      "cues": [],
+      "hash": "dfc7e54d960c",
+      "voice": "kokoro:af_heart"
+    }
+  ]
+}

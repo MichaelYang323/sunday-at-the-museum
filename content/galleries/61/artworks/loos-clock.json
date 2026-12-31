@@ -1,0 +1,103 @@
+{
+  "lacma_id": 135884,
+  "title": "Clock, Adolf Loos",
+  "confidence": "well-sourced",
+  "lenses": [
+    "philosophy of art",
+    "function and ritual"
+  ],
+  "narration": [
+    {
+      "image": null,
+      "text": "Wait for the pendulum to catch your eye, moving or not, and then look past it. You can see all the way through this clock. Most clocks for the home are a small building with a secret inside: a temple, a cottage, a cathedral front. Loos has kept the building and removed the secret. What is left is a box of light, held by metal edges, with the works standing in the middle like something in a museum case. The clock was already a display before it came to one."
+    },
+    {
+      "image": "desk",
+      "text": "On your screen is a desk by Loos for a client with the same surname, Friedmann, photographed in an exhibition, with an English chair beside it. Plain, solid, slightly dull, until you notice the brass and the grain. That was his trick. Wikipedia's article on him points out that his interiors were often finished in rich and expensive materials, stone, marble and wood, laid in flat planes so that their natural patterns showed. He had nothing against pleasure. He wanted it to come from the stuff itself, and not from something stuck on top."
+    },
+    {
+      "image": "looshaus",
+      "text": "He could also start a fight. Next on the screen is the building he put up opposite the palace in Vienna, with a bare upper front that enraged the city. He was made to add window boxes. As a young man he had gone to Chicago and admired Louis Sullivan, whose elevator screen is in this room. So the same teacher stands behind the most flowering metalwork here and the barest. Go and look at the two in turn. Then come back and check one thing. The brass on this clock has edges, corners and proportions that somebody chose with great care. Is that not a kind of ornament?"
+    }
+  ],
+  "look_for": [
+    "What you can see through the clock.",
+    "The proportions of the metal frame.",
+    "Places where the glass meets the metal.",
+    "Anything at all that is not needed."
+  ],
+  "images": [
+    {
+      "id": "desk",
+      "kind": "commons",
+      "caption": "For comparison: Adolf Loos, desk for the Friedmann house, with an English chair",
+      "paragraph": 1,
+      "short": "a desk by Loos for a client named Friedmann",
+      "why": "Plain form, good wood, brass where the hand goes.",
+      "file": "File:Adolf Loos Schreibtisch Haus Friedmann und englischer Stuhl F.O.Schmidt.jpg"
+    },
+    {
+      "id": "looshaus",
+      "kind": "commons",
+      "caption": "The Looshaus, Michaelerplatz, Vienna",
+      "paragraph": 2,
+      "short": "the building by Loos that scandalized Vienna",
+      "why": "Rich stone below, bare wall above.",
+      "file": "File:Looshaus Michaelerplatz.JPG"
+    }
+  ],
+  "reflection": {
+    "paragraphs": [
+      {
+        "kind": "eye",
+        "text": "With no ornament there is nowhere to hide. Every edge has to be straight, every corner has to close, and the glass must be clean. So inspect it as you would a laboratory instrument. Simplicity of this kind is a luxury finish. A leaf or a scroll can cover a bad joint, and Loos has turned down the cover."
+      },
+      {
+        "kind": "interpretation",
+        "text": "Loos's lecture Ornament and Crime, first given in 1910 and usually misdated to 1908, is remembered as an attack on taste. Wikipedia's article brings out the economic argument. Ornament goes out of style, so the labor spent on it is thrown away while the object is still perfectly good, and that waste is the crime. It adds that he never argued for removing all ornament.",
+        "cite": "https://en.wikipedia.org/wiki/Ornament_and_Crime"
+      },
+      {
+        "kind": "analysis",
+        "text": "That is a serious argument, and it sounds very modern: he is describing planned obsolescence, and the wardrobe full of clothes that still fit. But the same text ranks whole peoples by how far they have given up decorating themselves, and puts tattooed Papuans near the bottom. You cannot simply cut that part out, because the idea of progress holds the essay up. You have spent several Sundays with African, Andean and Egyptian makers for whom pattern was thought, law and prayer. Beside them his ladder looks foolish. So keep the clock and argue with the man. As a thing it is lovely: honest, calm, and generous about how it works. As a law for everyone, it would have cost us most of the museum. Which would you rather have on your own shelf, though? You may answer differently for the shelf and for the world."
+      }
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Adolf_Loos",
+    "https://en.wikipedia.org/wiki/Ornament_and_Crime"
+  ],
+  "related_in_room": [
+    {
+      "slug": "sullivan-elevator",
+      "title": "Elevator Surround",
+      "why": "the American teacher he admired"
+    },
+    {
+      "slug": "hoffmann-tea-set",
+      "title": "Four-piece Tea Set",
+      "why": "the rival camp in the same city"
+    }
+  ],
+  "theorists": [
+    "Adolf Loos"
+  ],
+  "themes": [
+    "transparency as display",
+    "waste and fashion",
+    "a good object, a bad law"
+  ],
+  "journal_links": [
+    "Loos in gallery 15",
+    "Ornament as thought"
+  ],
+  "hedged": [
+    "African",
+    "Andean",
+    "Egyptian",
+    "Simplicity",
+    "Papuans",
+    "Sundays"
+  ],
+  "slug": "loos-clock"
+}

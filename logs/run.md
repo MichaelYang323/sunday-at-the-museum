@@ -1,5 +1,50 @@
 # Run log
 
+## Galleries 17 and 61 (2026-12-31)
+
+Generated: 17 "Japan: Living Landscapes, Flowing Waters" (7 works; 8 records on view, two of them the same Sekka
+album) and 61 "Responses to Industrialization" (8 of 100 works on view). Both have a spoken gallery opening and an
+"In their own words" text. Voice: Kokoro af_heart 0.92; period texts in bm_george. Fact-check: 0 unresolved flags;
+no Beyond the note repeats its note. Don't miss: 17 Kakurei's wave screens, Sekka's under-kimono; 61 Mackintosh
+poster, Sullivan elevator screen. Shared thread: Sekka's 1901 visit to Glasgow and Mackintosh's debt to Japan.
+
+**Period texts (all public domain)**
+- 17 opening: Kamo no Chomei, Hojoki (1212), tr. Aston (1899). 17 Great Wave: Hokusai's postscript, from Ficke (1915).
+- 61 opening: Ruskin, "The Nature of Gothic" (1853). 61 Chaucer: Morris on founding the Kelmscott Press (1902 edition).
+- Skipped: Sullivan, "Ornament in Architecture" (no open copy found on an allowed host); Loos, "Ornament and Crime"
+  (no public-domain English translation found).
+
+**Data**
+- `pipeline/lacma.py` read the "Collections" breadcrumb as the gallery name and dropped about 20 objects that are on
+  view in 61; fixed. It now confirms all 100. It also reads "Designed by" and "Architect" as the maker (68 works in 61
+  had none).
+- Mocha cup (119919): LACMA's Medium field holds an accession-like code, so medium is left blank (not a guided work).
+- LACMA's note calls the Sullivan screen "cast-bronze"; its materials line says copper-plated cast iron and wrought
+  iron. The guide says so.
+- Flowers of One Hundred Worlds: we could not confirm which spread is open; the guide asks the listener to check.
+
+- Wikimedia rate-limited this container's shared address (HTTP 429) for about 40 minutes; all pictures were fetched in
+  the end. `verify.py` now falls back to a smaller Wikimedia thumbnail.
+- Blacker armchair: LACMA lists the brothers separately, so the page shows only Henry Greene as maker; the title names both.
+
+**No open image of the work itself (comparison pictures and a LACMA link instead)**
+- 17: Kogyo, Mountains in Early Spring. 61: Kelmscott Chaucer (LACMA's copy; another copy is shown), Blacker House
+  armchair, Kandinsky's Mirror, Loos clock, Hoffmann tea set.
+- For the armchair, print, clock and tea set the text relies on LACMA's note, materials and dimensions, and words
+  uncertain details as things to look for.
+
+**Sources skipped (not on the network allowlist); candidates to approve later**
+- livrepository.liverpool.ac.uk (Neil Jackson, "Found in Translation: Mackintosh, Muthesius and Japan");
+  smithsonianmag.com (Greene & Greene); theses.gla.ac.uk; vam.ac.uk; plato.stanford.edu; quod.lib.umich.edu;
+  digi.ub.uni-heidelberg.de; ndl.go.jp; artscape.jp; mlit.go.jp; depts.washington.edu. metmuseum.org returned HTTP 429.
+
+**Listening**
+- None this run (Debussy's La Mer is an obvious candidate for the Great Wave; an open recording was not looked for).
+
+**Still untested on iOS**
+- Playwright's WebKit is not installed in the cloud container, so `scripts/test_ios16.js` was run in Chromium with the
+  iPhone X profile and iOS 16 user agent (44 of 44 checks passed). Not tested on a real iPhone.
+
 ## Galleries 74 and 43 (2026-12-18), first run with gallery openings and period texts
 
 Generated: 74 "The Power of Objects in West and Central Africa" (8 works, 19 on view) and 43 "Life and Afterlife:
@@ -257,3 +302,12 @@ reports: `content/galleries/15/reports/`.
 ## 2026-12-21: fixes after the Dec 20 visit
 - Curators' notes: LACMA's appended Provenance/Publications lists are now dropped by `verify.split_note` (not shown or voiced). Re-voiced 7 note tracks in galleries 43 and 74 (fayum-portrait, heart-scarab, hekaemsaef-shabti, opening-of-mouth, komo-boli, luba-kibango, owo-elesin). Verified JSON patched directly (cache/ is empty in this container, so a full verify re-run was not done).
 - Fading Scroll (74): the guide missed two Unframed posts (unframed.lacma.org/node/102, /node/3843); the 2008 one says the work uses bottle tops "and other discarded material". Not yet worked into the narration: do it at the next rebuild of gallery 74. antiquesandthearts.com is blocked by the network policy.
+
+## Journal
+- could not pull the private journal repo: There is no tracking information for the current branch.
+Please specify which branch you want to merge with.
+See git-pull(1) for details.
+
+    git pull <remote> <branch>
+
+If you wish to set tracking i

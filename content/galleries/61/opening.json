@@ -1,0 +1,52 @@
+{
+  "gallery": "61",
+  "intro": "Everything in this room is an answer to a machine. For the first time in history a chair, a teapot or a printed page could be had by the thousand, cheap and identical, and nobody's hands had to care about it. Was that a liberation or a kind of theft? The makers here could not agree, and their quarrel is what you are walking through.\n\nBorrow the eyes of the time. Imagine a city evening in the 1890s, in Glasgow or Chicago or Vienna: coal smoke, wet streets, gaslight giving way to electric bulbs, a hoarding bright with posters. Your grandmother owned a few things, and knew who had made them. You own many, and know no one. The shop window offers you ornament in every historical style, stamped out by the yard.\n\nSo some people went back to the hand. Some asked what iron, copper and printing ink wanted to be. Some decided that ornament itself was the problem. The works we visit run from 1883 to 1923, across England, Scotland, America, Germany and Austria.\n\nIf you come from the Japanese gallery, watch for an old friend. Flat shape, empty ground and the long living line had already crossed the sea, and several of these designers were looking hard at them.",
+  "period_text": {
+    "title": "The Nature of Gothic, from The Stones of Venice",
+    "author": "John Ruskin",
+    "date": "1853",
+    "attribution": "documented",
+    "published": 1853,
+    "license": "Public domain",
+    "source_url": "https://www.gutenberg.org/cache/epub/30755/pg30755.txt",
+    "source_title": "John Ruskin, The Stones of Venice, volume 2, Project Gutenberg",
+    "intro": "The quarrel in this room has a beginning, and this is close to it. In 1853 the critic John Ruskin published the second volume of The Stones of Venice, with a chapter called The Nature of Gothic. He was writing about medieval carving, and thinking about Victorian factories. Listen for what he does with the word tool.",
+    "why": "The argument that set this room going: perfect work, Ruskin says, can cost the worker his mind.",
+    "paragraphs": [
+      {
+        "text": "You can teach a man to draw a straight line, and to cut one; to strike a curved line, and to carve it; and to copy and carve any number of given lines or forms, with admirable speed and perfect precision; and you find his work perfect of its kind: but if you ask him to think about any of those forms, to consider if he cannot find any better in his own head, he stops; his execution becomes hesitating; he thinks, and ten to one he thinks wrong; ten to one he makes a mistake in the first touch he gives to his work as a thinking being. But you have made a man of him for all that. He was only a machine before, an animated tool."
+      },
+      {
+        "text": "You cannot make both. Men were not intended to work with the accuracy of tools, to be precise and perfect in all their actions."
+      }
+    ],
+    "words": 153
+  },
+  "tracks": [
+    {
+      "id": "intro",
+      "label": "Gallery opening",
+      "src": "audio/61/_gallery-intro.mp3",
+      "duration": 75.3,
+      "paragraph_starts": [
+        0.0
+      ],
+      "cues": [],
+      "hash": "edda7429c3aa",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "text",
+      "label": "In their own words",
+      "src": "audio/61/_gallery-text.mp3",
+      "duration": 74.7,
+      "paragraph_starts": [
+        23.11,
+        65.1
+      ],
+      "cues": [],
+      "hash": "89b005d1c5d0",
+      "voice": "kokoro:af_heart"
+    }
+  ]
+}

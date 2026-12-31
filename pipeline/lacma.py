@@ -51,6 +51,14 @@ def _dd(page, label):
     return m.group(1)
 
 
+def _maker(page):
+    """The first maker row. Design objects say "Designed by" or "Architect" instead of "Artist or Maker"."""
+    m = re.search(r'<dt class="font-lacma">([^<]*)</dt>', page)
+    if not m or m.group(1) in ("Title", "Designed for"):
+        return None
+    return _dd(page, m.group(1))
+
+
 def _clean(frag):
     if frag is None:
         return None
@@ -75,8 +83,8 @@ def parse_object(oid):
     rec = {
         "lacma_id": oid,
         "collection_url": url,
-        "artist": (_clean(_dd(body, "Artist or Maker")) or "").split(" | ")[0] or None,
-        "artist_bio": ((_clean(_dd(body, "Artist or Maker")) or "").split(" | ") + [None])[1],
+        "artist": (_clean(_maker(body)) or "").split(" | ")[0] or None,
+        "artist_bio": ((_clean(_maker(body)) or "").split(" | ") + [None])[1],
         "title": _clean(_dd(body, "Title")),
         "place_made": _clean(_dd(body, "Place Made")),
         "date": _clean(_dd(body, "Date Made")),

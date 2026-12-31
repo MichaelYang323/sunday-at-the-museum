@@ -1,0 +1,107 @@
+{
+  "lacma_id": 147450,
+  "title": "Chair, A. H. Mackmurdo",
+  "confidence": "well-sourced",
+  "lenses": [
+    "form",
+    "curation and display"
+  ],
+  "narration": [
+    {
+      "image": "main",
+      "text": "Cover the back of this chair with your hand, and look only at the rest. It is a polite English dining chair, turned legs, leather seat, brass nails, the sort of thing nobody remembers. Now take your hand away. Five flowers on long stems are caught in a current, and the current has gone round behind them, doubled back and tied itself in a loop. It is as if someone had opened a window underwater."
+    },
+    {
+      "image": "wren",
+      "text": "In the same year Mackmurdo designed the page now on your screen, for his own book on Christopher Wren's churches in the City of London. The churches are nowhere to be seen. The same flowers thrash about in the same flood. Wikipedia's article on him reports that Pevsner called this page the first work of Art Nouveau that can be traced. So a manner that would soon curl through half the cities of Europe turned up first on a chair back and a title page, by an architect writing about someone else's calm stone buildings."
+    },
+    {
+      "image": "detail",
+      "text": "Look closely at the back once more, at the holes rather than the wood. The design works because the gaps between stems are as carefully shaped as the stems. Every slip of empty air has a point at one end and a belly in the middle. You have just met this in Japan, or soon will: the space left over is doing half the drawing. And notice how one-sided it is. The frame is perfectly symmetrical, and the plant inside refuses to be."
+    }
+  ],
+  "look_for": [
+    "Five flower heads along the top.",
+    "The loop of stems, lower right of center.",
+    "The shapes of the empty spaces.",
+    "How plain everything below the back is."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "kind": "commons",
+      "caption": "A. H. Mackmurdo, Chair, circa 1883 (LACMA)",
+      "paragraph": 0,
+      "short": "this chair, seen whole",
+      "why": "The plain seat and legs against the wild back.",
+      "file": "File:Chair LACMA M.2009.115 (1 of 5).jpg"
+    },
+    {
+      "id": "wren",
+      "kind": "commons",
+      "caption": "A. H. Mackmurdo, title page of Wren's City Churches, 1883",
+      "paragraph": 1,
+      "short": "Mackmurdo's title page of 1883",
+      "why": "The same flowers in the same current, on paper.",
+      "file": "File:MackmurdoWren1883.gif"
+    },
+    {
+      "id": "detail",
+      "kind": "commons",
+      "caption": "A. H. Mackmurdo, Chair, circa 1883, another view (LACMA)",
+      "paragraph": 2,
+      "short": "another view of the same chair",
+      "why": "The cut-out stems and the spaces between them.",
+      "file": "File:Chair LACMA M.2009.115 (5 of 5).jpg"
+    }
+  ],
+  "reflection": {
+    "paragraphs": [
+      {
+        "kind": "eye",
+        "text": "Thin curves cut from wood are weak, because the grain runs one way and a curve cannot follow it all the way round. So look for the places where the design quietly protects itself: stems that touch their neighbors, loops that brace each other, flower heads that meet the frame. What looks like wildness is partly engineering. Then ask whether you would lean back in it."
+      },
+      {
+        "kind": "fact",
+        "text": "Unframed, LACMA's blog, tells how the chair came here. The curator Wendy Kaplan could not win the money for it the first time, so she persuaded the Huntington, the museum in San Marino, to buy it jointly. The two museums share it. She called it That Chair."
+      },
+      {
+        "kind": "interpretation",
+        "text": "The curators quote Pevsner's judgment that these lines point straight into Art Nouveau. That is a story about beginnings, and Pevsner told it about paper too: Wikipedia's article reports his claim for the Wren title page, and that he traced its sources to Rossetti, Burne-Jones and, through them, William Blake.",
+        "cite": "https://en.wikipedia.org/wiki/Arthur_Heygate_Mackmurdo"
+      },
+      {
+        "kind": "analysis",
+        "text": "Be a little suspicious of firsts. Nobody in 1883 knew that Art Nouveau was coming, so nobody could have seen this as its beginning. The chair became the first of something only when others followed, and when a historian went back to look for a parent. We would still defend it, but for a different reason. Forget what it leads to. Here is an ordinary object whose maker has allowed one part of it to go out of its mind, and kept the rest perfectly sober so that you would notice. That is a judgment about where ornament belongs, and it is a good one. You asked on an earlier visit why tools get elaborated past the point of use. Here the point of use is kept, right up to the seat, and everything past it is given to the air."
+      }
+    ]
+  },
+  "sources": [
+    "https://unframed.lacma.org/2009/11/23/new-joint-acquisition-a-h-mackmurdo-chair",
+    "https://en.wikipedia.org/wiki/Arthur_Heygate_Mackmurdo",
+    "https://en.wikipedia.org/wiki/Art_Nouveau"
+  ],
+  "related_in_room": [
+    {
+      "slug": "mackintosh-poster",
+      "title": "Poster for The Scottish Musical Review",
+      "why": "the living line thirteen years later, pulled straight"
+    }
+  ],
+  "theorists": [
+    "Nikolaus Pevsner"
+  ],
+  "themes": [
+    "shaped emptiness",
+    "the problem of firsts",
+    "sober frame, wild center"
+  ],
+  "journal_links": [
+    "Tools elaborated past use (visit 6)"
+  ],
+  "hedged": [
+    "Japan",
+    "Forget"
+  ],
+  "slug": "mackmurdo-chair"
+}

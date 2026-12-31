@@ -30,7 +30,7 @@
       "image": "path",
       "look": {
         "image": "path",
-        "label": "a woman walking between flat patches of colour"
+        "label": "a woman walking between flat patches of color"
       }
     },
     {
@@ -46,7 +46,7 @@
     "Which spread is open today.",
     "Shapes with no outline at all.",
     "How much of the page is left empty.",
-    "The soft texture where wood has pressed colour into paper."
+    "The soft texture where wood has pressed color into paper."
   ],
   "images": [
     {
@@ -68,7 +68,7 @@
       "src": "media/17/sekka-momoyogusa/2.jpg",
       "thumb": "media/17/sekka-momoyogusa/2-thumb.jpg",
       "caption": "Kamisaka Sekka, A Walk Around the Paddy Fields, from Momoyogusa, 1909–1910 (Art Institute of Chicago)",
-      "short": "a woman walking between flat patches of colour",
+      "short": "a woman walking between flat patches of color",
       "why": "Fields reduced to shapes, as flat as any European poster.",
       "paragraph": 1,
       "remote_url": "https://www.artic.edu/iiif/2/49857db8-3496-3206-c6ca-35631c822e55/full/843,/0/default.jpg",
@@ -132,7 +132,7 @@
   "reflection": {
     "paragraphs": [
       {
-        "text": "Colour printing from wood is unforgiving with large flat areas. The pigment has to lie evenly, and each block has to land in exactly the right place, or a hairline of white opens between two colours. So look at the borders where shapes meet. Then compare the kinds of edge: some shapes are cut clean, others kept soft, as though wet. That softness is imitated in wood, which is harder than doing it with a brush.",
+        "text": "Color printing from wood is unforgiving with large flat areas. The pigment has to lie evenly, and each block has to land in exactly the right place, or a hairline of white opens between two colors. So look at the borders where shapes meet. Then compare the kinds of edge: some shapes are cut clean, others kept soft, as though wet. That softness is imitated in wood, which is harder than doing it with a brush.",
         "kind": "eye"
       },
       {
@@ -145,7 +145,7 @@
         "cite": "https://en.wikipedia.org/wiki/Japonisme"
       },
       {
-        "text": "So whose modernity is on the page? We would resist giving it to either side. The flat colour and the bold empty ground were in Kyoto long before Glasgow. What the journey seems to have given him was permission, the news that his own tradition looked new from elsewhere. You love Klimt and the poster artists. This may be one of the places that love comes from, seen from the far end. Keep one of these pages in mind, and carry it with you to Mackintosh's poster in the other gallery.",
+        "text": "So whose modernity is on the page? We would resist giving it to either side. The flat color and the bold empty ground were in Kyoto long before Glasgow. What the journey seems to have given him was permission, the news that his own tradition looked new from elsewhere. You love Klimt and the poster artists. This may be one of the places that love comes from, seen from the far end. Keep one of these pages in mind, and carry it with you to Mackintosh's poster in the other gallery.",
         "kind": "analysis"
       }
     ],
@@ -191,7 +191,7 @@
       26.45,
       61.2
     ],
-    "hash": "3195f6e34eda",
+    "hash": "3a6708a572c9",
     "voice": "kokoro:af_heart"
   },
   "tracks": [
@@ -222,7 +222,7 @@
           "t": 26.45,
           "para": 1,
           "image": "path",
-          "label": "a woman walking between flat patches of colour"
+          "label": "a woman walking between flat patches of color"
         },
         {
           "t": 61.2,
@@ -231,7 +231,7 @@
           "label": "a fishing village seen through its nets"
         }
       ],
-      "hash": "3195f6e34eda",
+      "hash": "3a6708a572c9",
       "voice": "kokoro:af_heart"
     },
     {
@@ -246,7 +246,7 @@
         71.84
       ],
       "cues": [],
-      "hash": "6abc153ee47a",
+      "hash": "0b4f75a6fc82",
       "voice": "kokoro:af_heart"
     }
   ]

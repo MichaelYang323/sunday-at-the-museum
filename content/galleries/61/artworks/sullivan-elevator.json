@@ -1,0 +1,95 @@
+{
+  "lacma_id": 165103,
+  "title": "Elevator Surround from the Chicago Stock Exchange Building",
+  "confidence": "well-sourced",
+  "lenses": [
+    "materials and making",
+    "provenance"
+  ],
+  "narration": [
+    {
+      "image": "main",
+      "text": "Start at the bottom and go up, as the elevator did. First plain panels, framed with a narrow chain. Then the great open screen: ovals of thin iron, each with four small balls on stalks inside it, like seeds in a pod. Then a dense band of coppery relief, where circles overlap and stars open. And above that, a row of stems, each ending in more seeds. The thing grows. It is root, stem, flower and seed head, and it is all metal."
+    },
+    {
+      "image": "main",
+      "text": "Now count something. Every pod is the same as its neighbour, because they were made to be repeated, on floor after floor. This is where Sullivan parts company with Ruskin, whose words open this gallery. He did not ask the ironworker to invent. He designed one good cell and let industry multiply it. The label's materials line tells you more: wrought iron, and cast iron with a finish of copper laid on by electricity. It looks like bronze, and the curators' note calls it that, but it is something more modern."
+    },
+    {
+      "image": "building",
+      "text": "The building is gone. On your screen is how it looked. Wikipedia's article says that it had become dilapidated and unprofitable by the late 1960s, and that efforts to save it failed. A photographer and preservationist, Richard Nickel, kept going in to rescue pieces, and he was killed during the demolition. Unframed says this screen was put together from parts of the elevators on the third to the thirteenth floors. So you are looking at one doorway made from many, and standing where its passengers stood."
+    }
+  ],
+  "look_for": [
+    "Four seeds in every iron oval.",
+    "The overlapping circles and small stars in the copper band.",
+    "Tiny differences between repeated parts.",
+    "The row of seed heads along the top."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "kind": "lacma",
+      "caption": "Adler & Sullivan, Elevator Surround from the Chicago Stock Exchange Building, 1892–1894 (LACMA)",
+      "paragraph": 0,
+      "short": "the whole elevator screen",
+      "why": "Panel, screen, frieze and cresting, like a plant from root to seed.",
+      "lacma_id": 165103
+    },
+    {
+      "id": "building",
+      "kind": "commons",
+      "caption": "The Chicago Stock Exchange Building, Chicago",
+      "paragraph": 2,
+      "short": "the Chicago Stock Exchange before it was torn down",
+      "why": "The thirteen-story tower the screen came from.",
+      "file": "File:Oldchicagostockexchange.jpg"
+    }
+  ],
+  "reflection": {
+    "paragraphs": [
+      {
+        "kind": "eye",
+        "text": "Compare the two metals as crafts. The iron screen is drawing: thin line, open air, everything depending on spacing. The copper band is modelling: high and low, light and shade. Good cast ornament keeps its edges crisp, so look into the deepest parts of the band and see whether the detail stays sharp or goes soft, like a coin that has been handled."
+      },
+      {
+        "kind": "interpretation",
+        "text": "In Ornament in Architecture, an essay of 1892, Sullivan asked architects to think of ornament as a garment of poetic imagery, worn over strong, athletic and simple forms. Kaplan, writing on Unframed, argues that for him ornament was not mere decoration, since it expressed the building's structure and its soul.",
+        "cite": "https://unframed.lacma.org/2012/04/24/new-acquisition-elevator-surround-from-the-chicago-stock-exchange-building"
+      },
+      {
+        "kind": "analysis",
+        "text": "This is the man who gave the modern world its favorite slogan, form ever follows function, and look what he did with it. The people who later quoted him to justify bare glass boxes must have looked away from this screen. In our view there is no contradiction. For Sullivan, function was a matter for living things, and what living things do is grow, repeat and flower. Set this beside the idea of the fractal, which you have carried since the Kashmiri shawl. There, small forms nested in larger ones. Here a single unit repeats at one size, and only the frame above changes scale. That is closer to a field of wheat than to a fern. Then think of Nickel. He could not save a building, only pieces. A museum full of rescued pieces is a wonderful thing, and each one is also evidence that something larger was let go."
+      }
+    ]
+  },
+  "sources": [
+    "https://unframed.lacma.org/2012/04/24/new-acquisition-elevator-surround-from-the-chicago-stock-exchange-building",
+    "https://en.wikipedia.org/wiki/Chicago_Stock_Exchange_Building",
+    "https://en.wikipedia.org/wiki/Louis_Sullivan"
+  ],
+  "related_in_room": [
+    {
+      "slug": "loos-clock",
+      "title": "Clock, Adolf Loos",
+      "why": "a visitor to Chicago who drew the opposite conclusion"
+    }
+  ],
+  "theorists": [
+    "Louis Sullivan"
+  ],
+  "themes": [
+    "growth in metal",
+    "repetition without shame",
+    "rescue by fragments"
+  ],
+  "journal_links": [
+    "Kashmiri shawl and nested pattern (visit 5)"
+  ],
+  "hedged": [
+    "Kashmiri",
+    "Kaplan",
+    "Ruskin"
+  ],
+  "slug": "sullivan-elevator"
+}
