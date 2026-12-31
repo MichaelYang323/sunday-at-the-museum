@@ -1,0 +1,270 @@
+{
+  "slug": "kelmscott-chaucer",
+  "gallery": "61",
+  "title": "The Works of Geoffrey Chaucer (Kelmscott Press)",
+  "lacma": {
+    "lacma_id": 71845,
+    "collection_url": "https://collections.lacma.org/object/71845",
+    "artist": "William Morris",
+    "artist_bio": "England, London, 1834-1896",
+    "title": "The Works of Geoffrey Chaucer",
+    "place_made": "England",
+    "date": "1896",
+    "medium": "Book with 556 pages, 87 illustrations, 14 large and 18 small borders, 26 large initial words, printed in black and red in Chaucer type",
+    "dimensions": "Open: 17 x 23 3/16 x 2 1/2 in. (43.18 x 58.9 x 6.35 cm); Closed: 17 x 11 3/4 x 2 1/2 in. (43.18 x 29.85 x 6.35 cm)",
+    "credit_line": "Mr. and Mrs. Allan C. Balch Art Research Library, Paul Rodman Mabury Collection",
+    "accession_number": "*PR1850 1896",
+    "classification": "Books",
+    "on_view_building": "David Geffen Galleries",
+    "on_view_gallery": "Responses to Industrialization",
+    "location_verified": "2026-12-31"
+  },
+  "confidence": "well-sourced",
+  "narration": [
+    {
+      "text": "Do not read it yet. Stand back until the words blur, and look at the page as a dark thing on a pale one. The black is very black. Leaves and stems crowd in around the text, the letters are heavy and close, and hardly any daylight gets through. Your screen shows a pair of these pages. Whichever opening is on view today, ask the same question: is this a page with a border, or a hedge with a clearing in it?",
+      "image": "open"
+    },
+    {
+      "text": "Now come close. This is the last great project of William Morris, whom you already know as the man who wanted useful things to be beautiful. In 1891 he set up a private press outside London and named it after his house in the country, Kelmscott. LACMA's blog Unframed tells the story of this book. It took four years. Morris designed the type and the borders. His old friend Edward Burne-Jones drew eighty-seven pictures, and William Harcourt Hooper cut them into wood. While they worked, Burne-Jones wrote that if they lived to finish it, it would be like a pocket cathedral. They finished in June of 1896. Morris died four months later.",
+      "image": "open"
+    },
+    {
+      "text": "A pocket cathedral. It is a joke, since you would need a large pocket: closed, the book is seventeen inches tall. But it is also exactly right. A cathedral is a building where mason, carver and glazier all serve one design, and nobody's part makes sense alone. Look at how picture, border and type share the same weight of line. If the letters were thinner, the pictures would look like stamps stuck on. If the leaves were lighter, the text would sink through the page.",
+      "image": "open"
+    },
+    {
+      "text": "How was that blackness made? Slowly. Wikipedia's article on the press says that Morris used iron hand-presses, although faster machines were everywhere, and printed on dampened, handmade paper, so that the type bites in and leaves a dent you can feel. He told buyers not to have the pages pressed flat, because the dents were part of the design. But notice that iron press. He was no purist about the Middle Ages. A modern press was stronger than a wooden one and gave a better black, so he used it.",
+      "image": "colophon",
+      "look": {
+        "image": "colophon",
+        "label": "the printer's mark of the Kelmscott Press"
+      }
+    },
+    {
+      "text": "Then there is the matter of who could have one. The edition was 425 copies. Morris was a socialist, and he paid his printers above the usual wage and took them on outings, and all of that made beautiful books that cost a great deal. He knew the trap. Good work, properly paid, is expensive, so the people he most wanted to reach could not afford it. This copy, signed by Morris, came to the museum from the library of Paul Rodman Mabury, an early supporter, and helped to begin its collection of rare books.",
+      "image": "open",
+      "look": {
+        "image": "open",
+        "label": "the opening pages of the Kelmscott Chaucer"
+      }
+    },
+    {
+      "text": "So here is Chaucer, whose pilgrims are loud, greasy, lustful and funny, dressed like a saint's relic. You may find that absurd. Try one line of the text before you go, and see what you think. Does the splendor help you to hear him, or does it ask you to lower your voice?",
+      "image": "open"
+    }
+  ],
+  "look_for": [
+    "The dent of the type in the paper, in raking light.",
+    "Borders and pictures drawn with lines of the same weight.",
+    "How narrow the margin near the spine is, compared with the outer edge.",
+    "Red printing among the black."
+  ],
+  "images": [
+    {
+      "id": "open",
+      "src": "media/61/kelmscott-chaucer/1.jpg",
+      "thumb": "media/61/kelmscott-chaucer/1-thumb.jpg",
+      "caption": "Another copy: the Kelmscott Chaucer, 1896, opening pages",
+      "short": "the opening pages of the Kelmscott Chaucer",
+      "why": "Black type and leafy borders treated as one design.",
+      "paragraph": 0,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Kelmscott_Chaucer.jpg/1280px-Kelmscott_Chaucer.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kelmscott_Chaucer.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "attribution": "Cullen328 via Wikimedia Commons"
+    },
+    {
+      "id": "colophon",
+      "src": "media/61/kelmscott-chaucer/2.jpg",
+      "thumb": "media/61/kelmscott-chaucer/2-thumb.jpg",
+      "caption": "Printer's mark of the Kelmscott Press",
+      "short": "the printer's mark of the Kelmscott Press",
+      "why": "Morris's trademark, with its own small thicket of leaves.",
+      "paragraph": 3,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/KelmscottPressColophone.jpg/960px-KelmscottPressColophone.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:KelmscottPressColophone.jpg",
+      "license": "Public domain",
+      "license_url": "",
+      "attribution": "William Morris via Wikimedia Commons"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    {
+      "url": "https://unframed.lacma.org/2021/06/26/happy-birthday-kelmscott-press",
+      "title": "Happy Birthday to the Kelmscott Press! | Unframed",
+      "fetched": "2026-12-31"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Kelmscott_Press",
+      "title": "Kelmscott Press - Wikipedia",
+      "fetched": "2026-12-31"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Arts_and_Crafts_movement",
+      "title": "Arts and Crafts movement - Wikipedia",
+      "fetched": "2026-12-31"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/John_Ruskin",
+      "title": "John Ruskin - Wikipedia",
+      "fetched": "2026-12-31"
+    },
+    {
+      "url": "https://www.gutenberg.org/cache/epub/833/pg833.txt",
+      "title": "https://www.gutenberg.org/cache/epub/833/pg833.txt",
+      "fetched": "2026-12-31"
+    },
+    {
+      "url": "https://www.gutenberg.org/cache/epub/31596/pg31596.txt",
+      "title": "https://www.gutenberg.org/cache/epub/31596/pg31596.txt",
+      "fetched": "2026-12-31"
+    }
+  ],
+  "related_in_room": [
+    {
+      "slug": "mackmurdo-chair",
+      "title": "Chair, A. H. Mackmurdo",
+      "why": "another pupil of Ruskin, thirteen years earlier"
+    },
+    {
+      "slug": "hoffmann-tea-set",
+      "title": "Four-piece Tea Set",
+      "why": "the same ideal, in silver, with the same problem of price"
+    }
+  ],
+  "nearby": [],
+  "prelude": null,
+  "reflection": {
+    "paragraphs": [
+      {
+        "text": "Judge the printing by its blacks. On a hand-press the ink has to be spread evenly over the whole block each time, so look for gray patches in the large dark areas of the border. Then look at the spaces between words, which Morris wanted tight, and see whether any pale rivers run down through the text.",
+        "kind": "eye"
+      },
+      {
+        "text": "The harshest reader of this book was the economist Thorstein Veblen, in 1899. In The Theory of the Leisure Class he names the Kelmscott Press as the clearest case of what he calls the exaltation of the defective. Handmade books, he says, are more expensive and less convenient, and therefore argue ability on the part of the purchaser to consume freely. The dent in the paper is a receipt.",
+        "kind": "interpretation",
+        "cite": "https://www.gutenberg.org/cache/epub/833/pg833.txt"
+      },
+      {
+        "text": "You have used Veblen yourself, and here he is aiming straight at an object in front of you. He scores a hit. But we think his account leaves something out, and Ruskin's text at the start of this gallery says what. Veblen looks only at the buyer. Ruskin looks at the man at the press, and asks what the work was like. Paid well, with a design he could be proud of and a master who worked beside him, that man may have got something real from this book that no purchaser ever saw. Then turn the question on both of them. If a book is good for those who make it and out of reach for nearly everyone who might read it, is that a success? Hold on to that. Almost every beautiful thing in this room was a protest against the factory that only the factory's owners could afford.",
+        "kind": "analysis"
+      }
+    ],
+    "words": 277
+  },
+  "listening": null,
+  "curator_note": null,
+  "format": 3,
+  "period_text": {
+    "title": "A note on his aims in founding the Kelmscott Press",
+    "author": "William Morris",
+    "date": "1890s",
+    "attribution": "documented",
+    "published": 1902,
+    "license": "Public domain",
+    "source_url": "https://www.gutenberg.org/cache/epub/31596/pg31596.txt",
+    "source_title": "William Morris, The Art and Craft of Printing (1902), Project Gutenberg",
+    "intro": "Here is William Morris on why he started a press. Listen for the promise that his books will be easy to read, and then look back at the page.",
+    "why": "Morris says what he was trying to do, in plain words.",
+    "paragraphs": [
+      {
+        "text": "I began printing books with the hope of producing some which would have a definite claim to beauty, while at the same time they should be easy to read and should not dazzle the eye, or trouble the intellect of the reader by eccentricity of form in the letters. I have always been a great admirer of the calligraphy of the Middle Ages, & of the earlier printing which took its place."
+      }
+    ],
+    "words": 72
+  },
+  "journal_links": [
+    "Morris on beauty and use",
+    "Veblen on display"
+  ],
+  "theorists": [
+    "Thorstein Veblen",
+    "John Ruskin"
+  ],
+  "lenses": [
+    "materials and making",
+    "patronage and markets"
+  ],
+  "themes": [
+    "the page as architecture",
+    "good work and its price",
+    "the maker's pleasure"
+  ],
+  "fact_check_flags": [],
+  "words": 517,
+  "audio": {
+    "src": "audio/61/kelmscott-chaucer.mp3",
+    "duration": 197.2,
+    "paragraph_starts": [
+      3.62,
+      28.84,
+      73.43,
+      100.79,
+      139.18,
+      179.28
+    ],
+    "hash": "b2e917bf55fc",
+    "voice": "kokoro:af_heart"
+  },
+  "tracks": [
+    {
+      "id": "text",
+      "label": "In their own words",
+      "src": "audio/61/kelmscott-chaucer-text.mp3",
+      "duration": 34.0,
+      "paragraph_starts": [
+        10.23
+      ],
+      "cues": [],
+      "hash": "923de4d8c854",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "narration",
+      "label": "Narration",
+      "src": "audio/61/kelmscott-chaucer.mp3",
+      "duration": 197.2,
+      "paragraph_starts": [
+        3.62,
+        28.84,
+        73.43,
+        100.79,
+        139.18,
+        179.28
+      ],
+      "cues": [
+        {
+          "t": 100.79,
+          "para": 3,
+          "image": "colophon",
+          "label": "the printer's mark of the Kelmscott Press"
+        },
+        {
+          "t": 139.18,
+          "para": 4,
+          "image": "open",
+          "label": "the opening pages of the Kelmscott Chaucer"
+        }
+      ],
+      "hash": "b2e917bf55fc",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/61/kelmscott-chaucer-reflection.mp3",
+      "duration": 92.3,
+      "paragraph_starts": [
+        0.0,
+        19.79,
+        46.27
+      ],
+      "cues": [],
+      "hash": "ea582a4b69d1",
+      "voice": "kokoro:af_heart"
+    }
+  ]
+}

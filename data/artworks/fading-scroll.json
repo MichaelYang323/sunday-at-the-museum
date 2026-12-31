@@ -1,0 +1,151 @@
+{
+  "slug": "fading-scroll",
+  "gallery": "74",
+  "title": "Fading Scroll",
+  "lacma": {
+    "lacma_id": 140524,
+    "collection_url": "https://collections.lacma.org/object/140524",
+    "artist": "El Anatsui",
+    "artist_bio": "Anyako, Ghana, born 1944, active Nsukka, Nigeria",
+    "title": "Fading Scroll",
+    "place_made": null,
+    "date": "2007",
+    "medium": "Aluminum liquor bottle caps and copper wire",
+    "dimensions": "136 x 472 in. (345.44 x 1198.88 cm)",
+    "credit_line": "Los Angeles County Museum of Art and the Fowler Museum, UCLA, purchased jointly with funds provided by The Broad Art Foundation, Phil Berg, Mary and Robert Looker, and Margaret Pexton Murray",
+    "accession_number": "M.2008.110",
+    "classification": "Sculpture",
+    "on_view_building": "Collections",
+    "on_view_gallery": "The Power of Objects in West and Central Africa",
+    "location_verified": "2026-12-18"
+  },
+  "confidence": "well-sourced",
+  "narration": [
+    {
+      "text": "Walk up to it slowly. From across the room it is a cloth, a huge hanging of gold, red and silver, about eleven feet high and nearly forty feet long. Ten feet away it becomes a mosaic. At arm's length it becomes trash: thousands of flattened aluminum caps from liquor bottles, cut, folded and joined with copper wire. Keep moving between those three distances. The work happens in the movement.",
+      "image": null
+    },
+    {
+      "text": "El Anatsui was born in 1944 in Anyako, in the Volta Region of Ghana, and taught for decades at the University of Nigeria, Nsukka. Wikipedia's article describes how he gathers the caps from alcohol recycling stations and sews them together into metallic sheets that look stiff but are actually flexible, so that each installation can hang differently. He has said that what matters to him is transformation: the caps, each one identifying a brand of drink, will never go back to their old job, but they bring their histories and identities with them into a new one.",
+      "image": null
+    },
+    {
+      "text": "Those histories are not neutral. Anatsui has explained that he values the glimpse the caps give into political and social history through the names and colors of the brands printed on them. Liquor imported from abroad was part of trade on the West African coast for centuries, and the caps come from what people drink now. The obvious visual source is strip-woven cloth such as kente, and Wikipedia lists West African textiles among his themes, along with the breaking and remaking of materials as a metaphor for what colonialism and independence did to Africa.",
+      "image": null
+    },
+    {
+      "text": "Now consider where LACMA has placed it: beside a room of ivories, staffs, masks and altars, objects that did work and were used up by use. Anatsui has said that when something has been used, there is a certain charge or energy from the people who touched it. That is close to what the room's older objects claim, by other means. Wikipedia notes that the Met displays one of his bottle-cap works opposite an ivory saltcellar made in Sierra Leone for Portuguese buyers. Museums like to put him beside the old things, as a bridge. Ask whether he is a bridge, or a commentary on the very idea of a room called The Power of Objects. LACMA owns this work jointly with the Fowler Museum at UCLA, which showed Anatsui's work in 2007, the year it was made: two museums sharing one object, the way a community once shared a mask.",
+      "image": null
+    }
+  ],
+  "look_for": [
+    "The copper wire twists that join the caps.",
+    "Any brand names still legible on the metal.",
+    "How the sheet folds and sags: no two hangings are the same."
+  ],
+  "images": [],
+  "videos": [],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/El_Anatsui",
+      "title": "El Anatsui - Wikipedia",
+      "fetched": "2026-12-18"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/African_art",
+      "title": "African art - Wikipedia",
+      "fetched": "2026-12-18"
+    }
+  ],
+  "related_in_room": [
+    {
+      "slug": "kongo-scepter",
+      "title": "Scepter",
+      "why": "ivory regalia: the luxury material this work answers"
+    }
+  ],
+  "nearby": [],
+  "prelude": null,
+  "reflection": {
+    "paragraphs": [
+      {
+        "text": "How do you judge a work like this? Not by the difficulty of any one join, which is simple, but by the decisions across the whole: where the colors pool and thin, how the fading of the title happens across the sheet, how the hanging was folded on this wall. Anatsui's sheets are installed differently each time, so part of what you see is a decision made for this room.",
+        "kind": "eye"
+      },
+      {
+        "text": "The art historian Chika Okeke-Agulu, quoted on Wikipedia, writes that Anatsui's experimental rigor and inspired vision turn unassuming materials like liquor-bottle caps into magnificent constructions. That is the standard account: humble material, transformed.",
+        "kind": "interpretation",
+        "cite": "https://en.wikipedia.org/wiki/El_Anatsui"
+      },
+      {
+        "text": "This guide would add a turn that connects to your journal's interest in ornament and labor. The caps are humble, but the labor is not. Thousands of pieces are cut, flattened and wired by hand, and the shimmer you admire is made of that labor and of mass consumption at once. Unlike the ivories nearby, which only a chief could own, the material here is what anyone drinks. The luxury effect is real, and it is made of the cheapest things in the room. That reversal may be the work's sharpest idea. It also answers the room's question about power from a new angle: the power here belongs to the many hands that drank, discarded, collected and sewed.",
+        "kind": "analysis"
+      }
+    ],
+    "words": 221
+  },
+  "listening": null,
+  "curator_note": null,
+  "format": 3,
+  "period_text": null,
+  "journal_links": [
+    "Art versus craft, from the side of labor"
+  ],
+  "theorists": [
+    "Chika Okeke-Agulu (on Anatsui's transformations)"
+  ],
+  "lenses": [
+    "materials and making",
+    "curation and display"
+  ],
+  "themes": [
+    "used materials carry a charge",
+    "luxury from the cheapest things",
+    "contemporary art as bridge or commentary"
+  ],
+  "fact_check_flags": [],
+  "words": 412,
+  "tracks": [
+    {
+      "id": "narration",
+      "label": "Narration",
+      "src": "audio/74/fading-scroll.mp3",
+      "duration": 155.9,
+      "paragraph_starts": [
+        1.97,
+        27.93,
+        66.01,
+        103.37
+      ],
+      "cues": [],
+      "hash": "cd9f5d9c5015",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/74/fading-scroll-reflection.mp3",
+      "duration": 83.0,
+      "paragraph_starts": [
+        0.0,
+        22.58,
+        41.15
+      ],
+      "cues": [],
+      "hash": "6d326714c468",
+      "voice": "kokoro:af_heart"
+    }
+  ],
+  "audio": {
+    "src": "audio/74/fading-scroll.mp3",
+    "duration": 155.9,
+    "paragraph_starts": [
+      1.97,
+      27.93,
+      66.01,
+      103.37
+    ],
+    "hash": "cd9f5d9c5015",
+    "voice": "kokoro:af_heart"
+  }
+}

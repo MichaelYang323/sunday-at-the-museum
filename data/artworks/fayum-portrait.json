@@ -1,0 +1,183 @@
+{
+  "slug": "fayum-portrait",
+  "gallery": "43",
+  "title": "Funerary Portrait",
+  "lacma": {
+    "lacma_id": 28991,
+    "collection_url": "https://collections.lacma.org/object/28991",
+    "artist": null,
+    "artist_bio": null,
+    "title": "Funerary Portrait",
+    "place_made": "Egypt, probably Fayum district, Er-Rabayat",
+    "date": "late 2nd- early 3rd century CE",
+    "medium": "Tamarisk wood (tamarix aphylla). Gypsum, pigments (carbon black, iron oxides, madder)",
+    "dimensions": "12 × 6 × 1/4 in. (30.48 × 15.24 × 0.64 cm)",
+    "credit_line": "Gift of Phil Berg Collection",
+    "accession_number": "M.71.73.62",
+    "classification": "Paintings",
+    "on_view_building": "David Geffen Galleries",
+    "on_view_gallery": "Life and Afterlife: Imagery of Early Egypt",
+    "location_verified": "2026-12-18"
+  },
+  "confidence": "well-sourced",
+  "narration": [
+    {
+      "text": "Stand where he can look at you. That is the first thing this painting does: the young man looks straight out, his eyes large and dark, his body turned slightly away. Stay with the eyes for a moment before reading anything. Then notice the curls, painted with quick, separate strokes, and the pink stripe on his tunic.",
+      "image": "main"
+    },
+    {
+      "text": "Wikipedia's article counts about 900 known mummy portraits, painted on wooden boards attached to the mummies of well-off people in Roman Egypt, and notes that they derive more from Greek and Roman painting than from Egyptian tradition. Two techniques were used, wax and tempera. The article also says that for a long time scholars believed they were painted during the sitters' lives and hung at home, but newer research suggests they may have been painted by other means, perhaps even after death. Flinders Petrie, who excavated many, reported that only one or two percent of the mummies he found had portraits.",
+      "image": "main"
+    },
+    {
+      "text": "And then there is the dealer. The note says this panel carries the inventory stamp of Theodor Graf, the Viennese dealer who found hundreds at er-Rubayat in 1887. Wikipedia adds that Graf tried to sell them as profitably as possible, enlisted the Egyptologist Georg Ebers to publish them, and produced presentation folders to advertise them across Europe. These faces were among the first ancient Egyptian objects marketed as art for collectors.",
+      "image": "main"
+    }
+  ],
+  "look_for": [
+    "The eyes: large, dark, looking straight out.",
+    "The quick strokes of the curls.",
+    "The upper panel: where a black layer was cleaned away."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "src": "media/43/fayum-portrait/1.jpg",
+      "thumb": "media/43/fayum-portrait/1-thumb.jpg",
+      "caption": "Funerary Portrait, Roman Period, probably Fayum, er-Rubayat, late 2nd–early 3rd century CE (LACMA)",
+      "short": "the funerary portrait of a young man",
+      "why": "The face and brushwork at full size.",
+      "paragraph": 0,
+      "remote_url": "https://collections-images.lacma.org/images/28991/28991-1-desktop.jpg",
+      "source_url": "https://collections.lacma.org/object/28991",
+      "license": "Public domain (LACMA open access)",
+      "license_url": null,
+      "attribution": "Museum Associates/LACMA, www.lacma.org"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Fayum_mummy_portraits",
+      "title": "Fayum mummy portraits - Wikipedia",
+      "fetched": "2026-12-18"
+    }
+  ],
+  "related_in_room": [
+    {
+      "title": "Mummy Mask of a Woman",
+      "why": "an idealized, mold-made face from the same Roman period"
+    }
+  ],
+  "nearby": [],
+  "prelude": null,
+  "reflection": {
+    "paragraphs": [
+      {
+        "text": "Look at the condition. The note says an early photograph shows a black, possibly resinous layer covering the top of the panel down to the mouth, which has since been cleaned off. That layer probably came from the burial itself. What you see now is, in a sense, more original than what the excavators saw, and less like what the mourners last saw. Every cleaning is a choice between the object's first state and its history.",
+        "kind": "eye"
+      },
+      {
+        "text": "Wikipedia quotes Pliny the Elder, writing in the first century, that realistic portraiture had for many generations been the highest ambition of art. The mummy portraits are among the very few panel paintings to survive from that world, which is why they are treated as rare survivors of the great painting the ancient writers praised.",
+        "kind": "interpretation",
+        "cite": "https://en.wikipedia.org/wiki/Fayum_mummy_portraits"
+      },
+      {
+        "text": "Last week, in front of Gursky's ocean, you met Kendall Walton's claim that a photograph lets us see through it to its subject, while a painting does not. This portrait tests the claim from the other side. It feels transparent; it feels like looking at a man. Yet it may have been painted after he died, by a painter who perhaps never saw him alive. The sense of presence is made by conventions: the frontal gaze, the large eyes, the highlights. That is a strong argument that presence is a painterly achievement, not a property of the medium. Whether that makes the portrait more or less moving is for you to decide.",
+        "kind": "analysis"
+      }
+    ],
+    "words": 243
+  },
+  "listening": null,
+  "curator_note": {
+    "paragraphs": [
+      {
+        "text": "The tradition of painted naturalistic portraits of deceased elite individuals developed in the first to third centuries CE of the Roman Period in the Faiyum area of Egypt. Portraits on wood panels were placed over the heads of mummified bodies and anchored with linen wrappings or layers of plaster cartonnage. The Austrian archaeologist and dealer Theodor Graf uncovered several hundred portraits in the er-Rubayat cemetery in 1887. Graf’s inventory stamp on the back of the LACMA panel, as well as the stylistic similarities between this panel and others from the area, indicate that it was part of this group."
+      },
+      {
+        "text": "A young, curly-haired, bearded youth is shown frontally, his body turned slightly to the left. He wears a white tunic with decorative vertical pink stripes (clavi) and a white mantle over his left shoulder. As seen in other portraits, a dotted line indicates the tunic’s seam on his right shoulder. The gray background is also similar to many of the portraits believed to have originated in the Faiyum area. The portrait has been substantially cleaned, as an early photograph reveals a thin layer of a black substance, possibly a resinous burial material, covering the upper portion of the panel down to the sitter’s mouth."
+      }
+    ],
+    "author": null,
+    "year": null,
+    "further_reading": [],
+    "source": "LACMA curatorial note",
+    "url": "https://collections.lacma.org/object/28991",
+    "words": 310
+  },
+  "format": 3,
+  "period_text": null,
+  "journal_links": [
+    "Walton and Gursky's Oceans (visit 6)"
+  ],
+  "theorists": [
+    "Kendall Walton (photographic transparency), revisited",
+    "Pliny the Elder (portraiture as art's ambition)"
+  ],
+  "lenses": [
+    "perception",
+    "provenance"
+  ],
+  "themes": [
+    "presence without a living model",
+    "cleaning as choice",
+    "a dealer's art market"
+  ],
+  "fact_check_flags": [],
+  "words": 229,
+  "tracks": [
+    {
+      "id": "note",
+      "label": "Curators’ note",
+      "src": "audio/43/fayum-portrait-note.mp3",
+      "duration": 86.7,
+      "paragraph_starts": [
+        4.11,
+        46.91
+      ],
+      "cues": [],
+      "hash": "849a217b9ee4",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "narration",
+      "label": "Beyond the note",
+      "src": "audio/43/fayum-portrait.mp3",
+      "duration": 93.4,
+      "paragraph_starts": [
+        1.89,
+        21.63,
+        61.21
+      ],
+      "cues": [],
+      "hash": "1dbd9be01396",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/43/fayum-portrait-reflection.mp3",
+      "duration": 86.3,
+      "paragraph_starts": [
+        0.0,
+        25.1,
+        47.06
+      ],
+      "cues": [],
+      "hash": "13c20139f005",
+      "voice": "kokoro:af_heart"
+    }
+  ],
+  "audio": {
+    "src": "audio/43/fayum-portrait.mp3",
+    "duration": 93.4,
+    "paragraph_starts": [
+      1.89,
+      21.63,
+      61.21
+    ],
+    "hash": "1dbd9be01396",
+    "voice": "kokoro:af_heart"
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "slug": "blacker-armchair",
+  "gallery": "61",
+  "title": "Armchair from the Robert R. Blacker House, Greene & Greene",
+  "lacma": {
+    "lacma_id": 69497,
+    "collection_url": "https://collections.lacma.org/object/69497",
+    "artist": "Henry Mather Greene",
+    "artist_bio": "United States, California, 1870-1954",
+    "title": "Armchair from the Living Room of the Robert R. Blacker House, Pasadena, California",
+    "place_made": "United States",
+    "date": "1907",
+    "medium": "Mahogany, ebony, oak, and replaced upholstery",
+    "dimensions": "33 3/8 x 24 1/4 x 21 5/8 in. (84.77 x 61.6 x 54.93 cm)",
+    "credit_line": "Gift of Max Palevsky and Jodie Evans",
+    "accession_number": "M.89.151.4",
+    "classification": "Furnishings",
+    "on_view_building": "David Geffen Galleries",
+    "on_view_gallery": "Responses to Industrialization",
+    "location_verified": "2026-12-31"
+  },
+  "confidence": "well-sourced",
+  "narration": [
+    {
+      "text": "Go to the joints first. In most chairs the places where one piece of wood meets another are hidden, as if they were slightly embarrassing. Here they are where the interest is. Look at where the arm meets the post, and where the rails meet the legs, and look for small dark accents. The label lists mahogany, oak and ebony, and the black one is ebony. Then run your eye along an edge and see how it has been softened, so that it seems worn by hands rather than cut by a blade.",
+      "image": "cloud"
+    },
+    {
+      "text": "Next, find a horizontal line that does not stay horizontal. Somewhere on a Greene and Greene piece there is usually a rail that runs level, steps up in a gentle curve, and runs level again. It is known as the cloud lift. Wikipedia's article on the firm explains that it came by way of Japan from Chinese furniture. Your screen shows the fireside in the Gamble House, by the same architects. Look at the great beam across the top of the picture, and watch it step up. Then check whether you can see the same thing here in the chair.",
+      "image": "cloud"
+    },
+    {
+      "text": "Charles and Henry Greene were brothers, sent as boys to a school where they learned to work wood and metal with their hands. When they traveled west to Pasadena in 1893 they stopped at the great fair in Chicago, and there they saw a building that Japan had put up, a half-size version of an ancient temple hall at Uji. They had never been to Japan, and as designers they learned it from world's fairs. That was enough. The article says that Charles went to another fair, in St. Louis in 1904, and that after it the influence began to show. In Japanese timber building the structure is not dressed up. The brackets and beams are the ornament.",
+      "image": "cloud"
+    },
+    {
+      "text": "This is the house. Robert Blacker was a retired lumberman from Michigan, so he knew wood. In 1907 he and his wife Nellie had everything designed for them, down to the plates around the keyholes, at a cost of more than a hundred thousand dollars. The brothers' furniture was built by two more brothers, Peter and John Hall. So imagine this chair where it began: a low, dim living room in the California afternoon, everything in it speaking the same quiet language, and somebody sitting down.",
+      "image": "house",
+      "look": {
+        "image": "house",
+        "label": "the Blacker House in Pasadena"
+      }
+    },
+    {
+      "text": "Then the language was broken up. Nellie Blacker died in 1946, with no heirs. According to Wikipedia's article on the house, her will asked that the house, land and furniture be sold together. They were not. The gardens were cut into lots, and the furniture went at what became known as the yard sale. Neighbors carried pieces home down the street. In 1985 it happened again, when a new owner had more than forty lamps taken down, and then some of the colored glass, to be sold. People in Pasadena stood guard outside, day and night. The city passed an emergency ordinance to slow such things down. And the prices rose. In 2007 a living room chair from this house was sold at auction for over nine hundred thousand dollars.",
+      "image": "house"
+    },
+    {
+      "text": "So this is a beautiful object, and it is also a word cut out of a sentence. You can admire the word. But a chair like this was drawn to sit under one particular lamp, beside one particular window, and a museum floor can only hint at that. The house still stands in Pasadena. LACMA has no open photograph of the chair for us to show you, so give it an extra minute with your own eyes, from the side as well as the front.",
+      "image": "house"
+    }
+  ],
+  "look_for": [
+    "Small dark accents of ebony.",
+    "Edges rounded as if by use.",
+    "A rail that steps up and levels off again.",
+    "How the arm meets the front post."
+  ],
+  "images": [
+    {
+      "id": "cloud",
+      "src": "media/61/blacker-armchair/1.jpg",
+      "thumb": "media/61/blacker-armchair/1-thumb.jpg",
+      "caption": "For comparison: the fireside in the Gamble House, by Greene & Greene",
+      "short": "the fireside in the Gamble House, by the same architects",
+      "why": "The cloud lift on the scale of a room, in the beam overhead.",
+      "paragraph": 1,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Gamble_House_By_Cullen328.jpg/1280px-Gamble_House_By_Cullen328.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gamble_House_By_Cullen328.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "AWFarrow via Wikimedia Commons"
+    },
+    {
+      "id": "house",
+      "src": "media/61/blacker-armchair/2.jpg",
+      "thumb": "media/61/blacker-armchair/2-thumb.jpg",
+      "caption": "The Robert R. Blacker House, Pasadena",
+      "short": "the Blacker House in Pasadena",
+      "why": "The house that this chair was designed for.",
+      "paragraph": 3,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/BlackerHouse_7-1-07.jpg/1280px-BlackerHouse_7-1-07.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:BlackerHouse_7-1-07.jpg",
+      "license": "Public domain",
+      "license_url": "",
+      "attribution": "John L. Poole via Wikimedia Commons"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Greene_and_Greene",
+      "title": "Greene and Greene - Wikipedia",
+      "fetched": "2026-12-31"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Robert_R._Blacker_House",
+      "title": "Robert R. Blacker House - Wikipedia",
+      "fetched": "2026-12-31"
+    },
+    {
+      "url": "https://www.gutenberg.org/cache/epub/30755/pg30755.txt",
+      "title": "https://www.gutenberg.org/cache/epub/30755/pg30755.txt",
+      "fetched": "2026-12-31"
+    }
+  ],
+  "related_in_room": [
+    {
+      "slug": "sullivan-elevator",
+      "title": "Elevator Surround",
+      "why": "another piece saved from a larger whole"
+    }
+  ],
+  "nearby": [],
+  "prelude": null,
+  "reflection": {
+    "paragraphs": [
+      {
+        "text": "An honest joint and an expressive one are different things. Some of the dark pegs on furniture like this do a job, and some only cover a screw or mark a spot for the eye. You cannot always tell from outside. So use your eye as a carpenter would. Ask of each dark square: if I took you away, would anything move? If the answer is no, you have found ornament dressed up as structure.",
+        "kind": "eye"
+      },
+      {
+        "text": "Ruskin, in the chapter that opens this gallery, complains that to get perfect precision out of workers you must unhumanize them. Set his complaint beside this chair. The precision here is extraordinary, and yet the Halls' workshop was as far from his factory as you could wish.",
+        "kind": "interpretation",
+        "cite": "https://www.gutenberg.org/cache/epub/30755/pg30755.txt"
+      },
+      {
+        "text": "Perhaps Ruskin had the wrong villain. Precision never harmed anybody. What he feared was precision without a say in the matter, and a chair like this suggests, to us, that skill can be a freedom when the worker understands the whole design. On the African and Egyptian visits you asked what happens to an object when it leaves the place it was made for. That question usually comes with an ocean and an empire attached. Here it happened a short drive from this museum, inside the law, to people who had money. Nobody was conquered. A family died out, a will was ignored, and taste improved, so that the pieces became worth more than the whole. Does that make the loss smaller? You could also say that it made this meeting possible. In the Blackers' living room, you would have needed an invitation.",
+        "kind": "analysis"
+      }
+    ],
+    "words": 265
+  },
+  "listening": null,
+  "curator_note": null,
+  "format": 3,
+  "period_text": null,
+  "journal_links": [
+    "Objects that leave their place (visit 7)"
+  ],
+  "theorists": [
+    "John Ruskin"
+  ],
+  "lenses": [
+    "provenance",
+    "materials and making"
+  ],
+  "themes": [
+    "joints as ornament",
+    "Japan learned at the fair",
+    "a set broken up"
+  ],
+  "fact_check_flags": [],
+  "words": 612,
+  "audio": {
+    "src": "audio/61/blacker-armchair.mp3",
+    "duration": 222.8,
+    "paragraph_starts": [
+      4.73,
+      32.62,
+      67.55,
+      110.3,
+      147.95,
+      196.78
+    ],
+    "hash": "48e959e42938",
+    "voice": "kokoro:af_heart"
+  },
+  "tracks": [
+    {
+      "id": "narration",
+      "label": "Narration",
+      "src": "audio/61/blacker-armchair.mp3",
+      "duration": 222.8,
+      "paragraph_starts": [
+        4.73,
+        32.62,
+        67.55,
+        110.3,
+        147.95,
+        196.78
+      ],
+      "cues": [
+        {
+          "t": 110.3,
+          "para": 3,
+          "image": "house",
+          "label": "the Blacker House in Pasadena"
+        }
+      ],
+      "hash": "48e959e42938",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/61/blacker-armchair-reflection.mp3",
+      "duration": 91.1,
+      "paragraph_starts": [
+        0.0,
+        24.12,
+        42.47
+      ],
+      "cues": [],
+      "hash": "faf6b76f4631",
+      "voice": "kokoro:af_heart"
+    }
+  ]
+}

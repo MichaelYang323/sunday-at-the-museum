@@ -1,0 +1,333 @@
+{
+  "slug": "nautilus-cup",
+  "gallery": "15",
+  "title": "Nautilus Cup",
+  "lacma": {
+    "lacma_id": 111678,
+    "collection_url": "https://collections.lacma.org/object/111678",
+    "artist": "Unknown",
+    "artist_bio": null,
+    "title": "Nautilus Cup",
+    "place_made": "Germany, Saxony, Dresden Court Workshops",
+    "date": "circa 1720",
+    "medium": "Nautilus shell and gilded silver mounts with enamel and gemstones",
+    "dimensions": "12 × 6 1/4 × 4 in. (30.48 × 15.88 × 10.16 cm)",
+    "credit_line": "Decorative Arts Council Fund",
+    "accession_number": "M.2001.57a-b",
+    "classification": "Furnishings",
+    "on_view_building": "David Geffen Galleries",
+    "on_view_gallery": "Spanish America at the Center of the World / Lacquer and Shells in Asia and Latin America",
+    "location_verified": "2026-12-06"
+  },
+  "confidence": "well-sourced",
+  "narration": [
+    {
+      "text": "Here is a cup that was never meant to hold a drink. It is made from the shell of a chambered nautilus, a sea creature whose shell grows in a perfect, ever-widening spiral, lined inside with a pearly sheen. Around 1720, a goldsmith in the Dresden court workshops in Saxony mounted that shell on a stand of gilded silver, set it with enamel and gemstones, and crowned it with a winged dragon. Why does a German cup sit in a gallery about Spanish America? Because it shows the European end of the same story of shell, wonder, and global trade that runs through this whole room.",
+      "image": "main"
+    },
+    {
+      "text": "For European collectors of the sixteenth and seventeenth centuries, a shell like this belonged in a Kunstkammer, a room or cabinet of art and curiosities. These collections mixed paintings and sculpture with scientific instruments, natural specimens, and rare manufactured things, and their owners understood them as a whole universe in miniature. Natural wonders like shells and minerals were admired as divine creations; the goldsmith’s mount showed human ingenuity answering them. Such cabinets were, in many ways, the ancestors of modern museums, including the one you are standing in.",
+      "image": "aic",
+      "look": {
+        "image": "aic",
+        "label": "a nautilus cup from about 1600, in Chicago"
+      }
+    },
+    {
+      "text": "Dresden had one of the greatest of these treasuries. Augustus the Strong, ruler of Saxony and king of Poland, founded the Green Vault in 1723, in rooms of Dresden Castle named for their malachite-green column bases and capitals. It is one of the oldest museums in the world, and its historic treasure chamber can still be seen today as it existed in 1733. This cup comes from that courtly world, made only a few years before the Green Vault opened. Notice how the dragon on top pushes the object toward fantasy: the shell was already exotic, a byproduct of exploration and trade, and the goldsmith made it stranger still.",
+      "image": "greenvault",
+      "look": {
+        "image": "greenvault",
+        "label": "Dresden Castle, home of the Green Vault"
+      }
+    },
+    {
+      "text": "Exploration is the thread to follow. In the Age of Discovery, European goldsmiths seized on newly available wonders: coconuts, ostrich eggs, ivory, and nautilus shells from the Indian Ocean. The Art Institute of Chicago has a nautilus cup from around 1600, possibly made in Augsburg, its mounts reworked in the nineteenth century when collectors fell for such objects all over again. LACMA’s cup was a purely ornamental trophy for display, both a natural wonder and a triumph of silversmiths and jewelers.",
+      "image": "aic",
+      "look": {
+        "image": "aic",
+        "label": "a nautilus cup from about 1600, in Chicago"
+      }
+    },
+    {
+      "text": "Now look around you at the other shell in this room: the mother-of-pearl in the enconchado paintings, the shell-inlaid chests from Guatemala, the Japanese lacquer basin with its seashell design, and a mother-of-pearl plate made in Gujarat, in western India, for the Portuguese market in the sixteenth or seventeenth century. Shell was a global language of luxury, spoken in Mexico, India, Japan, and Saxony at once. And a sober footnote: the chambered nautilus is now a threatened species because of overfishing for its shell, much of it used for ornaments. The admiration that made this cup has a cost that is still being paid.",
+      "image": "plate",
+      "look": {
+        "image": "plate",
+        "label": "the mother-of-pearl plate from Gujarat"
+      }
+    }
+  ],
+  "look_for": [
+    "The winged dragon crowning the shell.",
+    "Enamel and gemstones set into the gilded silver mount.",
+    "The shell’s pearly surface and spiral form.",
+    "The Gujarati mother-of-pearl plate elsewhere in the room."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "src": "media/15/nautilus-cup/1.jpg",
+      "thumb": "media/15/nautilus-cup/1-thumb.jpg",
+      "caption": "Nautilus Cup, Dresden Court Workshops, circa 1720 (LACMA)",
+      "short": "the nautilus cup",
+      "why": "The cup in full: shell, gilded silver mount, and winged dragon.",
+      "paragraph": 0,
+      "remote_url": "https://collections-images.lacma.org/images/111678/111678-1-desktop.jpg",
+      "source_url": "https://collections.lacma.org/object/111678",
+      "license": "Public domain (LACMA open access)",
+      "license_url": null,
+      "attribution": "Museum Associates/LACMA, www.lacma.org"
+    },
+    {
+      "id": "aic",
+      "src": "media/15/nautilus-cup/2.jpg",
+      "thumb": "media/15/nautilus-cup/2-thumb.jpg",
+      "caption": "Nautilus Shell Cup, circa 1600, possibly Augsburg, mounts altered in the 1800s (Art Institute of Chicago)",
+      "short": "a nautilus cup from about 1600, in Chicago",
+      "why": "An earlier cup, possibly from Augsburg, its mounts reworked in the 1800s when the taste returned.",
+      "paragraph": 1,
+      "remote_url": "https://www.artic.edu/iiif/2/930670fd-dc38-8d33-ebf7-5dca956d450e/full/843,/0/default.jpg",
+      "source_url": "https://www.artic.edu/artworks/61494",
+      "license": "Public domain (Art Institute of Chicago, CC0)",
+      "license_url": null,
+      "attribution": "Art Institute of Chicago"
+    },
+    {
+      "id": "greenvault",
+      "src": "media/15/nautilus-cup/3.jpg",
+      "thumb": "media/15/nautilus-cup/3-thumb.jpg",
+      "caption": "Dresden Castle (Residenzschloss), home of the Green Vault",
+      "short": "Dresden Castle, home of the Green Vault",
+      "why": "Where Augustus the Strong founded the Green Vault in 1723, a few years after this cup was made.",
+      "paragraph": 2,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/20080711030DR_Dresden_Residenzschlo%C3%9F_Gr%C3%BCnes_Gew%C3%B6lbe.jpg/1280px-20080711030DR_Dresden_Residenzschlo%C3%9F_Gr%C3%BCnes_Gew%C3%B6lbe.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20080711030DR_Dresden_Residenzschlo%C3%9F_Gr%C3%BCnes_Gew%C3%B6lbe.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Jörg Blobelt via Wikimedia Commons"
+    },
+    {
+      "id": "plate",
+      "src": "media/15/nautilus-cup/4.jpg",
+      "thumb": "media/15/nautilus-cup/4-thumb.jpg",
+      "caption": "Plate, Gujarat, India, circa 1550–1625, mother-of-pearl on copper, in this room (LACMA)",
+      "short": "the mother-of-pearl plate from Gujarat",
+      "why": "In this room: shell worked in western India for the Portuguese market, another dialect of the same global luxury.",
+      "paragraph": 4,
+      "remote_url": "https://collections-images.lacma.org/images/180224/180224-1-desktop.jpg",
+      "source_url": "https://collections.lacma.org/object/180224",
+      "license": "Public domain (LACMA open access)",
+      "license_url": null,
+      "attribution": "Museum Associates/LACMA, www.lacma.org"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    {
+      "url": "https://collections.lacma.org/object/111678",
+      "title": "Unknown, Nautilus Cup, circa 1720 | LACMA Collections",
+      "fetched": "2026-12-06"
+    },
+    {
+      "url": "https://collections.lacma.org/object/180224",
+      "title": "Unknown, Plate, circa 1550-1625 | LACMA Collections",
+      "fetched": "2026-12-06"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Green_Vault",
+      "title": "Green Vault - Wikipedia",
+      "fetched": "2026-12-06"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chambered_nautilus",
+      "title": "Chambered nautilus - Wikipedia",
+      "fetched": "2026-12-06"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cabinet_of_curiosities",
+      "title": "Cabinet of curiosities - Wikipedia",
+      "fetched": "2026-12-06"
+    },
+    {
+      "url": "https://api.artic.edu/api/v1/artworks/61494",
+      "title": "https://api.artic.edu/api/v1/artworks/61494",
+      "fetched": "2026-12-06"
+    },
+    {
+      "url": "https://collections.lacma.org/object/149965",
+      "title": "Unidentified artist, Chest with Matching Stand (Caja con bufete a juego), 18th century | LACMA Collections",
+      "fetched": "2026-12-06"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Logarithmic_spiral",
+      "title": "Logarithmic spiral - Wikipedia",
+      "fetched": "2026-12-09"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Arjun_Appadurai",
+      "title": "Arjun Appadurai - Wikipedia",
+      "fetched": "2026-12-09"
+    },
+    {
+      "url": "https://collections.lacma.org/object/284429",
+      "title": "Unknown, Long Shawl (Palledar) with Central Medallion, 1850-1870s | LACMA Collections",
+      "fetched": "2026-12-09"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Augustus_II_the_Strong",
+      "title": "Augustus II the Strong - Wikipedia",
+      "fetched": "2026-12-09"
+    }
+  ],
+  "related_in_room": [
+    {
+      "title": "Plate (Gujarat, India, circa 1550–1625)",
+      "why": "mother-of-pearl luxury made for the Portuguese"
+    },
+    {
+      "slug": "saint-ildephonsus-correa",
+      "title": "Saint Ildephonsus (enconchado)",
+      "why": "shell used in painting"
+    }
+  ],
+  "nearby": [
+    {
+      "gallery": "18",
+      "title": "Jar (Ping) with Pair of Peafowl in Floral Scrolls, late Yuan dynasty",
+      "url": "https://collections.lacma.org/object/20497",
+      "why": "Asian luxury goods prized by European collectors"
+    }
+  ],
+  "prelude": {
+    "paragraphs": [
+      {
+        "text": "You are a guest at the Saxon court in Dresden, around 1720, and you have been shown into a room of treasures. It is a world in small. Paintings and sculpture stand beside scientific instruments, minerals, and things made with impossible skill, and you are meant to understand the collection as a universe in miniature, and its owner as the one who commands it. On a stand of gilded silver sits a shell from distant seas, its spiral catching the light, crowned by a winged dragon."
+      },
+      {
+        "text": "You are told that the shell is a divine creation and the mount a triumph of human ingenuity, and together they show the reach of the prince who owns both. No one will ever drink from it. In 1723, Augustus the Strong will found the Green Vault in rooms of Dresden Castle. You are looking, in other words, at one of the ancestors of the museum you are standing in."
+      }
+    ],
+    "words": 156
+  },
+  "reflection": {
+    "paragraphs": [
+      {
+        "text": "Separate the two makers. Nature made the shell: its chambers follow an approximately logarithmic spiral, a curve whose shape stays the same as it grows. The goldsmith made everything else, gilded silver, enamel, gemstones, and the winged dragon, all fitted to a natural object never designed to be mounted. That fit is the technical challenge. A shell is irregular and fragile; the mount must hold it securely and still look as if it belongs. Judge the mount by how much of the shell it lets you see, and ask whether the dragon adds to the spiral or competes with it.",
+        "kind": "eye"
+      },
+      {
+        "text": "Documented: the logarithmic spiral is self-similar, and a cutaway of a nautilus shell shows chambers arranged in an approximately logarithmic one. Jacob Bernoulli called the curve spira mirabilis, the marvelous spiral. LACMA calls this cup a purely ornamental trophy for display, and notes that the chambered nautilus is now threatened by overfishing.",
+        "kind": "fact"
+      },
+      {
+        "text": "The anthropologist Arjun Appadurai argued, in The Social Life of Things in 1986, that commodities do not only have economic value; they have political value and social lives. Follow this shell’s life: a living animal; a traded rarity; a mounted wonder in a prince’s treasury; a museum object; and now, for its species, part of the reason it is in danger.",
+        "kind": "interpretation"
+      },
+      {
+        "text": "Your journal records the visual analogy you drew between the nested ornament of the Kashmiri shawl and the Mandelbrot set, and is careful to call it only an analogy. The nautilus is where the analogy turns literal. The logarithmic spiral really is self-similar, and mathematicians find the same curve in sections of the Mandelbrot set. The shawl’s makers built their hierarchy of forms by design, in pieces woven by several weavers and then joined, as LACMA describes for the palledar. The nautilus grows its geometry. Here is my analysis: the Kunstkammer prized the shell because it seemed designed without a designer, which is why collectors read it as divine. You can keep the wonder and drop the theology. Self-similar growth is what simple rules repeated over time produce, and the goldsmith’s mount is a second rule system, symmetrical and imposed, set against the shell’s grown one.",
+        "kind": "analysis"
+      }
+    ],
+    "words": 359
+  },
+  "listening": null,
+  "journal_links": [
+    "4E abstraction, Kashmiri shawl and Mandelbrot",
+    "Visit 5 palledar"
+  ],
+  "theorists": [
+    "Arjun Appadurai (social life of things)"
+  ],
+  "themes": [
+    "grown versus imposed geometry",
+    "Kunstkammer as museum ancestor",
+    "the cost of wonder"
+  ],
+  "fact_check_flags": [],
+  "words": 488,
+  "audio": {
+    "src": "audio/15/nautilus-cup.mp3",
+    "duration": 217.9,
+    "paragraph_starts": [
+      1.79,
+      38.12,
+      82.41,
+      130.87,
+      172.79
+    ],
+    "hash": "d8383fceaf1b",
+    "voice": "en_US-lessac-high.onnx"
+  },
+  "tracks": [
+    {
+      "id": "prelude",
+      "label": "Step back in time",
+      "src": "audio/15/nautilus-cup-prelude.mp3",
+      "duration": 55.7,
+      "paragraph_starts": [
+        0.0,
+        31.45
+      ],
+      "cues": [],
+      "hash": "c48ab5660f7c",
+      "voice": "en_US-lessac-high.onnx"
+    },
+    {
+      "id": "narration",
+      "label": "Narration",
+      "src": "audio/15/nautilus-cup.mp3",
+      "duration": 217.9,
+      "paragraph_starts": [
+        1.79,
+        38.12,
+        82.41,
+        130.87,
+        172.79
+      ],
+      "cues": [
+        {
+          "t": 38.12,
+          "para": 1,
+          "image": "aic",
+          "label": "a nautilus cup from about 1600, in Chicago"
+        },
+        {
+          "t": 82.41,
+          "para": 2,
+          "image": "greenvault",
+          "label": "Dresden Castle, home of the Green Vault"
+        },
+        {
+          "t": 130.87,
+          "para": 3,
+          "image": "aic",
+          "label": "a nautilus cup from about 1600, in Chicago"
+        },
+        {
+          "t": 172.79,
+          "para": 4,
+          "image": "plate",
+          "label": "the mother-of-pearl plate from Gujarat"
+        }
+      ],
+      "hash": "d8383fceaf1b",
+      "voice": "en_US-lessac-high.onnx"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/15/nautilus-cup-reflection.mp3",
+      "duration": 138.7,
+      "paragraph_starts": [
+        0.0,
+        36.2,
+        58.12,
+        83.42
+      ],
+      "cues": [],
+      "hash": "cca29ddc4496",
+      "voice": "en_US-lessac-high.onnx"
+    }
+  ]
+}

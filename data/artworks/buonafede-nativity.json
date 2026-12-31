@@ -1,0 +1,209 @@
+{
+  "slug": "buonafede-nativity",
+  "gallery": "58",
+  "title": "The Buonafede Nativity",
+  "lacma": {
+    "lacma_id": 11935,
+    "collection_url": "https://collections.lacma.org/object/11935",
+    "artist": null,
+    "artist_bio": null,
+    "title": "The Buonafede Nativity",
+    "place_made": null,
+    "date": "circa 1520",
+    "medium": "Lead-glazed earthenware",
+    "dimensions": "Overall: 96 1/8 × 78 × 10 in. (244.16 × 198.12 × 25.4 cm)",
+    "credit_line": "William Randolph Hearst Collection",
+    "accession_number": "48.24.9",
+    "classification": "Sculpture",
+    "on_view_building": "David Geffen Galleries",
+    "on_view_gallery": "Grandeur in Sacred Spaces",
+    "location_verified": "2026-12-09"
+  },
+  "confidence": "well-sourced",
+  "narration": [
+    {
+      "text": "Stand back far enough to take in the whole frame first, with its garland of fruit, flowers and wheat. Then step close and look for the joins. LACMA’s note says works like this were made in sections and reassembled on arrival. Finding the seams tells you how the workshop divided the job, and how heavy each piece had to be for a cart or a mule.",
+      "image": "main"
+    },
+    {
+      "text": "Wikipedia fills in the Buglioni story. Benedetto Buglioni was born around 1460 and probably trained young in the della Robbia workshop. Giorgio Vasari wrote that he got the secret of glazed earthenware from a woman who came out of Andrea della Robbia’s house. Benedetto served on the commission that met in January 1504 to choose a site for Michelangelo’s David. His relative Santi Buglioni was born in 1494, became his ward and pupil in 1513, and worked with him.",
+      "image": "main"
+    },
+    {
+      "text": "Then walk to the della Robbia Gabriel and compare. That is the founding workshop at its most refined, half a century earlier: mostly white, with color held back. Here, color covers almost everything, and the scene is crowded with narrative: Joseph, the stable, the shepherds, the landscape. One way to read the difference is as a decline. Another is as a change of purpose: this is an altarpiece meant to tell a story clearly to a congregation, made by a workshop producing at scale.",
+      "image": "robbia",
+      "look": {
+        "image": "robbia",
+        "label": "Andrea della Robbia’s Gabriel, for comparison"
+      }
+    }
+  ],
+  "look_for": [
+    "The seams between sections of the terracotta.",
+    "The wicker basket the Child lies in.",
+    "The coats of arms in the predella below."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "src": "media/58/buonafede-nativity/1.jpg",
+      "thumb": "media/58/buonafede-nativity/1-thumb.jpg",
+      "caption": "Buglioni workshop, The Buonafede Nativity, circa 1520 (LACMA)",
+      "short": "the Buonafede Nativity",
+      "why": "The whole altarpiece, frame and predella included.",
+      "paragraph": 0,
+      "remote_url": "https://collections-images.lacma.org/images/11935/11935-1-desktop.jpg",
+      "source_url": "https://collections.lacma.org/object/11935",
+      "license": "Public domain (LACMA open access)",
+      "license_url": null,
+      "attribution": "Museum Associates/LACMA, www.lacma.org"
+    },
+    {
+      "id": "robbia",
+      "src": "media/58/buonafede-nativity/2.jpg",
+      "thumb": "media/58/buonafede-nativity/2-thumb.jpg",
+      "caption": "Andrea della Robbia, The Archangel Gabriel, circa 1465 (LACMA)",
+      "short": "Andrea della Robbia’s Gabriel, for comparison",
+      "why": "In this room: the founding workshop’s restraint, half a century earlier.",
+      "paragraph": 2,
+      "remote_url": "https://collections-images.lacma.org/images/12952/12952-1-desktop.jpg",
+      "source_url": "https://collections.lacma.org/object/12952",
+      "license": "Public domain (LACMA open access)",
+      "license_url": null,
+      "attribution": "Museum Associates/LACMA, www.lacma.org"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Benedetto_Buglioni",
+      "title": "Benedetto Buglioni - Wikipedia",
+      "fetched": "2026-12-09"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Santi_Buglioni",
+      "title": "Santi Buglioni - Wikipedia",
+      "fetched": "2026-12-09"
+    },
+    {
+      "url": "https://collections.lacma.org/object/12952",
+      "title": "Andrea della Robbia, The Archangel Gabriel, circa 1465 | LACMA Collections",
+      "fetched": "2026-12-09"
+    }
+  ],
+  "related_in_room": [
+    {
+      "slug": "robbia-gabriel",
+      "title": "The Archangel Gabriel",
+      "why": "the workshop that started it all"
+    }
+  ],
+  "nearby": [],
+  "prelude": null,
+  "reflection": {
+    "paragraphs": [
+      {
+        "text": "With a work made in sections, judge the whole and the parts separately. The parts include the faces, the sheaves of wheat in the frame, and the brickwork of the stable. Some of these were very likely repeated from molds or patterns; look for any that seem stamped out rather than modeled. The whole is a question of whether the scene reads clearly from where a congregation stood. Notice how the colors are spread: blue sky, green ground, white figures. Ask whether that helps you find the story or flattens it.",
+        "kind": "eye"
+      },
+      {
+        "text": "LACMA’s note says the predella shows the patron’s saints, Leonard and Benedict, and his coats of arms. Abbot Leonardo di Giovanni Buonafede is documented as commissioning several glazed terracottas from the Buglioni workshop.",
+        "kind": "fact"
+      },
+      {
+        "text": "This guide thinks the story of the ‘secret’ matters more than it seems. Vasari tells it as gossip: a woman from the della Robbia house leaking a technique. But it shows that, in this world, a glaze recipe was a commercial asset, guarded like a trade secret, and that the prestige of the della Robbia name rested partly on a monopoly that leaked. Your journal asks who receives intellectual credit. Here the credit went to the family that invented the method. The unnamed woman who carried it out of the house got none, and the workshop that spread it got less. Meanwhile, the competition made glazed altarpieces cheap enough for an abbot to order several.",
+        "kind": "analysis"
+      }
+    ],
+    "words": 239
+  },
+  "listening": null,
+  "curator_note": {
+    "paragraphs": [
+      {
+        "text": "This sizable altarpiece—framed by clusters of fruit, flowers, and wheat set between inner and outer egg-and-dart moldings—is crafted entirely in polychrome terracotta. The altarpiece illustrates the Nativity. Saint Joseph sits pensively at the left, a staff and sack at his feet. At the center, in a brick stable with thatched roof, the Virgin kneels before the infant Christ resting in a wicker basket. Two animals observe the scene, while angels appear on a cloud above. The Annunciation to the Shepherds is represented in the distant landscape on the right, and two shepherds approach with offerings. Below, predella panels feature imagery linked to the work’s patron, Abbot Leonardo di Giovanni Buonafede: his patron saints, Leonard and Benedict, and his coats of arms. Archival records document that Buonafede commissioned several glazed terracotta sculptures from the Buglioni workshop."
+      },
+      {
+        "text": "Polychrome terracotta gained prominence in fifteenth-century Florence through the workshop of Luca and Andrea della Robbia (47.8.1a). Their prolific output spurred the growth of other studios, and by the sixteenth century, the Buglioni workshop, managed by cousins Benedetto and Santi, was producing numerous terracotta objects in Florence and beyond. Unlike materials such as marble, terracotta offered an affordable, durable, and vividly colored alternative, making it an ideal medium for the mass production of devotional imagery. Manufactured in sections, the terracotta pieces could be easily transported from Florence to other locations and reassembled upon arrival."
+      }
+    ],
+    "author": null,
+    "year": "2024",
+    "further_reading": [],
+    "source": "LACMA curatorial note",
+    "url": "https://collections.lacma.org/object/11935",
+    "words": 229
+  },
+  "format": 3,
+  "journal_links": [
+    "The political economy of beauty (who receives intellectual credit)"
+  ],
+  "theorists": [],
+  "themes": [
+    "trade secrets and workshops",
+    "made in sections, shipped and reassembled"
+  ],
+  "fact_check_flags": [],
+  "words": 229,
+  "tracks": [
+    {
+      "id": "note",
+      "label": "Curators’ note",
+      "src": "audio/58/buonafede-nativity-note.mp3",
+      "duration": 105.4,
+      "paragraph_starts": [
+        4.23,
+        59.34
+      ],
+      "cues": [],
+      "hash": "fd37fe55d01c",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "narration",
+      "label": "Beyond the note",
+      "src": "audio/58/buonafede-nativity.mp3",
+      "duration": 99.8,
+      "paragraph_starts": [
+        1.89,
+        24.26,
+        63.58
+      ],
+      "cues": [
+        {
+          "t": 63.58,
+          "para": 2,
+          "image": "robbia",
+          "label": "Andrea della Robbia’s Gabriel, for comparison"
+        }
+      ],
+      "hash": "93d35a79f82c",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/58/buonafede-nativity-reflection.mp3",
+      "duration": 89.6,
+      "paragraph_starts": [
+        0.0,
+        32.22,
+        47.89
+      ],
+      "cues": [],
+      "hash": "01b44e0a314d",
+      "voice": "kokoro:af_heart"
+    }
+  ],
+  "audio": {
+    "src": "audio/58/buonafede-nativity.mp3",
+    "duration": 99.8,
+    "paragraph_starts": [
+      1.89,
+      24.26,
+      63.58
+    ],
+    "hash": "93d35a79f82c",
+    "voice": "kokoro:af_heart"
+  }
+}

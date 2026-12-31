@@ -1,0 +1,185 @@
+{
+  "slug": "hekaemsaef-shabti",
+  "gallery": "43",
+  "title": "Shawabti of Hekaemsaef, Captain of the Royal Fleet",
+  "lacma": {
+    "lacma_id": 10576,
+    "collection_url": "https://collections.lacma.org/object/10576",
+    "artist": null,
+    "artist_bio": null,
+    "title": "Shawabti of Hekaemsaef, Captain of the Royal Fleet",
+    "place_made": "Egypt, Saqqara",
+    "date": "26th Dynasty, reign of Amasis (570-526 BCE)",
+    "medium": "Faience",
+    "dimensions": "7 3/16 × 1 7/8 × 1 9/16 in. (18.3 × 4.8 × 3.9 cm)",
+    "credit_line": "Gift of Mrs. William Leon Graves",
+    "accession_number": "45.23.42",
+    "classification": "Sculpture",
+    "on_view_building": "David Geffen Galleries",
+    "on_view_gallery": "Life and Afterlife: Imagery of Early Egypt",
+    "location_verified": "2026-12-18"
+  },
+  "confidence": "well-sourced",
+  "narration": [
+    {
+      "text": "Look at the glaze first, the blue-green of faience, and then at the hands and the tools they hold, and the columns of text down the front. Now try to imagine four hundred of them. The curators' note says that the intact tomb of Hekaemsaef contained 401 shawabti. That number is not an accident.",
+      "image": "main"
+    },
+    {
+      "text": "Emily Teeter's essay for the Art Institute of Chicago explains it: elite tombs were ideally supplied with 401 figures, one for each of the 365 days of the year, plus 36 overseers, one for each of the ten-day weeks of the Egyptian calendar. The name itself, ushabti, is derived from the word for answer, because they were believed to respond when the dead were called to work. Wikipedia adds that some overseer figures carried whips.",
+      "image": "main"
+    },
+    {
+      "text": "Hekaemsaef's tomb was opened intact at Saqqara in 1903, in an excavation led by Alexandre Barsanti for Egypt's antiquities authorities, and this figure came to LACMA as a gift in 1945. Notice what that path means: one of four hundred, separated from the rest of its workforce. The others stand in their own cases, in other museums, a workforce dispersed by the market.",
+      "image": "main"
+    }
+  ],
+  "look_for": [
+    "The faience glaze.",
+    "The tools in the hands and the bag on the back.",
+    "The text down the front: the spell calling the figure to work."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "src": "media/43/hekaemsaef-shabti/1.jpg",
+      "thumb": "media/43/hekaemsaef-shabti/1-thumb.jpg",
+      "caption": "Shawabti of Hekaemsaef, Captain of the Royal Fleet, 26th Dynasty, faience (LACMA)",
+      "short": "the shawabti of Hekaemsaef",
+      "why": "The glaze, tools and inscription at full size.",
+      "paragraph": 0,
+      "remote_url": "https://collections-images.lacma.org/images/10576/10576-1-desktop.jpg",
+      "source_url": "https://collections.lacma.org/object/10576",
+      "license": "Public domain (LACMA open access)",
+      "license_url": null,
+      "attribution": "Museum Associates/LACMA, www.lacma.org"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    {
+      "url": "https://www.artic.edu/pdf/static/download-collection.publications.digital-publications-articles.show-124.pdf",
+      "title": "https://www.artic.edu/pdf/static/download-collection.publications.digital-publications-articles.show-124.pdf",
+      "fetched": "2026-12-18"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ushabti",
+      "title": "Ushabti - Wikipedia",
+      "fetched": "2026-12-18"
+    }
+  ],
+  "related_in_room": [
+    {
+      "slug": "grinding-woman",
+      "title": "Model of a Woman Grinding Grain",
+      "why": "an earlier, single answer to the same problem"
+    }
+  ],
+  "nearby": [],
+  "prelude": null,
+  "reflection": {
+    "paragraphs": [
+      {
+        "text": "Faience shawabti were molded, so judge them as you would any series: by the crispness of the mold, the evenness of the glaze, and the clarity of the inscription. Late Period figures like this one can be very fine, with sharply defined faces and a back pillar. A good mold, freshly cut, produces a good figure; a worn one blurs. Quality here is a matter of production, not of the individual hand.",
+        "kind": "eye"
+      },
+      {
+        "text": "Emily Teeter argues that shabtis are rooted in the principle of substitution fundamental to Egyptian art: an image of a thing or person could serve as whatever it showed. She notes that their identity changed over time, from representations of the dead person, to servants, to substitute laborers.",
+        "kind": "interpretation",
+        "cite": "https://www.artic.edu/pdf/static/download-collection.publications.digital-publications-articles.show-124.pdf"
+      },
+      {
+        "text": "That shift is a social history in miniature. The earliest figures stood for the owner; later ones stood for workers who would do the owner's share of labor. Your journal's question, who does the work that makes beauty and leisure possible, is answered here with unusual frankness. A captain of the royal fleet expected to be called to farm in the afterlife, and he planned to send a substitute, 365 of them, with 36 supervisors. The afterlife copied the bureaucracy of the living, down to the ratio of managers to staff.",
+        "kind": "analysis"
+      }
+    ],
+    "words": 211
+  },
+  "listening": null,
+  "curator_note": {
+    "paragraphs": [
+      {
+        "text": "The intact tomb of Hekaemsaef was discovered in the necropolis of Saqqara near the pyramid of Unas by the Egyptian Antiquities Service under Alexandre Barsanti in 1903. The undisturbed tomb contained a wealth of funerary items, including 401 shawabti. These small figurines, also called ushabti or shabti, were produced in great numbers in ancient Egypt. Tombs of the wealthy contained multiple shawabti and “overseer” figures to serve as servants for the deceased, magically performing agricultural duties such as planting, hoeing, or clearing fields from windblown sand."
+      }
+    ],
+    "author": null,
+    "year": null,
+    "further_reading": [],
+    "source": "LACMA curatorial note",
+    "url": "https://collections.lacma.org/object/10576",
+    "words": 101
+  },
+  "format": 3,
+  "period_text": null,
+  "journal_links": [
+    "Who does the work (political economy of beauty)"
+  ],
+  "theorists": [
+    "Emily Teeter (shabtis and the principle of substitution)"
+  ],
+  "lenses": [
+    "social history",
+    "provenance"
+  ],
+  "themes": [
+    "401 workers",
+    "substitution",
+    "the afterlife's bureaucracy",
+    "one of many, scattered"
+  ],
+  "fact_check_flags": [],
+  "words": 192,
+  "tracks": [
+    {
+      "id": "note",
+      "label": "Curators’ note",
+      "src": "audio/43/hekaemsaef-shabti-note.mp3",
+      "duration": 47.7,
+      "paragraph_starts": [
+        6.11
+      ],
+      "cues": [],
+      "hash": "d6bae697a1d1",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "narration",
+      "label": "Beyond the note",
+      "src": "audio/43/hekaemsaef-shabti.mp3",
+      "duration": 78.3,
+      "paragraph_starts": [
+        1.89,
+        21.91,
+        51.83
+      ],
+      "cues": [],
+      "hash": "4973ca2da7e8",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/43/hekaemsaef-shabti-reflection.mp3",
+      "duration": 80.3,
+      "paragraph_starts": [
+        0.0,
+        25.21,
+        45.76
+      ],
+      "cues": [],
+      "hash": "e36c0092b4f6",
+      "voice": "kokoro:af_heart"
+    }
+  ],
+  "audio": {
+    "src": "audio/43/hekaemsaef-shabti.mp3",
+    "duration": 78.3,
+    "paragraph_starts": [
+      1.89,
+      21.91,
+      51.83
+    ],
+    "hash": "4973ca2da7e8",
+    "voice": "kokoro:af_heart"
+  }
+}

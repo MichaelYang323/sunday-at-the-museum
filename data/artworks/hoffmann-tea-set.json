@@ -1,0 +1,207 @@
+{
+  "slug": "hoffmann-tea-set",
+  "gallery": "61",
+  "title": "Four-piece Tea Set, Josef Hoffmann",
+  "lacma": {
+    "lacma_id": 135811,
+    "collection_url": "https://collections.lacma.org/object/135811",
+    "artist": "Josef Hoffmann",
+    "artist_bio": "Moravia (now Czech Republic), active Austria, Vienna, 1870-1956",
+    "title": "Four-piece Tea Set",
+    "place_made": "Austria",
+    "date": "designed 1922, completed 1923",
+    "medium": "Silver, ivory",
+    "dimensions": ".1) Teapot: 9 1/4 × 3 in. (23.5 × 7.62 cm)\r\n.2) Creamer: 4 1/8 × 6 1/4 × 2 3/4 in. (10.48 × 15.88 × 6.99 cm)\r\n.3a) Sugar lid: 1 1/4 × 3 3/4 × 2 5/8 in. (3.18 × 9.53 × 6.67 cm)\r\n.3b) Sugar bowl: 2 5/8 × 3 7/8 × 2 5/8 in. (6.67 × 9.84 × 6.67 cm)\r\n.3a-b) Sugar bowl and lid: 3 3/4 × 3 7/8 in. (9.53 × 9.84 cm)\r\n.4) Tray: 2 1/2 × 24 × 4 3/4 in. (6.35 × 60.96 × 12.07 cm)",
+    "credit_line": "Gift of the 2007 Collectors Committee",
+    "accession_number": "M.2007.52.1-.4",
+    "classification": "Furnishings",
+    "on_view_building": "David Geffen Galleries",
+    "on_view_gallery": "Responses to Industrialization",
+    "location_verified": "2026-12-31"
+  },
+  "confidence": "well-sourced",
+  "narration": [
+    {
+      "text": "Look at the shapes before the silver. The tray is two feet long and less than five inches wide, more like a shelf or a stage, and the teapot stands on it over nine inches high and only about three across. Nobody needs a teapot to be that thin. Everything has been drawn upward or stretched sideways, like dancers in a line. Now come in and find the one soft thing, the carved ivory of the handles. Your fingers would have met flowers.",
+      "image": "boxes"
+    },
+    {
+      "text": "This is late Hoffmann, and he had traveled a long way to reach it. On your screen is his work of nearly twenty years before: plain sheet metal, punched with a grid of holes. He used the square so faithfully that people called him Quadratl-Hoffmann, Little Square Hoffmann. As a young man he had written that design must be stripped of useless ornament. So what are tulips doing here? You might say that he gave in. Or you might notice that the discipline is still present underneath, in the proportions, and that he now trusts it enough to let something bloom.",
+      "image": "boxes"
+    },
+    {
+      "text": "The rest is a story of friendship and hard luck. You have heard how the shop in New York lasted only a year and a half. But follow the set to its buyer. Frances Marion was thrown out of school at twelve for drawing rude cartoons of her teacher, and she grew up to be one of the most powerful writers in Hollywood, with more than 325 scripts to her name and two Oscars. So a tea set drawn in hungry Vienna came to belong to a woman who earned her own money in the newest art of all, and it ended up in Los Angeles, which is why you can see it.",
+      "image": "boxes"
+    }
+  ],
+  "look_for": [
+    "How narrow the teapot is for its height.",
+    "Carved tulips on the ivory.",
+    "Fluted or hammered light on the silver.",
+    "The long tray, like a stage."
+  ],
+  "images": [
+    {
+      "id": "boxes",
+      "src": "media/61/hoffmann-tea-set/1.jpg",
+      "thumb": "media/61/hoffmann-tea-set/1-thumb.jpg",
+      "caption": "For comparison: Josef Hoffmann for the Wiener Werkstätte, sheet-metal vessels, 1904–1907",
+      "short": "Hoffmann's metalwork from twenty years earlier",
+      "why": "The strict grid that came before the tulips.",
+      "paragraph": 1,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Wiener_werkst%C3%A4tte%2C_josef_hoffman%2C_recipienti_in_lamiera%2C_1904-07.JPG/1280px-Wiener_werkst%C3%A4tte%2C_josef_hoffman%2C_recipienti_in_lamiera%2C_1904-07.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wiener_werkst%C3%A4tte,_josef_hoffman,_recipienti_in_lamiera,_1904-07.JPG",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "attribution": "Sailko via Wikimedia Commons"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Josef_Hoffmann",
+      "title": "Josef Hoffmann - Wikipedia",
+      "fetched": "2026-12-31"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Wiener_Werkst%C3%A4tte",
+      "title": "Wiener Werkstätte - Wikipedia",
+      "fetched": "2026-12-31"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Frances_Marion",
+      "title": "Frances Marion - Wikipedia",
+      "fetched": "2026-12-31"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Joseph_Urban",
+      "title": "Joseph Urban - Wikipedia",
+      "fetched": "2026-12-31"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Adolf_Loos",
+      "title": "Adolf Loos - Wikipedia",
+      "fetched": "2026-12-31"
+    }
+  ],
+  "related_in_room": [
+    {
+      "slug": "kelmscott-chaucer",
+      "title": "The Works of Geoffrey Chaucer",
+      "why": "the ideal at the beginning of the story"
+    },
+    {
+      "slug": "loos-clock",
+      "title": "Clock, Adolf Loos",
+      "why": "the other side of the Viennese argument"
+    }
+  ],
+  "nearby": [],
+  "prelude": null,
+  "reflection": {
+    "paragraphs": [
+      {
+        "text": "Silver is judged by its reflections. On a badly raised surface they wobble. On a good one they slide. Move your head slowly from side to side and watch the light travel along the teapot. Then compare the pieces with each other. A set should look like a family, and not like one object made in four sizes. What has each piece kept, and what has it changed?",
+        "kind": "eye"
+      },
+      {
+        "text": "Hoffmann's workshop wanted the total work of art, where everything down to the last detail is consciously designed. Its opponent was Loos, whose clock is in this room. Wikipedia's article mentions his satire The Story of a Poor Rich Man, about a man and his designer.",
+        "kind": "interpretation",
+        "cite": "https://en.wikipedia.org/wiki/Adolf_Loos"
+      },
+      {
+        "text": "The two men agree on more than they would have liked. Both hated the factory's cheap historical trimmings. Both ended up making things for rich people. What divides them is trust. Loos leaves you alone with a plain object, and Hoffmann wants to look after you, down to where your thumb goes. In our view this set makes the best case for him, because it is so good to imagine using. But think back to Morris, and to the start of the room. Forty years of argument about how to save ordinary life from the machine have brought us to a silver tea set priced at 650 dollars and bought by a screenwriter. The movies she wrote were a machine-made art, copied by the thousand and cheap enough for anyone. Perhaps the answer that Morris was looking for was playing down the street.",
+        "kind": "analysis"
+      }
+    ],
+    "words": 257
+  },
+  "listening": null,
+  "curator_note": {
+    "paragraphs": [
+      {
+        "text": "This four-piece tea service—one of only three in existence—is a masterpiece of Hoffmann's mature style. With its sleek surfaces, subtle repoussé ornament, and delicately carved tulips on ivory handles, the service combines luxury with modernity, a hallmark of Hoffmann's work for decades. In 1903, he established the cooperative workshop in Vienna, the Wiener Werkstätte. He and Koloman Moser (who left the firm in 1907) created departments for metalwork, bookbinding, leatherwork, cabinetmaking, glass, and ceramics, as well as an architectural office. A few years later, departments for printing, fashion, and textiles were added. Ambitiously, they aimed to cover all the crafts necessary to create a Gesamtkunstwerk—a total work of art that integrated every aspect of the design. In June of 1922, Hoffmann's friend, the émigré designer Joseph Urban, opened a branch of the company on Fifth Avenue in New York, where the silver tea service was sold. Trained as an architect, Urban immigrated to the United States in 1912, where he became the chief set designer for the Metropolitan Opera and for the Ziegfeld Follies in New York, and continued practicing as an architect. Urban had gone back to his native Vienna after World War I and was deeply affected by the serious depression that came after Austria's defeat in the war. When he returned to the U.S., he launched the \"Artists Fund\" to send aid to destitute artists. As another way to help his practically starving countrymen, he raised the money to open a salesroom for the Wiener Werkstätte in New York. This silver tea service of consummate craftsmanship was illustrated in the company brochure and priced at $650, a staggering figure for the time. We can date the set very precisely, since the Wiener Werkstätte kept detailed records, and the company archives are at the National Museum of Applied Art (the MAK) in Vienna. According to the records, the head of production, Philipp Häusler, signed off on the drawings for the tea set in March of 1922, authorizing it to be made. Three sets were produced, and the work was finished in March, 1923. (Another example is at the Richmond Museum of Art; the location of the third is unknown.) The Wiener Werkstätte of America closed in December 1923 after only eighteen months, however, as only a small minority of adventurous New Yorkers were patrons of proto–art deco. (The style was popularized at the Paris Exposition of 1925.) Hoffmann himself considered this service of such importance that he included it in the sumptuous catalogue celebrating the company's twenty-fifth anniversary, The Wiener Werkstätte 1903-1928: Modern Decorative Art and its Path. The teaset was purchased from Joseph Urban by Frances Marion, a renowned screenwriter in Los Angeles, the first woman to win an Academy Award for the best original screenplay. Urban and Frances Marion knew each other well from their close association with William Randolph Hearst. Urban was Hearst's favorite art director and personal friend—during the 1920s, he designed dozens of films for Hearst's company. And since Frances Marion was one of Hearst's favorite writers, she and Joseph Urban worked together on several Hollywood films. In the 1921 feature Enchantment, Urban placed the first modern interior design in an American movie—a Wiener Werkstätte dining room."
+      }
+    ],
+    "author": "(Wendy Kaplan, Curator and Department Head of Decorative Arts and Design)",
+    "year": null,
+    "further_reading": [],
+    "source": "LACMA curatorial note",
+    "url": "https://collections.lacma.org/object/135811",
+    "words": 534
+  },
+  "format": 3,
+  "period_text": null,
+  "journal_links": [
+    "Morris on beauty and use",
+    "Benjamin on film"
+  ],
+  "theorists": [
+    "Adolf Loos",
+    "Josef Hoffmann"
+  ],
+  "lenses": [
+    "patronage and markets",
+    "form"
+  ],
+  "themes": [
+    "discipline and bloom",
+    "total design",
+    "the machine-made art of film"
+  ],
+  "fact_check_flags": [],
+  "words": 297,
+  "audio": {
+    "src": "audio/61/hoffmann-tea-set.mp3",
+    "duration": 97.2,
+    "paragraph_starts": [
+      1.89,
+      28.39,
+      62.47
+    ],
+    "hash": "7fee590e140a",
+    "voice": "kokoro:af_heart"
+  },
+  "tracks": [
+    {
+      "id": "note",
+      "label": "Curators’ note",
+      "src": "audio/61/hoffmann-tea-set-note.mp3",
+      "duration": 237.0,
+      "paragraph_starts": [
+        10.42
+      ],
+      "cues": [],
+      "hash": "841fb5c813c5",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "narration",
+      "label": "Beyond the note",
+      "src": "audio/61/hoffmann-tea-set.mp3",
+      "duration": 97.2,
+      "paragraph_starts": [
+        1.89,
+        28.39,
+        62.47
+      ],
+      "cues": [],
+      "hash": "7fee590e140a",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/61/hoffmann-tea-set-reflection.mp3",
+      "duration": 89.9,
+      "paragraph_starts": [
+        0.0,
+        23.69,
+        42.01
+      ],
+      "cues": [],
+      "hash": "4fbc313af3f6",
+      "voice": "kokoro:af_heart"
+    }
+  ]
+}

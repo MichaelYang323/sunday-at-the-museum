@@ -1,0 +1,184 @@
+{
+  "slug": "bes-figurine",
+  "gallery": "43",
+  "title": "Figurine of the God Bes",
+  "lacma": {
+    "lacma_id": 821,
+    "collection_url": "https://collections.lacma.org/object/821",
+    "artist": null,
+    "artist_bio": null,
+    "title": "Figurine of the God Bes",
+    "place_made": "Egypt",
+    "date": "Third Intermediate Period (1076 - 655 BCE)",
+    "medium": "Bronze with gold inlays",
+    "dimensions": "Height:  2 1/4 in. (5.7 cm)",
+    "credit_line": "Museum Associates General Acquisition Fund, Joan Palevsky, and the Ancient Art Council",
+    "accession_number": "M.90.28",
+    "classification": "Sculpture",
+    "on_view_building": "David Geffen Galleries",
+    "on_view_gallery": "Life and Afterlife: Imagery of Early Egypt",
+    "location_verified": "2026-12-18"
+  },
+  "confidence": "well-sourced",
+  "narration": [
+    {
+      "text": "He is just over two inches tall, so get close and find the gold. It is in the spotted panther cloak, the paws hanging down, and in the lines of his beard. Then look at his face and stance: bandy legs, a lion's mane, a broad grin or grimace. He is not beautiful, and he is not meant to be. He is meant to frighten whatever threatens a household.",
+      "image": "main"
+    },
+    {
+      "text": "Wikipedia describes Bes as a protector of households and, above all, of mothers, children and childbirth, and notes that he may have come from Nubian or C-Group culture to the south. That is worth pausing on: one of the most domestic gods of Egypt may have been an immigrant. The curators' note describes his partnership with the hippopotamus goddess Taweret, and a medical recipe that set a clay dwarf beside a woman struggling in childbirth.",
+      "image": "main"
+    },
+    {
+      "text": "Most of what this room shows is the religion of temples and tombs, of priests and kings. Bes belongs to a different religion, the one practiced in bedrooms and kitchens: by women in labor, by families with sick children. He appears on headrests, mirror handles and bedroom walls. This one, made with gold inlay in a royal workshop, shows that even the palace wanted the household god close. Fear of childbirth did not respect rank.",
+      "image": "main"
+    }
+  ],
+  "look_for": [
+    "The gold inlay in the panther cloak and beard.",
+    "The squared beard: a sign of a royal workshop.",
+    "His bandy legs and wide stance."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "src": "media/43/bes-figurine/1.jpg",
+      "thumb": "media/43/bes-figurine/1-thumb.jpg",
+      "caption": "Figurine of the God Bes, Third Intermediate Period, bronze with gold inlays (LACMA)",
+      "short": "the bronze Bes figurine",
+      "why": "The gold inlays at full size.",
+      "paragraph": 0,
+      "remote_url": "https://collections-images.lacma.org/images/821/821-1-desktop.jpg",
+      "source_url": "https://collections.lacma.org/object/821",
+      "license": "Public domain (LACMA open access)",
+      "license_url": null,
+      "attribution": "Museum Associates/LACMA, www.lacma.org"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bes",
+      "title": "Bes - Wikipedia",
+      "fetched": "2026-12-18"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Taweret",
+      "title": "Taweret - Wikipedia",
+      "fetched": "2026-12-18"
+    }
+  ],
+  "related_in_room": [
+    {
+      "slug": "grinding-woman",
+      "title": "Model of a Woman Grinding Grain",
+      "why": "domestic life, seen from the tomb"
+    }
+  ],
+  "nearby": [],
+  "prelude": null,
+  "reflection": {
+    "paragraphs": [
+      {
+        "text": "To inlay gold into bronze at this scale means cutting tiny channels in the metal and hammering the softer gold into them, so that the two metals lie flush. The note says this technique was used only briefly, in the 21st and 22nd Dynasties, and few examples survive. Look at how cleanly the gold lines follow the cloak's spots and the beard's strands. A slip shows instantly in gold against dark bronze.",
+        "kind": "eye"
+      },
+      {
+        "text": "Wikipedia adds that Bes later came to be regarded as the defender of everything good and the enemy of all that is bad: a promotion from household guard to general protector.",
+        "kind": "fact"
+      },
+      {
+        "text": "Bes complicates a habit of thought this guide has had: treating Egyptian religion as one official system of gods and judgments. Here is a god who seems to have done his work without theology, by being ugly, loud and present at the most dangerous moment in many women's lives. His grotesque face is not a failure to idealize but a function. You could say the same of some masks in the previous gallery: ugliness as protection, a face built to scare off what you cannot see. The gold says someone rich wanted him; the face says what they wanted him for.",
+        "kind": "analysis"
+      }
+    ],
+    "words": 204
+  },
+  "listening": null,
+  "curator_note": {
+    "paragraphs": [
+      {
+        "text": "Egyptian metalworking traditions achieved an early sophistication, with the production of large-scale copper statues recorded in texts from the 2nd Dynasty (c. 2730−2590 BCE). A remarkable life-size copper portrait of the 6th Dynasty king Pepi I is preserved in the Cairo Museum. Increased production of metal artifacts in the Third Intermediate Period resulted in a wealth of objects that have been retrieved from tombs and temples. This figurine depicts the Egyptian god Bes, a bandy-legged dwarf with a leonine mane who served as guardian of the household. It is a rare Bes, manufactured in bronze and embellished with delicate inlays of gold. This technique was employed for a brief period during the 21st22nd Dynasties, and very few examples are known. The draped, spotted-panther cloak, with pendant head and paws, is detailed in gold, along with the striations and border of the lion beard. The squared beard indicates production in a royal workshop, as royal pieces seem to be the exception to the standardized depiction of Bes with a rounded mane during this period."
+      },
+      {
+        "text": "In partnership with the god Taweret, Bes was the protector of childbirth for both mortals and, as commemorated in Egyptian temple reliefs, the gods. Ancient Egyptian medical lore suggests a recitation of spells and the placement of a clay dwarf near the woman’s head during a difficult labor. Other secular depictions of Bes include painted dado decorations in New Kingdom palace bedrooms, on implement handles, and on wood headrests with Bes images in relief. This inlaid bronze figurine may have served the royal household as a mirror handle, a furniture finial, or a stand-alone protective image."
+      }
+    ],
+    "author": null,
+    "year": null,
+    "further_reading": [],
+    "source": "LACMA curatorial note",
+    "url": "https://collections.lacma.org/object/821",
+    "words": 269
+  },
+  "format": 3,
+  "period_text": null,
+  "journal_links": [],
+  "theorists": [],
+  "lenses": [
+    "religion",
+    "materials and making"
+  ],
+  "themes": [
+    "household religion",
+    "an immigrant god",
+    "ugliness as protection",
+    "gold in bronze"
+  ],
+  "fact_check_flags": [],
+  "words": 219,
+  "tracks": [
+    {
+      "id": "note",
+      "label": "Curators’ note",
+      "src": "audio/43/bes-figurine-note.mp3",
+      "duration": 120.3,
+      "paragraph_starts": [
+        4.62,
+        81.61
+      ],
+      "cues": [],
+      "hash": "8df80833987b",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "narration",
+      "label": "Beyond the note",
+      "src": "audio/43/bes-figurine.mp3",
+      "duration": 79.7,
+      "paragraph_starts": [
+        1.89,
+        24.38,
+        52.28
+      ],
+      "cues": [],
+      "hash": "89c232212f66",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/43/bes-figurine-reflection.mp3",
+      "duration": 75.6,
+      "paragraph_starts": [
+        0.0,
+        26.27,
+        38.91
+      ],
+      "cues": [],
+      "hash": "f402cc315c43",
+      "voice": "kokoro:af_heart"
+    }
+  ],
+  "audio": {
+    "src": "audio/43/bes-figurine.mp3",
+    "duration": 79.7,
+    "paragraph_starts": [
+      1.89,
+      24.38,
+      52.28
+    ],
+    "hash": "89c232212f66",
+    "voice": "kokoro:af_heart"
+  }
+}

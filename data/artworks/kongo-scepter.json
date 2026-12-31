@@ -1,0 +1,210 @@
+{
+  "slug": "kongo-scepter",
+  "gallery": "74",
+  "title": "Scepter",
+  "lacma": {
+    "lacma_id": 68465,
+    "collection_url": "https://collections.lacma.org/object/68465",
+    "artist": null,
+    "artist_bio": null,
+    "title": "Scepter",
+    "place_made": "Africa, Democratic Republic of the Congo",
+    "date": "19th-20th century",
+    "medium": "Ivory",
+    "dimensions": "Height:  11 1/2 in. (29 cm)",
+    "credit_line": "Gift of Lee and Bob Bronson",
+    "accession_number": "AC1994.203.2",
+    "classification": "Jewelry and Adornments",
+    "on_view_building": "David Geffen Galleries",
+    "on_view_gallery": "The Power of Objects in West and Central Africa",
+    "location_verified": "2026-12-18"
+  },
+  "confidence": "well-sourced",
+  "narration": [
+    {
+      "text": "Start at the top and move down. First the plain, undecorated tip, then the seated chief, then, lower down, the mother and child. Notice how the whole composition leans with the curve of the tusk; the carver did not fight the shape of the ivory but used it.",
+      "image": "main"
+    },
+    {
+      "text": "The note calls the scepter an nkisi, and that word deserves a moment. Wikipedia's article on nkisi explains that it means both a spirit and an object that a spirit inhabits, and that minkisi are above all containers: horns, shells, bundles, gourds, anything that can hold spiritually charged substances. That is why the empty top matters. It was made to receive the medicine bundle, and without it the scepter is, in Kongo terms, missing its most important part. You are looking at a container whose contents are gone.",
+      "image": "main"
+    },
+    {
+      "text": "One more fact from the same article is startling. When the Kingdom of Kongo adopted Christianity, the word for a substance with the qualities of nkisi was used to translate holy in a Kikongo catechism printed in 1624. The missionaries reached for the local word for power in an object, because it was the closest thing they could find. The chief here carries an elephant trumpet, a horn much like this one from a Berlin collection, and wears a tall cap: the regalia of rule, carved into the regalia of rule.",
+      "image": "kongo-trumpet",
+      "look": {
+        "image": "kongo-trumpet",
+        "label": "an ivory trumpet from the Congo, in Berlin"
+      }
+    }
+  ],
+  "look_for": [
+    "The plain tip: where the medicine bundle sat.",
+    "The chief chewing a root, and his tall cap.",
+    "The mother and child where a bound captive often appears."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "src": "media/74/kongo-scepter/1.jpg",
+      "thumb": "media/74/kongo-scepter/1-thumb.jpg",
+      "caption": "Scepter, Kongo (Yombe), Democratic Republic of the Congo, 19th–20th century (LACMA)",
+      "short": "the ivory scepter",
+      "why": "The full composition, from bare tip to mother and child.",
+      "paragraph": 0,
+      "remote_url": "https://collections-images.lacma.org/images/68465/68465-1-desktop.jpg",
+      "source_url": "https://collections.lacma.org/object/68465",
+      "license": "Public domain (LACMA open access)",
+      "license_url": null,
+      "attribution": "Museum Associates/LACMA, www.lacma.org"
+    },
+    {
+      "id": "kongo-trumpet",
+      "src": "media/74/kongo-scepter/2.jpg",
+      "thumb": "media/74/kongo-scepter/2-thumb.jpg",
+      "caption": "Ivory trumpet, Congo, 19th century, Ethnologisches Museum, Berlin",
+      "short": "an ivory trumpet from the Congo, in Berlin",
+      "why": "The kind of elephant trumpet the chief carries, shown at full size.",
+      "paragraph": 2,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Trompete_Kongo_EthnM_IIIC996.jpg/1280px-Trompete_Kongo_EthnM_IIIC996.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Trompete_Kongo_EthnM_IIIC996.jpg",
+      "license": "Public domain",
+      "license_url": "",
+      "attribution": "User:FA2010 via Wikimedia Commons"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Nkisi",
+      "title": "Nkisi - Wikipedia",
+      "fetched": "2026-12-18"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Kongo",
+      "title": "Kingdom of Kongo - Wikipedia",
+      "fetched": "2026-12-18"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Yombe_people",
+      "title": "Yombe - Wikipedia",
+      "fetched": "2026-12-18"
+    }
+  ],
+  "related_in_room": [
+    {
+      "slug": "luba-kibango",
+      "title": "Ceremonial Staff with Seated Female Finial (Kibango)",
+      "why": "another staff of office, Luba rather than Kongo"
+    }
+  ],
+  "nearby": [],
+  "prelude": null,
+  "reflection": {
+    "paragraphs": [
+      {
+        "text": "Watch how the carver reconciles three demands: the curve of the tusk, a readable figure, and a grip for the hand. The figures are compact and turned slightly to follow the curve, and the transitions between them are smooth enough to hold. The patina tells you about use; the design tells you that the carver planned the whole length before cutting.",
+        "kind": "eye"
+      },
+      {
+        "text": "Wikipedia's article on nkisi records that minkisi have even been described as portable graves, since many include earth or relics from the grave of a powerful person, so that the powers of the dead infuse the object. On that reading, the scepter is not only a sign of the chief's authority; it carries the dead who authorize him.",
+        "kind": "interpretation",
+        "cite": "https://en.wikipedia.org/wiki/Nkisi"
+      },
+      {
+        "text": "Now the lower figure. The note says such scepters usually show a bound male captive, and that here it is a mother and child instead. That swap is worth a moment of thought. A captive shows power over others; a mother shows power that continues a lineage. The same slot in the design holds two different theories of what makes a ruler legitimate. Which one a patron chose may have said something about him, and about whom he wanted to be seen protecting.",
+        "kind": "analysis"
+      }
+    ],
+    "words": 202
+  },
+  "listening": null,
+  "curator_note": {
+    "paragraphs": [
+      {
+        "text": "A scepter is part of the customary regalia used by powerful Kongo chiefs. The chief’s staff is considered to be an nkisi, a vessel for supernatural power and force derived from ancestral spirits who legitimize his rule. It is reputed to cure sterility with its touch and protect the chief from malignant forces. This staff depicts a chief seated on a throne and chewing a bitter root that is believed to ward off danger and, at the same time, embody his soul. Carrying an elephant trumpet, he wears a tall cap, earrings, and a bell pendant on a braided neck cord. The artist’s masterful design fits the curved shape of the elephant tusk and leaves the top undecorated to receive a medicinal bundle, now lost. Scepters of this type include a secondary form on the lower portion, often a bound captive male figure. Here, it is rendered as a female and child, representing the frequent Yombe theme of maternity."
+      }
+    ],
+    "author": null,
+    "year": null,
+    "further_reading": [],
+    "source": "LACMA curatorial note",
+    "url": "https://collections.lacma.org/object/68465",
+    "words": 159
+  },
+  "format": 3,
+  "period_text": null,
+  "journal_links": [],
+  "theorists": [],
+  "lenses": [
+    "religion",
+    "gender and identity"
+  ],
+  "themes": [
+    "the container whose contents are gone",
+    "the word for holy",
+    "captive or mother"
+  ],
+  "fact_check_flags": [],
+  "words": 227,
+  "tracks": [
+    {
+      "id": "note",
+      "label": "Curators’ note",
+      "src": "audio/74/kongo-scepter-note.mp3",
+      "duration": 61.2,
+      "paragraph_starts": [
+        3.42
+      ],
+      "cues": [],
+      "hash": "61cb698365ad",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "narration",
+      "label": "Beyond the note",
+      "src": "audio/74/kongo-scepter.mp3",
+      "duration": 96.1,
+      "paragraph_starts": [
+        1.89,
+        19.26,
+        54.34
+      ],
+      "cues": [
+        {
+          "t": 54.34,
+          "para": 2,
+          "image": "kongo-trumpet",
+          "label": "an ivory trumpet from the Congo, in Berlin"
+        }
+      ],
+      "hash": "98645372df25",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/74/kongo-scepter-reflection.mp3",
+      "duration": 71.6,
+      "paragraph_starts": [
+        0.0,
+        21.81,
+        43.88
+      ],
+      "cues": [],
+      "hash": "6e77e70e19f2",
+      "voice": "kokoro:af_heart"
+    }
+  ],
+  "audio": {
+    "src": "audio/74/kongo-scepter.mp3",
+    "duration": 96.1,
+    "paragraph_starts": [
+      1.89,
+      19.26,
+      54.34
+    ],
+    "hash": "98645372df25",
+    "voice": "kokoro:af_heart"
+  }
+}

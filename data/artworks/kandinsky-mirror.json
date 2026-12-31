@@ -1,0 +1,233 @@
+{
+  "slug": "kandinsky-mirror",
+  "gallery": "61",
+  "title": "The Mirror",
+  "lacma": {
+    "lacma_id": 67915,
+    "collection_url": "https://collections.lacma.org/object/67915",
+    "artist": "Wassily Kandinsky",
+    "artist_bio": "Russia, also active Germany and France, 1866–1944",
+    "title": "The Mirror",
+    "place_made": null,
+    "date": "1907",
+    "medium": "Linocut",
+    "dimensions": "Image: 12 3/4 x 6 1/4 in. (32.9 x 15.9 cm); Sheet: 13 1/8 x 6 3/8 in. (33.3 x 16.1 cm)",
+    "credit_line": "The Robert Gore Rifkind Center for German Expressionist Studies",
+    "accession_number": "M.82.288.106",
+    "classification": "Prints",
+    "on_view_building": "David Geffen Galleries",
+    "on_view_gallery": "Responses to Industrialization",
+    "location_verified": "2026-12-31"
+  },
+  "confidence": "well-sourced",
+  "narration": [
+    {
+      "text": "It is small, so go right up to it. Begin with the darkness. The picture is not drawn on a pale ground with dark lines. It comes up out of black, like something seen by firelight. Then find the place where her skirt ends. You will have trouble. The bursts on the cloth turn into flowers in the grass, and for a moment you cannot say which side of the border you are on. On your screen is another picture of his from about the same time, a boat full of singers, built in the same glowing patches.",
+      "image": "song"
+    },
+    {
+      "text": "He had learned to see like this in the far north of Russia. Wikipedia's article on Kandinsky says that in 1889, at the age of twenty-three, he went with a research party to the Vologda region, and that the painted houses there made him feel he was moving into a picture. Then, before he left Moscow, he stood in front of one of Monet's haystacks and could not tell what it was. The catalogue had to inform him. He was upset, and then he found that he could not forget it. Think of this print as those two memories, joined. A painting to walk into, and a subject that is starting not to matter.",
+      "image": "couple",
+      "look": {
+        "image": "couple",
+        "label": "his Riding Couple, an old Russia made of dots of light"
+      }
+    },
+    {
+      "text": "Now the mirror. By every rule of the fairy tale it should give her back her face. It does not. What is in it is a piece of the world, so simplified that it is nearly a pattern. A few years later he would leave out the woman and keep what was in the glass.",
+      "image": "song",
+      "look": {
+        "image": "song",
+        "label": "Kandinsky's Song, from a year earlier"
+      }
+    }
+  ],
+  "look_for": [
+    "The place where skirt becomes meadow.",
+    "What the mirror actually shows.",
+    "Black used as light would be, between the colors.",
+    "Edges cut by a gouge, slightly angular."
+  ],
+  "images": [
+    {
+      "id": "song",
+      "src": "media/61/kandinsky-mirror/1.jpg",
+      "thumb": "media/61/kandinsky-mirror/1-thumb.jpg",
+      "caption": "For comparison: Wassily Kandinsky, Song, 1906",
+      "short": "Kandinsky's Song, from a year earlier",
+      "why": "Glowing patches coming out of the dark, as in the print.",
+      "paragraph": 0,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Kandinsky_-_Lied_%28Chanson%29%2C_1906.png/1280px-Kandinsky_-_Lied_%28Chanson%29%2C_1906.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kandinsky_-_Lied_(Chanson),_1906.png",
+      "license": "Public domain",
+      "license_url": "",
+      "attribution": "Wassily Kandinsky via Wikimedia Commons"
+    },
+    {
+      "id": "couple",
+      "src": "media/61/kandinsky-mirror/2.jpg",
+      "thumb": "media/61/kandinsky-mirror/2-thumb.jpg",
+      "caption": "For comparison: Wassily Kandinsky, Riding Couple, Lenbachhaus, Munich",
+      "short": "his Riding Couple, an old Russia made of dots of light",
+      "why": "A remembered Russia, dissolving into points of color.",
+      "paragraph": 1,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Wassily_Kandinsky_-_Reitendes_Paar_-_GMS_26_-_Lenbachhaus.jpg/1280px-Wassily_Kandinsky_-_Reitendes_Paar_-_GMS_26_-_Lenbachhaus.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wassily_Kandinsky_-_Reitendes_Paar_-_GMS_26_-_Lenbachhaus.jpg",
+      "license": "Public domain",
+      "license_url": "",
+      "attribution": "Wassily Kandinsky via Wikimedia Commons"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Wassily_Kandinsky",
+      "title": "Wassily Kandinsky - Wikipedia",
+      "fetched": "2026-12-31"
+    },
+    {
+      "url": "https://www.gutenberg.org/cache/epub/5321/pg5321.txt",
+      "title": "https://www.gutenberg.org/cache/epub/5321/pg5321.txt",
+      "fetched": "2026-12-31"
+    }
+  ],
+  "related_in_room": [
+    {
+      "slug": "mackintosh-poster",
+      "title": "Poster for The Scottish Musical Review",
+      "why": "another dreaming figure dissolving into pattern"
+    }
+  ],
+  "nearby": [],
+  "prelude": null,
+  "reflection": {
+    "paragraphs": [
+      {
+        "text": "Linoleum has no grain, so the knife can turn any way it likes, and the danger is that everything goes soft. Look at whether he has kept the cuts lively. Then study how the colors sit in their dark compartments. If a color slips over its edge, the print looks careless. If every edge is perfect, it looks dead. See where this one falls.",
+        "kind": "eye"
+      },
+      {
+        "text": "Here is a surprise from the man himself. In Concerning the Spiritual in Art, which came out a few years after this print, Kandinsky warns that if painters break at once with nature, and devote themselves purely to combinations of color and abstract form, they will produce mere decoration, suited to neckties or carpets.",
+        "kind": "interpretation",
+        "cite": "https://www.gutenberg.org/cache/epub/5321/pg5321.txt"
+      },
+      {
+        "text": "Neckties or carpets. It is a revealing thing for him to fear, because the curators describe a man who designed jewelry, embroidery and clothes. He had come to painting through the decorated house, and now he wanted a wall between them. You will not agree with him, perhaps. You have stood before a Kashmiri shawl and not found it mere. We would say that this print is the better argument. It has a decorator's flatness and a decorator's joy, and it still has an inside. What gives it one? Try this answer: it holds something back. A carpet, however fine, shows you everything it knows. There is something in that mirror you cannot quite make out, and so you go on looking.",
+        "kind": "analysis"
+      }
+    ],
+    "words": 240
+  },
+  "listening": null,
+  "curator_note": {
+    "paragraphs": [
+      {
+        "text": "The Mirror exemplifies Kandinsky’s early interest in combining an inventive and stylized vision of Russian folk culture with an evolving Jugendstil aesthetic that presaged his foray into abstraction. The woman’s medieval clothing and the fantastical fairy-tale-like setting suggest an atmosphere more than a narrative. The starburst pattern on her skirt gradually transforms into flowers dotting the field below her feet, merging figure and ground. The mirror of the title reflects not her face but an abstract view of the landscape beyond. The image emerges from a dark ground, with heavy outlines both describing form and dividing the picture into discrete areas of shape and color. Its flat, decorative quality recalls the compartmentalized patterning of cloisonné metalwork, stained glass, or the Bavarian folk tradition of reverse glass painting."
+      },
+      {
+        "text": "Kandinsky studied ethnography at the University of Moscow, where he was a student of law and economics, before he relocated to Munich in 1896. While still at university, he visited the Vologda region of northwest Russia and was deeply impressed by the immersive effect of peasant homes, which were decorated with carvings and brightly painted ornament. He later wrote that in the “magic” houses in Vologda he learned to “move within the picture, to live in the picture.” This organic integration of art and life had a profound impact on the artist."
+      },
+      {
+        "text": "In Munich, Kandinsky became involved with Jugendstil artists years before he cofounded the Expressionist group Der Blaue Reiter with Franz Marc in 1911. Jugendstil—the German offshoot of the English Arts and Crafts—originated in Munich and played an important role in the progressive art scene there. Active in the Munich Vereinigung für angewandte Kunst (Applied Arts Society), Kandinsky designed jewelry, embroidery for textiles, and clothing, in addition to painting and printmaking. Creating his first print in 1902, he was prolific in producing works in woodcut and linocut between 1902 and 1912. These media, as scholar Peg Weiss has noted, “serve[d] as the bridge over which Kandinsky was able to advance from ‘decorative’ art to abstraction” (Weiss 1985: 127). They forced simplification, condensation, and a refinement of visual language down to its most basic elements."
+      },
+      {
+        "text": "Erin Sullivan Maynes"
+      }
+    ],
+    "author": "February 2025",
+    "year": null,
+    "further_reading": [],
+    "source": "LACMA curatorial note",
+    "url": "https://collections.lacma.org/object/67915",
+    "words": 355
+  },
+  "format": 3,
+  "period_text": null,
+  "journal_links": [
+    "Kashmiri shawl (visit 5)",
+    "Craft and decoration"
+  ],
+  "theorists": [
+    "Wassily Kandinsky"
+  ],
+  "lenses": [
+    "perception",
+    "iconography"
+  ],
+  "themes": [
+    "figure turning into ground",
+    "fear of decoration",
+    "a mirror that will not flatter"
+  ],
+  "fact_check_flags": [],
+  "words": 267,
+  "audio": {
+    "src": "audio/61/kandinsky-mirror.mp3",
+    "duration": 101.0,
+    "paragraph_starts": [
+      1.89,
+      33.38,
+      79.26
+    ],
+    "hash": "a88845169a11",
+    "voice": "kokoro:af_heart"
+  },
+  "tracks": [
+    {
+      "id": "note",
+      "label": "Curators’ note",
+      "src": "audio/61/kandinsky-mirror-note.mp3",
+      "duration": 166.0,
+      "paragraph_starts": [
+        6.01,
+        61.22,
+        98.84,
+        163.71
+      ],
+      "cues": [],
+      "hash": "5590af53d80b",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "narration",
+      "label": "Beyond the note",
+      "src": "audio/61/kandinsky-mirror.mp3",
+      "duration": 101.0,
+      "paragraph_starts": [
+        1.89,
+        33.38,
+        79.26
+      ],
+      "cues": [
+        {
+          "t": 33.38,
+          "para": 1,
+          "image": "couple",
+          "label": "his Riding Couple, an old Russia made of dots of light"
+        },
+        {
+          "t": 79.26,
+          "para": 2,
+          "image": "song",
+          "label": "Kandinsky's Song, from a year earlier"
+        }
+      ],
+      "hash": "a88845169a11",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/61/kandinsky-mirror-reflection.mp3",
+      "duration": 85.2,
+      "paragraph_starts": [
+        0.0,
+        21.49,
+        42.73
+      ],
+      "cues": [],
+      "hash": "b0835fbbd17c",
+      "voice": "kokoro:af_heart"
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "slug": "sekka-waterfall",
+  "gallery": "17",
+  "title": "Waterfall in Summer",
+  "lacma": {
+    "lacma_id": 87150,
+    "collection_url": "https://collections.lacma.org/object/87150",
+    "artist": "Kamisaka Sekka",
+    "artist_bio": "Japan, 1866-1942",
+    "title": "Waterfall in Summer",
+    "place_made": "Japan",
+    "date": "early 20th century",
+    "medium": "Hanging scroll; ink and colors on silk",
+    "dimensions": "Image:  45 7/8 x 7 7/8 in. (116.5 x 20.0 cm); Mount: 75 1/2 x 10 1/4 in. (191.8 x 26.0 cm)",
+    "credit_line": "Purchased with funds provided by Sir and Lady David Bruce Duncan, Edwin Janss, and Mr. and Mrs. Harvey S. Dye",
+    "accession_number": "AC1998.51.1",
+    "classification": "Paintings",
+    "on_view_building": "Collections",
+    "on_view_gallery": "Japan: Living Landscapes, Flowing Waters",
+    "location_verified": "2026-12-31"
+  },
+  "confidence": "well-sourced",
+  "narration": [
+    {
+      "text": "This is a painting twenty centimeters wide and more than a meter tall, about the shape of the thing it shows. Find the water. It is the part that is not painted. A white band drops down the silk, and all the work has gone into the dark beside it, so that the fall is something you supply.",
+      "image": "main"
+    },
+    {
+      "text": "Now go close to the rock on the left and look at the edges inside the dark. You will find tide lines, where a pool of ink spread and dried, and places where one color has crept into another. That is the wet technique the curators name. Wikipedia's article on tarashikomi describes the method: a second layer is dropped in while the first is still wet, and allowed to bleed. The painter chooses the moment and the place, and the water in the brush decides the rest. So the cliff behind the waterfall was made by water, moving.",
+      "image": "main"
+    },
+    {
+      "text": "The idea was old by then. The same article points to Ogata Kōrin's plum trees, on your screen, where the bark is mottled in just this way. He made those screens in about 1712. Sekka is reaching back some two hundred years to borrow an accident. The signature is at the lower left, and the seal, Unframed tells us, gives not his famous name but the one he was born with, Yoshitaka. It hangs beside his under-kimono, where the seal says Sekka. Look from one to the other: the same hand, wet here and exact there.",
+      "image": "korin",
+      "look": {
+        "image": "korin",
+        "label": "the mottled bark of Ogata Kōrin's plum tree"
+      }
+    }
+  ],
+  "look_for": [
+    "The bare silk that becomes water.",
+    "Tide lines and blooms inside the dark rock.",
+    "Green washes that suggest leaves without drawing them.",
+    "The seal with his birth name, lower left."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "src": "media/17/sekka-waterfall/1.jpg",
+      "thumb": "media/17/sekka-waterfall/1-thumb.jpg",
+      "caption": "Kamisaka Sekka, Waterfall in Summer, early 20th century (LACMA)",
+      "short": "the whole of the narrow scroll",
+      "why": "A white band of untouched ground between wet darks.",
+      "paragraph": 0,
+      "remote_url": "https://collections-images.lacma.org/images/87150/87150-1-desktop.jpg",
+      "source_url": "https://collections.lacma.org/object/87150",
+      "license": "Public domain (LACMA open access)",
+      "license_url": null,
+      "attribution": "Museum Associates/LACMA, www.lacma.org"
+    },
+    {
+      "id": "korin",
+      "src": "media/17/sekka-waterfall/2.jpg",
+      "thumb": "media/17/sekka-waterfall/2-thumb.jpg",
+      "caption": "Ogata Kōrin, Red Prunus, from Red and White Plum Blossoms, 1712–1713",
+      "short": "the mottled bark of Ogata Kōrin's plum tree",
+      "why": "The same wet-into-wet method, two centuries earlier.",
+      "paragraph": 2,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Red_Prunus_Korin.jpg/500px-Red_Prunus_Korin.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Red_Prunus_Korin.jpg",
+      "license": "Public domain",
+      "license_url": "",
+      "attribution": "Ogata Korin (1658 - 1716) via Wikimedia Commons"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Tarashikomi",
+      "title": "Tarashikomi - Wikipedia",
+      "fetched": "2026-12-31"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Japanese_aesthetics",
+      "title": "Japanese aesthetics - Wikipedia",
+      "fetched": "2026-12-31"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Alfred_Gell",
+      "title": "Alfred Gell - Wikipedia",
+      "fetched": "2026-12-31"
+    },
+    {
+      "url": "https://unframed.lacma.org/2026/09/21/great-wave-and-tiny-seal",
+      "title": "The Great Wave and a Tiny Seal | Unframed",
+      "fetched": "2026-12-31"
+    },
+    {
+      "url": "https://unframed.lacma.org/node/1182",
+      "title": "Hokusai's Waterfalls | Unframed",
+      "fetched": "2026-12-31"
+    }
+  ],
+  "related_in_room": [
+    {
+      "slug": "sekka-juban",
+      "title": "Man's Under-Kimono with Matsushima",
+      "why": "hung beside it, by the same artist"
+    },
+    {
+      "slug": "great-wave",
+      "title": "The Great Wave off Kanagawa",
+      "why": "water by line instead of by absence"
+    }
+  ],
+  "nearby": [],
+  "prelude": null,
+  "reflection": {
+    "paragraphs": [
+      {
+        "text": "How do you judge an accident? Look for control around it. The left edge of the falling water is crisp, although the ink beside it was wet, which means the brush stopped exactly in time. Then look for restraint. A beginner who discovers this effect puts it everywhere. Here it is kept to the rock, and the rest is left alone.",
+        "kind": "eye"
+      },
+      {
+        "text": "In the Shinto religion, Unframed notes in a post on Hokusai's waterfalls, spirits called kami inhabit trees, rocks, mountains and waterfalls. Sekka's scroll says nothing of that directly, but its first viewers would have known it.",
+        "kind": "fact"
+      },
+      {
+        "text": "Wikipedia's article on Japanese aesthetics lists shizen, being without pretense or natural, among seven qualities linked with wabi-sabi, and says such signatures of nature can be so subtle that it takes a quiet mind and a cultivated eye to discern them.",
+        "kind": "interpretation",
+        "cite": "https://en.wikipedia.org/wiki/Japanese_aesthetics"
+      },
+      {
+        "text": "Naturalness is a strange thing to aim at, because aiming spoils it. The wet brush looks like a way round the problem. It lets something happen that was not entirely decided. On your last visits you wondered what the living hand leaves in a line. Here the question turns round: what does the hand gain when it lets go? Alfred Gell, whom you often bring with you, would say we are caught by art when we cannot see how it was done. This scroll seems to us a case he does not cover. You can see exactly how it was done, a drop of water on wet ink, and that is the pleasure. It hides nothing, and it is still mysterious, the way rain on a window is.",
+        "kind": "analysis"
+      }
+    ],
+    "words": 266
+  },
+  "listening": null,
+  "curator_note": {
+    "paragraphs": [
+      {
+        "text": "Kamisaka Sekka is considered the last great artist of the Rinpa (Rimpa) School, a pictorial tradition associated with painter and designer Ogata Kōrin (1658–1716). Quintissential Rinpa techniques—ink and pigment dropped on a moist ground (tarashikomi), indistinct contour lines, and rich, subtle color—are here extremely effective in evoking a waterfall in a lush environment. Sekka once noted that, although many themes and techniques of Japanese painting derived from Chinese and later European models, Rinpa aesthetics alone were, in his view, homegrown."
+      }
+    ],
+    "author": null,
+    "year": null,
+    "further_reading": [],
+    "source": "LACMA curatorial note",
+    "url": "https://collections.lacma.org/object/87150",
+    "words": 80
+  },
+  "format": 3,
+  "period_text": null,
+  "journal_links": [
+    "The living hand (visit 7)",
+    "Gell's enchantment, and a case where it does not fit"
+  ],
+  "theorists": [
+    "Alfred Gell"
+  ],
+  "lenses": [
+    "materials and making",
+    "form"
+  ],
+  "themes": [
+    "accident under control",
+    "painting by leaving out",
+    "wetness as subject and method"
+  ],
+  "fact_check_flags": [],
+  "words": 252,
+  "audio": {
+    "src": "audio/17/sekka-waterfall.mp3",
+    "duration": 96.8,
+    "paragraph_starts": [
+      1.89,
+      20.54,
+      54.85
+    ],
+    "hash": "1b9d7ff53d06",
+    "voice": "kokoro:af_heart"
+  },
+  "tracks": [
+    {
+      "id": "note",
+      "label": "Curators’ note",
+      "src": "audio/17/sekka-waterfall-note.mp3",
+      "duration": 45.9,
+      "paragraph_starts": [
+        4.11
+      ],
+      "cues": [],
+      "hash": "68a2e2205bdb",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "narration",
+      "label": "Beyond the note",
+      "src": "audio/17/sekka-waterfall.mp3",
+      "duration": 96.8,
+      "paragraph_starts": [
+        1.89,
+        20.54,
+        54.85
+      ],
+      "cues": [
+        {
+          "t": 54.85,
+          "para": 2,
+          "image": "korin",
+          "label": "the mottled bark of Ogata Kōrin's plum tree"
+        }
+      ],
+      "hash": "1b9d7ff53d06",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/17/sekka-waterfall-reflection.mp3",
+      "duration": 95.5,
+      "paragraph_starts": [
+        0.0,
+        20.96,
+        36.8,
+        54.37
+      ],
+      "cues": [],
+      "hash": "33076af888d1",
+      "voice": "kokoro:af_heart"
+    }
+  ]
+}

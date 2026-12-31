@@ -1,0 +1,188 @@
+{
+  "slug": "kogyo-early-spring",
+  "gallery": "17",
+  "title": "Mountains in Early Spring",
+  "lacma": {
+    "lacma_id": 282365,
+    "collection_url": "https://collections.lacma.org/object/282365",
+    "artist": "Terasaki Kōgyō",
+    "artist_bio": "Japan, 1866-1919",
+    "title": "Mountains in Early Spring",
+    "place_made": null,
+    "date": "1917",
+    "medium": "Pair of six-panel screens; ink, mineral pigments, and shell white pigment (gofun) on gold-backed silk",
+    "dimensions": "Mount (each): 67 1/2 × 147 in. (171.45 × 373.38 cm)",
+    "credit_line": "Gift of Jeffery Cline and William Knospe, Kagedo Japanese Art",
+    "accession_number": "M.2024.200.4.1-.2",
+    "classification": "Paintings",
+    "on_view_building": "David Geffen Galleries",
+    "on_view_gallery": "Japan: Living Landscapes, Flowing Waters",
+    "location_verified": "2026-12-31"
+  },
+  "confidence": "well-sourced",
+  "narration": [
+    {
+      "text": "Give your eyes a minute here, because this one is quiet and it stands among louder things. Look at the light before the mountains. Kakurei's gold sits on top of the paper and shines at you. This gold is behind the silk, painted on the back, so that what reaches you has come through the cloth. Move slowly from one side to the other. The first kind of gold flashes. This kind breathes.",
+      "image": "gaho"
+    },
+    {
+      "text": "The word for painting like this, nihonga, means simply Japanese painting, and nobody needed it until there was something else to compare. Wikipedia's article explains that it took shape in the Meiji period, the decades after Japan opened, as an answer to a new style of oil painting in the Western manner. Two of its champions were the critic Okakura Tenshin and an American teacher, Ernest Fenollosa. The article gives a sense of the craft too: pigments ground from minerals and shell, in as many as sixteen grades from coarse to fine, held with animal glue.",
+      "image": "gaho"
+    },
+    {
+      "text": "On your screen is a detail by Hashimoto Gahō, whom the same article calls the founder of the practical side of that revival. It is a dragon in cloud, and all drama. Now come back to Kōgyō's screens and ask what he does without. There is no beast and no hero, and not much of an event: the snow is going. Look for the places where the mountain stops being described at all and simply becomes mist. LACMA has no open photograph of this work that we can show you, so the screens themselves have to do it.",
+      "image": "gaho"
+    }
+  ],
+  "look_for": [
+    "The glow through the silk, compared with the gold leaf nearby.",
+    "The simplified snow in the lower right corner.",
+    "Edges where mountain dissolves into cloud.",
+    "The artist's red seal."
+  ],
+  "images": [
+    {
+      "id": "gaho",
+      "src": "media/17/kogyo-early-spring/1.jpg",
+      "thumb": "media/17/kogyo-early-spring/1-thumb.jpg",
+      "caption": "For comparison: Hashimoto Gahō, Dragon and Tiger screens (detail of the dragon), 1895",
+      "short": "a dragon by Hashimoto Gahō, an earlier painter of the same revival",
+      "why": "The same movement at full volume, to set beside Kōgyō's calm.",
+      "paragraph": 2,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Ry%C5%ABko-zu_By%C5%8Dbu_by_Hashimoto_Gah%C5%8D%28Part_of_the_dragon%29.jpg/1280px-Ry%C5%ABko-zu_By%C5%8Dbu_by_Hashimoto_Gah%C5%8D%28Part_of_the_dragon%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ry%C5%ABko-zu_By%C5%8Dbu_by_Hashimoto_Gah%C5%8D(Part_of_the_dragon).jpg",
+      "license": "Public domain",
+      "license_url": "",
+      "attribution": "Hashimoto Gahō （1835－1908） via Wikimedia Commons"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Nihonga",
+      "title": "Nihonga - Wikipedia",
+      "fetched": "2026-12-31"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ma_(negative_space)",
+      "title": "Ma (negative space) - Wikipedia",
+      "fetched": "2026-12-31"
+    },
+    {
+      "url": "https://unframed.lacma.org/2026/09/21/great-wave-and-tiny-seal",
+      "title": "The Great Wave and a Tiny Seal | Unframed",
+      "fetched": "2026-12-31"
+    }
+  ],
+  "related_in_room": [
+    {
+      "slug": "kiyomizudera-screen",
+      "title": "View of Kiyomizudera",
+      "why": "gold clouds with a very different job"
+    }
+  ],
+  "nearby": [],
+  "prelude": null,
+  "reflection": {
+    "paragraphs": [
+      {
+        "text": "Mineral color on silk has a grain, like very fine sand, and it catches light from the side. Find a passage of blue or green and look along it rather than straight at it. Then find the white. Wikipedia's article on nihonga says that white is gofun, made from shells. See whether it sits up on the surface or sinks into the weave. A painter this skilled decides that, stroke by stroke.",
+        "kind": "eye"
+      },
+      {
+        "text": "Wikipedia's article on ma, the Japanese idea of interval or negative space, quotes a description of it as an emptiness full of possibilities, like a promise yet to be fulfilled. It also makes a useful point: ma does not depend on there being an actual gap, but on our perception of one.",
+        "kind": "interpretation",
+        "cite": "https://en.wikipedia.org/wiki/Ma_(negative_space)"
+      },
+      {
+        "text": "Try that on the clouds. They are painted, with as much labor as the peaks, so they are not empty at all, and yet they work as pauses. In our reading that is where the picture is modern. An older screen used gold clouds to join one story to another, as on the Kiyomizudera screen close by. Here there is no story to join, and the interval has become the subject. You asked on your last visit whether imbalance can be kinder than symmetry. This picture may have an answer. The weight is uneven, but nothing pulls at you, because the empty parts are carrying their share. One caution, though. A calm Japan of mountains and mist was also a picture that a fast modernizing nation, in 1917, liked to have of itself. The calm is real. It is also chosen.",
+        "kind": "analysis"
+      }
+    ],
+    "words": 265
+  },
+  "listening": null,
+  "curator_note": {
+    "paragraphs": [
+      {
+        "text": "Japanese-style painting, known as nihonga, is the modern invention of a new tradition intended to reinstate Japan’s artistic and cultural identity in the wake of the country’s opening to the outside. Terazaki Kōgyō’s pair of screens are exemplary nihonga works. They depict an early spring vista of mountain peaks amid rolling clouds. The subject, format, and materials—ink, mineral pigments, and clamshell gesso on screen-formatted silk—are conventional. However, certain pictorial elements, such as the snow in the lower right corner, are expressly simplified or even abstracted, despite the fact that Kōgyō was fully capable of producing detailed, naturalistic images. Furthermore, the silk ground is painted with gold from the backside, a technique called urahaku, which creates a subdued shimmering effect indicative of soft sunlight over slopes. As a result, the work conveys a feeling of calmness yet magnificence; when open flat, each screen measures approximately 5 x 24 feet. Large paintings like this became preferred for the official salon exhibition, another practice introduced to institutionalize art in the new modern state. Still, one might feel surrounded or even hugged by hills and spring clouds, especially when viewing the work while sitting on the floor, the traditional position from which to experience paintings such as this."
+      }
+    ],
+    "author": null,
+    "year": "2024",
+    "further_reading": [],
+    "source": "LACMA curatorial note",
+    "url": "https://collections.lacma.org/object/282365",
+    "words": 204
+  },
+  "format": 3,
+  "period_text": null,
+  "journal_links": [
+    "Asymmetry and the kibango (visit 7)"
+  ],
+  "theorists": [],
+  "lenses": [
+    "materials and making",
+    "perception"
+  ],
+  "themes": [
+    "light through silk",
+    "the interval as subject",
+    "tradition as a modern invention"
+  ],
+  "fact_check_flags": [],
+  "words": 267,
+  "audio": {
+    "src": "audio/17/kogyo-early-spring.mp3",
+    "duration": 96.1,
+    "paragraph_starts": [
+      1.89,
+      25.51,
+      62.0
+    ],
+    "hash": "2b9caba0a5e2",
+    "voice": "kokoro:af_heart"
+  },
+  "tracks": [
+    {
+      "id": "note",
+      "label": "Curators’ note",
+      "src": "audio/17/kogyo-early-spring-note.mp3",
+      "duration": 95.2,
+      "paragraph_starts": [
+        4.49
+      ],
+      "cues": [],
+      "hash": "ad9ddaf1cf16",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "narration",
+      "label": "Beyond the note",
+      "src": "audio/17/kogyo-early-spring.mp3",
+      "duration": 96.1,
+      "paragraph_starts": [
+        1.89,
+        25.51,
+        62.0
+      ],
+      "cues": [],
+      "hash": "2b9caba0a5e2",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/17/kogyo-early-spring-reflection.mp3",
+      "duration": 94.3,
+      "paragraph_starts": [
+        0.0,
+        25.25,
+        45.12
+      ],
+      "cues": [],
+      "hash": "b3efbe6fd67b",
+      "voice": "kokoro:af_heart"
+    }
+  ]
+}
