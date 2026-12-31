@@ -1,0 +1,88 @@
+{
+  "lacma_id": 86933,
+  "title": "View of Kiyomizudera",
+  "confidence": "well-sourced",
+  "lenses": [
+    "social history",
+    "form"
+  ],
+  "narration": [
+    {
+      "image": "main",
+      "text": "Start with the people, because the painter did. Come close and find someone doing something ordinary: a seller with tea, a party on a mat, a woman under a parasol, a monk at the great bell. Then look low on the right, near the falling water. Someone is stripped nearly bare. That is the Otowa, the spring that gives the Temple of Clear Water its name. Wikipedia's article on the temple says visitors still catch and drink it, for its power to grant wishes."
+    },
+    {
+      "image": "stage",
+      "text": "Now find the famous platform on its scaffold of posts. No nail was used in it, according to the same article, and the hall you see here had been rebuilt in 1633. People tested their faith on it. Survive a jump of thirteen metres, the belief went, and your wish would be granted. In the Edo period 234 jumps were recorded, and about 85 in every hundred jumpers lived. In Japanese, to jump off the stage at Kiyomizu still means to take the plunge. The practice was banned in 1872."
+    },
+    {
+      "image": "main",
+      "text": "Last, step back and look at what the gold is doing. Those clouds are not weather. They are editing. They cover the dull stretches between one building and the next, so that a whole hillside fits on six panels, and they let the painter change scene the way a film cuts. Notice too that nothing shrinks with distance. The people around the pagoda are as large as the people on the terrace. There is no single place where you are meant to stand, so your eye can climb the hill as a pilgrim's legs would."
+    }
+  ],
+  "look_for": [
+    "The bell tower, with a figure at the bell.",
+    "The red three-storey pagoda.",
+    "The nearly naked bather by the waterfall, low on the right.",
+    "Gold clouds hiding what the painter does not need."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "kind": "lacma",
+      "caption": "View of Kiyomizudera, circa 1700 (LACMA)",
+      "paragraph": 0,
+      "short": "the whole screen, with the temple spread across six panels",
+      "why": "The temple's buildings strung along the hill between gold clouds.",
+      "lacma_id": 86933
+    },
+    {
+      "id": "stage",
+      "kind": "commons",
+      "caption": "The veranda of Kiyomizu-dera, photographed about 1880, Adolfo Farsari",
+      "paragraph": 1,
+      "short": "the real veranda in a photograph from around 1880",
+      "why": "The same scaffold of posts, about a century and a half before our own time, to set against the painter's version.",
+      "file": "File:Circa 1880 detail, from- Adolfo Farsari - Kiyomizu Kyoto (cropped).jpg"
+    }
+  ],
+  "reflection": {
+    "paragraphs": [
+      {
+        "kind": "eye",
+        "text": "Judge a screen like this by its small figures. At this scale a face is three or four strokes, so character has to come from posture: the lean of someone carrying a load, the slump of someone who has had enough walking. Pick any two figures and ask whether you could tell their moods apart. Then look at how evenly the painter spreads the interest. There is no hero here, and no dead corner either."
+      },
+      {
+        "kind": "fact",
+        "text": "The temple's legend puts its founding in 778. Wikipedia's article lists a long run of fires, and records that the main hall of today was put up in 1633, after a fire four years earlier, with a donation from the shogun Tokugawa Iemitsu."
+      },
+      {
+        "kind": "analysis",
+        "text": "In our own reading, the interesting thing is how little separates worship from a day out. Tea is sold beside the sacred spring. A Western visitor may want to ask which it is, a holy place or a park, but the screen does not seem to feel the question. You met pictures of religion on your last visit, in the Egyptian room, where every figure had a task and a rank. Here the crowd has neither. Try the picture both ways. As a devout image it shows a hillside where grace is available to anyone who climbs. As a picture of city life it shows pleasure using religion as its excuse. The gold covers both readings with the same glow, and the painter does not choose. Then think of the opening text. Every one of these picnics was over by evening, and the hall itself has burned and been raised again. The screen keeps the one afternoon."
+      }
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kiyomizu-dera"
+  ],
+  "related_in_room": [
+    {
+      "slug": "kakurei-waves",
+      "title": "Rocks Amid Crashing Waves",
+      "why": "the same folding format with every person removed"
+    }
+  ],
+  "theorists": [],
+  "themes": [
+    "devotion and leisure",
+    "gold clouds as editing",
+    "views without a vanishing point"
+  ],
+  "journal_links": [
+    "Egyptian tomb figures (visit 7)"
+  ],
+  "hedged": [
+    "Egyptian"
+  ],
+  "slug": "kiyomizudera-screen"
+}

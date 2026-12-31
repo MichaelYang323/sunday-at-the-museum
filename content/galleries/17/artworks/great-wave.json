@@ -1,0 +1,139 @@
+{
+  "lacma_id": 88781,
+  "title": "The Great Wave off Kanagawa",
+  "confidence": "well-sourced",
+  "lenses": [
+    "form",
+    "reception"
+  ],
+  "prelude": {
+    "paragraphs": [
+      {
+        "text": "Imagine that you row for a living. There are eight of you at the oars, and two more crouched in the bow, in a long, narrow, fast boat, and your trade is fish. Fish does not wait. You are running out empty across the bay to fetch the catch, and then you will race it back to the markets of the great city, Edo, with a load that is worth less every hour."
+      },
+      {
+        "text": "The morning is cold and you have stopped feeling your hands. You know the sea by its sound, and what you hear now is wrong: a long intake, like breath. You do not turn to look. Nobody does. You drop your face to the oar, press your chest against the man in front of you, and hold on, because the boat was built to cut through water and the only way out is straight in."
+      },
+      {
+        "text": "There is a mountain somewhere behind all this, white at the top. You have seen it every clear day of your life, and you might have said a word to it when you pushed off. If you raised your head you would find it under the curl of the wave, no bigger than a wave itself."
+      }
+    ]
+  },
+  "narration": [
+    {
+      "image": "main",
+      "text": "Look for the men first. Three boats, and in each a row of bald heads bent over the oars. Wikipedia's article on the print counts thirty men, with twenty-two of them visible, and identifies the craft as oshiokuri-bune, fast boats that rushed fresh fish to market. Now read the scene as a Japanese viewer would, from right to left. The boats come in from the right and meet the wave head on. In the direction you and I usually read, the wave runs with us. In theirs, it is coming for them."
+    },
+    {
+      "image": "early",
+      "text": "He had tried it before. On your screen is a print of the same subject that Hokusai made about twenty-five years earlier, when he was in his forties. The wave stands there like a slab, its foam as neat as a fringe. What changed is the edge. In the later print the crest splits into hooks, and the hooks split into smaller hooks, until the critic Edmond de Goncourt saw an animal's claws in the foam. You have been asking about ornament that repeats itself at smaller scales since that Kashmiri shawl. Here is the same trick, used for terror."
+    },
+    {
+      "image": "main",
+      "text": "Now a small thing almost nobody looks for. In the lower right corner is a red oval seal. Unframed, LACMA's own blog, explains that it is neither Hokusai's nor his publisher's. It reads Wakai Oyaji, Youthful Old Man, and it belonged to a dealer, Wakai Kenzaburō, who punned on his own name. From the 1870s he helped to carry Japanese art to Paris. So this very sheet passed through the hands of a man who helped to send the wave west."
+    }
+  ],
+  "look_for": [
+    "The small foreground wave, shaped like Mount Fuji.",
+    "Rowers bent flat in all three boats.",
+    "Hooks of foam that divide into smaller hooks.",
+    "The red oval seal at lower right."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "kind": "lacma",
+      "caption": "Katsushika Hokusai, The Great Wave off Kanagawa, circa 1830–1831 (LACMA)",
+      "paragraph": 0,
+      "short": "the Great Wave, with three boats beneath it",
+      "why": "LACMA's own impression, including the dealer's red seal.",
+      "lacma_id": 88781
+    },
+    {
+      "id": "early",
+      "kind": "commons",
+      "caption": "Katsushika Hokusai, Oshiokuri Hatō Tsūsen no Zu, circa 1805",
+      "paragraph": 1,
+      "short": "Hokusai's much earlier attempt at the same subject",
+      "why": "The same wave and boats, before he knew how to break the crest.",
+      "file": "File:Oshiokuri Hato Tsusen no Zu.jpg"
+    }
+  ],
+  "period_text": {
+    "title": "Postscript by the Old Man Mad with Painting",
+    "author": "Katsushika Hokusai",
+    "date": "written at the age of seventy-five",
+    "attribution": "documented",
+    "translator": "published by Arthur Davison Ficke",
+    "published": 1915,
+    "license": "Public domain",
+    "source_url": "https://www.gutenberg.org/cache/epub/46753/pg46753.txt",
+    "source_title": "Arthur Davison Ficke, Chats on Japanese Prints (1915), Project Gutenberg",
+    "context_sources": [],
+    "why": "The artist of the Great Wave on how much better he expects to be at a hundred and ten.",
+    "intro": "Hokusai was about seventy when he began the series this print belongs to. A few years later he added a note about himself to a book of his drawings. The English is from Arthur Davison Ficke's book on Japanese prints, published in 1915.",
+    "paragraphs": [
+      "Ever since the age of six years I have felt the impulse to draw the forms of objects. Up to the age of fifty years I made a great number of drawings; but I am dissatisfied with everything that I created prior to my seventieth year. At the age of seventy-three I, for the first time, began to grasp the true forms and nature of birds, fishes, and plants.",
+      "It follows that at the age of eighty I shall have made still greater progress; at ninety I shall be able to create all objects; at a hundred I shall certainly have attained to still higher, unimaginable power; and when I finally reach my one hundred and tenth year, every line, every dot will live with an intense life. I invite those who are going to live as long as I to convince themselves whether I shall keep my word.",
+      "Written at the age of seventy-five years by me, formerly Hokusai, now called the Old Man Mad with Painting."
+    ]
+  },
+  "reflection": {
+    "paragraphs": [
+      {
+        "kind": "eye",
+        "text": "Hokusai drew this, but others cut the blocks and printed them, one colour at a time. So look at the outline as carving. A curve that seems a single flick of the brush is a thin ridge of wood left standing while everything beside it was cut away. Check whether the outlines are crisp or worn, because blocks tired with use, and how much you can still make out of the pale cloud rising behind Fuji."
+      },
+      {
+        "kind": "fact",
+        "text": "Wikipedia's article says that only about a hundred impressions are thought to survive. It also describes the design as a meeting of two traditions, Japanese print design and the perspective developed in Europe, which is why Fuji can look so small and so far."
+      },
+      {
+        "kind": "interpretation",
+        "text": "Walter Benjamin argued that a work loses its aura, its presence in one place, when it can be reproduced. You have tested him in earlier rooms. A Japanese print makes trouble for the idea, since it was multiple from birth and never had an original to lose. Wikipedia's article on the print notes that it won immediate success in Japan and later in Europe, where it inspired the Impressionists. Its fame came from copies.",
+        "cite": "https://en.wikipedia.org/wiki/The_Great_Wave_off_Kanagawa"
+      },
+      {
+        "kind": "analysis",
+        "text": "And still, this one has a seal on it. That little red oval records one owner, and with it a particular journey. We would put it this way: the aura here was not lost through copying but added afterwards, sheet by sheet, by the people who cared for it. Ask yourself which you came to see, the wave you already knew or this piece of paper."
+      }
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/The_Great_Wave_off_Kanagawa",
+    "https://en.wikipedia.org/wiki/Hokusai",
+    "https://en.wikipedia.org/wiki/The_Work_of_Art_in_the_Age_of_Mechanical_Reproduction",
+    "https://unframed.lacma.org/2026/09/21/great-wave-and-tiny-seal",
+    "https://unframed.lacma.org/node/3923",
+    "https://unframed.lacma.org/node/1182",
+    "https://www.gutenberg.org/cache/epub/46753/pg46753.txt"
+  ],
+  "related_in_room": [
+    {
+      "slug": "kakurei-waves",
+      "title": "Rocks Amid Crashing Waves",
+      "why": "the painted sea of the generation before"
+    },
+    {
+      "slug": "sekka-momoyogusa",
+      "title": "Flowers of One Hundred Worlds",
+      "why": "the wave eighty years on, simplified to a few shapes"
+    }
+  ],
+  "theorists": [
+    "Walter Benjamin"
+  ],
+  "themes": [
+    "line that divides into itself",
+    "reading from right to left",
+    "fame through copies"
+  ],
+  "journal_links": [
+    "Kashmiri shawl (visit 5)",
+    "Benjamin on reproduction"
+  ],
+  "hedged": [
+    "Kashmiri"
+  ],
+  "slug": "great-wave"
+}

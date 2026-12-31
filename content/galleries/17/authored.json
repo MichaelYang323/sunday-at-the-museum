@@ -1,0 +1,768 @@
+{
+ "gallery": {
+  "display_name": "Japan: Living Landscapes, Flowing Waters",
+  "intro": "Follow the water through this room. It falls past a temple in Kyoto, breaks on gold, rears over three boats, slips down a narrow scroll and runs, in silver and gold, around the inside of a man's clothes. The seven works span a little over two centuries, from about 1700 to the 1920s, and in all of them water is less a view than a problem: how do you hold still, in line, a thing whose whole nature is to move?\n\nNow borrow the eyes these works were made for. Imagine a Kyoto house, a merchant's perhaps, with mats on the floor and paper screens softening the daylight. You are sitting down, so a folding screen stands around you like weather. At dusk you might see it by oil lamp, when the gold gathers the light and seems to give it back. There are few pictures out at once. A scroll is hung for a season and rolled away again; an album is opened on the floor, one page at a time.\n\nYour eye has also been taught, by poems and sermons, that streams and foam stand for a life that will not stay. That is the first half of the story. The second begins when Japan opens to the West, and these painted waves start to travel. Remember them when you reach the room about industrialization.",
+  "dont_miss": {
+   "kakurei-waves": "Two walls of gold and blue sea, nearly ten metres wide together. Sit or crouch, and let it surround you.",
+   "sekka-juban": "The most beautiful garment in the room was made to be hidden. Easy to pass on the way to the Great Wave."
+  },
+  "period_text": {
+   "title": "An Account of My Hut (Hōjōki), opening passage",
+   "author": "Kamo no Chōmei",
+   "date": "1212",
+   "attribution": "documented",
+   "translator": "W. G. Aston",
+   "published": 1899,
+   "license": "Public domain",
+   "source_url": "https://en.wikisource.org/wiki/A_History_of_Japanese_Literature/Book_4/Chapter_3",
+   "source_title": "W. G. Aston, A History of Japanese Literature (1899), Wikisource",
+   "context_sources": [],
+   "why": "The most famous sentence about water in Japanese literature, written five centuries before the first work in this room.",
+   "intro": "In 1212 a man named Kamo no Chōmei, who had given up the world and gone to live in a tiny hut in the hills, wrote down why. He had lived through fire, famine and earthquake in the capital. He begins with a river. The translation is by W. G. Aston. His word convolvulus means the morning glory, a flower that opens at dawn and is finished by night.",
+   "paragraphs": [
+    "The current of a running stream flows on unceasingly, but the water is not the same: the foam floating on the pool where it lingers, now vanishes and now forms again, but is never lasting. Such are mankind and their habitations.",
+    "In a splendid capital where the dwellings of the exalted and of the lowly join their roof-trees and with their tiles jostle one another, they may appear to go on without an interval from generation to generation. But we shall find, if we make inquiry, that there are in reality but few which are ancient.",
+    "In the morning some die, in the evening some are born. Such is life. It may be compared to foam upon the water."
+   ]
+  }
+ },
+ "artworks": {
+  "kiyomizudera-screen": {
+   "lacma_id": 86933,
+   "title": "View of Kiyomizudera",
+   "confidence": "well-sourced",
+   "lenses": [
+    "social history",
+    "form"
+   ],
+   "narration": [
+    {
+     "image": "main",
+     "text": "Start with the people, because the painter did. Come close and find someone doing something ordinary: a seller with tea, a party on a mat, a woman under a parasol, a monk at the great bell. Then look low on the right, near the falling water. Someone is stripped nearly bare. That is the Otowa, the spring that gives the Temple of Clear Water its name. Wikipedia's article on the temple says visitors still catch and drink it, for its power to grant wishes."
+    },
+    {
+     "image": "stage",
+     "text": "Now find the famous platform on its scaffold of posts. No nail was used in it, according to the same article, and the hall you see here had been rebuilt in 1633. People tested their faith on it. Survive a jump of thirteen metres, the belief went, and your wish would be granted. In the Edo period 234 jumps were recorded, and about 85 in every hundred jumpers lived. In Japanese, to jump off the stage at Kiyomizu still means to take the plunge. The practice was banned in 1872."
+    },
+    {
+     "image": "main",
+     "text": "Last, step back and look at what the gold is doing. Those clouds are not weather. They are editing. They cover the dull stretches between one building and the next, so that a whole hillside fits on six panels, and they let the painter change scene the way a film cuts. Notice too that nothing shrinks with distance. The people around the pagoda are as large as the people on the terrace. There is no single place where you are meant to stand, so your eye can climb the hill as a pilgrim's legs would."
+    }
+   ],
+   "look_for": [
+    "The bell tower, with a figure at the bell.",
+    "The red three-storey pagoda.",
+    "The nearly naked bather by the waterfall, low on the right.",
+    "Gold clouds hiding what the painter does not need."
+   ],
+   "images": [
+    {
+     "id": "main",
+     "kind": "lacma",
+     "caption": "View of Kiyomizudera, circa 1700 (LACMA)",
+     "paragraph": 0,
+     "short": "the whole screen, with the temple spread across six panels",
+     "why": "The temple's buildings strung along the hill between gold clouds.",
+     "lacma_id": 86933
+    },
+    {
+     "id": "stage",
+     "kind": "commons",
+     "caption": "The veranda of Kiyomizu-dera, photographed about 1880, Adolfo Farsari",
+     "paragraph": 1,
+     "short": "the real veranda in a photograph from around 1880",
+     "why": "The same scaffold of posts, about a century and a half before our own time, to set against the painter's version.",
+     "file": "File:Circa 1880 detail, from- Adolfo Farsari - Kiyomizu Kyoto (cropped).jpg"
+    }
+   ],
+   "reflection": {
+    "paragraphs": [
+     {
+      "kind": "eye",
+      "text": "Judge a screen like this by its small figures. At this scale a face is three or four strokes, so character has to come from posture: the lean of someone carrying a load, the slump of someone who has had enough walking. Pick any two figures and ask whether you could tell their moods apart. Then look at how evenly the painter spreads the interest. There is no hero here, and no dead corner either."
+     },
+     {
+      "kind": "fact",
+      "text": "The temple's legend puts its founding in 778. Wikipedia's article lists a long run of fires, and records that the main hall of today was put up in 1633, after a fire four years earlier, with a donation from the shogun Tokugawa Iemitsu."
+     },
+     {
+      "kind": "analysis",
+      "text": "In our own reading, the interesting thing is how little separates worship from a day out. Tea is sold beside the sacred spring. A Western visitor may want to ask which it is, a holy place or a park, but the screen does not seem to feel the question. You met pictures of religion on your last visit, in the Egyptian room, where every figure had a task and a rank. Here the crowd has neither. Try the picture both ways. As a devout image it shows a hillside where grace is available to anyone who climbs. As a picture of city life it shows pleasure using religion as its excuse. The gold covers both readings with the same glow, and the painter does not choose. Then think of the opening text. Every one of these picnics was over by evening, and the hall itself has burned and been raised again. The screen keeps the one afternoon."
+     }
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kiyomizu-dera"
+   ],
+   "related_in_room": [
+    {
+     "slug": "kakurei-waves",
+     "title": "Rocks Amid Crashing Waves",
+     "why": "the same folding format with every person removed"
+    }
+   ],
+   "theorists": [],
+   "themes": [
+    "devotion and leisure",
+    "gold clouds as editing",
+    "views without a vanishing point"
+   ],
+   "journal_links": [
+    "Egyptian tomb figures (visit 7)"
+   ],
+   "hedged": [
+    "Egyptian"
+   ]
+  },
+  "kakurei-waves": {
+   "lacma_id": 224959,
+   "title": "Rocks Amid Crashing Waves",
+   "confidence": "well-sourced",
+   "lenses": [
+    "form",
+    "perception"
+   ],
+   "narration": [
+    {
+     "image": "main",
+     "text": "Do what the room invites and lower yourself: a bench, a crouch, whatever your knees allow. Then follow one wave. Its body is built from long parallel lines, laid side by side like combed hair, and they bend together as the water swells. At the crest the system breaks. The lines stop and the foam begins, white, hooked, edged in ink. Order, then the point where order gives way."
+    },
+    {
+     "image": "main",
+     "text": "The rocks do the opposite job. They are the slowest things here, dark, blunt, dotted with green moss that is ground malachite. In the middle one the sea has worn a hole. Between the two, stone and water, there is no beach and no horizon to steady you, and behind them where you would expect a sky there is only gold leaf. Look closely and you can see the edges of the squares."
+    },
+    {
+     "image": "korin",
+     "text": "Kakurei's teacher, Maruyama Ōkyo, came to painting by an odd road. Wikipedia's article on him says that as a teenager he worked for a toy shop, painting the faces of dolls. When the shop began to sell European stereoscopes, he learned to make the pictures that went inside, views that seemed to have depth. He later became famous for drawing from nature, and some critics complained that he was too devoted to it. So this pattern has observation underneath it. For the other pole, set it beside Ogata Kōrin's river, on your screen now, where the current has become pure ornament. Kakurei's sea lies somewhere between a study of water and a design made from it."
+    }
+   ],
+   "look_for": [
+    "The parallel lines inside each wave, and where they break.",
+    "The hole worn through the central rock.",
+    "Seams of the square gold leaves.",
+    "Painting that carries on across the hinges."
+   ],
+   "images": [
+    {
+     "id": "main",
+     "kind": "lacma",
+     "caption": "Yamaato Kakurei, Rocks Amid Crashing Waves, circa 1810 (LACMA)",
+     "paragraph": 0,
+     "short": "the waves, drawn in long parallel lines",
+     "why": "Banded blue lines, hooked foam and moss-dotted rock against gold.",
+     "lacma_id": 224959
+    },
+    {
+     "id": "korin",
+     "kind": "commons",
+     "caption": "Ogata Kōrin, Red Prunus, from Red and White Plum Blossoms, 1712–1713",
+     "paragraph": 2,
+     "short": "Ogata Kōrin's river, from his plum blossom screens",
+     "why": "Water turned completely into pattern, for comparison.",
+     "file": "File:Red Prunus Korin.jpg"
+    }
+   ],
+   "reflection": {
+    "paragraphs": [
+     {
+      "kind": "eye",
+      "text": "The test here is the long line. A brush carries only so much ink, so a line that runs a full arm's length has to be planned: one breath, one speed, no second thoughts. Trace several and look for wobbles or joins. Then see whether neighbouring lines keep their distance around a curve. You admired line that could carry form alone on the Ancestor's Stone, and wondered about Japanese drawing. Here is the comparison you were asking for, at the size of a wall."
+     },
+     {
+      "kind": "fact",
+      "text": "Wikipedia's article on Japanese aesthetics lists asymmetry, fukinsei, first among seven qualities associated with wabi-sabi in Zen thought. Its article on Rinpa describes decorative screens with backgrounds of gold leaf as a hallmark of that school."
+     },
+     {
+      "kind": "analysis",
+      "text": "The philosopher Alois Riegl, whom you have met in earlier rooms, thought ornament had a life of its own, passing from hand to hand and changing by its own logic. Waves in Japan are a fine case. But this screen strains his idea a little, in our view, because the pattern keeps being corrected by looking. No sea ever had stripes, and yet the way these stripes bunch, stretch and snap is true to water. Try thinking of it as neither realism nor decoration but as a rule that behaves the way the sea behaves. You have asked before how far a pattern can go before nature leaves it. Stand far back, then near, and see at which distance the water turns into drawing. Then notice how the asymmetry works. Take away one rock and the whole sea would seem to tip."
+     }
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Maruyama_%C5%8Ckyo",
+    "https://en.wikipedia.org/wiki/Japanese_aesthetics",
+    "https://en.wikipedia.org/wiki/Rinpa_school",
+    "https://en.wikipedia.org/wiki/Tarashikomi",
+    "https://en.wikipedia.org/wiki/Alois_Riegl"
+   ],
+   "related_in_room": [
+    {
+     "slug": "great-wave",
+     "title": "The Great Wave off Kanagawa",
+     "why": "a wave about twenty years later, on a sheet you could hold"
+    },
+    {
+     "slug": "kogyo-early-spring",
+     "title": "Mountains in Early Spring",
+     "why": "another pair of screens made to surround you"
+    }
+   ],
+   "theorists": [
+    "Alois Riegl"
+   ],
+   "themes": [
+    "line under control",
+    "pattern checked against nature",
+    "asymmetrical balance"
+   ],
+   "journal_links": [
+    "Ancestor's Stone line drawing (visit 6)",
+    "Nature turned into pattern"
+   ],
+   "hedged": [
+    "1712",
+    "1713",
+    "Banded",
+    "Order",
+    "Ancestor's"
+   ]
+  },
+  "great-wave": {
+   "lacma_id": 88781,
+   "title": "The Great Wave off Kanagawa",
+   "confidence": "well-sourced",
+   "lenses": [
+    "form",
+    "reception"
+   ],
+   "prelude": {
+    "paragraphs": [
+     {
+      "text": "Imagine that you row for a living. There are eight of you at the oars, and two more crouched in the bow, in a long, narrow, fast boat, and your trade is fish. Fish does not wait. You are running out empty across the bay to fetch the catch, and then you will race it back to the markets of the great city, Edo, with a load that is worth less every hour."
+     },
+     {
+      "text": "The morning is cold and you have stopped feeling your hands. You know the sea by its sound, and what you hear now is wrong: a long intake, like breath. You do not turn to look. Nobody does. You drop your face to the oar, press your chest against the man in front of you, and hold on, because the boat was built to cut through water and the only way out is straight in."
+     },
+     {
+      "text": "There is a mountain somewhere behind all this, white at the top. You have seen it every clear day of your life, and you might have said a word to it when you pushed off. If you raised your head you would find it under the curl of the wave, no bigger than a wave itself."
+     }
+    ]
+   },
+   "narration": [
+    {
+     "image": "main",
+     "text": "Look for the men first. Three boats, and in each a row of bald heads bent over the oars. Wikipedia's article on the print counts thirty men, with twenty-two of them visible, and identifies the craft as oshiokuri-bune, fast boats that rushed fresh fish to market. Now read the scene as a Japanese viewer would, from right to left. The boats come in from the right and meet the wave head on. In the direction you and I usually read, the wave runs with us. In theirs, it is coming for them."
+    },
+    {
+     "image": "early",
+     "text": "He had tried it before. On your screen is a print of the same subject that Hokusai made about twenty-five years earlier, when he was in his forties. The wave stands there like a slab, its foam as neat as a fringe. What changed is the edge. In the later print the crest splits into hooks, and the hooks split into smaller hooks, until the critic Edmond de Goncourt saw an animal's claws in the foam. You have been asking about ornament that repeats itself at smaller scales since that Kashmiri shawl. Here is the same trick, used for terror."
+    },
+    {
+     "image": "main",
+     "text": "Now a small thing almost nobody looks for. In the lower right corner is a red oval seal. Unframed, LACMA's own blog, explains that it is neither Hokusai's nor his publisher's. It reads Wakai Oyaji, Youthful Old Man, and it belonged to a dealer, Wakai Kenzaburō, who punned on his own name. From the 1870s he helped to carry Japanese art to Paris. So this very sheet passed through the hands of a man who helped to send the wave west."
+    }
+   ],
+   "look_for": [
+    "The small foreground wave, shaped like Mount Fuji.",
+    "Rowers bent flat in all three boats.",
+    "Hooks of foam that divide into smaller hooks.",
+    "The red oval seal at lower right."
+   ],
+   "images": [
+    {
+     "id": "main",
+     "kind": "lacma",
+     "caption": "Katsushika Hokusai, The Great Wave off Kanagawa, circa 1830–1831 (LACMA)",
+     "paragraph": 0,
+     "short": "the Great Wave, with three boats beneath it",
+     "why": "LACMA's own impression, including the dealer's red seal.",
+     "lacma_id": 88781
+    },
+    {
+     "id": "early",
+     "kind": "commons",
+     "caption": "Katsushika Hokusai, Oshiokuri Hatō Tsūsen no Zu, circa 1805",
+     "paragraph": 1,
+     "short": "Hokusai's much earlier attempt at the same subject",
+     "why": "The same wave and boats, before he knew how to break the crest.",
+     "file": "File:Oshiokuri Hato Tsusen no Zu.jpg"
+    }
+   ],
+   "period_text": {
+    "title": "Postscript by the Old Man Mad with Painting",
+    "author": "Katsushika Hokusai",
+    "date": "written at the age of seventy-five",
+    "attribution": "documented",
+    "translator": "published by Arthur Davison Ficke",
+    "published": 1915,
+    "license": "Public domain",
+    "source_url": "https://www.gutenberg.org/cache/epub/46753/pg46753.txt",
+    "source_title": "Arthur Davison Ficke, Chats on Japanese Prints (1915), Project Gutenberg",
+    "context_sources": [],
+    "why": "The artist of the Great Wave on how much better he expects to be at a hundred and ten.",
+    "intro": "Hokusai was about seventy when he began the series this print belongs to. A few years later he added a note about himself to a book of his drawings. The English is from Arthur Davison Ficke's book on Japanese prints, published in 1915.",
+    "paragraphs": [
+     "Ever since the age of six years I have felt the impulse to draw the forms of objects. Up to the age of fifty years I made a great number of drawings; but I am dissatisfied with everything that I created prior to my seventieth year. At the age of seventy-three I, for the first time, began to grasp the true forms and nature of birds, fishes, and plants.",
+     "It follows that at the age of eighty I shall have made still greater progress; at ninety I shall be able to create all objects; at a hundred I shall certainly have attained to still higher, unimaginable power; and when I finally reach my one hundred and tenth year, every line, every dot will live with an intense life. I invite those who are going to live as long as I to convince themselves whether I shall keep my word.",
+     "Written at the age of seventy-five years by me, formerly Hokusai, now called the Old Man Mad with Painting."
+    ]
+   },
+   "reflection": {
+    "paragraphs": [
+     {
+      "kind": "eye",
+      "text": "Hokusai drew this, but others cut the blocks and printed them, one colour at a time. So look at the outline as carving. A curve that seems a single flick of the brush is a thin ridge of wood left standing while everything beside it was cut away. Check whether the outlines are crisp or worn, because blocks tired with use, and how much you can still make out of the pale cloud rising behind Fuji."
+     },
+     {
+      "kind": "fact",
+      "text": "Wikipedia's article says that only about a hundred impressions are thought to survive. It also describes the design as a meeting of two traditions, Japanese print design and the perspective developed in Europe, which is why Fuji can look so small and so far."
+     },
+     {
+      "kind": "interpretation",
+      "text": "Walter Benjamin argued that a work loses its aura, its presence in one place, when it can be reproduced. You have tested him in earlier rooms. A Japanese print makes trouble for the idea, since it was multiple from birth and never had an original to lose. Wikipedia's article on the print notes that it won immediate success in Japan and later in Europe, where it inspired the Impressionists. Its fame came from copies.",
+      "cite": "https://en.wikipedia.org/wiki/The_Great_Wave_off_Kanagawa"
+     },
+     {
+      "kind": "analysis",
+      "text": "And still, this one has a seal on it. That little red oval records one owner, and with it a particular journey. We would put it this way: the aura here was not lost through copying but added afterwards, sheet by sheet, by the people who cared for it. Ask yourself which you came to see, the wave you already knew or this piece of paper."
+     }
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Great_Wave_off_Kanagawa",
+    "https://en.wikipedia.org/wiki/Hokusai",
+    "https://en.wikipedia.org/wiki/The_Work_of_Art_in_the_Age_of_Mechanical_Reproduction",
+    "https://unframed.lacma.org/2026/09/21/great-wave-and-tiny-seal",
+    "https://unframed.lacma.org/node/3923",
+    "https://unframed.lacma.org/node/1182",
+    "https://www.gutenberg.org/cache/epub/46753/pg46753.txt"
+   ],
+   "related_in_room": [
+    {
+     "slug": "kakurei-waves",
+     "title": "Rocks Amid Crashing Waves",
+     "why": "the painted sea of the generation before"
+    },
+    {
+     "slug": "sekka-momoyogusa",
+     "title": "Flowers of One Hundred Worlds",
+     "why": "the wave eighty years on, simplified to a few shapes"
+    }
+   ],
+   "theorists": [
+    "Walter Benjamin"
+   ],
+   "themes": [
+    "line that divides into itself",
+    "reading from right to left",
+    "fame through copies"
+   ],
+   "journal_links": [
+    "Kashmiri shawl (visit 5)",
+    "Benjamin on reproduction"
+   ],
+   "hedged": [
+    "Kashmiri"
+   ]
+  },
+  "sekka-momoyogusa": {
+   "lacma_id": 129971,
+   "title": "Flowers of One Hundred Worlds (Momoyogusa)",
+   "confidence": "well-sourced",
+   "lenses": [
+    "cross-cultural exchange",
+    "form"
+   ],
+   "narration": [
+    {
+     "image": "waves",
+     "text": "First see which page is open, because an album shows one thing at a time and pages may be turned. The curators describe a wave curling before a silver moon. If something else is out, use the same question for it: how much has he left out? On your screen is another spread from the same book. Waves on a beach, made of little pencil-thin peaks, and above them nothing at all, almost half the sheet."
+    },
+    {
+     "image": "path",
+     "text": "Now this one. A woman walks between rice fields, and the fields have become flat patches of green, pink and yellow. There is no shadow and no horizon. If you were told it was a poster from Paris or Vienna you might believe it. The road ran both ways. Wikipedia's article on Sekka says that his government sent him to Glasgow in 1901 partly to find out what Westerners loved in Japanese art. He was to study Japan's reflection, and bring it home."
+    },
+    {
+     "image": "nets",
+     "text": "One more, a fishing village. Look at the nets. He draws them as a fine white mesh laid straight over the houses, so that you see the village through a pattern. It is an old Kyoto trick and a modern one at once. Wikipedia describes how Rinpa designers had always worked across screens, fans, lacquer and kimono, and Sekka taught design at Kyoto's new school of arts and crafts. These pages were ideas to be used, on a bowl or a sash, as much as pictures to be kept."
+    }
+   ],
+   "look_for": [
+    "Which spread is open today.",
+    "Shapes with no outline at all.",
+    "How much of the page is left empty.",
+    "The soft texture where wood has pressed colour into paper."
+   ],
+   "images": [
+    {
+     "id": "waves",
+     "kind": "aic",
+     "caption": "Kamisaka Sekka, Silvered Waves Against a Beach, from Momoyogusa, 1909–1910 (Art Institute of Chicago)",
+     "paragraph": 0,
+     "short": "waves on a beach, from the same book",
+     "why": "Tiny repeated peaks under an empty sky.",
+     "object_id": 127738
+    },
+    {
+     "id": "path",
+     "kind": "aic",
+     "caption": "Kamisaka Sekka, A Walk Around the Paddy Fields, from Momoyogusa, 1909–1910 (Art Institute of Chicago)",
+     "paragraph": 1,
+     "short": "a woman walking between flat patches of colour",
+     "why": "Fields reduced to shapes, as flat as any European poster.",
+     "object_id": 127743
+    },
+    {
+     "id": "nets",
+     "kind": "aic",
+     "caption": "Kamisaka Sekka, Fishing Village, from Momoyogusa, 1909–1910 (Art Institute of Chicago)",
+     "paragraph": 2,
+     "short": "a fishing village seen through its nets",
+     "why": "A mesh of white line laid over the whole scene.",
+     "object_id": 127731
+    }
+   ],
+   "reflection": {
+    "paragraphs": [
+     {
+      "kind": "eye",
+      "text": "Colour printing from wood is unforgiving with large flat areas. The pigment has to lie evenly, and each block has to land in exactly the right place, or a hairline of white opens between two colours. So look at the borders where shapes meet. Then compare the kinds of edge: some shapes are cut clean, others kept soft, as though wet. That softness is imitated in wood, which is harder than doing it with a brush."
+     },
+     {
+      "kind": "fact",
+      "text": "Wikipedia's article on Art Nouveau names Japanese woodblock prints, Hokusai's among them, as an important influence on the new style in Europe from the 1870s. It adds that Siegfried Bing's journal Le Japon artistique, founded in 1888, counted Gustav Klimt among the artists it influenced."
+     },
+     {
+      "kind": "interpretation",
+      "text": "Wikipedia's article on Japonisme uses that word for the popularity and influence of Japanese art in the West after trade reopened. It is a term about Western eyes. Sekka complicates it, since he belongs to the other half of the circle: a Japanese designer studying a European style that had already studied Japan.",
+      "cite": "https://en.wikipedia.org/wiki/Japonisme"
+     },
+     {
+      "kind": "analysis",
+      "text": "So whose modernity is on the page? We would resist giving it to either side. The flat colour and the bold empty ground were in Kyoto long before Glasgow. What the journey seems to have given him was permission, the news that his own tradition looked new from elsewhere. You love Klimt and the poster artists. This may be one of the places that love comes from, seen from the far end. Keep one of these pages in mind, and carry it with you to Mackintosh's poster in the other gallery."
+     }
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kamisaka_Sekka",
+    "https://en.wikipedia.org/wiki/Rinpa_school",
+    "https://en.wikipedia.org/wiki/Art_Nouveau",
+    "https://en.wikipedia.org/wiki/Japonisme"
+   ],
+   "related_in_room": [
+    {
+     "slug": "sekka-waterfall",
+     "title": "Waterfall in Summer",
+     "why": "the same designer with a wet brush"
+    },
+    {
+     "slug": "sekka-juban",
+     "title": "Man's Under-Kimono with Matsushima",
+     "why": "design put to use on a body"
+    }
+   ],
+   "theorists": [],
+   "themes": [
+    "influence as a circle",
+    "leaving out",
+    "design meant for use"
+   ],
+   "journal_links": [
+    "Klimt and poster art",
+    "Morris and design for use"
+   ],
+   "hedged": [
+    "Fields"
+   ]
+  },
+  "kogyo-early-spring": {
+   "lacma_id": 282365,
+   "title": "Mountains in Early Spring",
+   "confidence": "well-sourced",
+   "lenses": [
+    "materials and making",
+    "perception"
+   ],
+   "narration": [
+    {
+     "image": null,
+     "text": "Give your eyes a minute here, because this one is quiet and it stands among louder things. Look at the light before the mountains. Kakurei's gold sits on top of the paper and shines at you. This gold is behind the silk, painted on the back, so that what reaches you has come through the cloth. Move slowly from one side to the other. The first kind of gold flashes. This kind breathes."
+    },
+    {
+     "image": null,
+     "text": "The word for painting like this, nihonga, means simply Japanese painting, and nobody needed it until there was something else to compare. Wikipedia's article explains that it took shape in the Meiji period, the decades after Japan opened, as an answer to a new style of oil painting in the Western manner. Two of its champions were the critic Okakura Tenshin and an American teacher, Ernest Fenollosa. The article gives a sense of the craft too: pigments ground from minerals and shell, in as many as sixteen grades from coarse to fine, held with animal glue."
+    },
+    {
+     "image": "gaho",
+     "text": "On your screen is a detail by Hashimoto Gahō, whom the same article calls the founder of the practical side of that revival. It is a dragon in cloud, and all drama. Now come back to Kōgyō's screens and ask what he does without. There is no beast and no hero, and not much of an event: the snow is going. Look for the places where the mountain stops being described at all and simply becomes mist. LACMA has no open photograph of this work that we can show you, so the screens themselves have to do it."
+    }
+   ],
+   "look_for": [
+    "The glow through the silk, compared with the gold leaf nearby.",
+    "The simplified snow in the lower right corner.",
+    "Edges where mountain dissolves into cloud.",
+    "The artist's red seal."
+   ],
+   "images": [
+    {
+     "id": "gaho",
+     "kind": "commons",
+     "caption": "Hashimoto Gahō, Dragon and Tiger screens (detail of the dragon), 1895",
+     "paragraph": 2,
+     "short": "a dragon by Hashimoto Gahō, an earlier painter of the same revival",
+     "why": "The same movement at full volume, to set beside Kōgyō's calm.",
+     "file": "File:Ryūko-zu Byōbu by Hashimoto Gahō(Part of the dragon).jpg"
+    }
+   ],
+   "reflection": {
+    "paragraphs": [
+     {
+      "kind": "eye",
+      "text": "Mineral colour on silk has a grain, like very fine sand, and it catches light from the side. Find a passage of blue or green and look along it rather than straight at it. Then find the white. Wikipedia's article on nihonga says that white is gofun, made from shells. See whether it sits up on the surface or sinks into the weave. A painter this skilled decides that, stroke by stroke."
+     },
+     {
+      "kind": "interpretation",
+      "text": "Wikipedia's article on ma, the Japanese idea of interval or negative space, quotes a description of it as an emptiness full of possibilities, like a promise yet to be fulfilled. It also makes a useful point: ma does not depend on there being an actual gap, but on our perception of one.",
+      "cite": "https://en.wikipedia.org/wiki/Ma_(negative_space)"
+     },
+     {
+      "kind": "analysis",
+      "text": "Try that on the clouds. They are painted, with as much labour as the peaks, so they are not empty at all, and yet they work as pauses. In our reading that is where the picture is modern. An older screen used gold clouds to join one story to another, as on the Kiyomizudera screen close by. Here there is no story to join, and the interval has become the subject. You asked on your last visit whether imbalance can be kinder than symmetry. This picture may have an answer. The weight is uneven, but nothing pulls at you, because the empty parts are carrying their share. One caution, though. A calm Japan of mountains and mist was also a picture that a fast modernizing nation, in 1917, liked to have of itself. The calm is real. It is also chosen."
+     }
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nihonga",
+    "https://en.wikipedia.org/wiki/Ma_(negative_space)",
+    "https://unframed.lacma.org/2026/09/21/great-wave-and-tiny-seal"
+   ],
+   "related_in_room": [
+    {
+     "slug": "kiyomizudera-screen",
+     "title": "View of Kiyomizudera",
+     "why": "gold clouds with a very different job"
+    }
+   ],
+   "theorists": [],
+   "themes": [
+    "light through silk",
+    "the interval as subject",
+    "tradition as a modern invention"
+   ],
+   "journal_links": [
+    "Asymmetry and the kibango (visit 7)"
+   ],
+   "hedged": [
+    "1895",
+    "Kakurei's",
+    "Kiyomizudera"
+   ]
+  },
+  "sekka-waterfall": {
+   "lacma_id": 87150,
+   "title": "Waterfall in Summer",
+   "confidence": "well-sourced",
+   "lenses": [
+    "materials and making",
+    "form"
+   ],
+   "narration": [
+    {
+     "image": "main",
+     "text": "This is a painting twenty centimetres wide and more than a metre tall, about the shape of the thing it shows. Find the water. It is the part that is not painted. A white band drops down the silk, and all the work has gone into the dark beside it, so that the fall is something you supply."
+    },
+    {
+     "image": "main",
+     "text": "Now go close to the rock on the left and look at the edges inside the dark. You will find tide lines, where a pool of ink spread and dried, and places where one colour has crept into another. That is the wet technique the curators name. Wikipedia's article on tarashikomi describes the method: a second layer is dropped in while the first is still wet, and allowed to bleed. The painter chooses the moment and the place, and the water in the brush decides the rest. So the cliff behind the waterfall was made by water, moving."
+    },
+    {
+     "image": "korin",
+     "text": "The idea was old by then. The same article points to Ogata Kōrin's plum trees, on your screen, where the bark is mottled in just this way. He made those screens in about 1712. Sekka is reaching back some two hundred years to borrow an accident. The signature is at the lower left, and the seal, Unframed tells us, gives not his famous name but the one he was born with, Yoshitaka. It hangs beside his under-kimono, where the seal says Sekka. Look from one to the other: the same hand, wet here and exact there."
+    }
+   ],
+   "look_for": [
+    "The bare silk that becomes water.",
+    "Tide lines and blooms inside the dark rock.",
+    "Green washes that suggest leaves without drawing them.",
+    "The seal with his birth name, lower left."
+   ],
+   "images": [
+    {
+     "id": "main",
+     "kind": "lacma",
+     "caption": "Kamisaka Sekka, Waterfall in Summer, early 20th century (LACMA)",
+     "paragraph": 0,
+     "short": "the whole of the narrow scroll",
+     "why": "A white band of untouched ground between wet darks.",
+     "lacma_id": 87150
+    },
+    {
+     "id": "korin",
+     "kind": "commons",
+     "caption": "Ogata Kōrin, Red Prunus, from Red and White Plum Blossoms, 1712–1713",
+     "paragraph": 2,
+     "short": "the mottled bark of Ogata Kōrin's plum tree",
+     "why": "The same wet-into-wet method, two centuries earlier.",
+     "file": "File:Red Prunus Korin.jpg"
+    }
+   ],
+   "reflection": {
+    "paragraphs": [
+     {
+      "kind": "eye",
+      "text": "How do you judge an accident? Look for control around it. The left edge of the falling water is crisp, although the ink beside it was wet, which means the brush stopped exactly in time. Then look for restraint. A beginner who discovers this effect puts it everywhere. Here it is kept to the rock, and the rest is left alone."
+     },
+     {
+      "kind": "fact",
+      "text": "In the Shinto religion, Unframed notes in a post on Hokusai's waterfalls, spirits called kami inhabit trees, rocks, mountains and waterfalls. Sekka's scroll says nothing of that directly, but its first viewers would have known it."
+     },
+     {
+      "kind": "interpretation",
+      "text": "Wikipedia's article on Japanese aesthetics lists shizen, being without pretense or natural, among seven qualities linked with wabi-sabi, and says such signatures of nature can be so subtle that it takes a quiet mind and a cultivated eye to discern them.",
+      "cite": "https://en.wikipedia.org/wiki/Japanese_aesthetics"
+     },
+     {
+      "kind": "analysis",
+      "text": "Naturalness is a strange thing to aim at, because aiming spoils it. The wet brush looks like a way round the problem. It lets something happen that was not entirely decided. On your last visits you wondered what the living hand leaves in a line. Here the question turns round: what does the hand gain when it lets go? Alfred Gell, whom you often bring with you, would say we are caught by art when we cannot see how it was done. This scroll seems to us a case he does not cover. You can see exactly how it was done, a drop of water on wet ink, and that is the pleasure. It hides nothing, and it is still mysterious, the way rain on a window is."
+     }
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tarashikomi",
+    "https://en.wikipedia.org/wiki/Japanese_aesthetics",
+    "https://en.wikipedia.org/wiki/Alfred_Gell",
+    "https://unframed.lacma.org/2026/09/21/great-wave-and-tiny-seal",
+    "https://unframed.lacma.org/node/1182"
+   ],
+   "related_in_room": [
+    {
+     "slug": "sekka-juban",
+     "title": "Man's Under-Kimono with Matsushima",
+     "why": "hung beside it, by the same artist"
+    },
+    {
+     "slug": "great-wave",
+     "title": "The Great Wave off Kanagawa",
+     "why": "water by line instead of by absence"
+    }
+   ],
+   "theorists": [
+    "Alfred Gell"
+   ],
+   "themes": [
+    "accident under control",
+    "painting by leaving out",
+    "wetness as subject and method"
+   ],
+   "journal_links": [
+    "The living hand (visit 7)",
+    "Gell's enchantment, and a case where it does not fit"
+   ],
+   "hedged": [
+    "Naturalness"
+   ]
+  },
+  "sekka-juban": {
+   "lacma_id": 140043,
+   "title": "Man's Under-Kimono (Juban) with Matsushima (Pine Islands)",
+   "confidence": "well-sourced",
+   "lenses": [
+    "function and ritual",
+    "patronage and markets"
+   ],
+   "narration": [
+    {
+     "image": "main",
+     "text": "This is underwear. Say that to yourself first, and then look again. It is a man's juban, the layer worn beneath the kimono, and Kamisaka Sekka has painted it by hand with ink, colour, silver and gold. Two clumps of small islands float high across the back. Another has drifted onto a sleeve. Everywhere else there is white silk, crossed by thin lines of water in silver and gold."
+    },
+    {
+     "image": "main",
+     "text": "Follow the lines from the shoulders down. Near the islands they gather and break against the rocks. Lower, they space themselves out, and by the hem there is almost nothing. He has painted the sea the way it looks from a height: busy at the shore, and then distance. Now look at the pines, soft green caps on dark, blurred rock. The rock is wet ink again, allowed to spread, as in the waterfall hanging beside it. At the right is his red seal. He signed it as he would a painting."
+    },
+    {
+     "image": "matsushima",
+     "text": "The place is real. Matsushima, whose name means Pine Islands, is a bay in the north of Japan with some 260 small islands covered in pines. It ranks among the country's Three Views, the scenes every educated person was supposed to know. Your screen shows it. There is even a famous poem that does little more than say its name over and over, as if the poet had been struck dumb. It is usually given to the great Bashō, but Wikipedia's article says that it is not his at all. A later comic poet wrote it. So a man who put this on was wearing not only a landscape but a reference, like a line of verse that friends could finish."
+    },
+    {
+     "image": "main",
+     "text": "Except that friends would not see it. That is the best part. When he was dressed, the outer robe would have covered nearly everything, leaving perhaps an edge at the collar or a glimpse inside a sleeve. This was a habit with a history. Wikipedia's article on the haori, the jacket worn over kimono, tells it: in the Edo period merchants had grown rich while their social rank stayed low, and their rulers issued edicts on dress. So merchants' coats went plain on the outside, and the lavish design moved to the lining. The rule made luxury go indoors. By the 1920s, when this was painted, those edicts were long gone. The taste for the secret remained."
+    },
+    {
+     "image": "main",
+     "text": "Think of when it would have been seen. Imagine an evening among friends, some drink, a warm room, and the outer robe slipping off one shoulder. For a moment an ocean appears, with pines and gold on it, and then it is covered again. The painting needed that moment. On its stand here, spread flat and lit, it gives us everything at once, which its owner's friends never had. You might try to undo that. Look away, then glance back quickly, and take only what you can catch."
+    },
+    {
+     "image": "main",
+     "text": "One more way to look. A kimono is made from straight lengths of cloth, so it hangs as a flat shape with no waist and no bust. For a painter that is a gift: a page, and a wide one. But the page is going to be wrapped around somebody. The islands sit where the shoulder blades are, and the empty sea falls behind the legs. When he walked, the water moved. Nothing else in this room can claim that. All the others try to paint a sea in motion. Sekka painted one and then left the motion to the man inside."
+    }
+   ],
+   "look_for": [
+    "Gold and silver lines that thin out toward the hem.",
+    "Blurred ink rocks under crisp green pines.",
+    "The red seal at the right of the back.",
+    "The islands placed at the shoulder blades."
+   ],
+   "images": [
+    {
+     "id": "main",
+     "kind": "lacma",
+     "caption": "Kamisaka Sekka, Man's Under-Kimono (Juban) with Matsushima, 1920–1930 (LACMA)",
+     "paragraph": 0,
+     "short": "the back of the under-kimono, with pine islands across the shoulders",
+     "why": "Islands above, open sea below, in ink, colour, silver and gold.",
+     "lacma_id": 140043
+    },
+    {
+     "id": "matsushima",
+     "kind": "commons",
+     "caption": "Matsushima Bay, Miyagi Prefecture, Japan",
+     "paragraph": 2,
+     "short": "the real pine islands of Matsushima",
+     "why": "The bay that every educated viewer would have recognized.",
+     "file": "File:Matsushima miyagi z.JPG"
+    }
+   ],
+   "reflection": {
+    "paragraphs": [
+     {
+      "kind": "eye",
+      "text": "Painting on silk allows no corrections, and a metallic line shows every hesitation. Look at the long gold waves and see whether you can find where the brush was lifted and loaded again. Then look at the spacing. Good designers are judged by the empty part, and more than half of this garment is empty. Would you dare to move one island?"
+     },
+     {
+      "kind": "interpretation",
+      "text": "Wikipedia's article on haori says that lavish linings under plain coats grew up in response to edicts on dress, and that the fashion can still be seen in men's haori today. Taste that began as evasion outlived the rule it was evading.",
+      "cite": "https://en.wikipedia.org/wiki/Haori"
+     },
+     {
+      "kind": "analysis",
+      "text": "Thorstein Veblen, whom you have used before, said that we spend in order to be seen spending. This garment is a problem for him, or at least a refinement. It is expensive, and it hides. You could rescue the theory by saying that a secret worth having is a secret that someone knows about, so this is display for a very small and well chosen audience. But try the other thought too. A man might like to feel silver water against his back on an ordinary working day, and tell no one. Not all beauty is addressed to somebody. Much of what you saw in the Egyptian room was finished with great care and then shut away in the dark. This is the cheerful version of that: something hidden, made beautiful for the living person inside it. Morris and Ruskin, waiting in the other gallery, wanted beauty in ordinary use. Here is a man who may have worn it to work."
+     }
+    ]
+   },
+   "sources": [
+    "https://collections.lacma.org/object/140043",
+    "https://unframed.lacma.org/2026/09/21/great-wave-and-tiny-seal",
+    "https://en.wikipedia.org/wiki/Matsushima",
+    "https://en.wikipedia.org/wiki/Haori",
+    "https://en.wikipedia.org/wiki/Kamisaka_Sekka",
+    "https://www.gutenberg.org/cache/epub/833/pg833.txt"
+   ],
+   "related_in_room": [
+    {
+     "slug": "sekka-waterfall",
+     "title": "Waterfall in Summer",
+     "why": "wet ink by the same hand, right beside it"
+    }
+   ],
+   "theorists": [
+    "Thorstein Veblen"
+   ],
+   "themes": [
+    "hidden luxury",
+    "landscape that moves with the body",
+    "beauty with no audience"
+   ],
+   "journal_links": [
+    "Veblen on display",
+    "Egyptian grave goods made for the dark (visit 7)"
+   ],
+   "hedged": [
+    "Everywhere",
+    "Say",
+    "Except",
+    "Good",
+    "Egyptian"
+   ]
+  }
+ }
+}

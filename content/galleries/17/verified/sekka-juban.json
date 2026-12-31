@@ -1,0 +1,235 @@
+{
+  "slug": "sekka-juban",
+  "gallery": "17",
+  "title": "Man's Under-Kimono (Juban) with Matsushima (Pine Islands)",
+  "lacma": {
+    "lacma_id": 140043,
+    "collection_url": "https://collections.lacma.org/object/140043",
+    "artist": "Kamisaka Sekka",
+    "artist_bio": "Japan, 1866-1942",
+    "title": "Man's Under-Kimono (Juban) with Matsushima (Pine Islands)",
+    "place_made": "Japan",
+    "date": "1920-1930",
+    "medium": "Silk plain weave handpainted with colors, sumi, gold and silver metallic ink",
+    "dimensions": "Center back length:  52 3/8 in. (133.03 cm); Width (cuff to cuff):  49 3/4 in. (126.37 cm)",
+    "credit_line": "Gift of the 2010 Japanese Art Acquisitions Group",
+    "accession_number": "M.2010.43",
+    "classification": "Costumes",
+    "on_view_building": "David Geffen Galleries",
+    "on_view_gallery": "Japan: Living Landscapes, Flowing Waters",
+    "location_verified": "2026-12-31"
+  },
+  "confidence": "well-sourced",
+  "narration": [
+    {
+      "text": "This is underwear. Say that to yourself first, and then look again. It is a man's juban, the layer worn beneath the kimono, and Kamisaka Sekka has painted it by hand with ink, colour, silver and gold. Two clumps of small islands float high across the back. Another has drifted onto a sleeve. Everywhere else there is white silk, crossed by thin lines of water in silver and gold.",
+      "image": "main"
+    },
+    {
+      "text": "Follow the lines from the shoulders down. Near the islands they gather and break against the rocks. Lower, they space themselves out, and by the hem there is almost nothing. He has painted the sea the way it looks from a height: busy at the shore, and then distance. Now look at the pines, soft green caps on dark, blurred rock. The rock is wet ink again, allowed to spread, as in the waterfall hanging beside it. At the right is his red seal. He signed it as he would a painting.",
+      "image": "main"
+    },
+    {
+      "text": "The place is real. Matsushima, whose name means Pine Islands, is a bay in the north of Japan with some 260 small islands covered in pines. It ranks among the country's Three Views, the scenes every educated person was supposed to know. Your screen shows it. There is even a famous poem that does little more than say its name over and over, as if the poet had been struck dumb. It is usually given to the great Bashō, but Wikipedia's article says that it is not his at all. A later comic poet wrote it. So a man who put this on was wearing not only a landscape but a reference, like a line of verse that friends could finish.",
+      "image": "matsushima",
+      "look": {
+        "image": "matsushima",
+        "label": "the real pine islands of Matsushima"
+      }
+    },
+    {
+      "text": "Except that friends would not see it. That is the best part. When he was dressed, the outer robe would have covered nearly everything, leaving perhaps an edge at the collar or a glimpse inside a sleeve. This was a habit with a history. Wikipedia's article on the haori, the jacket worn over kimono, tells it: in the Edo period merchants had grown rich while their social rank stayed low, and their rulers issued edicts on dress. So merchants' coats went plain on the outside, and the lavish design moved to the lining. The rule made luxury go indoors. By the 1920s, when this was painted, those edicts were long gone. The taste for the secret remained.",
+      "image": "main",
+      "look": {
+        "image": "main",
+        "label": "the back of the under-kimono, with pine islands across the shoulders"
+      }
+    },
+    {
+      "text": "Think of when it would have been seen. Imagine an evening among friends, some drink, a warm room, and the outer robe slipping off one shoulder. For a moment an ocean appears, with pines and gold on it, and then it is covered again. The painting needed that moment. On its stand here, spread flat and lit, it gives us everything at once, which its owner's friends never had. You might try to undo that. Look away, then glance back quickly, and take only what you can catch.",
+      "image": "main"
+    },
+    {
+      "text": "One more way to look. A kimono is made from straight lengths of cloth, so it hangs as a flat shape with no waist and no bust. For a painter that is a gift: a page, and a wide one. But the page is going to be wrapped around somebody. The islands sit where the shoulder blades are, and the empty sea falls behind the legs. When he walked, the water moved. Nothing else in this room can claim that. All the others try to paint a sea in motion. Sekka painted one and then left the motion to the man inside.",
+      "image": "main"
+    }
+  ],
+  "look_for": [
+    "Gold and silver lines that thin out toward the hem.",
+    "Blurred ink rocks under crisp green pines.",
+    "The red seal at the right of the back.",
+    "The islands placed at the shoulder blades."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "src": "media/17/sekka-juban/1.jpg",
+      "thumb": "media/17/sekka-juban/1-thumb.jpg",
+      "caption": "Kamisaka Sekka, Man's Under-Kimono (Juban) with Matsushima, 1920–1930 (LACMA)",
+      "short": "the back of the under-kimono, with pine islands across the shoulders",
+      "why": "Islands above, open sea below, in ink, colour, silver and gold.",
+      "paragraph": 0,
+      "remote_url": "https://collections-images.lacma.org/images/140043/140043-1-desktop.jpg",
+      "source_url": "https://collections.lacma.org/object/140043",
+      "license": "Public domain (LACMA open access)",
+      "license_url": null,
+      "attribution": "Museum Associates/LACMA, www.lacma.org"
+    },
+    {
+      "id": "matsushima",
+      "src": "media/17/sekka-juban/2.jpg",
+      "thumb": "media/17/sekka-juban/2-thumb.jpg",
+      "caption": "Matsushima Bay, Miyagi Prefecture, Japan",
+      "short": "the real pine islands of Matsushima",
+      "why": "The bay that every educated viewer would have recognized.",
+      "paragraph": 2,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Matsushima_miyagi_z.JPG/1280px-Matsushima_miyagi_z.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Matsushima_miyagi_z.JPG",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Chensiyuan via Wikimedia Commons"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    {
+      "url": "https://collections.lacma.org/object/140043",
+      "title": "Kamisaka Sekka, Man's Under-Kimono (Juban) with Matsushima (Pine Islands), 1920-1930 | LACMA Collections",
+      "fetched": "2026-12-31"
+    },
+    {
+      "url": "https://unframed.lacma.org/2026/09/21/great-wave-and-tiny-seal",
+      "title": "The Great Wave and a Tiny Seal | Unframed",
+      "fetched": "2026-12-31"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Matsushima",
+      "title": "Matsushima - Wikipedia",
+      "fetched": "2026-12-31"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Haori",
+      "title": "Haori - Wikipedia",
+      "fetched": "2026-12-31"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Kamisaka_Sekka",
+      "title": "Kamisaka Sekka - Wikipedia",
+      "fetched": "2026-12-31"
+    },
+    {
+      "url": "https://www.gutenberg.org/cache/epub/833/pg833.txt",
+      "title": "https://www.gutenberg.org/cache/epub/833/pg833.txt",
+      "fetched": "2026-12-31"
+    }
+  ],
+  "related_in_room": [
+    {
+      "slug": "sekka-waterfall",
+      "title": "Waterfall in Summer",
+      "why": "wet ink by the same hand, right beside it"
+    }
+  ],
+  "nearby": [],
+  "prelude": null,
+  "reflection": {
+    "paragraphs": [
+      {
+        "text": "Painting on silk allows no corrections, and a metallic line shows every hesitation. Look at the long gold waves and see whether you can find where the brush was lifted and loaded again. Then look at the spacing. Good designers are judged by the empty part, and more than half of this garment is empty. Would you dare to move one island?",
+        "kind": "eye"
+      },
+      {
+        "text": "Wikipedia's article on haori says that lavish linings under plain coats grew up in response to edicts on dress, and that the fashion can still be seen in men's haori today. Taste that began as evasion outlived the rule it was evading.",
+        "kind": "interpretation",
+        "cite": "https://en.wikipedia.org/wiki/Haori"
+      },
+      {
+        "text": "Thorstein Veblen, whom you have used before, said that we spend in order to be seen spending. This garment is a problem for him, or at least a refinement. It is expensive, and it hides. You could rescue the theory by saying that a secret worth having is a secret that someone knows about, so this is display for a very small and well chosen audience. But try the other thought too. A man might like to feel silver water against his back on an ordinary working day, and tell no one. Not all beauty is addressed to somebody. Much of what you saw in the Egyptian room was finished with great care and then shut away in the dark. This is the cheerful version of that: something hidden, made beautiful for the living person inside it. Morris and Ruskin, waiting in the other gallery, wanted beauty in ordinary use. Here is a man who may have worn it to work.",
+        "kind": "analysis"
+      }
+    ],
+    "words": 265
+  },
+  "listening": null,
+  "curator_note": null,
+  "format": 3,
+  "period_text": null,
+  "journal_links": [
+    "Veblen on display",
+    "Egyptian grave goods made for the dark (visit 7)"
+  ],
+  "theorists": [
+    "Thorstein Veblen"
+  ],
+  "lenses": [
+    "function and ritual",
+    "patronage and markets"
+  ],
+  "themes": [
+    "hidden luxury",
+    "landscape that moves with the body",
+    "beauty with no audience"
+  ],
+  "fact_check_flags": [],
+  "words": 589,
+  "audio": {
+    "src": "audio/17/sekka-juban.mp3",
+    "duration": 214.4,
+    "paragraph_starts": [
+      4.64,
+      29.35,
+      57.48,
+      104.26,
+      154.02,
+      180.99
+    ],
+    "hash": "9a2665923f54",
+    "voice": "kokoro:af_heart"
+  },
+  "tracks": [
+    {
+      "id": "narration",
+      "label": "Narration",
+      "src": "audio/17/sekka-juban.mp3",
+      "duration": 214.4,
+      "paragraph_starts": [
+        4.64,
+        29.35,
+        57.48,
+        104.26,
+        154.02,
+        180.99
+      ],
+      "cues": [
+        {
+          "t": 57.48,
+          "para": 2,
+          "image": "matsushima",
+          "label": "the real pine islands of Matsushima"
+        },
+        {
+          "t": 104.26,
+          "para": 3,
+          "image": "main",
+          "label": "the back of the under-kimono, with pine islands across the shoulders"
+        }
+      ],
+      "hash": "9a2665923f54",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/17/sekka-juban-reflection.mp3",
+      "duration": 89.4,
+      "paragraph_starts": [
+        0.0,
+        22.09,
+        38.74
+      ],
+      "cues": [],
+      "hash": "f0f428b8a379",
+      "voice": "kokoro:af_heart"
+    }
+  ]
+}

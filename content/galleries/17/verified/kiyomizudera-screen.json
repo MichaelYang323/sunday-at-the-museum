@@ -1,0 +1,212 @@
+{
+  "slug": "kiyomizudera-screen",
+  "gallery": "17",
+  "title": "View of Kiyomizudera",
+  "lacma": {
+    "lacma_id": 86933,
+    "collection_url": "https://collections.lacma.org/object/86933",
+    "artist": "Unknown",
+    "artist_bio": null,
+    "title": "View of Kiyomizudera",
+    "place_made": "Japan",
+    "date": "circa 1700",
+    "medium": "Six-panel screen; ink, color, and gold leaf on paper",
+    "dimensions": "Image:  32 1/2 x 102 1/4 in. (81.3 x 259.7 cm); Mount: 37 1/4 x 107 1/2 (95.3 x 273.11 cm)",
+    "credit_line": "Gift of C. Gregory Walsh",
+    "accession_number": "AC1996.11.1",
+    "classification": "Paintings",
+    "on_view_building": "David Geffen Galleries",
+    "on_view_gallery": "Japan: Living Landscapes, Flowing Waters",
+    "location_verified": "2026-12-31"
+  },
+  "confidence": "well-sourced",
+  "narration": [
+    {
+      "text": "Start with the people, because the painter did. Come close and find someone doing something ordinary: a seller with tea, a party on a mat, a woman under a parasol, a monk at the great bell. Then look low on the right, near the falling water. Someone is stripped nearly bare. That is the Otowa, the spring that gives the Temple of Clear Water its name. Wikipedia's article on the temple says visitors still catch and drink it, for its power to grant wishes.",
+      "image": "main"
+    },
+    {
+      "text": "Now find the famous platform on its scaffold of posts. No nail was used in it, according to the same article, and the hall you see here had been rebuilt in 1633. People tested their faith on it. Survive a jump of thirteen metres, the belief went, and your wish would be granted. In the Edo period 234 jumps were recorded, and about 85 in every hundred jumpers lived. In Japanese, to jump off the stage at Kiyomizu still means to take the plunge. The practice was banned in 1872.",
+      "image": "stage",
+      "look": {
+        "image": "stage",
+        "label": "the real veranda in a photograph from around 1880"
+      }
+    },
+    {
+      "text": "Last, step back and look at what the gold is doing. Those clouds are not weather. They are editing. They cover the dull stretches between one building and the next, so that a whole hillside fits on six panels, and they let the painter change scene the way a film cuts. Notice too that nothing shrinks with distance. The people around the pagoda are as large as the people on the terrace. There is no single place where you are meant to stand, so your eye can climb the hill as a pilgrim's legs would.",
+      "image": "main",
+      "look": {
+        "image": "main",
+        "label": "the whole screen, with the temple spread across six panels"
+      }
+    }
+  ],
+  "look_for": [
+    "The bell tower, with a figure at the bell.",
+    "The red three-storey pagoda.",
+    "The nearly naked bather by the waterfall, low on the right.",
+    "Gold clouds hiding what the painter does not need."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "src": "media/17/kiyomizudera-screen/1.jpg",
+      "thumb": "media/17/kiyomizudera-screen/1-thumb.jpg",
+      "caption": "View of Kiyomizudera, circa 1700 (LACMA)",
+      "short": "the whole screen, with the temple spread across six panels",
+      "why": "The temple's buildings strung along the hill between gold clouds.",
+      "paragraph": 0,
+      "remote_url": "https://collections-images.lacma.org/images/86933/86933-1-desktop.jpg",
+      "source_url": "https://collections.lacma.org/object/86933",
+      "license": "Public domain (LACMA open access)",
+      "license_url": null,
+      "attribution": "Museum Associates/LACMA, www.lacma.org"
+    },
+    {
+      "id": "stage",
+      "src": "media/17/kiyomizudera-screen/2.jpg",
+      "thumb": "media/17/kiyomizudera-screen/2-thumb.jpg",
+      "caption": "The veranda of Kiyomizu-dera, photographed about 1880, Adolfo Farsari",
+      "short": "the real veranda in a photograph from around 1880",
+      "why": "The same scaffold of posts, about a century and a half before our own time, to set against the painter's version.",
+      "paragraph": 1,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Circa_1880_detail%2C_from-_Adolfo_Farsari_-_Kiyomizu_Kyoto_%28cropped%29.jpg/500px-Circa_1880_detail%2C_from-_Adolfo_Farsari_-_Kiyomizu_Kyoto_%28cropped%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Circa_1880_detail,_from-_Adolfo_Farsari_-_Kiyomizu_Kyoto_(cropped).jpg",
+      "license": "Public domain",
+      "license_url": "",
+      "attribution": "Adolfo Farsari via Wikimedia Commons"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Kiyomizu-dera",
+      "title": "Kiyomizu-dera - Wikipedia",
+      "fetched": "2026-12-31"
+    }
+  ],
+  "related_in_room": [
+    {
+      "slug": "kakurei-waves",
+      "title": "Rocks Amid Crashing Waves",
+      "why": "the same folding format with every person removed"
+    }
+  ],
+  "nearby": [],
+  "prelude": null,
+  "reflection": {
+    "paragraphs": [
+      {
+        "text": "Judge a screen like this by its small figures. At this scale a face is three or four strokes, so character has to come from posture: the lean of someone carrying a load, the slump of someone who has had enough walking. Pick any two figures and ask whether you could tell their moods apart. Then look at how evenly the painter spreads the interest. There is no hero here, and no dead corner either.",
+        "kind": "eye"
+      },
+      {
+        "text": "The temple's legend puts its founding in 778. Wikipedia's article lists a long run of fires, and records that the main hall of today was put up in 1633, after a fire four years earlier, with a donation from the shogun Tokugawa Iemitsu.",
+        "kind": "fact"
+      },
+      {
+        "text": "In our own reading, the interesting thing is how little separates worship from a day out. Tea is sold beside the sacred spring. A Western visitor may want to ask which it is, a holy place or a park, but the screen does not seem to feel the question. You met pictures of religion on your last visit, in the Egyptian room, where every figure had a task and a rank. Here the crowd has neither. Try the picture both ways. As a devout image it shows a hillside where grace is available to anyone who climbs. As a picture of city life it shows pleasure using religion as its excuse. The gold covers both readings with the same glow, and the painter does not choose. Then think of the opening text. Every one of these picnics was over by evening, and the hall itself has burned and been raised again. The screen keeps the one afternoon.",
+        "kind": "analysis"
+      }
+    ],
+    "words": 275
+  },
+  "listening": null,
+  "curator_note": {
+    "paragraphs": [
+      {
+        "text": "An important category of Japanese genre painting emerged in the sixteenth century called rakuchū rakugaizu (scenes in and around the capital), depicting locations in the imperial city of Kyoto. Arrayed from right to left across two large six-panel screens, these bird’s-eye panoramic views typically feature, on the right screen, scenes of spring and summer in the eastern hills and southern Kyoto, and, on the left screen, autumn and winter in the western hills and northern Kyoto. In the seventeenth century, a subset of rakuchū rakugaizu focused on specific renowned sites, in this case the Kiyomizudera (Temple of Clear Water), situated on a hill in eastern Kyoto. Founded in 778, the temple complex encompasses a gate with protective deity sculptures, a bell tower, a pagoda, a sacred waterfall (the Otowa), numerous subtemples, and, most distinctively, a main hall, one end of which is cantilevered out over a cliff supported by a massive structure of wood posts and crossbeams. The hall’s spacious veranda affords stunning views of the city. Here, every significant building is illustrated in an accurate topological sequence, interspersed with scenes of pilgrims and sellers of tea and refreshments. With their images of townspeople at work and leisure, rakuchū rakugaizu, which remained popular through the eighteenth century, provide vital documentation of everyday life in Kyoto."
+      }
+    ],
+    "author": null,
+    "year": null,
+    "further_reading": [],
+    "source": "LACMA curatorial note",
+    "url": "https://collections.lacma.org/object/86933",
+    "words": 215
+  },
+  "format": 3,
+  "period_text": null,
+  "journal_links": [
+    "Egyptian tomb figures (visit 7)"
+  ],
+  "theorists": [],
+  "lenses": [
+    "social history",
+    "form"
+  ],
+  "themes": [
+    "devotion and leisure",
+    "gold clouds as editing",
+    "views without a vanishing point"
+  ],
+  "fact_check_flags": [],
+  "words": 269,
+  "audio": {
+    "src": "audio/17/kiyomizudera-screen.mp3",
+    "duration": 112.2,
+    "paragraph_starts": [
+      1.89,
+      29.7,
+      74.1
+    ],
+    "hash": "f577c68fa1c3",
+    "voice": "kokoro:af_heart"
+  },
+  "tracks": [
+    {
+      "id": "note",
+      "label": "Curators’ note",
+      "src": "audio/17/kiyomizudera-screen-note.mp3",
+      "duration": 98.8,
+      "paragraph_starts": [
+        4.3
+      ],
+      "cues": [],
+      "hash": "39b8b331160b",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "narration",
+      "label": "Beyond the note",
+      "src": "audio/17/kiyomizudera-screen.mp3",
+      "duration": 112.2,
+      "paragraph_starts": [
+        1.89,
+        29.7,
+        74.1
+      ],
+      "cues": [
+        {
+          "t": 29.7,
+          "para": 1,
+          "image": "stage",
+          "label": "the real veranda in a photograph from around 1880"
+        },
+        {
+          "t": 74.1,
+          "para": 2,
+          "image": "main",
+          "label": "the whole screen, with the temple spread across six panels"
+        }
+      ],
+      "hash": "f577c68fa1c3",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/17/kiyomizudera-screen-reflection.mp3",
+      "duration": 96.2,
+      "paragraph_starts": [
+        0.0,
+        24.61,
+        44.5
+      ],
+      "cues": [],
+      "hash": "7bac109f0a0a",
+      "voice": "kokoro:af_heart"
+    }
+  ]
+}

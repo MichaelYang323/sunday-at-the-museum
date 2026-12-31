@@ -66,8 +66,11 @@ def parse_object(oid):
     if st != 200:
         return None
     body = re.sub(r"<script.*?</script>", "", page, flags=re.S)
-    galleries = [html.unescape(g) for g in re.findall(r'href="/search\?gallery=[^"]*">([^<]+)</a>', body)]
+    # "Collections" is the breadcrumb link back to the search page (it can carry a ?gallery= filter), not a location
+    galleries = [html.unescape(g) for g in re.findall(r'href="/search\?gallery=[^"]*">([^<]+)</a>', body)
+                 if g.strip() != "Collections"]
     building = re.findall(r'href="/search\?building=[^"]*">([^<]+)</a>', body)
+    building = [b for b in building if b.strip() != "Collections"]
     bib = _clean(_dd(body, "Selected Bibliography"))
     rec = {
         "lacma_id": oid,
