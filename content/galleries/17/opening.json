@@ -1,0 +1,57 @@
+{
+  "gallery": "17",
+  "intro": "Follow the water through this room. It falls past a temple in Kyoto, breaks on gold, rears over three boats, slips down a narrow scroll and runs, in silver and gold, across a man's hidden clothes. The seven works span a little over two centuries, from about 1700 to the 1920s, and in all of them water is less a view than a problem: how do you hold still, in line, a thing whose whole nature is to move?\n\nNow borrow the eyes these works were made for. Imagine a Kyoto house, a merchant's perhaps, with mats on the floor and paper screens softening the daylight. You are sitting down, so a folding screen stands around you like weather. At dusk you might see it by oil lamp, when the gold gathers the light and seems to give it back. There are few pictures out at once. A scroll is hung for a season and rolled away again; an album is opened on the floor, one page at a time.\n\nYour eye has also been taught, by poems and sermons, that streams and foam stand for a life that will not stay. That is the first half of the story. The second begins when Japan opens to the West, and these painted waves start to travel. Remember them when you reach the room about industrialization.",
+  "period_text": {
+    "title": "An Account of My Hut (Hōjōki), opening passage",
+    "author": "Kamo no Chōmei",
+    "date": "1212",
+    "attribution": "documented",
+    "translator": "W. G. Aston",
+    "published": 1899,
+    "license": "Public domain",
+    "source_url": "https://en.wikisource.org/wiki/A_History_of_Japanese_Literature/Book_4/Chapter_3",
+    "source_title": "W. G. Aston, A History of Japanese Literature (1899), Wikisource",
+    "intro": "In 1212 a man named Kamo no Chōmei, who had given up the world and gone to live in a tiny hut in the hills, wrote down why. He had lived through fire, famine and earthquake in the capital. He begins with a river. The translation is by W. G. Aston. His word convolvulus means the morning glory, a flower that opens at dawn and is finished by night.",
+    "why": "The most famous sentence about water in Japanese literature, written five centuries before the first work in this room.",
+    "paragraphs": [
+      {
+        "text": "The current of a running stream flows on unceasingly, but the water is not the same: the foam floating on the pool where it lingers, now vanishes and now forms again, but is never lasting. Such are mankind and their habitations."
+      },
+      {
+        "text": "In a splendid capital where the dwellings of the exalted and of the lowly join their roof-trees and with their tiles jostle one another, they may appear to go on without an interval from generation to generation. But we shall find, if we make inquiry, that there are in reality but few which are ancient."
+      },
+      {
+        "text": "In the morning some die, in the evening some are born. Such is life. It may be compared to foam upon the water."
+      }
+    ],
+    "words": 119
+  },
+  "tracks": [
+    {
+      "id": "intro",
+      "label": "Gallery opening",
+      "src": "audio/17/_gallery-intro.mp3",
+      "duration": 75.2,
+      "paragraph_starts": [
+        0.0
+      ],
+      "cues": [],
+      "hash": "c9740641caf9",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "text",
+      "label": "In their own words",
+      "src": "audio/17/_gallery-text.mp3",
+      "duration": 75.4,
+      "paragraph_starts": [
+        26.04,
+        43.01,
+        63.95
+      ],
+      "cues": [],
+      "hash": "5ab93e2bea0a",
+      "voice": "kokoro:af_heart"
+    }
+  ]
+}

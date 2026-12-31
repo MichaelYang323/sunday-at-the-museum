@@ -51,6 +51,14 @@ def _dd(page, label):
     return m.group(1)
 
 
+def _maker(page):
+    """The first maker row. Design objects say "Designed by" or "Architect" instead of "Artist or Maker"."""
+    m = re.search(r'<dt class="font-lacma">([^<]*)</dt>', page)
+    if not m or m.group(1) in ("Title", "Designed for"):
+        return None
+    return _dd(page, m.group(1))
+
+
 def _clean(frag):
     if frag is None:
         return None
@@ -66,14 +74,17 @@ def parse_object(oid):
     if st != 200:
         return None
     body = re.sub(r"<script.*?</script>", "", page, flags=re.S)
-    galleries = [html.unescape(g) for g in re.findall(r'href="/search\?gallery=[^"]*">([^<]+)</a>', body)]
+    # "Collections" is the breadcrumb link back to the search page (it can carry a ?gallery= filter), not a location
+    galleries = [html.unescape(g) for g in re.findall(r'href="/search\?gallery=[^"]*">([^<]+)</a>', body)
+                 if g.strip() != "Collections"]
     building = re.findall(r'href="/search\?building=[^"]*">([^<]+)</a>', body)
+    building = [b for b in building if b.strip() != "Collections"]
     bib = _clean(_dd(body, "Selected Bibliography"))
     rec = {
         "lacma_id": oid,
         "collection_url": url,
-        "artist": (_clean(_dd(body, "Artist or Maker")) or "").split(" | ")[0] or None,
-        "artist_bio": ((_clean(_dd(body, "Artist or Maker")) or "").split(" | ") + [None])[1],
+        "artist": (_clean(_maker(body)) or "").split(" | ")[0] or None,
+        "artist_bio": ((_clean(_maker(body)) or "").split(" | ") + [None])[1],
         "title": _clean(_dd(body, "Title")),
         "place_made": _clean(_dd(body, "Place Made")),
         "date": _clean(_dd(body, "Date Made")),

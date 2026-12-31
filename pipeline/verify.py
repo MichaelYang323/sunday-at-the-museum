@@ -135,7 +135,9 @@ def resolve_image(gallery, slug, img, n):
         if info and license_ok(info["license"]):
             res = {"url": info["url"], "license": info["license"], "license_url": info.get("license_url"),
                    "attribution": (info.get("artist") or "Unknown") + " via Wikimedia Commons",
-                   "source_url": info["file_page"]}
+                   "source_url": info["file_page"],
+                   # Wikimedia rate-limits thumbnails it has not rendered recently; a smaller one is often cached
+                   "fallback": re.sub(r"/(1280|960)px-", "/500px-", info["url"])}
         elif info:
             log("Dropped images (license unclear)", f"{slug}: {img['file']} (license '{info['license']}')")
             return None

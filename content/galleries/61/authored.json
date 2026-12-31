@@ -1,0 +1,879 @@
+{
+ "gallery": {
+  "display_name": "Responses to Industrialization",
+  "intro": "Everything in this room is an answer to a machine. For the first time in history a chair, a teapot or a printed page could be had by the thousand, cheap and identical, and nobody's hands had to care about it. Was that a liberation or a kind of theft? The makers here could not agree, and their quarrel is what you are walking through.\n\nBorrow the eyes of the time. Imagine a city evening in the 1890s, in Glasgow or Chicago or Vienna: coal smoke, wet streets, gaslight giving way to electric bulbs, a hoarding bright with posters. Your grandmother owned a few things, and knew who had made them. You own many, and know no one. The shop window offers you ornament in every historical style, stamped out by the yard.\n\nSo some people went back to the hand. Some asked what iron, copper and printing ink wanted to be. Some decided that ornament itself was the problem. The works we visit run from 1883 to 1923, across England, Scotland, America, Germany and Austria.\n\nIf you come from the Japanese gallery, watch for an old friend. Flat shape, empty ground and the long living line had already crossed the sea, and several of these designers were looking hard at them.",
+  "dont_miss": {
+   "mackintosh-poster": "More than eight feet of printed paper that was meant to be pasted up outdoors. Only about ten survive.",
+   "sullivan-elevator": "A whole skyscraper's worth of ideas in one elevator screen. People walk past it as if it were a doorway."
+  },
+  "period_text": {
+   "title": "The Nature of Gothic, from The Stones of Venice",
+   "author": "John Ruskin",
+   "date": "1853",
+   "attribution": "documented",
+   "published": 1853,
+   "license": "Public domain",
+   "source_url": "https://www.gutenberg.org/cache/epub/30755/pg30755.txt",
+   "source_title": "John Ruskin, The Stones of Venice, volume 2, Project Gutenberg",
+   "context_sources": [
+    "https://en.wikipedia.org/wiki/John_Ruskin"
+   ],
+   "why": "The argument that set this room going: perfect work, Ruskin says, can cost the worker his mind.",
+   "intro": "The quarrel in this room has a beginning, and this is close to it. In 1853 the critic John Ruskin published the second volume of The Stones of Venice, with a chapter called The Nature of Gothic. He was writing about medieval carving, and thinking about Victorian factories. Listen for what he does with the word tool.",
+   "paragraphs": [
+    "You can teach a man to draw a straight line, and to cut one; to strike a curved line, and to carve it; and to copy and carve any number of given lines or forms, with admirable speed and perfect precision; and you find his work perfect of its kind: but if you ask him to think about any of those forms, to consider if he cannot find any better in his own head, he stops; his execution becomes hesitating; he thinks, and ten to one he thinks wrong; ten to one he makes a mistake in the first touch he gives to his work as a thinking being. But you have made a man of him for all that. He was only a machine before, an animated tool.",
+    "You cannot make both. Men were not intended to work with the accuracy of tools, to be precise and perfect in all their actions."
+   ]
+  }
+ },
+ "artworks": {
+  "kelmscott-chaucer": {
+   "lacma_id": 71845,
+   "title": "The Works of Geoffrey Chaucer (Kelmscott Press)",
+   "confidence": "well-sourced",
+   "lenses": [
+    "materials and making",
+    "patronage and markets"
+   ],
+   "narration": [
+    {
+     "image": "open",
+     "text": "Do not read it yet. Stand back until the words blur, and look at the page as a dark thing on a pale one. The black is very black. Leaves and stems crowd in around the text, the letters are heavy and close, and hardly any daylight gets through. Your screen shows a pair of these pages. Whichever opening is on view today, ask the same question: is this a page with a border, or a hedge with a clearing in it?"
+    },
+    {
+     "image": "open",
+     "text": "Now come close. This is the last great project of William Morris, whom you already know as the man who wanted useful things to be beautiful. In 1891 he set up a private press outside London and named it after his house in the country, Kelmscott. LACMA's blog Unframed tells the story of this book. It took four years. Morris designed the type and the borders. His old friend Edward Burne-Jones drew eighty-seven pictures, and William Harcourt Hooper cut them into wood. While they worked, Burne-Jones wrote that if they lived to finish it, it would be like a pocket cathedral. They finished in June of 1896. Morris died four months later."
+    },
+    {
+     "image": "open",
+     "text": "A pocket cathedral. It is a joke, since you would need a large pocket: closed, the book is seventeen inches tall. But it is also exactly right. A cathedral is a building where mason, carver and glazier all serve one design, and nobody's part makes sense alone. Look at how picture, border and type share the same weight of line. If the letters were thinner, the pictures would look like stamps stuck on. If the leaves were lighter, the text would sink through the page."
+    },
+    {
+     "image": "colophon",
+     "text": "How was that blackness made? Slowly. Wikipedia's article on the press says that Morris used iron hand-presses, although faster machines were everywhere, and printed on dampened, handmade paper, so that the type bites in and leaves a dent you can feel. He told buyers not to have the pages pressed flat, because the dents were part of the design. But notice that iron press. He was no purist about the Middle Ages. A modern press was stronger than a wooden one and gave a better black, so he used it."
+    },
+    {
+     "image": "open",
+     "text": "Then there is the matter of who could have one. The edition was 425 copies. Morris was a socialist, and he paid his printers above the usual wage and took them on outings, and all of that made beautiful books that cost a great deal. He knew the trap. Good work, properly paid, is expensive, so the people he most wanted to reach could not afford it. This copy, signed by Morris, came to the museum from the library of Paul Rodman Mabury, an early supporter, and helped to begin its collection of rare books."
+    },
+    {
+     "image": "open",
+     "text": "So here is Chaucer, whose pilgrims are loud, greasy, lustful and funny, dressed like a saint's relic. You may find that absurd. Try one line of the text before you go, and see what you think. Does the splendor help you to hear him, or does it ask you to lower your voice?"
+    }
+   ],
+   "look_for": [
+    "The dent of the type in the paper, in raking light.",
+    "Borders and pictures drawn with lines of the same weight.",
+    "How narrow the margin near the spine is, compared with the outer edge.",
+    "Red printing among the black."
+   ],
+   "images": [
+    {
+     "id": "open",
+     "kind": "commons",
+     "caption": "Another copy: the Kelmscott Chaucer, 1896, opening pages",
+     "paragraph": 0,
+     "short": "the opening pages of the Kelmscott Chaucer",
+     "why": "Black type and leafy borders treated as one design.",
+     "file": "File:Kelmscott Chaucer.jpg"
+    },
+    {
+     "id": "colophon",
+     "kind": "commons",
+     "caption": "Printer's mark of the Kelmscott Press",
+     "paragraph": 3,
+     "short": "the printer's mark of the Kelmscott Press",
+     "why": "Morris's trademark, with its own small thicket of leaves.",
+     "file": "File:KelmscottPressColophone.jpg"
+    }
+   ],
+   "period_text": {
+    "title": "A note on his aims in founding the Kelmscott Press",
+    "author": "William Morris",
+    "date": "1890s",
+    "attribution": "documented",
+    "published": 1902,
+    "license": "Public domain",
+    "source_url": "https://www.gutenberg.org/cache/epub/31596/pg31596.txt",
+    "source_title": "William Morris, The Art and Craft of Printing (1902), Project Gutenberg",
+    "context_sources": [],
+    "why": "Morris says what he was trying to do, in plain words.",
+    "intro": "Here is William Morris on why he started a press. Listen for the promise that his books will be easy to read, and then look back at the page.",
+    "paragraphs": [
+     "I began printing books with the hope of producing some which would have a definite claim to beauty, while at the same time they should be easy to read and should not dazzle the eye, or trouble the intellect of the reader by eccentricity of form in the letters. I have always been a great admirer of the calligraphy of the Middle Ages, & of the earlier printing which took its place."
+    ]
+   },
+   "reflection": {
+    "paragraphs": [
+     {
+      "kind": "eye",
+      "text": "Judge the printing by its blacks. On a hand-press the ink has to be spread evenly over the whole block each time, so look for gray patches in the large dark areas of the border. Then look at the spaces between words, which Morris wanted tight, and see whether any pale rivers run down through the text."
+     },
+     {
+      "kind": "interpretation",
+      "text": "The harshest reader of this book was the economist Thorstein Veblen, in 1899. In The Theory of the Leisure Class he names the Kelmscott Press as the clearest case of what he calls the exaltation of the defective. Handmade books, he says, are more expensive and less convenient, and therefore argue ability on the part of the purchaser to consume freely. The dent in the paper is a receipt.",
+      "cite": "https://www.gutenberg.org/cache/epub/833/pg833.txt"
+     },
+     {
+      "kind": "analysis",
+      "text": "You have used Veblen yourself, and here he is aiming straight at an object in front of you. He scores a hit. But we think his account leaves something out, and Ruskin's text at the start of this gallery says what. Veblen looks only at the buyer. Ruskin looks at the man at the press, and asks what the work was like. Paid well, with a design he could be proud of and a master who worked beside him, that man may have got something real from this book that no purchaser ever saw. Then turn the question on both of them. If a book is good for those who make it and out of reach for nearly everyone who might read it, is that a success? Hold on to that. Almost every beautiful thing in this room was a protest against the factory that only the factory's owners could afford."
+     }
+    ]
+   },
+   "sources": [
+    "https://unframed.lacma.org/2021/06/26/happy-birthday-kelmscott-press",
+    "https://en.wikipedia.org/wiki/Kelmscott_Press",
+    "https://en.wikipedia.org/wiki/Arts_and_Crafts_movement",
+    "https://en.wikipedia.org/wiki/John_Ruskin",
+    "https://www.gutenberg.org/cache/epub/833/pg833.txt",
+    "https://www.gutenberg.org/cache/epub/31596/pg31596.txt"
+   ],
+   "related_in_room": [
+    {
+     "slug": "mackmurdo-chair",
+     "title": "Chair, A. H. Mackmurdo",
+     "why": "another pupil of Ruskin, thirteen years earlier"
+    },
+    {
+     "slug": "hoffmann-tea-set",
+     "title": "Four-piece Tea Set",
+     "why": "the same ideal, in silver, with the same problem of price"
+    }
+   ],
+   "theorists": [
+    "Thorstein Veblen",
+    "John Ruskin"
+   ],
+   "themes": [
+    "the page as architecture",
+    "good work and its price",
+    "the maker's pleasure"
+   ],
+   "journal_links": [
+    "Morris on beauty and use",
+    "Veblen on display"
+   ],
+   "hedged": [
+    "Veblen",
+    "Whichever"
+   ]
+  },
+  "mackmurdo-chair": {
+   "lacma_id": 147450,
+   "title": "Chair, A. H. Mackmurdo",
+   "confidence": "well-sourced",
+   "lenses": [
+    "form",
+    "curation and display"
+   ],
+   "narration": [
+    {
+     "image": "main",
+     "text": "Cover the back of this chair with your hand, and look only at the rest. It is a polite English dining chair, turned legs, leather seat, brass nails, the sort of thing nobody remembers. Now take your hand away. Five flowers on long stems are caught in a current, and the current has gone round behind them, doubled back and tied itself in a loop. It is as if someone had opened a window underwater."
+    },
+    {
+     "image": "wren",
+     "text": "In the same year Mackmurdo designed the page now on your screen, for his own book on Christopher Wren's churches in the City of London. The churches are nowhere to be seen. The same flowers thrash about in the same flood. Wikipedia's article on him reports that Pevsner called this page the first work of Art Nouveau that can be traced. So a manner that would soon curl through half the cities of Europe turned up first on a chair back and a title page, by an architect writing about someone else's calm stone buildings."
+    },
+    {
+     "image": "detail",
+     "text": "Look closely at the back once more, at the holes rather than the wood. The design works because the gaps between stems are as carefully shaped as the stems. Every slip of empty air has a point at one end and a belly in the middle. You have just met this in Japan, or soon will: the space left over is doing half the drawing. And notice how one-sided it is. The frame is perfectly symmetrical, and the plant inside refuses to be."
+    }
+   ],
+   "look_for": [
+    "Five flower heads along the top.",
+    "The loop of stems, lower right of center.",
+    "The shapes of the empty spaces.",
+    "How plain everything below the back is."
+   ],
+   "images": [
+    {
+     "id": "main",
+     "kind": "commons",
+     "caption": "A. H. Mackmurdo, Chair, circa 1883 (LACMA)",
+     "paragraph": 0,
+     "short": "this chair, seen whole",
+     "why": "The plain seat and legs against the wild back.",
+     "file": "File:Chair LACMA M.2009.115 (1 of 5).jpg"
+    },
+    {
+     "id": "wren",
+     "kind": "commons",
+     "caption": "A. H. Mackmurdo, title page of Wren's City Churches, 1883",
+     "paragraph": 1,
+     "short": "Mackmurdo's title page of 1883",
+     "why": "The same flowers in the same current, on paper.",
+     "file": "File:MackmurdoWren1883.gif"
+    },
+    {
+     "id": "detail",
+     "kind": "commons",
+     "caption": "A. H. Mackmurdo, Chair, circa 1883, another view (LACMA)",
+     "paragraph": 2,
+     "short": "another view of the same chair",
+     "why": "The cut-out stems and the spaces between them.",
+     "file": "File:Chair LACMA M.2009.115 (5 of 5).jpg"
+    }
+   ],
+   "reflection": {
+    "paragraphs": [
+     {
+      "kind": "eye",
+      "text": "Thin curves cut from wood are weak, because the grain runs one way and a curve cannot follow it all the way round. So look for the places where the design quietly protects itself: stems that touch their neighbors, loops that brace each other, flower heads that meet the frame. What looks like wildness is partly engineering. Then ask whether you would lean back in it."
+     },
+     {
+      "kind": "fact",
+      "text": "Unframed, LACMA's blog, tells how the chair came here. The curator Wendy Kaplan could not win the money for it the first time, so she persuaded the Huntington, the museum in San Marino, to buy it jointly. The two museums share it. She called it That Chair."
+     },
+     {
+      "kind": "interpretation",
+      "text": "The curators quote Pevsner's judgment that these lines point straight into Art Nouveau. That is a story about beginnings, and Pevsner told it about paper too: Wikipedia's article reports his claim for the Wren title page, and that he traced its sources to Rossetti, Burne-Jones and, through them, William Blake.",
+      "cite": "https://en.wikipedia.org/wiki/Arthur_Heygate_Mackmurdo"
+     },
+     {
+      "kind": "analysis",
+      "text": "Be a little suspicious of firsts. Nobody in 1883 knew that Art Nouveau was coming, so nobody could have seen this as its beginning. The chair became the first of something only when others followed, and when a historian went back to look for a parent. We would still defend it, but for a different reason. Forget what it leads to. Here is an ordinary object whose maker has allowed one part of it to go out of its mind, and kept the rest perfectly sober so that you would notice. That is a judgment about where ornament belongs, and it is a good one. You asked on an earlier visit why tools get elaborated past the point of use. Here the point of use is kept, right up to the seat, and everything past it is given to the air."
+     }
+    ]
+   },
+   "sources": [
+    "https://unframed.lacma.org/2009/11/23/new-joint-acquisition-a-h-mackmurdo-chair",
+    "https://en.wikipedia.org/wiki/Arthur_Heygate_Mackmurdo",
+    "https://en.wikipedia.org/wiki/Art_Nouveau"
+   ],
+   "related_in_room": [
+    {
+     "slug": "mackintosh-poster",
+     "title": "Poster for The Scottish Musical Review",
+     "why": "the living line thirteen years later, pulled straight"
+    }
+   ],
+   "theorists": [
+    "Nikolaus Pevsner"
+   ],
+   "themes": [
+    "shaped emptiness",
+    "the problem of firsts",
+    "sober frame, wild center"
+   ],
+   "journal_links": [
+    "Tools elaborated past use (visit 6)"
+   ],
+   "hedged": [
+    "Japan",
+    "Forget"
+   ]
+  },
+  "sullivan-elevator": {
+   "lacma_id": 165103,
+   "title": "Elevator Surround from the Chicago Stock Exchange Building",
+   "confidence": "well-sourced",
+   "lenses": [
+    "materials and making",
+    "provenance"
+   ],
+   "narration": [
+    {
+     "image": "main",
+     "text": "Start at the bottom and go up, as the elevator did. First plain panels, framed with a narrow chain. Then the great open screen: ovals of thin iron, each with four small balls on stalks inside it, like seeds in a pod. Then a dense band of coppery relief, where circles overlap and stars open. And above that, a row of stems, each ending in more seeds. The thing grows. It is root, stem, flower and seed head, and it is all metal."
+    },
+    {
+     "image": "main",
+     "text": "Now count something. Every pod is the same as its neighbour, because they were made to be repeated, on floor after floor. This is where Sullivan parts company with Ruskin, whose words open this gallery. He did not ask the ironworker to invent. He designed one good cell and let industry multiply it. The label's materials line tells you more: wrought iron, and cast iron with a finish of copper laid on by electricity. It looks like bronze, and the curators' note calls it that, but it is something more modern."
+    },
+    {
+     "image": "building",
+     "text": "The building is gone. On your screen is how it looked. Wikipedia's article says that it had become dilapidated and unprofitable by the late 1960s, and that efforts to save it failed. A photographer and preservationist, Richard Nickel, kept going in to rescue pieces, and he was killed during the demolition. Unframed says this screen was put together from parts of the elevators on the third to the thirteenth floors. So you are looking at one doorway made from many, and standing where its passengers stood."
+    }
+   ],
+   "look_for": [
+    "Four seeds in every iron oval.",
+    "The overlapping circles and small stars in the copper band.",
+    "Tiny differences between repeated parts.",
+    "The row of seed heads along the top."
+   ],
+   "images": [
+    {
+     "id": "main",
+     "kind": "lacma",
+     "caption": "Adler & Sullivan, Elevator Surround from the Chicago Stock Exchange Building, 1892–1894 (LACMA)",
+     "paragraph": 0,
+     "short": "the whole elevator screen",
+     "why": "Panel, screen, frieze and cresting, like a plant from root to seed.",
+     "lacma_id": 165103
+    },
+    {
+     "id": "building",
+     "kind": "commons",
+     "caption": "The Chicago Stock Exchange Building, Chicago",
+     "paragraph": 2,
+     "short": "the Chicago Stock Exchange before it was torn down",
+     "why": "The thirteen-story tower the screen came from.",
+     "file": "File:Oldchicagostockexchange.jpg"
+    }
+   ],
+   "reflection": {
+    "paragraphs": [
+     {
+      "kind": "eye",
+      "text": "Compare the two metals as crafts. The iron screen is drawing: thin line, open air, everything depending on spacing. The copper band is modelling: high and low, light and shade. Good cast ornament keeps its edges crisp, so look into the deepest parts of the band and see whether the detail stays sharp or goes soft, like a coin that has been handled."
+     },
+     {
+      "kind": "interpretation",
+      "text": "In Ornament in Architecture, an essay of 1892, Sullivan asked architects to think of ornament as a garment of poetic imagery, worn over strong, athletic and simple forms. Kaplan, writing on Unframed, argues that for him ornament was not mere decoration, since it expressed the building's structure and its soul.",
+      "cite": "https://unframed.lacma.org/2012/04/24/new-acquisition-elevator-surround-from-the-chicago-stock-exchange-building"
+     },
+     {
+      "kind": "analysis",
+      "text": "This is the man who gave the modern world its favorite slogan, form ever follows function, and look what he did with it. The people who later quoted him to justify bare glass boxes must have looked away from this screen. In our view there is no contradiction. For Sullivan, function was a matter for living things, and what living things do is grow, repeat and flower. Set this beside the idea of the fractal, which you have carried since the Kashmiri shawl. There, small forms nested in larger ones. Here a single unit repeats at one size, and only the frame above changes scale. That is closer to a field of wheat than to a fern. Then think of Nickel. He could not save a building, only pieces. A museum full of rescued pieces is a wonderful thing, and each one is also evidence that something larger was let go."
+     }
+    ]
+   },
+   "sources": [
+    "https://unframed.lacma.org/2012/04/24/new-acquisition-elevator-surround-from-the-chicago-stock-exchange-building",
+    "https://en.wikipedia.org/wiki/Chicago_Stock_Exchange_Building",
+    "https://en.wikipedia.org/wiki/Louis_Sullivan"
+   ],
+   "related_in_room": [
+    {
+     "slug": "loos-clock",
+     "title": "Clock, Adolf Loos",
+     "why": "a visitor to Chicago who drew the opposite conclusion"
+    }
+   ],
+   "theorists": [
+    "Louis Sullivan"
+   ],
+   "themes": [
+    "growth in metal",
+    "repetition without shame",
+    "rescue by fragments"
+   ],
+   "journal_links": [
+    "Kashmiri shawl and nested pattern (visit 5)"
+   ],
+   "hedged": [
+    "Kashmiri",
+    "Kaplan",
+    "Ruskin"
+   ]
+  },
+  "mackintosh-poster": {
+   "lacma_id": 198023,
+   "title": "Poster for The Scottish Musical Review",
+   "confidence": "well-sourced",
+   "lenses": [
+    "form",
+    "condition and conservation"
+   ],
+   "narration": [
+    {
+     "image": "main",
+     "text": "Someone enormous is standing in front of you with eyes closed. Begin with that small, calm face near the top. Then let your eye fall. The robe drops in long straight lines, close together, down and down, until they reach the knees, turn a corner like pipes, and drop again. It is more than eight feet of paper. You are the size of the hem."
+    },
+    {
+     "image": "main",
+     "text": "Now ask what it is. A woman, a man, a tree? The curator Wendy Kaplan, writing on LACMA's blog Unframed, calls the figure androgynous, and says it has merged with a flowering Tree of Life. Look above the head and you will find three green shapes on tall stems, halfway between buds and lamps. Behind is a great white disc, a halo or a moon. And at the shoulders are birds. Two on each side, leaning in toward the face. They are the music. It is the only clue in the picture to what is being advertised, and the words at the bottom have to do the rest: published on the first of each month, price two pence."
+    },
+    {
+     "image": "main",
+     "text": "Look at how few things he uses. Deep blue, soft green, a dusty purple, black, and the bare paper. No shading anywhere. Every shape has a black line around it, and the line changes speed: slow and straight in the robe, quick and whippy at the wings. If you have come from the Japanese gallery, you will recognize the grammar. Flat color, strong outline, emptiness put to work, and a tall narrow sheet like a hanging scroll."
+    },
+    {
+     "image": "cranston",
+     "text": "That was no accident of taste. Wikipedia's article on Mackintosh explains that Glasgow had its own line to Japan, because the Japanese navy and its trainee engineers were in and out of the shipyards on the Clyde. Then, five years after this poster, the traffic turned round, and Kamisaka Sekka came to the Glasgow exhibition to see what Europe had made of his country's art. A guidebook from that same year said that Glasgow was, in truth, a very Tokio for tea-rooms. On your screen is a poster design, credited to Mackintosh himself, for the best known of them, Miss Cranston's: afternoon tea in the white room, from three o'clock, with music on Tuesdays and Thursdays. Its ladies are cousins of the giant in front of you. Kate Cranston was Mackintosh's great client, and one of his tall chairs for her is also in this room, in oak with a rush seat. Find it. It stands four and a half feet high, and it does for furniture just what the poster does for a person."
+    },
+    {
+     "image": "main",
+     "text": "What did the public think? Mackintosh and his three closest friends, two of them sisters, were known as the Spook School. Critics called their figures ghoul-like. Even a friendly writer in the magazine The Studio admitted that his posters might be somewhat trying to the average person. Imagine it, then, where it was meant to be: outdoors, in the rain, pasted on a wall between an advertisement for soap and one for beef extract, with this sleeping giant looking inward while everything around it shouts."
+    },
+    {
+     "image": "main",
+     "text": "Posters are supposed to die on the wall. About ten of these are known to have survived. When this one came to LACMA it was cracked and glued to canvas. Another Unframed post describes how the conservators took it apart into its four sheets, bathed each one, and watched the yellow leave the paper. Then they backed them with something thin, flexible and very strong, attached with wheat starch paste. It was Japanese paper. So the poster now rests on Japan in the most literal way. Look for the three seams where the sheets meet."
+    }
+   ],
+   "look_for": [
+    "Four birds singing toward the face.",
+    "The straight lines of the robe that turn corners like pipes.",
+    "The three horizontal seams between the sheets.",
+    "Lettering with its crossbars pushed up or down.",
+    "The high-backed tea-room chair elsewhere in the gallery."
+   ],
+   "images": [
+    {
+     "id": "main",
+     "kind": "lacma",
+     "caption": "Charles Rennie Mackintosh, Poster for The Scottish Musical Review, 1896 (LACMA)",
+     "paragraph": 0,
+     "short": "the whole poster, from the buds to the lettering",
+     "why": "Flat color and a line that changes speed.",
+     "lacma_id": 198023
+    },
+    {
+     "id": "cranston",
+     "kind": "commons",
+     "caption": "Poster design for Miss Cranston's tea rooms, Glasgow, credited to Charles Rennie Mackintosh, circa 1897",
+     "paragraph": 3,
+     "short": "a poster design for Miss Cranston's tea rooms",
+     "why": "The same tall figures, selling afternoon tea.",
+     "file": "File:Miss Cranston's.jpg"
+    }
+   ],
+   "reflection": {
+    "paragraphs": [
+     {
+      "kind": "eye",
+      "text": "Test the symmetry. Fold the poster in your mind down the middle and check one side against the other: the birds, the dots, the buds at the top. Two of the three buds do not match. Once you see that, the whole figure starts to feel drawn rather than stamped. Then study the lettering, where the letters are part of the architecture, with crossbars that ride too high or too low."
+     },
+     {
+      "kind": "interpretation",
+      "text": "The German critic Hermann Muthesius wrote in 1902 that Mackintosh's work embodied the Scottish character itself, a mixture, in Kaplan's quotation, of Puritanism with romanticism and abstinence with mysticism.",
+      "cite": "https://unframed.lacma.org/node/1363"
+     },
+     {
+      "kind": "analysis",
+      "text": "Muthesius gives you a neat way to look: the straight lines are the Puritan and the birds are the mystic. But notice what kind of claim it is. He takes a style and finds a nation in it. You could as easily say that its flatness is Japanese, its tangled line is Celtic and its closed eyes come from the Symbolists on the Continent, and Unframed mentions the last two. A national style, we suspect, is often a recipe whose foreign ingredients have been forgotten. What cannot be shared out among countries is the drawing. You love Klimt, Kay Nielsen and Lautrec, and you will know why this holds you. It takes the most commercial thing in the street and gives it the stillness of an altar. Is that a failure as advertising? You have now looked at it longer than anyone looks at a poster."
+     }
+    ]
+   },
+   "sources": [
+    "https://unframed.lacma.org/node/1363",
+    "https://unframed.lacma.org/node/2826",
+    "https://en.wikipedia.org/wiki/Charles_Rennie_Mackintosh",
+    "https://en.wikipedia.org/wiki/Catherine_Cranston",
+    "https://en.wikipedia.org/wiki/The_Glasgow_School",
+    "https://en.wikipedia.org/wiki/Kamisaka_Sekka"
+   ],
+   "related_in_room": [
+    {
+     "slug": "mackmurdo-chair",
+     "title": "Chair, A. H. Mackmurdo",
+     "why": "where this family of lines begins"
+    },
+    {
+     "slug": "hoffmann-tea-set",
+     "title": "Four-piece Tea Set",
+     "why": "Hoffmann's Vienna invited Mackintosh to exhibit"
+    }
+   ],
+   "theorists": [
+    "Hermann Muthesius"
+   ],
+   "themes": [
+    "Japan and Glasgow",
+    "the poster as altar",
+    "national styles and their ingredients"
+   ],
+   "journal_links": [
+    "Klimt, Kay Nielsen, Lautrec and posters"
+   ],
+   "hedged": [
+    "Klimt",
+    "Nielsen",
+    "Lautrec",
+    "Kay",
+    "Japan",
+    "Tuesdays",
+    "Thursdays",
+    "Deep",
+    "Fold",
+    "Symbolists"
+   ]
+  },
+  "blacker-armchair": {
+   "lacma_id": 69497,
+   "title": "Armchair from the Robert R. Blacker House, Greene & Greene",
+   "confidence": "well-sourced",
+   "lenses": [
+    "provenance",
+    "materials and making"
+   ],
+   "narration": [
+    {
+     "image": null,
+     "text": "Go to the joints first. In most chairs the places where one piece of wood meets another are hidden, as if they were slightly embarrassing. Here they are where the interest is. Look at where the arm meets the post, and where the rails meet the legs, and look for small dark accents. The label lists mahogany, oak and ebony, and the black one is ebony. Then run your eye along an edge and see how it has been softened, so that it seems worn by hands rather than cut by a blade."
+    },
+    {
+     "image": "cloud",
+     "text": "Next, find a horizontal line that does not stay horizontal. Somewhere on a Greene and Greene piece there is usually a rail that runs level, steps up in a gentle curve, and runs level again. It is known as the cloud lift. Wikipedia's article on the firm explains that it came by way of Japan from Chinese furniture. Your screen shows the fireside in the Gamble House, by the same architects. Look at the great beam across the top of the picture, and watch it step up. Then check whether you can see the same thing here in the chair."
+    },
+    {
+     "image": "cloud",
+     "text": "Charles and Henry Greene were brothers, sent as boys to a school where they learned to work wood and metal with their hands. When they traveled west to Pasadena in 1893 they stopped at the great fair in Chicago, and there they saw a building that Japan had put up, a half-size version of an ancient temple hall at Uji. They had never been to Japan, and as designers they learned it from world's fairs. That was enough. The article says that Charles went to another fair, in St. Louis in 1904, and that after it the influence began to show. In Japanese timber building the structure is not dressed up. The brackets and beams are the ornament."
+    },
+    {
+     "image": "house",
+     "text": "This is the house. Robert Blacker was a retired lumberman from Michigan, so he knew wood. In 1907 he and his wife Nellie had everything designed for them, down to the plates around the keyholes, at a cost of more than a hundred thousand dollars. The brothers' furniture was built by two more brothers, Peter and John Hall. So imagine this chair where it began: a low, dim living room in the California afternoon, everything in it speaking the same quiet language, and somebody sitting down."
+    },
+    {
+     "image": "house",
+     "text": "Then the language was broken up. Nellie Blacker died in 1946, with no heirs. According to Wikipedia's article on the house, her will asked that the house, land and furniture be sold together. They were not. The gardens were cut into lots, and the furniture went at what became known as the yard sale. Neighbors carried pieces home down the street. In 1985 it happened again, when a new owner had more than forty lamps taken down, and then some of the colored glass, to be sold. People in Pasadena stood guard outside, day and night. The city passed an emergency ordinance to slow such things down. And the prices rose. In 2007 a living room chair from this house was sold at auction for over nine hundred thousand dollars."
+    },
+    {
+     "image": null,
+     "text": "So this is a beautiful object, and it is also a word cut out of a sentence. You can admire the word. But a chair like this was drawn to sit under one particular lamp, beside one particular window, and a museum floor can only hint at that. The house still stands in Pasadena. LACMA has no open photograph of the chair for us to show you, so give it an extra minute with your own eyes, from the side as well as the front."
+    }
+   ],
+   "look_for": [
+    "Small dark accents of ebony.",
+    "Edges rounded as if by use.",
+    "A rail that steps up and levels off again.",
+    "How the arm meets the front post."
+   ],
+   "images": [
+    {
+     "id": "cloud",
+     "kind": "commons",
+     "caption": "For comparison: the fireside in the Gamble House, by Greene & Greene",
+     "paragraph": 1,
+     "short": "the fireside in the Gamble House, by the same architects",
+     "why": "The cloud lift on the scale of a room, in the beam overhead.",
+     "file": "File:Gamble House By Cullen328.jpg"
+    },
+    {
+     "id": "house",
+     "kind": "commons",
+     "caption": "The Robert R. Blacker House, Pasadena",
+     "paragraph": 3,
+     "short": "the Blacker House in Pasadena",
+     "why": "The house that this chair was designed for.",
+     "file": "File:BlackerHouse 7-1-07.jpg"
+    }
+   ],
+   "reflection": {
+    "paragraphs": [
+     {
+      "kind": "eye",
+      "text": "An honest joint and an expressive one are different things. Some of the dark pegs on furniture like this do a job, and some only cover a screw or mark a spot for the eye. You cannot always tell from outside. So use your eye as a carpenter would. Ask of each dark square: if I took you away, would anything move? If the answer is no, you have found ornament dressed up as structure."
+     },
+     {
+      "kind": "interpretation",
+      "text": "Ruskin, in the chapter that opens this gallery, complains that to get perfect precision out of workers you must unhumanize them. Set his complaint beside this chair. The precision here is extraordinary, and yet the Halls' workshop was as far from his factory as you could wish.",
+      "cite": "https://www.gutenberg.org/cache/epub/30755/pg30755.txt"
+     },
+     {
+      "kind": "analysis",
+      "text": "Perhaps Ruskin had the wrong villain. Precision never harmed anybody. What he feared was precision without a say in the matter, and a chair like this suggests, to us, that skill can be a freedom when the worker understands the whole design. On the African and Egyptian visits you asked what happens to an object when it leaves the place it was made for. That question usually comes with an ocean and an empire attached. Here it happened a short drive from this museum, inside the law, to people who had money. Nobody was conquered. A family died out, a will was ignored, and taste improved, so that the pieces became worth more than the whole. Does that make the loss smaller? You could also say that it made this meeting possible. In the Blackers' living room, you would have needed an invitation."
+     }
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Greene_and_Greene",
+    "https://en.wikipedia.org/wiki/Robert_R._Blacker_House",
+    "https://www.gutenberg.org/cache/epub/30755/pg30755.txt"
+   ],
+   "related_in_room": [
+    {
+     "slug": "sullivan-elevator",
+     "title": "Elevator Surround",
+     "why": "another piece saved from a larger whole"
+    }
+   ],
+   "theorists": [
+    "John Ruskin"
+   ],
+   "themes": [
+    "joints as ornament",
+    "Japan learned at the fair",
+    "a set broken up"
+   ],
+   "journal_links": [
+    "Objects that leave their place (visit 7)"
+   ],
+   "hedged": [
+    "African",
+    "Egyptian",
+    "Neighbors"
+   ]
+  },
+  "kandinsky-mirror": {
+   "lacma_id": 67915,
+   "title": "The Mirror",
+   "confidence": "well-sourced",
+   "lenses": [
+    "perception",
+    "iconography"
+   ],
+   "narration": [
+    {
+     "image": "song",
+     "text": "It is small, so go right up to it. Begin with the darkness. The picture is not drawn on a pale ground with dark lines. It comes up out of black, like something seen by firelight. Then find the place where her skirt ends. You will have trouble. The bursts on the cloth turn into flowers in the grass, and for a moment you cannot say which side of the border you are on. On your screen is another picture of his from about the same time, a boat full of singers, built in the same glowing patches."
+    },
+    {
+     "image": "couple",
+     "text": "He had learned to see like this in the far north of Russia. Wikipedia's article on Kandinsky says that in 1889, at the age of twenty-three, he went with a research party to the Vologda region, and that the painted houses there made him feel he was moving into a picture. Then, before he left Moscow, he stood in front of one of Monet's haystacks and could not tell what it was. The catalogue had to inform him. He was upset, and then he found that he could not forget it. Think of this print as those two memories, joined. A painting to walk into, and a subject that is starting not to matter."
+    },
+    {
+     "image": "song",
+     "text": "Now the mirror. By every rule of the fairy tale it should give her back her face. It does not. What is in it is a piece of the world, so simplified that it is nearly a pattern. A few years later he would leave out the woman and keep what was in the glass."
+    }
+   ],
+   "look_for": [
+    "The place where skirt becomes meadow.",
+    "What the mirror actually shows.",
+    "Black used as light would be, between the colors.",
+    "Edges cut by a gouge, slightly angular."
+   ],
+   "images": [
+    {
+     "id": "song",
+     "kind": "commons",
+     "caption": "For comparison: Wassily Kandinsky, Song, 1906",
+     "paragraph": 0,
+     "short": "Kandinsky's Song, from a year earlier",
+     "why": "Glowing patches coming out of the dark, as in the print.",
+     "file": "File:Kandinsky - Lied (Chanson), 1906.png"
+    },
+    {
+     "id": "couple",
+     "kind": "commons",
+     "caption": "For comparison: Wassily Kandinsky, Riding Couple, Lenbachhaus, Munich",
+     "paragraph": 1,
+     "short": "his Riding Couple, an old Russia made of dots of light",
+     "why": "A remembered Russia, dissolving into points of color.",
+     "file": "File:Wassily Kandinsky - Reitendes Paar - GMS 26 - Lenbachhaus.jpg"
+    }
+   ],
+   "reflection": {
+    "paragraphs": [
+     {
+      "kind": "eye",
+      "text": "Linoleum has no grain, so the knife can turn any way it likes, and the danger is that everything goes soft. Look at whether he has kept the cuts lively. Then study how the colors sit in their dark compartments. If a color slips over its edge, the print looks careless. If every edge is perfect, it looks dead. See where this one falls."
+     },
+     {
+      "kind": "interpretation",
+      "text": "Here is a surprise from the man himself. In Concerning the Spiritual in Art, which came out a few years after this print, Kandinsky warns that if painters break at once with nature, and devote themselves purely to combinations of color and abstract form, they will produce mere decoration, suited to neckties or carpets.",
+      "cite": "https://www.gutenberg.org/cache/epub/5321/pg5321.txt"
+     },
+     {
+      "kind": "analysis",
+      "text": "Neckties or carpets. It is a revealing thing for him to fear, because the curators describe a man who designed jewelry, embroidery and clothes. He had come to painting through the decorated house, and now he wanted a wall between them. You will not agree with him, perhaps. You have stood before a Kashmiri shawl and not found it mere. We would say that this print is the better argument. It has a decorator's flatness and a decorator's joy, and it still has an inside. What gives it one? Try this answer: it holds something back. A carpet, however fine, shows you everything it knows. There is something in that mirror you cannot quite make out, and so you go on looking."
+     }
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Wassily_Kandinsky",
+    "https://www.gutenberg.org/cache/epub/5321/pg5321.txt"
+   ],
+   "related_in_room": [
+    {
+     "slug": "mackintosh-poster",
+     "title": "Poster for The Scottish Musical Review",
+     "why": "another dreaming figure dissolving into pattern"
+    }
+   ],
+   "theorists": [
+    "Wassily Kandinsky"
+   ],
+   "themes": [
+    "figure turning into ground",
+    "fear of decoration",
+    "a mirror that will not flatter"
+   ],
+   "journal_links": [
+    "Kashmiri shawl (visit 5)",
+    "Craft and decoration"
+   ],
+   "hedged": [
+    "Kashmiri",
+    "Song",
+    "Riding",
+    "Linoleum"
+   ]
+  },
+  "loos-clock": {
+   "lacma_id": 135884,
+   "title": "Clock, Adolf Loos",
+   "confidence": "well-sourced",
+   "lenses": [
+    "philosophy of art",
+    "function and ritual"
+   ],
+   "narration": [
+    {
+     "image": null,
+     "text": "Wait for the pendulum to catch your eye, moving or not, and then look past it. You can see all the way through this clock. Most clocks for the home are a small building with a secret inside: a temple, a cottage, a cathedral front. Loos has kept the building and removed the secret. What is left is a box of light, held by metal edges, with the works standing in the middle like something in a museum case. The clock was already a display before it came to one."
+    },
+    {
+     "image": "desk",
+     "text": "On your screen is a desk by Loos for a client with the same surname, Friedmann, photographed in an exhibition, with an English chair beside it. Plain, solid, slightly dull, until you notice the brass and the grain. That was his trick. Wikipedia's article on him points out that his interiors were often finished in rich and expensive materials, stone, marble and wood, laid in flat planes so that their natural patterns showed. He had nothing against pleasure. He wanted it to come from the stuff itself, and not from something stuck on top."
+    },
+    {
+     "image": "looshaus",
+     "text": "He could also start a fight. Next on the screen is the building he put up opposite the palace in Vienna, with a bare upper front that enraged the city. He was made to add window boxes. As a young man he had gone to Chicago and admired Louis Sullivan, whose elevator screen is in this room. So the same teacher stands behind the most flowering metalwork here and the barest. Go and look at the two in turn. Then come back and check one thing. The brass on this clock has edges, corners and proportions that somebody chose with great care. Is that not a kind of ornament?"
+    }
+   ],
+   "look_for": [
+    "What you can see through the clock.",
+    "The proportions of the metal frame.",
+    "Places where the glass meets the metal.",
+    "Anything at all that is not needed."
+   ],
+   "images": [
+    {
+     "id": "desk",
+     "kind": "commons",
+     "caption": "For comparison: Adolf Loos, desk for the Friedmann house, with an English chair",
+     "paragraph": 1,
+     "short": "a desk by Loos for a client named Friedmann",
+     "why": "Plain form, good wood, brass where the hand goes.",
+     "file": "File:Adolf Loos Schreibtisch Haus Friedmann und englischer Stuhl F.O.Schmidt.jpg"
+    },
+    {
+     "id": "looshaus",
+     "kind": "commons",
+     "caption": "The Looshaus, Michaelerplatz, Vienna",
+     "paragraph": 2,
+     "short": "the building by Loos that scandalized Vienna",
+     "why": "Rich stone below, bare wall above.",
+     "file": "File:Looshaus Michaelerplatz.JPG"
+    }
+   ],
+   "reflection": {
+    "paragraphs": [
+     {
+      "kind": "eye",
+      "text": "With no ornament there is nowhere to hide. Every edge has to be straight, every corner has to close, and the glass must be clean. So inspect it as you would a laboratory instrument. Simplicity of this kind is a luxury finish. A leaf or a scroll can cover a bad joint, and Loos has turned down the cover."
+     },
+     {
+      "kind": "interpretation",
+      "text": "Loos's lecture Ornament and Crime, first given in 1910 and usually misdated to 1908, is remembered as an attack on taste. Wikipedia's article brings out the economic argument. Ornament goes out of style, so the labor spent on it is thrown away while the object is still perfectly good, and that waste is the crime. It adds that he never argued for removing all ornament.",
+      "cite": "https://en.wikipedia.org/wiki/Ornament_and_Crime"
+     },
+     {
+      "kind": "analysis",
+      "text": "That is a serious argument, and it sounds very modern: he is describing planned obsolescence, and the wardrobe full of clothes that still fit. But the same text ranks whole peoples by how far they have given up decorating themselves, and puts tattooed Papuans near the bottom. You cannot simply cut that part out, because the idea of progress holds the essay up. You have spent several Sundays with African, Andean and Egyptian makers for whom pattern was thought, law and prayer. Beside them his ladder looks foolish. So keep the clock and argue with the man. As a thing it is lovely: honest, calm, and generous about how it works. As a law for everyone, it would have cost us most of the museum. Which would you rather have on your own shelf, though? You may answer differently for the shelf and for the world."
+     }
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Adolf_Loos",
+    "https://en.wikipedia.org/wiki/Ornament_and_Crime"
+   ],
+   "related_in_room": [
+    {
+     "slug": "sullivan-elevator",
+     "title": "Elevator Surround",
+     "why": "the American teacher he admired"
+    },
+    {
+     "slug": "hoffmann-tea-set",
+     "title": "Four-piece Tea Set",
+     "why": "the rival camp in the same city"
+    }
+   ],
+   "theorists": [
+    "Adolf Loos"
+   ],
+   "themes": [
+    "transparency as display",
+    "waste and fashion",
+    "a good object, a bad law"
+   ],
+   "journal_links": [
+    "Loos in gallery 15",
+    "Ornament as thought"
+   ],
+   "hedged": [
+    "African",
+    "Andean",
+    "Egyptian",
+    "Simplicity",
+    "Papuans",
+    "Sundays"
+   ]
+  },
+  "hoffmann-tea-set": {
+   "lacma_id": 135811,
+   "title": "Four-piece Tea Set, Josef Hoffmann",
+   "confidence": "well-sourced",
+   "lenses": [
+    "patronage and markets",
+    "form"
+   ],
+   "narration": [
+    {
+     "image": null,
+     "text": "Look at the shapes before the silver. The tray is two feet long and less than five inches wide, more like a shelf or a stage, and the teapot stands on it over nine inches high and only about three across. Nobody needs a teapot to be that thin. Everything has been drawn upward or stretched sideways, like dancers in a line. Now come in and find the one soft thing, the carved ivory of the handles. Your fingers would have met flowers."
+    },
+    {
+     "image": "boxes",
+     "text": "This is late Hoffmann, and he had traveled a long way to reach it. On your screen is his work of nearly twenty years before: plain sheet metal, punched with a grid of holes. He used the square so faithfully that people called him Quadratl-Hoffmann, Little Square Hoffmann. As a young man he had written that design must be stripped of useless ornament. So what are tulips doing here? You might say that he gave in. Or you might notice that the discipline is still present underneath, in the proportions, and that he now trusts it enough to let something bloom."
+    },
+    {
+     "image": "boxes",
+     "text": "The rest is a story of friendship and hard luck. You have heard how the shop in New York lasted only a year and a half. But follow the set to its buyer. Frances Marion was thrown out of school at twelve for drawing rude cartoons of her teacher, and she grew up to be one of the most powerful writers in Hollywood, with more than 325 scripts to her name and two Oscars. So a tea set drawn in hungry Vienna came to belong to a woman who earned her own money in the newest art of all, and it ended up in Los Angeles, which is why you can see it."
+    }
+   ],
+   "look_for": [
+    "How narrow the teapot is for its height.",
+    "Carved tulips on the ivory.",
+    "Fluted or hammered light on the silver.",
+    "The long tray, like a stage."
+   ],
+   "images": [
+    {
+     "id": "boxes",
+     "kind": "commons",
+     "caption": "For comparison: Josef Hoffmann for the Wiener Werkstätte, sheet-metal vessels, 1904–1907",
+     "paragraph": 1,
+     "short": "Hoffmann's metalwork from twenty years earlier",
+     "why": "The strict grid that came before the tulips.",
+     "file": "File:Wiener werkstätte, josef hoffman, recipienti in lamiera, 1904-07.JPG"
+    }
+   ],
+   "reflection": {
+    "paragraphs": [
+     {
+      "kind": "eye",
+      "text": "Silver is judged by its reflections. On a badly raised surface they wobble. On a good one they slide. Move your head slowly from side to side and watch the light travel along the teapot. Then compare the pieces with each other. A set should look like a family, and not like one object made in four sizes. What has each piece kept, and what has it changed?"
+     },
+     {
+      "kind": "interpretation",
+      "text": "Hoffmann's workshop wanted the total work of art, where everything down to the last detail is consciously designed. Its opponent was Loos, whose clock is in this room. Wikipedia's article mentions his satire The Story of a Poor Rich Man, about a man and his designer.",
+      "cite": "https://en.wikipedia.org/wiki/Adolf_Loos"
+     },
+     {
+      "kind": "analysis",
+      "text": "The two men agree on more than they would have liked. Both hated the factory's cheap historical trimmings. Both ended up making things for rich people. What divides them is trust. Loos leaves you alone with a plain object, and Hoffmann wants to look after you, down to where your thumb goes. In our view this set makes the best case for him, because it is so good to imagine using. But think back to Morris, and to the start of the room. Forty years of argument about how to save ordinary life from the machine have brought us to a silver tea set priced at 650 dollars and bought by a screenwriter. The movies she wrote were a machine-made art, copied by the thousand and cheap enough for anyone. Perhaps the answer that Morris was looking for was playing down the street."
+     }
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Josef_Hoffmann",
+    "https://en.wikipedia.org/wiki/Wiener_Werkst%C3%A4tte",
+    "https://en.wikipedia.org/wiki/Frances_Marion",
+    "https://en.wikipedia.org/wiki/Joseph_Urban",
+    "https://en.wikipedia.org/wiki/Adolf_Loos"
+   ],
+   "related_in_room": [
+    {
+     "slug": "kelmscott-chaucer",
+     "title": "The Works of Geoffrey Chaucer",
+     "why": "the ideal at the beginning of the story"
+    },
+    {
+     "slug": "loos-clock",
+     "title": "Clock, Adolf Loos",
+     "why": "the other side of the Viennese argument"
+    }
+   ],
+   "theorists": [
+    "Adolf Loos",
+    "Josef Hoffmann"
+   ],
+   "themes": [
+    "discipline and bloom",
+    "total design",
+    "the machine-made art of film"
+   ],
+   "journal_links": [
+    "Morris on beauty and use",
+    "Benjamin on film"
+   ],
+   "hedged": [
+    "Forty"
+   ]
+  }
+ }
+}

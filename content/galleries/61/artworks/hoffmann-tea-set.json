@@ -1,0 +1,93 @@
+{
+  "lacma_id": 135811,
+  "title": "Four-piece Tea Set, Josef Hoffmann",
+  "confidence": "well-sourced",
+  "lenses": [
+    "patronage and markets",
+    "form"
+  ],
+  "narration": [
+    {
+      "image": null,
+      "text": "Look at the shapes before the silver. The tray is two feet long and less than five inches wide, more like a shelf or a stage, and the teapot stands on it over nine inches high and only about three across. Nobody needs a teapot to be that thin. Everything has been drawn upward or stretched sideways, like dancers in a line. Now come in and find the one soft thing, the carved ivory of the handles. Your fingers would have met flowers."
+    },
+    {
+      "image": "boxes",
+      "text": "This is late Hoffmann, and he had traveled a long way to reach it. On your screen is his work of nearly twenty years before: plain sheet metal, punched with a grid of holes. He used the square so faithfully that people called him Quadratl-Hoffmann, Little Square Hoffmann. As a young man he had written that design must be stripped of useless ornament. So what are tulips doing here? You might say that he gave in. Or you might notice that the discipline is still present underneath, in the proportions, and that he now trusts it enough to let something bloom."
+    },
+    {
+      "image": "boxes",
+      "text": "The rest is a story of friendship and hard luck. You have heard how the shop in New York lasted only a year and a half. But follow the set to its buyer. Frances Marion was thrown out of school at twelve for drawing rude cartoons of her teacher, and she grew up to be one of the most powerful writers in Hollywood, with more than 325 scripts to her name and two Oscars. So a tea set drawn in hungry Vienna came to belong to a woman who earned her own money in the newest art of all, and it ended up in Los Angeles, which is why you can see it."
+    }
+  ],
+  "look_for": [
+    "How narrow the teapot is for its height.",
+    "Carved tulips on the ivory.",
+    "Fluted or hammered light on the silver.",
+    "The long tray, like a stage."
+  ],
+  "images": [
+    {
+      "id": "boxes",
+      "kind": "commons",
+      "caption": "For comparison: Josef Hoffmann for the Wiener Werkstätte, sheet-metal vessels, 1904–1907",
+      "paragraph": 1,
+      "short": "Hoffmann's metalwork from twenty years earlier",
+      "why": "The strict grid that came before the tulips.",
+      "file": "File:Wiener werkstätte, josef hoffman, recipienti in lamiera, 1904-07.JPG"
+    }
+  ],
+  "reflection": {
+    "paragraphs": [
+      {
+        "kind": "eye",
+        "text": "Silver is judged by its reflections. On a badly raised surface they wobble. On a good one they slide. Move your head slowly from side to side and watch the light travel along the teapot. Then compare the pieces with each other. A set should look like a family, and not like one object made in four sizes. What has each piece kept, and what has it changed?"
+      },
+      {
+        "kind": "interpretation",
+        "text": "Hoffmann's workshop wanted the total work of art, where everything down to the last detail is consciously designed. Its opponent was Loos, whose clock is in this room. Wikipedia's article mentions his satire The Story of a Poor Rich Man, about a man and his designer.",
+        "cite": "https://en.wikipedia.org/wiki/Adolf_Loos"
+      },
+      {
+        "kind": "analysis",
+        "text": "The two men agree on more than they would have liked. Both hated the factory's cheap historical trimmings. Both ended up making things for rich people. What divides them is trust. Loos leaves you alone with a plain object, and Hoffmann wants to look after you, down to where your thumb goes. In our view this set makes the best case for him, because it is so good to imagine using. But think back to Morris, and to the start of the room. Forty years of argument about how to save ordinary life from the machine have brought us to a silver tea set priced at 650 dollars and bought by a screenwriter. The movies she wrote were a machine-made art, copied by the thousand and cheap enough for anyone. Perhaps the answer that Morris was looking for was playing down the street."
+      }
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Josef_Hoffmann",
+    "https://en.wikipedia.org/wiki/Wiener_Werkst%C3%A4tte",
+    "https://en.wikipedia.org/wiki/Frances_Marion",
+    "https://en.wikipedia.org/wiki/Joseph_Urban",
+    "https://en.wikipedia.org/wiki/Adolf_Loos"
+  ],
+  "related_in_room": [
+    {
+      "slug": "kelmscott-chaucer",
+      "title": "The Works of Geoffrey Chaucer",
+      "why": "the ideal at the beginning of the story"
+    },
+    {
+      "slug": "loos-clock",
+      "title": "Clock, Adolf Loos",
+      "why": "the other side of the Viennese argument"
+    }
+  ],
+  "theorists": [
+    "Adolf Loos",
+    "Josef Hoffmann"
+  ],
+  "themes": [
+    "discipline and bloom",
+    "total design",
+    "the machine-made art of film"
+  ],
+  "journal_links": [
+    "Morris on beauty and use",
+    "Benjamin on film"
+  ],
+  "hedged": [
+    "Forty"
+  ],
+  "slug": "hoffmann-tea-set"
+}

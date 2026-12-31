@@ -1,0 +1,230 @@
+{
+  "slug": "kakurei-waves",
+  "gallery": "17",
+  "title": "Rocks Amid Crashing Waves",
+  "lacma": {
+    "lacma_id": 224959,
+    "collection_url": "https://collections.lacma.org/object/224959",
+    "artist": "Yamaato Kakurei",
+    "artist_bio": "Japan, active circa 1790-1820",
+    "title": "Rocks Amid Crashing Waves",
+    "place_made": null,
+    "date": "circa 1810",
+    "medium": "Pair of eight-panel screens; gold leaf, mineral pigments (including malachite and azurite), and ink on paper",
+    "dimensions": "(.1-.2; each) Image: 64 13/16 × 191 3/16 in. (164.6 × 485.6 cm)\r\n(.1-.2; each) Mount: 66 3/8 × 192 3/4 × 11/16 in. (168.6 × 489.6 × 1.7 cm)",
+    "credit_line": "Gift of the 2017 Collectors Committee with additional funds provided by Laurie and Bill Benenson",
+    "accession_number": "M.2017.90.1-.2",
+    "classification": "Paintings",
+    "on_view_building": "David Geffen Galleries",
+    "on_view_gallery": "Japan: Living Landscapes, Flowing Waters",
+    "location_verified": "2026-12-31"
+  },
+  "confidence": "well-sourced",
+  "narration": [
+    {
+      "text": "Do what the room invites and lower yourself: a bench, a crouch, whatever your knees allow. Then follow one wave. Its body is built from long parallel lines, laid side by side like combed hair, and they bend together as the water swells. At the crest the system breaks. The lines stop and the foam begins, white, hooked, edged in ink. Order, then the point where order gives way.",
+      "image": "main"
+    },
+    {
+      "text": "The rocks do the opposite job. They are the slowest things here, dark, blunt, dotted with green moss that is ground malachite. In the middle one the sea has worn a hole. Between the two, stone and water, there is no beach and no horizon to steady you, and behind them where you would expect a sky there is only gold leaf. Look closely and you can see the edges of the squares.",
+      "image": "main"
+    },
+    {
+      "text": "Kakurei's teacher, Maruyama Ōkyo, came to painting by an odd road. Wikipedia's article on him says that as a teenager he worked for a toy shop, painting the faces of dolls. When the shop began to sell European stereoscopes, he learned to make the pictures that went inside, views that seemed to have depth. He later became famous for drawing from nature, and some critics complained that he was too devoted to it. So this pattern has observation underneath it. For the other pole, set it beside Ogata Kōrin's river, on your screen now, where the current has become pure ornament. Kakurei's sea lies somewhere between a study of water and a design made from it.",
+      "image": "korin",
+      "look": {
+        "image": "korin",
+        "label": "Ogata Kōrin's river, from his plum blossom screens"
+      }
+    }
+  ],
+  "look_for": [
+    "The parallel lines inside each wave, and where they break.",
+    "The hole worn through the central rock.",
+    "Seams of the square gold leaves.",
+    "Painting that carries on across the hinges."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "src": "media/17/kakurei-waves/1.jpg",
+      "thumb": "media/17/kakurei-waves/1-thumb.jpg",
+      "caption": "Yamaato Kakurei, Rocks Amid Crashing Waves, circa 1810 (LACMA)",
+      "short": "the waves, drawn in long parallel lines",
+      "why": "Banded blue lines, hooked foam and moss-dotted rock against gold.",
+      "paragraph": 0,
+      "remote_url": "https://collections-images.lacma.org/images/224959/224959-1-desktop.jpg",
+      "source_url": "https://collections.lacma.org/object/224959",
+      "license": "Public domain (LACMA open access)",
+      "license_url": null,
+      "attribution": "Museum Associates/LACMA, www.lacma.org"
+    },
+    {
+      "id": "korin",
+      "src": "media/17/kakurei-waves/2.jpg",
+      "thumb": "media/17/kakurei-waves/2-thumb.jpg",
+      "caption": "Ogata Kōrin, Red Prunus, from Red and White Plum Blossoms, 1712–1713",
+      "short": "Ogata Kōrin's river, from his plum blossom screens",
+      "why": "Water turned completely into pattern, for comparison.",
+      "paragraph": 2,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Red_Prunus_Korin.jpg/500px-Red_Prunus_Korin.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Red_Prunus_Korin.jpg",
+      "license": "Public domain",
+      "license_url": "",
+      "attribution": "Ogata Korin (1658 - 1716) via Wikimedia Commons"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Maruyama_%C5%8Ckyo",
+      "title": "Maruyama Ōkyo - Wikipedia",
+      "fetched": "2026-12-31"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Japanese_aesthetics",
+      "title": "Japanese aesthetics - Wikipedia",
+      "fetched": "2026-12-31"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Rinpa_school",
+      "title": "Rinpa school - Wikipedia",
+      "fetched": "2026-12-31"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Tarashikomi",
+      "title": "Tarashikomi - Wikipedia",
+      "fetched": "2026-12-31"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Alois_Riegl",
+      "title": "Alois Riegl - Wikipedia",
+      "fetched": "2026-12-31"
+    }
+  ],
+  "related_in_room": [
+    {
+      "slug": "great-wave",
+      "title": "The Great Wave off Kanagawa",
+      "why": "a wave about twenty years later, on a sheet you could hold"
+    },
+    {
+      "slug": "kogyo-early-spring",
+      "title": "Mountains in Early Spring",
+      "why": "another pair of screens made to surround you"
+    }
+  ],
+  "nearby": [],
+  "prelude": null,
+  "reflection": {
+    "paragraphs": [
+      {
+        "text": "The test here is the long line. A brush carries only so much ink, so a line that runs a full arm's length has to be planned: one breath, one speed, no second thoughts. Trace several and look for wobbles or joins. Then see whether neighboring lines keep their distance around a curve. You admired line that could carry form alone on the Ancestor's Stone, and wondered about Japanese drawing. Here is the comparison you were asking for, at the size of a wall.",
+        "kind": "eye"
+      },
+      {
+        "text": "Wikipedia's article on Japanese aesthetics lists asymmetry, fukinsei, first among seven qualities associated with wabi-sabi in Zen thought. Its article on Rinpa describes decorative screens with backgrounds of gold leaf as a hallmark of that school.",
+        "kind": "fact"
+      },
+      {
+        "text": "The philosopher Alois Riegl, whom you have met in earlier rooms, thought ornament had a life of its own, passing from hand to hand and changing by its own logic. Waves in Japan are a fine case. But this screen strains his idea a little, in our view, because the pattern keeps being corrected by looking. No sea ever had stripes, and yet the way these stripes bunch, stretch and snap is true to water. Try thinking of it as neither realism nor decoration but as a rule that behaves the way the sea behaves. You have asked before how far a pattern can go before nature leaves it. Stand far back, then near, and see at which distance the water turns into drawing. Then notice how the asymmetry works. Take away one rock and the whole sea would seem to tip.",
+        "kind": "analysis"
+      }
+    ],
+    "words": 262
+  },
+  "listening": null,
+  "curator_note": {
+    "paragraphs": [
+      {
+        "text": "Yamaato Kakurei was counted among the “Ten Great Disciples” of famed artist Maruyama Ōkyo (1733–1795), founder of the Maruyama-Shijō School of painting in Kyoto. This pair of eight-panel screens was inspired by Ōkyo’s three rooms of painted sliding doors at the Kongōji temple (1788), today registered as Important Cultural Properties, depicting waves and rocks with landing cranes. Kakurei borrowed his mentor’s idea of a fully encompassing scene of rough waves and rocks and applied it to a different format. These oversized screens could be placed on either side of a viewer to give the sense of immersion in the seascape; one side shows calmer waves, the other side is wilder. While Ōkyo’s original design included cranes, Kakurei eliminated them here, further focusing attention on the motion of the waves. In addition, rich colors against gold enhance the cooling effect. One unusual aspect of this set is the continuation of painting on the hinges between each panel, which adds to their luxurious appeal."
+      }
+    ],
+    "author": "2018/2024",
+    "year": null,
+    "further_reading": [],
+    "source": "LACMA curatorial note",
+    "url": "https://collections.lacma.org/object/224959",
+    "words": 162
+  },
+  "format": 3,
+  "period_text": null,
+  "journal_links": [
+    "Ancestor's Stone line drawing (visit 6)",
+    "Nature turned into pattern"
+  ],
+  "theorists": [
+    "Alois Riegl"
+  ],
+  "lenses": [
+    "form",
+    "perception"
+  ],
+  "themes": [
+    "line under control",
+    "pattern checked against nature",
+    "asymmetrical balance"
+  ],
+  "fact_check_flags": [],
+  "words": 258,
+  "audio": {
+    "src": "audio/17/kakurei-waves.mp3",
+    "duration": 100.0,
+    "paragraph_starts": [
+      1.89,
+      26.56,
+      50.23
+    ],
+    "hash": "777e0662280d",
+    "voice": "kokoro:af_heart"
+  },
+  "tracks": [
+    {
+      "id": "note",
+      "label": "Curators’ note",
+      "src": "audio/17/kakurei-waves-note.mp3",
+      "duration": 82.9,
+      "paragraph_starts": [
+        8.12
+      ],
+      "cues": [],
+      "hash": "515afe3af8cd",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "narration",
+      "label": "Beyond the note",
+      "src": "audio/17/kakurei-waves.mp3",
+      "duration": 100.0,
+      "paragraph_starts": [
+        1.89,
+        26.56,
+        50.23
+      ],
+      "cues": [
+        {
+          "t": 50.23,
+          "para": 2,
+          "image": "korin",
+          "label": "Ogata Kōrin's river, from his plum blossom screens"
+        }
+      ],
+      "hash": "777e0662280d",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/17/kakurei-waves-reflection.mp3",
+      "duration": 93.1,
+      "paragraph_starts": [
+        0.0,
+        28.19,
+        46.06
+      ],
+      "cues": [],
+      "hash": "1b841e4789ff",
+      "voice": "kokoro:af_heart"
+    }
+  ]
+}

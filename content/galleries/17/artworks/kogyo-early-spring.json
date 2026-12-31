@@ -1,0 +1,84 @@
+{
+  "lacma_id": 282365,
+  "title": "Mountains in Early Spring",
+  "confidence": "well-sourced",
+  "lenses": [
+    "materials and making",
+    "perception"
+  ],
+  "narration": [
+    {
+      "image": null,
+      "text": "Give your eyes a minute here, because this one is quiet and it stands among louder things. Look at the light before the mountains. Kakurei's gold sits on top of the paper and shines at you. This gold is behind the silk, painted on the back, so that what reaches you has come through the cloth. Move slowly from one side to the other. The first kind of gold flashes. This kind breathes."
+    },
+    {
+      "image": null,
+      "text": "The word for painting like this, nihonga, means simply Japanese painting, and nobody needed it until there was something else to compare. Wikipedia's article explains that it took shape in the Meiji period, the decades after Japan opened, as an answer to a new style of oil painting in the Western manner. Two of its champions were the critic Okakura Tenshin and an American teacher, Ernest Fenollosa. The article gives a sense of the craft too: pigments ground from minerals and shell, in as many as sixteen grades from coarse to fine, held with animal glue."
+    },
+    {
+      "image": "gaho",
+      "text": "On your screen is a detail by Hashimoto Gahō, whom the same article calls the founder of the practical side of that revival. It is a dragon in cloud, and all drama. Now come back to Kōgyō's screens and ask what he does without. There is no beast and no hero, and not much of an event: the snow is going. Look for the places where the mountain stops being described at all and simply becomes mist. LACMA has no open photograph of this work that we can show you, so the screens themselves have to do it."
+    }
+  ],
+  "look_for": [
+    "The glow through the silk, compared with the gold leaf nearby.",
+    "The simplified snow in the lower right corner.",
+    "Edges where mountain dissolves into cloud.",
+    "The artist's red seal."
+  ],
+  "images": [
+    {
+      "id": "gaho",
+      "kind": "commons",
+      "caption": "For comparison: Hashimoto Gahō, Dragon and Tiger screens (detail of the dragon), 1895",
+      "paragraph": 2,
+      "short": "a dragon by Hashimoto Gahō, an earlier painter of the same revival",
+      "why": "The same movement at full volume, to set beside Kōgyō's calm.",
+      "file": "File:Ryūko-zu Byōbu by Hashimoto Gahō(Part of the dragon).jpg"
+    }
+  ],
+  "reflection": {
+    "paragraphs": [
+      {
+        "kind": "eye",
+        "text": "Mineral color on silk has a grain, like very fine sand, and it catches light from the side. Find a passage of blue or green and look along it rather than straight at it. Then find the white. Wikipedia's article on nihonga says that white is gofun, made from shells. See whether it sits up on the surface or sinks into the weave. A painter this skilled decides that, stroke by stroke."
+      },
+      {
+        "kind": "interpretation",
+        "text": "Wikipedia's article on ma, the Japanese idea of interval or negative space, quotes a description of it as an emptiness full of possibilities, like a promise yet to be fulfilled. It also makes a useful point: ma does not depend on there being an actual gap, but on our perception of one.",
+        "cite": "https://en.wikipedia.org/wiki/Ma_(negative_space)"
+      },
+      {
+        "kind": "analysis",
+        "text": "Try that on the clouds. They are painted, with as much labor as the peaks, so they are not empty at all, and yet they work as pauses. In our reading that is where the picture is modern. An older screen used gold clouds to join one story to another, as on the Kiyomizudera screen close by. Here there is no story to join, and the interval has become the subject. You asked on your last visit whether imbalance can be kinder than symmetry. This picture may have an answer. The weight is uneven, but nothing pulls at you, because the empty parts are carrying their share. One caution, though. A calm Japan of mountains and mist was also a picture that a fast modernizing nation, in 1917, liked to have of itself. The calm is real. It is also chosen."
+      }
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Nihonga",
+    "https://en.wikipedia.org/wiki/Ma_(negative_space)",
+    "https://unframed.lacma.org/2026/09/21/great-wave-and-tiny-seal"
+  ],
+  "related_in_room": [
+    {
+      "slug": "kiyomizudera-screen",
+      "title": "View of Kiyomizudera",
+      "why": "gold clouds with a very different job"
+    }
+  ],
+  "theorists": [],
+  "themes": [
+    "light through silk",
+    "the interval as subject",
+    "tradition as a modern invention"
+  ],
+  "journal_links": [
+    "Asymmetry and the kibango (visit 7)"
+  ],
+  "hedged": [
+    "1895",
+    "Kakurei's",
+    "Kiyomizudera"
+  ],
+  "slug": "kogyo-early-spring"
+}

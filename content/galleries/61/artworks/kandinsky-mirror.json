@@ -1,0 +1,96 @@
+{
+  "lacma_id": 67915,
+  "title": "The Mirror",
+  "confidence": "well-sourced",
+  "lenses": [
+    "perception",
+    "iconography"
+  ],
+  "narration": [
+    {
+      "image": "song",
+      "text": "It is small, so go right up to it. Begin with the darkness. The picture is not drawn on a pale ground with dark lines. It comes up out of black, like something seen by firelight. Then find the place where her skirt ends. You will have trouble. The bursts on the cloth turn into flowers in the grass, and for a moment you cannot say which side of the border you are on. On your screen is another picture of his from about the same time, a boat full of singers, built in the same glowing patches."
+    },
+    {
+      "image": "couple",
+      "text": "He had learned to see like this in the far north of Russia. Wikipedia's article on Kandinsky says that in 1889, at the age of twenty-three, he went with a research party to the Vologda region, and that the painted houses there made him feel he was moving into a picture. Then, before he left Moscow, he stood in front of one of Monet's haystacks and could not tell what it was. The catalogue had to inform him. He was upset, and then he found that he could not forget it. Think of this print as those two memories, joined. A painting to walk into, and a subject that is starting not to matter."
+    },
+    {
+      "image": "song",
+      "text": "Now the mirror. By every rule of the fairy tale it should give her back her face. It does not. What is in it is a piece of the world, so simplified that it is nearly a pattern. A few years later he would leave out the woman and keep what was in the glass."
+    }
+  ],
+  "look_for": [
+    "The place where skirt becomes meadow.",
+    "What the mirror actually shows.",
+    "Black used as light would be, between the colors.",
+    "Edges cut by a gouge, slightly angular."
+  ],
+  "images": [
+    {
+      "id": "song",
+      "kind": "commons",
+      "caption": "For comparison: Wassily Kandinsky, Song, 1906",
+      "paragraph": 0,
+      "short": "Kandinsky's Song, from a year earlier",
+      "why": "Glowing patches coming out of the dark, as in the print.",
+      "file": "File:Kandinsky - Lied (Chanson), 1906.png"
+    },
+    {
+      "id": "couple",
+      "kind": "commons",
+      "caption": "For comparison: Wassily Kandinsky, Riding Couple, Lenbachhaus, Munich",
+      "paragraph": 1,
+      "short": "his Riding Couple, an old Russia made of dots of light",
+      "why": "A remembered Russia, dissolving into points of color.",
+      "file": "File:Wassily Kandinsky - Reitendes Paar - GMS 26 - Lenbachhaus.jpg"
+    }
+  ],
+  "reflection": {
+    "paragraphs": [
+      {
+        "kind": "eye",
+        "text": "Linoleum has no grain, so the knife can turn any way it likes, and the danger is that everything goes soft. Look at whether he has kept the cuts lively. Then study how the colors sit in their dark compartments. If a color slips over its edge, the print looks careless. If every edge is perfect, it looks dead. See where this one falls."
+      },
+      {
+        "kind": "interpretation",
+        "text": "Here is a surprise from the man himself. In Concerning the Spiritual in Art, which came out a few years after this print, Kandinsky warns that if painters break at once with nature, and devote themselves purely to combinations of color and abstract form, they will produce mere decoration, suited to neckties or carpets.",
+        "cite": "https://www.gutenberg.org/cache/epub/5321/pg5321.txt"
+      },
+      {
+        "kind": "analysis",
+        "text": "Neckties or carpets. It is a revealing thing for him to fear, because the curators describe a man who designed jewelry, embroidery and clothes. He had come to painting through the decorated house, and now he wanted a wall between them. You will not agree with him, perhaps. You have stood before a Kashmiri shawl and not found it mere. We would say that this print is the better argument. It has a decorator's flatness and a decorator's joy, and it still has an inside. What gives it one? Try this answer: it holds something back. A carpet, however fine, shows you everything it knows. There is something in that mirror you cannot quite make out, and so you go on looking."
+      }
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Wassily_Kandinsky",
+    "https://www.gutenberg.org/cache/epub/5321/pg5321.txt"
+  ],
+  "related_in_room": [
+    {
+      "slug": "mackintosh-poster",
+      "title": "Poster for The Scottish Musical Review",
+      "why": "another dreaming figure dissolving into pattern"
+    }
+  ],
+  "theorists": [
+    "Wassily Kandinsky"
+  ],
+  "themes": [
+    "figure turning into ground",
+    "fear of decoration",
+    "a mirror that will not flatter"
+  ],
+  "journal_links": [
+    "Kashmiri shawl (visit 5)",
+    "Craft and decoration"
+  ],
+  "hedged": [
+    "Kashmiri",
+    "Song",
+    "Riding",
+    "Linoleum"
+  ],
+  "slug": "kandinsky-mirror"
+}

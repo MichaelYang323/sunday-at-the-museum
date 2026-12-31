@@ -1,0 +1,252 @@
+{
+  "slug": "mackmurdo-chair",
+  "gallery": "61",
+  "title": "Chair, A. H. Mackmurdo",
+  "lacma": {
+    "lacma_id": 147450,
+    "collection_url": "https://collections.lacma.org/object/147450",
+    "artist": "Arthur Heygate Mackmurdo",
+    "artist_bio": "England, 1851-1942, active London",
+    "title": "Chair",
+    "place_made": "England",
+    "date": "circa 1883",
+    "medium": "Mahogany, leather, and brass",
+    "dimensions": "38 1/2 × 19 1/2 × 19 1/2 in.",
+    "credit_line": "The Los Angeles County Museum of Art and The Huntington Library, Art Museum, and Botanical Gardens, purchased jointly with funds provided by Max Palevsky and Jodie Evans, the Decorative Arts and Design Council, the Frances Crandall Dyke Bequest, the Schweppe Art Acquisitions Fund, and MaryLou Boone",
+    "accession_number": "M.2009.115",
+    "classification": "Furnishings",
+    "on_view_building": "David Geffen Galleries",
+    "on_view_gallery": "Responses to Industrialization",
+    "location_verified": "2026-12-31"
+  },
+  "confidence": "well-sourced",
+  "narration": [
+    {
+      "text": "Cover the back of this chair with your hand, and look only at the rest. It is a polite English dining chair, turned legs, leather seat, brass nails, the sort of thing nobody remembers. Now take your hand away. Five flowers on long stems are caught in a current, and the current has gone round behind them, doubled back and tied itself in a loop. It is as if someone had opened a window underwater.",
+      "image": "main"
+    },
+    {
+      "text": "In the same year Mackmurdo designed the page now on your screen, for his own book on Christopher Wren's churches in the City of London. The churches are nowhere to be seen. The same flowers thrash about in the same flood. Wikipedia's article on him reports that Pevsner called this page the first work of Art Nouveau that can be traced. So a manner that would soon curl through half the cities of Europe turned up first on a chair back and a title page, by an architect writing about someone else's calm stone buildings.",
+      "image": "wren",
+      "look": {
+        "image": "wren",
+        "label": "Mackmurdo's title page of 1883"
+      }
+    },
+    {
+      "text": "Look closely at the back once more, at the holes rather than the wood. The design works because the gaps between stems are as carefully shaped as the stems. Every slip of empty air has a point at one end and a belly in the middle. You have just met this in Japan, or soon will: the space left over is doing half the drawing. And notice how one-sided it is. The frame is perfectly symmetrical, and the plant inside refuses to be.",
+      "image": "detail",
+      "look": {
+        "image": "detail",
+        "label": "another view of the same chair"
+      }
+    }
+  ],
+  "look_for": [
+    "Five flower heads along the top.",
+    "The loop of stems, lower right of center.",
+    "The shapes of the empty spaces.",
+    "How plain everything below the back is."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "src": "media/61/mackmurdo-chair/1.jpg",
+      "thumb": "media/61/mackmurdo-chair/1-thumb.jpg",
+      "caption": "A. H. Mackmurdo, Chair, circa 1883 (LACMA)",
+      "short": "this chair, seen whole",
+      "why": "The plain seat and legs against the wild back.",
+      "paragraph": 0,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Chair_LACMA_M.2009.115_%281_of_5%29.jpg/1280px-Chair_LACMA_M.2009.115_%281_of_5%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chair_LACMA_M.2009.115_(1_of_5).jpg",
+      "license": "Public domain",
+      "license_url": "",
+      "attribution": "Arthur Heygate Mackmurdo (England, 1851-1942), Collinson & Lock (England, London, 1870-1897), Century Guild (England, London and Manchester, 1882-circa 1888) via Wikimedia Commons"
+    },
+    {
+      "id": "wren",
+      "src": "media/61/mackmurdo-chair/2.jpg",
+      "thumb": "media/61/mackmurdo-chair/2-thumb.jpg",
+      "caption": "A. H. Mackmurdo, title page of Wren's City Churches, 1883",
+      "short": "Mackmurdo's title page of 1883",
+      "why": "The same flowers in the same current, on paper.",
+      "paragraph": 1,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/MackmurdoWren1883.gif/330px-MackmurdoWren1883.gif",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MackmurdoWren1883.gif",
+      "license": "Public domain",
+      "license_url": "",
+      "attribution": "Arthur Heygate Mackmurdo via Wikimedia Commons"
+    },
+    {
+      "id": "detail",
+      "src": "media/61/mackmurdo-chair/3.jpg",
+      "thumb": "media/61/mackmurdo-chair/3-thumb.jpg",
+      "caption": "A. H. Mackmurdo, Chair, circa 1883, another view (LACMA)",
+      "short": "another view of the same chair",
+      "why": "The cut-out stems and the spaces between them.",
+      "paragraph": 2,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Chair_LACMA_M.2009.115_%285_of_5%29.jpg/500px-Chair_LACMA_M.2009.115_%285_of_5%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chair_LACMA_M.2009.115_(5_of_5).jpg",
+      "license": "Public domain",
+      "license_url": "",
+      "attribution": "Arthur Heygate Mackmurdo (England, 1851-1942), Collinson & Lock (England, London, 1870-1897), Century Guild (England, London and Manchester, 1882-circa 1888) via Wikimedia Commons"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    {
+      "url": "https://unframed.lacma.org/2009/11/23/new-joint-acquisition-a-h-mackmurdo-chair",
+      "title": "New Joint Acquisition: A.H. Mackmurdo Chair | Unframed",
+      "fetched": "2026-12-31"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Arthur_Heygate_Mackmurdo",
+      "title": "Arthur Heygate Mackmurdo - Wikipedia",
+      "fetched": "2026-12-31"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Art_Nouveau",
+      "title": "Art Nouveau - Wikipedia",
+      "fetched": "2026-12-31"
+    }
+  ],
+  "related_in_room": [
+    {
+      "slug": "mackintosh-poster",
+      "title": "Poster for The Scottish Musical Review",
+      "why": "the living line thirteen years later, pulled straight"
+    }
+  ],
+  "nearby": [],
+  "prelude": null,
+  "reflection": {
+    "paragraphs": [
+      {
+        "text": "Thin curves cut from wood are weak, because the grain runs one way and a curve cannot follow it all the way round. So look for the places where the design quietly protects itself: stems that touch their neighbors, loops that brace each other, flower heads that meet the frame. What looks like wildness is partly engineering. Then ask whether you would lean back in it.",
+        "kind": "eye"
+      },
+      {
+        "text": "Unframed, LACMA's blog, tells how the chair came here. The curator Wendy Kaplan could not win the money for it the first time, so she persuaded the Huntington, the museum in San Marino, to buy it jointly. The two museums share it. She called it That Chair.",
+        "kind": "fact"
+      },
+      {
+        "text": "The curators quote Pevsner's judgment that these lines point straight into Art Nouveau. That is a story about beginnings, and Pevsner told it about paper too: Wikipedia's article reports his claim for the Wren title page, and that he traced its sources to Rossetti, Burne-Jones and, through them, William Blake.",
+        "kind": "interpretation",
+        "cite": "https://en.wikipedia.org/wiki/Arthur_Heygate_Mackmurdo"
+      },
+      {
+        "text": "Be a little suspicious of firsts. Nobody in 1883 knew that Art Nouveau was coming, so nobody could have seen this as its beginning. The chair became the first of something only when others followed, and when a historian went back to look for a parent. We would still defend it, but for a different reason. Forget what it leads to. Here is an ordinary object whose maker has allowed one part of it to go out of its mind, and kept the rest perfectly sober so that you would notice. That is a judgment about where ornament belongs, and it is a good one. You asked on an earlier visit why tools get elaborated past the point of use. Here the point of use is kept, right up to the seat, and everything past it is given to the air.",
+        "kind": "analysis"
+      }
+    ],
+    "words": 304
+  },
+  "listening": null,
+  "curator_note": {
+    "paragraphs": [
+      {
+        "text": "According to Nikolaus Pevsner, whose book Pioneers of Modern Design (1936) defined the field for generations, A. H. Mackmurdo’s furniture designs exhibit “the same astounding independence as his contemporary architecture.” Addressing this chair specifically, he noted that Mackmurdo’s “consistent emphasis on long, undulating lines, flame-like or seaweed-like . . . points straight forward into Art Nouveau,” which would not be manifested on the Continent for another decade. When discussing the genesis of Art Nouveau, virtually every book on the subject includes an image of this chair. Its appearance in the 1885 International Inventions Exhibition in South Kensington, London, demonstrates the early recognition of its innovative design."
+      },
+      {
+        "text": "The Arts and Crafts movement lays equal claim to Mackmurdo, whose life is a paradigm of the movement’s ideals. He shared his mentor John Ruskin’s goal of social uplift and taught with him at the Working Men’s College in the slums of London’s East End. In 1882, he founded the Century Guild, a small collective of architects, designers, and craftsmen that aimed to restore “joy in labor” through the unification of all art forms, fine and applied, and a return to the handmade. Its journal, The Hobby Horse, introduced progressive British design to a European audience. This chair is an early example of the Guild’s work. Despite its medievalizing name, the work produced there was different from the Gothic Revival associated with early Arts and Crafts. While displaying the same devotion to structural honesty, the Guild’s designs are characterized by the swirling stem-and-flower forms and asymmetrical patterns found on the back of this chair as well as on the metalwork, fabric, embroideries, and other furnishings produced by the firm. Although the Guild was an immediate success, very few of Mackmurdo’s now-iconic chair were actually made, and only five (now in museum collections) have surfaced over the years."
+      },
+      {
+        "text": "Wendy Kaplan, Department Head and Curator, Decorative Arts and Design"
+      }
+    ],
+    "author": "Adapted from the 2009 text",
+    "year": null,
+    "further_reading": [],
+    "source": "LACMA curatorial note",
+    "url": "https://collections.lacma.org/object/147450",
+    "words": 313
+  },
+  "format": 3,
+  "period_text": null,
+  "journal_links": [
+    "Tools elaborated past use (visit 6)"
+  ],
+  "theorists": [
+    "Nikolaus Pevsner"
+  ],
+  "lenses": [
+    "form",
+    "curation and display"
+  ],
+  "themes": [
+    "shaped emptiness",
+    "the problem of firsts",
+    "sober frame, wild center"
+  ],
+  "fact_check_flags": [],
+  "words": 253,
+  "audio": {
+    "src": "audio/61/mackmurdo-chair.mp3",
+    "duration": 98.6,
+    "paragraph_starts": [
+      1.89,
+      26.65,
+      66.87
+    ],
+    "hash": "fab868361f60",
+    "voice": "kokoro:af_heart"
+  },
+  "tracks": [
+    {
+      "id": "note",
+      "label": "Curators’ note",
+      "src": "audio/61/mackmurdo-chair-note.mp3",
+      "duration": 143.4,
+      "paragraph_starts": [
+        7.52,
+        58.62,
+        138.01
+      ],
+      "cues": [],
+      "hash": "ab40bd44087c",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "narration",
+      "label": "Beyond the note",
+      "src": "audio/61/mackmurdo-chair.mp3",
+      "duration": 98.6,
+      "paragraph_starts": [
+        1.89,
+        26.65,
+        66.87
+      ],
+      "cues": [
+        {
+          "t": 26.65,
+          "para": 1,
+          "image": "wren",
+          "label": "Mackmurdo's title page of 1883"
+        },
+        {
+          "t": 66.87,
+          "para": 2,
+          "image": "detail",
+          "label": "another view of the same chair"
+        }
+      ],
+      "hash": "fab868361f60",
+      "voice": "kokoro:af_heart"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "src": "audio/61/mackmurdo-chair-reflection.mp3",
+      "duration": 106.4,
+      "paragraph_starts": [
+        0.0,
+        23.52,
+        40.66,
+        61.05
+      ],
+      "cues": [],
+      "hash": "96c0488040c5",
+      "voice": "kokoro:af_heart"
+    }
+  ]
+}

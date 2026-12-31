@@ -1,0 +1,104 @@
+{
+  "lacma_id": 224959,
+  "title": "Rocks Amid Crashing Waves",
+  "confidence": "well-sourced",
+  "lenses": [
+    "form",
+    "perception"
+  ],
+  "narration": [
+    {
+      "image": "main",
+      "text": "Do what the room invites and lower yourself: a bench, a crouch, whatever your knees allow. Then follow one wave. Its body is built from long parallel lines, laid side by side like combed hair, and they bend together as the water swells. At the crest the system breaks. The lines stop and the foam begins, white, hooked, edged in ink. Order, then the point where order gives way."
+    },
+    {
+      "image": "main",
+      "text": "The rocks do the opposite job. They are the slowest things here, dark, blunt, dotted with green moss that is ground malachite. In the middle one the sea has worn a hole. Between the two, stone and water, there is no beach and no horizon to steady you, and behind them where you would expect a sky there is only gold leaf. Look closely and you can see the edges of the squares."
+    },
+    {
+      "image": "korin",
+      "text": "Kakurei's teacher, Maruyama Ōkyo, came to painting by an odd road. Wikipedia's article on him says that as a teenager he worked for a toy shop, painting the faces of dolls. When the shop began to sell European stereoscopes, he learned to make the pictures that went inside, views that seemed to have depth. He later became famous for drawing from nature, and some critics complained that he was too devoted to it. So this pattern has observation underneath it. For the other pole, set it beside Ogata Kōrin's river, on your screen now, where the current has become pure ornament. Kakurei's sea lies somewhere between a study of water and a design made from it."
+    }
+  ],
+  "look_for": [
+    "The parallel lines inside each wave, and where they break.",
+    "The hole worn through the central rock.",
+    "Seams of the square gold leaves.",
+    "Painting that carries on across the hinges."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "kind": "lacma",
+      "caption": "Yamaato Kakurei, Rocks Amid Crashing Waves, circa 1810 (LACMA)",
+      "paragraph": 0,
+      "short": "the waves, drawn in long parallel lines",
+      "why": "Banded blue lines, hooked foam and moss-dotted rock against gold.",
+      "lacma_id": 224959
+    },
+    {
+      "id": "korin",
+      "kind": "commons",
+      "caption": "Ogata Kōrin, Red Prunus, from Red and White Plum Blossoms, 1712–1713",
+      "paragraph": 2,
+      "short": "Ogata Kōrin's river, from his plum blossom screens",
+      "why": "Water turned completely into pattern, for comparison.",
+      "file": "File:Red Prunus Korin.jpg"
+    }
+  ],
+  "reflection": {
+    "paragraphs": [
+      {
+        "kind": "eye",
+        "text": "The test here is the long line. A brush carries only so much ink, so a line that runs a full arm's length has to be planned: one breath, one speed, no second thoughts. Trace several and look for wobbles or joins. Then see whether neighboring lines keep their distance around a curve. You admired line that could carry form alone on the Ancestor's Stone, and wondered about Japanese drawing. Here is the comparison you were asking for, at the size of a wall."
+      },
+      {
+        "kind": "fact",
+        "text": "Wikipedia's article on Japanese aesthetics lists asymmetry, fukinsei, first among seven qualities associated with wabi-sabi in Zen thought. Its article on Rinpa describes decorative screens with backgrounds of gold leaf as a hallmark of that school."
+      },
+      {
+        "kind": "analysis",
+        "text": "The philosopher Alois Riegl, whom you have met in earlier rooms, thought ornament had a life of its own, passing from hand to hand and changing by its own logic. Waves in Japan are a fine case. But this screen strains his idea a little, in our view, because the pattern keeps being corrected by looking. No sea ever had stripes, and yet the way these stripes bunch, stretch and snap is true to water. Try thinking of it as neither realism nor decoration but as a rule that behaves the way the sea behaves. You have asked before how far a pattern can go before nature leaves it. Stand far back, then near, and see at which distance the water turns into drawing. Then notice how the asymmetry works. Take away one rock and the whole sea would seem to tip."
+      }
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Maruyama_%C5%8Ckyo",
+    "https://en.wikipedia.org/wiki/Japanese_aesthetics",
+    "https://en.wikipedia.org/wiki/Rinpa_school",
+    "https://en.wikipedia.org/wiki/Tarashikomi",
+    "https://en.wikipedia.org/wiki/Alois_Riegl"
+  ],
+  "related_in_room": [
+    {
+      "slug": "great-wave",
+      "title": "The Great Wave off Kanagawa",
+      "why": "a wave about twenty years later, on a sheet you could hold"
+    },
+    {
+      "slug": "kogyo-early-spring",
+      "title": "Mountains in Early Spring",
+      "why": "another pair of screens made to surround you"
+    }
+  ],
+  "theorists": [
+    "Alois Riegl"
+  ],
+  "themes": [
+    "line under control",
+    "pattern checked against nature",
+    "asymmetrical balance"
+  ],
+  "journal_links": [
+    "Ancestor's Stone line drawing (visit 6)",
+    "Nature turned into pattern"
+  ],
+  "hedged": [
+    "1712",
+    "1713",
+    "Banded",
+    "Order",
+    "Ancestor's"
+  ],
+  "slug": "kakurei-waves"
+}

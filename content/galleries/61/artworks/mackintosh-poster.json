@@ -1,0 +1,123 @@
+{
+  "lacma_id": 198023,
+  "title": "Poster for The Scottish Musical Review",
+  "confidence": "well-sourced",
+  "lenses": [
+    "form",
+    "condition and conservation"
+  ],
+  "narration": [
+    {
+      "image": "main",
+      "text": "Someone enormous is standing in front of you with eyes closed. Begin with that small, calm face near the top. Then let your eye fall. The robe drops in long straight lines, close together, down and down, until they reach the knees, turn a corner like pipes, and drop again. It is more than eight feet of paper. You are the size of the hem."
+    },
+    {
+      "image": "main",
+      "text": "Now ask what it is. A woman, a man, a tree? The curator Wendy Kaplan, writing on LACMA's blog Unframed, calls the figure androgynous, and says it has merged with a flowering Tree of Life. Look above the head and you will find three green shapes on tall stems, halfway between buds and lamps. Behind is a great white disc, a halo or a moon. And at the shoulders are birds. Two on each side, leaning in toward the face. They are the music. It is the only clue in the picture to what is being advertised, and the words at the bottom have to do the rest: published on the first of each month, price two pence."
+    },
+    {
+      "image": "main",
+      "text": "Look at how few things he uses. Deep blue, soft green, a dusty purple, black, and the bare paper. No shading anywhere. Every shape has a black line around it, and the line changes speed: slow and straight in the robe, quick and whippy at the wings. If you have come from the Japanese gallery, you will recognize the grammar. Flat color, strong outline, emptiness put to work, and a tall narrow sheet like a hanging scroll."
+    },
+    {
+      "image": "cranston",
+      "text": "That was no accident of taste. Wikipedia's article on Mackintosh explains that Glasgow had its own line to Japan, because the Japanese navy and its trainee engineers were in and out of the shipyards on the Clyde. Then, five years after this poster, the traffic turned round, and Kamisaka Sekka came to the Glasgow exhibition to see what Europe had made of his country's art. A guidebook from that same year said that Glasgow was, in truth, a very Tokio for tea-rooms. On your screen is a poster design, credited to Mackintosh himself, for the best known of them, Miss Cranston's: afternoon tea in the white room, from three o'clock, with music on Tuesdays and Thursdays. Its ladies are cousins of the giant in front of you. Kate Cranston was Mackintosh's great client, and one of his tall chairs for her is also in this room, in oak with a rush seat. Find it. It stands four and a half feet high, and it does for furniture just what the poster does for a person."
+    },
+    {
+      "image": "main",
+      "text": "What did the public think? Mackintosh and his three closest friends, two of them sisters, were known as the Spook School. Critics called their figures ghoul-like. Even a friendly writer in the magazine The Studio admitted that his posters might be somewhat trying to the average person. Imagine it, then, where it was meant to be: outdoors, in the rain, pasted on a wall between an advertisement for soap and one for beef extract, with this sleeping giant looking inward while everything around it shouts."
+    },
+    {
+      "image": "main",
+      "text": "Posters are supposed to die on the wall. About ten of these are known to have survived. When this one came to LACMA it was cracked and glued to canvas. Another Unframed post describes how the conservators took it apart into its four sheets, bathed each one, and watched the yellow leave the paper. Then they backed them with something thin, flexible and very strong, attached with wheat starch paste. It was Japanese paper. So the poster now rests on Japan in the most literal way. Look for the three seams where the sheets meet."
+    }
+  ],
+  "look_for": [
+    "Four birds singing toward the face.",
+    "The straight lines of the robe that turn corners like pipes.",
+    "The three horizontal seams between the sheets.",
+    "Lettering with its crossbars pushed up or down.",
+    "The high-backed tea-room chair elsewhere in the gallery."
+  ],
+  "images": [
+    {
+      "id": "main",
+      "kind": "lacma",
+      "caption": "Charles Rennie Mackintosh, Poster for The Scottish Musical Review, 1896 (LACMA)",
+      "paragraph": 0,
+      "short": "the whole poster, from the buds to the lettering",
+      "why": "Flat color and a line that changes speed.",
+      "lacma_id": 198023
+    },
+    {
+      "id": "cranston",
+      "kind": "commons",
+      "caption": "Poster design for Miss Cranston's tea rooms, Glasgow, credited to Charles Rennie Mackintosh, circa 1897",
+      "paragraph": 3,
+      "short": "a poster design for Miss Cranston's tea rooms",
+      "why": "The same tall figures, selling afternoon tea.",
+      "file": "File:Miss Cranston's.jpg"
+    }
+  ],
+  "reflection": {
+    "paragraphs": [
+      {
+        "kind": "eye",
+        "text": "Test the symmetry. Fold the poster in your mind down the middle and check one side against the other: the birds, the dots, the buds at the top. Two of the three buds do not match. Once you see that, the whole figure starts to feel drawn rather than stamped. Then study the lettering, where the letters are part of the architecture, with crossbars that ride too high or too low."
+      },
+      {
+        "kind": "interpretation",
+        "text": "The German critic Hermann Muthesius wrote in 1902 that Mackintosh's work embodied the Scottish character itself, a mixture, in Kaplan's quotation, of Puritanism with romanticism and abstinence with mysticism.",
+        "cite": "https://unframed.lacma.org/node/1363"
+      },
+      {
+        "kind": "analysis",
+        "text": "Muthesius gives you a neat way to look: the straight lines are the Puritan and the birds are the mystic. But notice what kind of claim it is. He takes a style and finds a nation in it. You could as easily say that its flatness is Japanese, its tangled line is Celtic and its closed eyes come from the Symbolists on the Continent, and Unframed mentions the last two. A national style, we suspect, is often a recipe whose foreign ingredients have been forgotten. What cannot be shared out among countries is the drawing. You love Klimt, Kay Nielsen and Lautrec, and you will know why this holds you. It takes the most commercial thing in the street and gives it the stillness of an altar. Is that a failure as advertising? You have now looked at it longer than anyone looks at a poster."
+      }
+    ]
+  },
+  "sources": [
+    "https://unframed.lacma.org/node/1363",
+    "https://unframed.lacma.org/node/2826",
+    "https://en.wikipedia.org/wiki/Charles_Rennie_Mackintosh",
+    "https://en.wikipedia.org/wiki/Catherine_Cranston",
+    "https://en.wikipedia.org/wiki/The_Glasgow_School",
+    "https://en.wikipedia.org/wiki/Kamisaka_Sekka"
+  ],
+  "related_in_room": [
+    {
+      "slug": "mackmurdo-chair",
+      "title": "Chair, A. H. Mackmurdo",
+      "why": "where this family of lines begins"
+    },
+    {
+      "slug": "hoffmann-tea-set",
+      "title": "Four-piece Tea Set",
+      "why": "Hoffmann's Vienna invited Mackintosh to exhibit"
+    }
+  ],
+  "theorists": [
+    "Hermann Muthesius"
+  ],
+  "themes": [
+    "Japan and Glasgow",
+    "the poster as altar",
+    "national styles and their ingredients"
+  ],
+  "journal_links": [
+    "Klimt, Kay Nielsen, Lautrec and posters"
+  ],
+  "hedged": [
+    "Klimt",
+    "Nielsen",
+    "Lautrec",
+    "Kay",
+    "Japan",
+    "Tuesdays",
+    "Thursdays",
+    "Deep",
+    "Fold",
+    "Symbolists"
+  ],
+  "slug": "mackintosh-poster"
+}
